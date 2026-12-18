@@ -186,12 +186,12 @@ function countScore(from, to) {
 
 /**
  * Starts a seven-prompt walk.
- * @param {string} mode 'daily', 'wander' or 'archive'.
+ * @param {string} mode 'daily', 'free' or 'archive'.
  * @param {number} dayNumber
  */
 async function beginRun(mode, dayNumber) {
   const pool = state.pack.prompts;
-  const indices = mode === 'wander' ?
+  const indices = mode === 'free' ?
     randomPrompts(pool.length) :
     promptsForDay(dayNumber, pool.length);
   Object.assign(state, {
@@ -401,7 +401,7 @@ function finishRun() {
   el.nextWrap.hidden = true;
   el.hud.hidden = true;
   saveRun();
-  track(`walk-complete-${state.mode}`, `Finished a ${state.mode} walk`);
+  track(`play-complete-${state.mode}`, `Finished a ${state.mode} play`);
   sfx.surface();
   // Results show right away while the bear floats back up behind them.
   showResults();
@@ -426,7 +426,7 @@ function saveRun() {
 
 /** @return {string} */
 function shareText() {
-  const title = state.mode === 'wander' ? 'Bearillion (wander)' :
+  const title = state.mode === 'free' ? 'Bearillion (free play)' :
     `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (archive)' : ''}`;
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
   const url = location.origin + location.pathname;
@@ -456,8 +456,8 @@ async function shareResult() {
 
 function showResults() {
   const band = BANDS.find((b) => state.score >= b.min);
-  const title = state.mode === 'wander' ? 'Wander' :
-    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `Walk #${state.dayNumber}`;
+  const title = state.mode === 'free' ? 'Free play' :
+    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `Play #${state.dayNumber}`;
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 
@@ -513,9 +513,9 @@ function showResults() {
       <div><b>${Math.round(book.average)}</b><span>Average</span></div>
       <div><b>${book.best}</b><span>Best</span></div>
     </div>` : ''}
-    <p class="countdown">Next walk in <b id="countdown"></b></p>
+    <p class="countdown">New prompts in <b id="countdown"></b></p>
     <div class="share-row">
-      <button class="btn" type="button" data-act="wander">Wander</button>
+      <button class="btn" type="button" data-act="free">Free play</button>
       <button class="btn btn-ghost" type="button" data-act="home">Home</button>
     </div>`;
 
@@ -583,9 +583,9 @@ function showIntro() {
   const day = today();
   const done = store.data.days[day];
   const s = streak();
-  el.introDay.textContent = `Walk #${day}`;
+  el.introDay.textContent = `Play #${day}`;
   el.introStreak.textContent = s ? `${s} day streak` : '';
-  el.startBtn.textContent = done ? `Today: ${done.score}` : 'Into the woods';
+  el.startBtn.textContent = done ? `Today: ${done.score}` : 'Play';
   el.startBtn.dataset.act = done ? 'review' : 'begin';
   el.intro.hidden = false;
   el.hud.hidden = true;
@@ -670,11 +670,11 @@ function menuAction(action) {
     showHowto();
     return;
   }
-  if (midRun() && !confirm('Leave this walk?')) return;
+  if (midRun() && !confirm('Leave this game?')) return;
   abandonRun();
   closeMenu();
   if (action === 'daily') showIntro();
-  else if (action === 'wander') beginRun('wander', 0);
+  else if (action === 'free') beginRun('free', 0);
 }
 
 /* ---------- Wiring ---------- */
@@ -743,7 +743,7 @@ function wire() {
     if (item) menuAction(item.dataset.action);
     const dayBtn = e.target.closest('[data-day]');
     if (dayBtn) {
-      if (midRun() && !confirm('Leave this walk?')) return;
+      if (midRun() && !confirm('Leave this game?')) return;
       abandonRun();
       beginRun('archive', Number(dayBtn.dataset.day));
     }
@@ -763,7 +763,7 @@ function wire() {
     const act = btn.dataset.act;
     if (act === 'begin') beginRun('daily', today());
     else if (act === 'review') reviewToday();
-    else if (act === 'wander') beginRun('wander', 0);
+    else if (act === 'free') beginRun('free', 0);
     else if (act === 'share') shareResult();
     else if (act === 'copy') copyResult();
     else if (act === 'home') showIntro();
