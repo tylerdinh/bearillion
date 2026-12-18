@@ -46,6 +46,10 @@ function hash2(a, b) {
 }
 
 const clamp01 = (t) => Math.max(0, Math.min(1, t));
+const smoothstep01 = (t) => {
+  const x = clamp01(t);
+  return x * x * (3 - 2 * x);
+};
 const easeInOut = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
 const easeOut = (t) => 1 - (1 - t) ** 3;
 
@@ -594,6 +598,8 @@ export class Forest {
     this.onCross = null;
     /** @type {?function(number)} */
     this.onDepth = null;
+    /** @type {?function(number)} Called on each footfall with run speed 0..1. */
+    this.onStep = null;
     this.reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
     this.small = Math.min(window.innerWidth, window.innerHeight) < 700;
     this.tmp = new THREE.Vector3();
@@ -1150,45 +1156,17 @@ export class Forest {
       this.scene.add(m);
       return m;
     };
-    const bunnyMat = this.paper('#f3ecdc', false);
-    const bunny = [ellipse(0, 0.16, 0.2, 0.13), ellipse(0.18, 0.27, 0.1),
-      roundRect(0.13, 0.32, 0.05, 0.18, 0.02), roundRect(0.2, 0.32, 0.05, 0.17, 0.02),
-      ellipse(-0.2, 0.2, 0.06)];
-    fx.bunnies = [0, 1, 2].map(() => piece(bunny, bunnyMat));
-
-    const leaf = new THREE.Shape();
-    leaf.moveTo(0, -0.1);
-    leaf.quadraticCurveTo(0.08, 0, 0, 0.12);
-    leaf.quadraticCurveTo(-0.08, 0, 0, -0.1);
-    fx.ivy = Array.from({length: 16}, (_, i) => piece(leaf, this.paper(i % 2 ? '#5fb65a' : '#3f8f47')));
-
-    fx.confetti = Array.from({length: 28}, (_, i) => ({
+    fx.confetti = Array.from({length: 56}, (_, i) => ({
       mesh: piece(roundRect(-0.04, -0.06, 0.08, 0.12, 0.01), this.paper(i % 2 ? '#a51417' : '#0f6e4a')),
       vx: (hash2(i, 41) - 0.5) * 5, vy: 3 + hash2(i, 42) * 3, spin: (hash2(i, 43) - 0.5) * 12,
     }));
 
-    const paint = ['#f25c54', '#ffc43d', '#50c8aa', '#608cff', '#dc6edc'];
-    fx.splats = Array.from({length: 14}, (_, i) => ({
-      mesh: piece(ellipse(0, 0, 0.1), this.paper(paint[i % 5])),
-      vx: (hash2(i, 3) - 0.25) * 5, vy: 2.5 + hash2(i, 4) * 3,
-    }));
-
-    fx.bulbs = Array.from({length: 15}, (_, i) => {
-      const mat = this.paper(paint[i % 5], false);
-      mat.emissive.set(paint[i % 5]);
-      return piece(ellipse(0, 0, 0.07), mat);
-    });
-
-    const goldMat = this.paper('#f2c14e', false);
-    goldMat.emissive.set('#c98f1e');
-    goldMat.emissiveIntensity = 0.6;
-    fx.stars = Array.from({length: 10}, () => piece(star(0.12), goldMat));
 
     // Paper dust kicked up by the paws, and streaks at a full run.
     const dustMat = this.paper('#dccbab', false);
-    fx.dust = Array.from({length: 24}, () => ({mesh: piece(ellipse(0, 0, 1), dustMat), born: -1e9}));
+    fx.dust = Array.from({length: 40}, () => ({mesh: piece(ellipse(0, 0, 1), dustMat), born: -1e9}));
     const streakMat = this.paper('#fbf5e6', false);
-    fx.streaks = Array.from({length: 6}, () => piece(roundRect(-0.5, -0.02, 1, 0.04, 0.02), streakMat));
+    fx.streaks = Array.from({length: 10}, () => piece(roundRect(-0.5, -0.02, 1, 0.04, 0.02), streakMat));
     this.nextDust = 0;
     this.fx = fx;
   }
@@ -1332,12 +1310,17 @@ export class Forest {
     this.mood = 'plain';
     this.facing = 0;
     this.runStart = performance.now();
+    this.landPower = clamp01((depth - this.depth) / 1000);
     return new Promise((resolve) => {
       this.tween = {from: this.depth, to: depth, start: performance.now(), ms, ease: easeInOut,
         resolve: () => {
           this.skidAt = performance.now();
           const x = this.depth * U;
-          for (let k = 0; k < 5; k++) this.puff(x + 0.4, 0.1, 0.6 + k * 0.35, 0.16 + k * 0.03);
+          const p = this.landPower;
+          const puffs = Math.round(3 + p * 9);
+          for (let k = 0; k < puffs; k++) {
+            this.puff(x + 0.4 + (k % 3) * 0.15, 0.1, 0.5 + k * (0.18 + p * 0.25), 0.14 + p * 0.18);
+          }
           resolve();
         }};
     });
@@ -1370,11 +1353,6 @@ export class Forest {
     this.effect = kind;
     this.effectAt = performance.now();
     this.mood = kind === 'miss' ? 'sad' : kind === 'reject' ? 'plain' : 'happy';
-  }
-
-  /** Turns the bear gold for the rest of the run. */
-  goldify() {
-    this.goldTarget = 1;
   }
 
   /** Clears per-run state. */
@@ -1473,7 +1451,19 @@ export class Forest {
     this.camX = baseX;
     // The title view sits a little lower so the bear stays in frame under the buttons.
     const baseY = this.camBaseY - mix * 0.5;
-    this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist * this.pull);
+    let shakeX = 0;
+    let shakeY = 0;
+    if (!this.reducedMotion) {
+      shakeY += Math.abs(Math.sin(this.walkPhase)) * 0.06 * (this.run || 0);
+      const lt = (now - this.effectAt) / 1000;
+      if (this.effect === 'land' && lt < 0.45) {
+        const amp = (0.03 + 0.14 * (this.landPower || 0)) * (1 - lt / 0.45);
+        shakeX += Math.cos(lt * 47) * amp * 0.6;
+        shakeY += Math.sin(lt * 61) * amp;
+      }
+    }
+    this.camera.position.set(baseX + this.sway.x * 0.55 + shakeX,
+        baseY - this.sway.y * 0.32 + shakeY, this.camDist * this.pull);
     this.camera.lookAt(baseX + this.sway.x * 0.12, baseY - this.sway.y * 0.06, 0);
 
     this.scene.background.copy(p.sky);
@@ -1483,7 +1473,7 @@ export class Forest {
     this.scene.fog.density = p.fog;
     this.hemi.color.copy(p.sky).lerp(this.white, 0.4);
     this.hemi.groundColor.copy(p.ground);
-    const light = this.lightScale(now);
+    const light = 1;
     this.hemi.intensity = p.hemi * 0.75 * light;
     this.sun.color.copy(p.light);
     this.sun.intensity = p.lightPower * light;
@@ -1525,20 +1515,6 @@ export class Forest {
     this.updateEffects(now, bearX);
     this.renderer.render(this.scene, this.camera);
     this.updateLabels(now);
-  }
-
-  /**
-   * Scales the light for effects that dim or flash the scene.
-   * @param {number} now
-   * @return {number}
-   */
-  lightScale(now) {
-    const t = (now - this.effectAt) / 1000;
-    if (this.effect === 'supersenior' && t < 2.6) {
-      return 1 - 0.6 * Math.min(1, t / 0.4) * (t > 2 ? 1 - (t - 2) / 0.6 : 1);
-    }
-    if (this.effect === 'bearillion' && t < 0.7) return 1 + 1.2 * (1 - t / 0.7);
-    return 1;
   }
 
   /**
@@ -1588,14 +1564,11 @@ export class Forest {
     const b = this.bear;
     const t = (now - this.effectAt) / 1000;
     let hop = 0;
-    let spin = 0;
     let headTilt = 0;
     let headShake = 0;
     if (this.mood === 'happy' && t < 0.6) {
-      const k = this.effect === 'bearillion' ? 1.6 : this.effect === 'freshman' ? 0.6 : 1;
-      hop = Math.sin((t / 0.6) * Math.PI) * 0.35 * k;
+      hop = Math.sin((t / 0.6) * Math.PI) * (0.18 + 0.42 * (this.landPower || 0));
     }
-    if (this.effect === 'sophomore' && t < 0.9) spin = easeOut(t / 0.9) * Math.PI * 2;
     if (this.mood === 'sad') headTilt = -0.4 * Math.min(1, t / 0.4);
     if (this.effect === 'reject' && t < 0.5) headShake = Math.sin(t * 36) * 0.25 * (1 - t / 0.5);
 
@@ -1605,8 +1578,7 @@ export class Forest {
     const dir = this.facing === 0 ? 1 : -1;
     const ph = this.walkPhase;
     b.group.position.set(bearX, hop, 0);
-    if (spin) b.group.rotation.y = spin;
-    else b.group.rotation.y += (this.facing - b.group.rotation.y) * Math.min(1, dt * 8);
+    b.group.rotation.y += (this.facing - b.group.rotation.y) * Math.min(1, dt * 8);
 
     const walk = Math.sin(ph) * 0.5;
     const gallop = (offset, amp) => Math.sin(ph + offset) * amp;
@@ -1649,12 +1621,18 @@ export class Forest {
     b.head.rotation.z += (headTarget - b.head.rotation.z) * Math.min(1, dt * 14);
 
     // Dust each time the back paws strike the ground at speed.
-    const stride = Math.floor((ph + Math.PI * 0.85) / (Math.PI * 2));
-    if (stride !== this.lastStride && run > 0.3) {
-      this.puff(bearX - 0.42 * dir, 0.08, -1.6 * dir, 0.12 + run * 0.12);
-      this.puff(bearX - 0.3 * dir, 0.12, -0.9 * dir, 0.08 + run * 0.08);
+    // Two footfalls per stride: the back paws, then the front paws.
+    const step = Math.floor((ph + Math.PI * 0.85) / Math.PI);
+    if (step !== this.lastStep && this.moving > 0.5) {
+      const back = step % 2 === 0;
+      const fx = bearX + (back ? -0.42 : 0.36) * dir;
+      if (run > 0.15) {
+        this.puff(fx, 0.08, -(1.2 + run * 1.4) * dir, 0.08 + run * 0.16);
+        if (run > 0.5) this.puff(fx - 0.15 * dir, 0.14, -(0.7 + run) * dir, 0.06 + run * 0.1);
+      }
+      if (this.onStep) this.onStep(run);
     }
-    this.lastStride = stride;
+    this.lastStep = step;
     this.run = run;
     b.eye.scale.y = Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
 
@@ -1681,77 +1659,48 @@ export class Forest {
       const age = (now - d.born) / 650;
       d.mesh.visible = age >= 0 && age < 1;
       if (!d.mesh.visible) continue;
-      const r = d.size * Math.sin(Math.min(1, age * 1.4) * Math.PI * 0.5) * (1 - age * 0.7);
+      // Grows quickly, then shrinks all the way to nothing; never pops out.
+      const r = d.size * Math.sin(Math.min(1, age * 1.4) * Math.PI * 0.5) * (1 - age) ** 1.5;
       d.mesh.position.set(d.x + d.vx * age * 0.65, d.y + age * 0.35, 0.2);
       d.mesh.scale.set(r, r * 0.8, 1);
     }
     const dir = this.facing === 0 ? 1 : -1;
+    const run = this.run || 0;
+    const streaks = Math.round(clamp01((run - 0.3) / 0.6) * fx.streaks.length);
     fx.streaks.forEach((s, k) => {
-      const show = (this.run || 0) > 0.45;
-      s.visible = show;
-      if (!show) return;
-      const len = 0.6 + this.run * 2.2 + Math.sin(now / 60 + k * 1.7) * 0.25;
-      s.scale.set(len, 1, 1);
-      s.position.set(bearX - dir * (1.1 + len / 2 + (k % 3) * 0.35), 0.35 + k * 0.17, 0.25);
-    });
-
-    // Freshman: paper bunnies hop past.
-    fx.bunnies.forEach((bun, k) => {
-      const f = clamp01((t - k * 0.18) / 1.6);
-      bun.visible = e === 'freshman' && f > 0 && f < 1;
-      if (bun.visible) bun.position.set(bearX - 3 + f * 8, Math.abs(Math.sin(f * Math.PI * 6)) * 0.35, 0.25);
-    });
-
-    // Sophomore: ivy leaves swirl while the bear spins.
-    fx.ivy.forEach((leaf, k) => {
-      leaf.visible = e === 'sophomore' && t < 1.6;
-      if (!leaf.visible) return;
-      const ang = t * 5 + (k / fx.ivy.length) * Math.PI * 2;
-      const r = 0.3 + easeOut(Math.min(1, t / 0.6)) * 0.9;
-      leaf.position.set(bearX + Math.cos(ang) * r, 0.3 + (k / fx.ivy.length) * 1.4 + t * 0.3,
-          Math.sin(ang) * r * 0.4 + 0.2);
-      leaf.rotation.set(0, 0, ang);
-    });
-
-    // Junior: red and green confetti.
-    fx.confetti.forEach((c) => {
-      c.mesh.visible = e === 'junior' && t < 2;
-      if (!c.mesh.visible) return;
-      const y = 1.2 + c.vy * t - 3.2 * t * t;
-      c.mesh.position.set(bearX + c.vx * t * 0.6 + Math.sin(t * 6 + c.spin) * 0.1, Math.max(0.05, y), 0.3);
-      c.mesh.rotation.set(t * c.spin * 0.5, 0, t * c.spin);
-    });
-
-    // Senior: paint flies out and sticks to the hedge.
-    fx.splats.forEach((s) => {
-      s.mesh.visible = e === 'senior' && t < 1.8;
-      if (!s.mesh.visible) return;
-      const f = Math.min(1, t / 0.45);
-      s.mesh.position.set(bearX + s.vx * f * 0.6, 0.9 + s.vy * f * 0.35 - f * f * 0.6, 0.2 - f * 1.1);
-      const grow = t > 0.45 ? 1.8 + Math.min(1, (t - 0.45) * 4) * 0.8 : 1;
-      s.mesh.scale.set(grow, grow, 1);
-    });
-
-    // Super Senior: a string of carnival bulbs while the lights dim.
-    fx.bulbs.forEach((bulb, k) => {
-      bulb.visible = e === 'supersenior' && t < 2.6;
-      if (!bulb.visible) return;
-      const f = k / (fx.bulbs.length - 1);
-      bulb.position.set(bearX - 1.4 + f * 2.8, 2.25 - Math.sin(f * Math.PI) * 0.45, 0.2);
-      bulb.material.emissiveIntensity = Math.sin(t * 9 + k) > -0.2 ? 1.6 : 0.2;
-    });
-
-    // One in a Bearillion: gold paper stars orbit the bear.
-    fx.stars.forEach((s, k) => {
-      s.visible = e === 'bearillion' && t < 3;
+      s.visible = k < streaks;
       if (!s.visible) return;
-      const ang = t * 2.4 + (k / fx.stars.length) * Math.PI * 2;
-      s.position.set(bearX + Math.cos(ang) * 1.1, 0.8 + Math.sin(ang * 2) * 0.2 + (k % 3) * 0.25,
-          Math.sin(ang) * 0.6 + 0.2);
-      s.rotation.z = t * 3;
+      const len = 0.5 + run * 2.6 + Math.sin(now / 55 + k * 1.7) * 0.3;
+      const flicker = (Math.sin(now / 90 + k * 2.3) + 1) / 2;
+      s.scale.set(len, 0.6 + run * 0.8, 1);
+      s.position.set(bearX - dir * (1.0 + len / 2 + (k % 4) * 0.3 + flicker * 0.4),
+          0.25 + (k / fx.streaks.length) * 1.35, 0.25 + (k % 2) * 0.1);
     });
-    if (e === 'bearillion' && t < 1) this.bearLight.intensity += 14 * (1 - t);
-    if (e === 'supersenior' && t < 2.6) this.bearLight.intensity += 5 * Math.min(1, t / 0.3);
+
+    // Every landing: a burst of red and green paper confetti.
+    const power = this.landPower || 0;
+    const pieces = Math.round(8 + power * (fx.confetti.length - 8));
+    const burst = 0.55 + power * 0.75;
+    fx.confetti.forEach((c, i) => {
+      // Each piece settles on the ground, then shrinks away at its own time.
+      const fadeStart = 1.7 + hash2(i, 47) * 0.9;
+      const life = fadeStart + 0.6;
+      c.mesh.visible = e === 'land' && t < life && i < pieces;
+      if (!c.mesh.visible) return;
+      const vy = c.vy * burst;
+      // Gravity with a little air drag: quick rise, a slower flutter down.
+      const tApex = vy / 4.4;
+      const y = t < tApex ?
+        1.2 + vy * t - 2.2 * t * t :
+        1.2 + vy * tApex - 2.2 * tApex * tApex - 0.9 * (t - tApex) - 0.35 * (t - tApex) ** 2;
+      const landed = y <= 0.05;
+      // Sideways drift stops once the piece is down.
+      const drift = c.vx * burst * Math.min(t, 1.2) * 0.5;
+      c.mesh.position.set(bearX + drift + (landed ? 0 : Math.sin(t * 6 + c.spin) * 0.1), Math.max(0.05, y), 0.3);
+      if (!landed) c.mesh.rotation.set(t * c.spin * 0.5, 0, t * c.spin);
+      const shrink = t > fadeStart ? 1 - smoothstep01((t - fadeStart) / 0.6) : 1;
+      c.mesh.scale.setScalar(Math.max(0.001, shrink));
+    });
   }
 
   /**

@@ -313,8 +313,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .stat { display: flex; flex-direction: column; align-items: flex-start; gap: 1px; }
 .stat-right { align-items: flex-end; }
 .stat-label { font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
-.stat-value { display: inline-block; font-size: 18px; font-weight: 650; font-variant-numeric: tabular-nums; }
-.stat-right .stat-value { transform-origin: right center; }
+.stat-value { display: inline-block; transform-origin: left center; font-size: 18px; font-weight: 650; font-variant-numeric: tabular-nums; }
 .stat-value.bump { animation: bump 220ms var(--ease-out); }
 .progress { display: flex; flex-direction: column; align-items: center; gap: 6px; }
 .progress-label { font-size: 12px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
@@ -531,7 +530,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .eyebrow { margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); }
 .result-score {
   font-family: var(--serif);
-  font-size: 72px;
+  font-size: 64px;
   font-weight: 650;
   line-height: 1;
   margin-top: 8px;
@@ -539,11 +538,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .result-depth { margin-top: 6px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .result-band { margin-top: 10px; font-weight: 650; color: var(--gold); }
-.result-emoji { margin-top: 10px; font-size: 24px; letter-spacing: 4px; }
+.result-strip { margin: 14px auto 0; display: grid; grid-template-columns: repeat(7, 28px); gap: 5px; justify-content: center; }
+.strip-seg { height: 6px; border-radius: 3px; }
 .section-title { margin: 22px 0 10px; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
 .log-row {
   display: grid;
-  grid-template-columns: 28px 1fr auto;
+  grid-template-columns: 12px 1fr auto;
   gap: 10px;
   align-items: center;
   padding: 8px 0;
@@ -551,7 +551,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   font-size: 14px;
 }
 .log-row:last-child { border-bottom: none; }
-.log-emoji { font-size: 18px; }
+.log-mark { width: 4px; height: 30px; border-radius: 2px; justify-self: center; }
 .log-prompt { color: var(--ink-soft); font-size: 12.5px; }
 .log-answer { font-weight: 600; }
 .log-pts { font-variant-numeric: tabular-nums; color: var(--ink-soft); }

@@ -19,7 +19,7 @@ const STORE_KEY = 'bearillion:v4';
 const $ = (id) => document.getElementById(id);
 
 const el = {
-  hud: $('hud'), hudDepth: $('hud-depth'), hudScore: $('hud-score'),
+  hud: $('hud'), hudDepth: $('hud-depth'),
   hudRound: $('hud-round'), segments: $('hud-segments'),
   card: $('prompt-card'), cardPrompt: $('card-prompt'),
   preview: $('preview-pill'),
@@ -87,6 +87,13 @@ const fmt = (n) => Math.round(n).toLocaleString('en-US');
  * @return {!Promise<void>}
  */
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/**
+ * Points shown as the distance they walk the bear.
+ * @param {number} pts
+ * @return {string} e.g. '1,000 m'
+ */
+const metres = (pts) => `${fmt(pts * METRES_PER_POINT)} m`;
 
 /**
  * Joins the last two words with a non-breaking space so a wrapped line
@@ -164,7 +171,6 @@ function track(name, title) {
 /* ---------- HUD ---------- */
 
 function renderHud() {
-  el.hudScore.textContent = fmt(state.score);
   el.hudRound.textContent = `${state.round + 1} / ${state.prompts.length}`;
   el.segments.innerHTML = '';
   for (let i = 0; i < state.prompts.length; i++) {
@@ -177,25 +183,11 @@ function renderHud() {
   }
 }
 
-/**
- * Rolls the score display up to a value.
- * @param {number} from
- * @param {number} to
- */
-function countScore(from, to) {
-  if (to !== from) {
-    // A small pop as the score changes.
-    el.hudScore.classList.remove('bump');
-    void el.hudScore.offsetWidth;
-    el.hudScore.classList.add('bump');
-  }
-  const start = performance.now();
-  const step = (now) => {
-    const t = Math.min(1, (now - start) / 700);
-    el.hudScore.textContent = fmt(from + (to - from) * t);
-    if (t < 1) requestAnimationFrame(step);
-  };
-  requestAnimationFrame(step);
+/** Pops the distance readout when the bear lands. */
+function bumpDistance() {
+  el.hudDepth.classList.remove('bump');
+  void el.hudDepth.offsetWidth;
+  el.hudDepth.classList.add('bump');
 }
 
 /* ---------- Run flow ---------- */
@@ -368,8 +360,8 @@ async function finishRound(answer, typed) {
   $('world').classList.add('dim');
   forest.showLines(TIERS.map((t) => ({
     depth: base + t.pts * METRES_PER_POINT,
-    label: `${t.emoji} ${t.name}`,
-    sub: `+${t.pts}`,
+    label: t.name,
+    sub: `+${metres(t.pts)}`,
     color: t.color,
     target: t.id === tier.id,
   })));
@@ -377,18 +369,11 @@ async function finishRound(answer, typed) {
   sfx.sink();
   state.depth = base + tier.pts * METRES_PER_POINT;
   await forest.dropTo(state.depth, tier.dropMs);
-  forest.play(tier.id);
-  const before = state.score;
+  // Every landing looks and sounds the same; only the distance differs.
+  forest.play('land');
   state.score += tier.pts;
-  if (tier.id === 'bearillion') {
-    sfx.legend();
-    // The top tier pays out a beat later, once the bear turns gold.
-    await wait(900);
-    forest.goldify();
-  } else {
-    sfx.land(tier.pts);
-  }
-  countScore(before, state.score);
+  sfx.land(tier.pts / 100);
+  bumpDistance();
   showLanding(tier, answer);
 }
 
@@ -399,10 +384,9 @@ async function finishRound(answer, typed) {
 function showLanding(tier, answer) {
   state.phase = 'landed';
   renderHud();
-  el.hudScore.textContent = fmt(state.score);
-  el.landingTier.textContent = `${tier.emoji} ${tier.name}`;
+  el.landingTier.textContent = tier.name;
   el.landing.style.setProperty('--tier', tier.color);
-  el.landingPoints.textContent = `+${tier.pts}`;
+  el.landingPoints.textContent = `+${metres(tier.pts)}`;
   el.landingAnswer.textContent = answer ? answer.name : '';
   el.landing.hidden = false;
   const last = state.round === state.prompts.length - 1;
@@ -451,9 +435,9 @@ function saveRun() {
 function shareText() {
   const title = state.mode === 'free' ? 'Bearillion (unlimited)' :
     `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (past)' : ''}`;
-  const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
+  const band = BANDS.find((b) => state.score >= b.min);
   const url = location.origin + location.pathname;
-  return `${title} 🐻\n${state.score}/700, ${fmt(state.depth)} m\n${emojis}\n${url}`;
+  return `${title}\n${metres(state.score)} of ${metres(700)}\n${band.name}\n${url}`;
 }
 
 async function copyResult() {
@@ -482,12 +466,14 @@ function showResults() {
   const title = state.mode === 'free' ? 'Unlimited' :
     state.mode === 'archive' ? `Past #${state.dayNumber}` : `#${state.dayNumber}`;
   const book = logbook();
-  const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
+  // One tier-colored segment per round, like the progress bar in play.
+  const strip = state.log.map((l) =>
+    `<span class="strip-seg" style="background:${TIER_BY_ID[l.tier].color}"></span>`).join('');
 
   const bands = [...BANDS].reverse().map((b, i, arr) => {
     const hi = i < arr.length - 1 ? arr[i + 1].min - 1 : 700;
     return `<div class="band${b === band ? ' mine' : ''}"><span>${esc(b.name)}</span>
-      <span>${b.min}–${hi}</span></div>`;
+      <span>${fmt(b.min * METRES_PER_POINT)}–${metres(hi)}</span></div>`;
   }).join('');
 
   // One row per round: what you said, and every accepted answer behind it.
@@ -498,15 +484,15 @@ function showResults() {
     return `
     <details class="reveal" data-index="${i}" style="--i: ${i}">
       <summary class="log-row">
-        <span class="log-emoji">${tier.emoji}</span>
+        <span class="log-mark" style="background:${tier.color}"></span>
         <div><div class="log-prompt">${esc(noOrphan(p.prompt))}</div>
           <div class="log-answer">${esc(said)}</div></div>
-        <span class="log-pts">+${tier.pts}</span>
+        <span class="log-pts">+${metres(tier.pts)}</span>
       </summary>
       <div class="reveal-tools">
         <button type="button" class="chip on" data-tier="all">All ${p.answers.length}</button>
         ${TIERS.slice().reverse().map((t) =>
-    `<button type="button" class="chip" data-tier="${t.id}">${t.emoji} ${esc(t.name)}</button>`).join('')}
+    `<button type="button" class="chip" data-tier="${t.id}">${esc(t.name)}</button>`).join('')}
       </div>
       <input class="reveal-search" type="search" placeholder="Search" aria-label="Search answers">
       <div class="answers"></div>
@@ -516,10 +502,9 @@ function showResults() {
   el.resultsBody.innerHTML = `
     <div class="result-head">
       <p class="eyebrow">${esc(title)}</p>
-      <div class="result-score">${state.score}</div>
-      <div class="result-depth">${fmt(state.depth)} m</div>
+      <div class="result-score">${metres(state.score)}</div>
       <div class="result-band">${esc(band.name)}</div>
-      <div class="result-emoji">${emojis}</div>
+      <div class="result-strip">${strip}</div>
       <div class="share-row">
         <button class="btn btn-primary" type="button" data-act="share">Share</button>
         <button class="btn" type="button" data-act="copy">Copy</button>
@@ -533,8 +518,8 @@ function showResults() {
     <div class="stats">
       <div><b>${streak()}</b><span>Streak</span></div>
       <div><b>${book.played}</b><span>Played</span></div>
-      <div><b>${Math.round(book.average)}</b><span>Average</span></div>
-      <div><b>${book.best}</b><span>Best</span></div>
+      <div><b>${metres(Math.round(book.average))}</b><span>Average</span></div>
+      <div><b>${metres(book.best)}</b><span>Best</span></div>
     </div>` : ''}
     <p class="countdown">New questions in <b id="countdown"></b></p>
     <div class="share-row">
@@ -572,7 +557,7 @@ function wireReveal(details) {
         .map((a) => {
           const t = TIER_BY_ID[a.tier];
           return `<div class="answer-item${a.name === mine ? ' yours' : ''}">
-            <span>${esc(a.name)}</span><span class="t">${t.emoji} ${t.pts}</span></div>`;
+            <span>${esc(a.name)}</span><span class="t">${metres(t.pts)}</span></div>`;
         }).join('');
   };
   details.querySelector('.reveal-tools').addEventListener('click', (e) => {
@@ -649,7 +634,7 @@ function renderArchive() {
   for (let n = day - 1; n >= 1; n--) {
     const played = store.data.days[n] || store.data.archive[n];
     items.push(`<button type="button" data-day="${n}">#${n}
-      <small>${played ? played.score : dateOfDay(n).slice(5)}</small></button>`);
+      <small>${played ? metres(played.score) : dateOfDay(n).slice(5)}</small></button>`);
   }
   el.archiveList.innerHTML = items.join('');
   // With no past days there is nothing to show, so the menu stays as it is.
@@ -809,6 +794,7 @@ async function main() {
     el.hudDepth.textContent = `${fmt(d)} m`;
   };
   forest.onCross = (line) => (line.target ? null : sfx.cross());
+  forest.onStep = (speed) => sfx.step(speed);
   wire();
   try {
     const res = await promptsReq;

@@ -93,19 +93,16 @@ export const sfx = {
     // A soft wood knock as the bear passes a tier line.
     tone(900, 0, 0.07, {type: 'triangle', gain: 0.06, slide: 700});
   },
-  land(points) {
-    if (points <= 15) {
-      tone(180, 0, 0.25, {type: 'sine', gain: 0.12, slide: 90});
-      return;
-    }
-    tone(110, 0, 0.5, {type: 'sine', gain: 0.14, slide: 55});
-    tone(392 + points * 2, 0.12, 0.3, {type: 'triangle', gain: 0.07});
-    tone(523 + points * 3, 0.24, 0.35, {type: 'triangle', gain: 0.06});
+  /** @param {number} power 0..1, how far the bear ran. */
+  land(power = 0.5) {
+    tone(90 - power * 30, 0, 0.4 + power * 0.4, {type: 'sine', gain: 0.1 + power * 0.08, slide: 45});
+    const notes = [392, 523, 659, 784, 1047];
+    const count = 2 + Math.round(power * 3);
+    notes.slice(0, count).forEach((f, i) => tone(f, 0.1 + i * 0.08, 0.3, {type: 'triangle', gain: 0.06}));
   },
-  legend() {
-    tone(80, 0, 0.8, {type: 'sine', gain: 0.14, slide: 45});
-    [659, 784, 988, 1319, 1568].forEach((f, i) =>
-      tone(f, 0.1 + i * 0.12, 0.6, {type: 'triangle', gain: 0.06}));
+  /** @param {number} speed 0..1. */
+  step(speed) {
+    tone(140 + speed * 40, 0, 0.06, {type: 'sine', gain: 0.025 + speed * 0.03, slide: 90});
   },
   miss() {
     tone(294, 0, 0.3, {type: 'triangle', gain: 0.07, slide: 196});
