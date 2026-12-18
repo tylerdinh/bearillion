@@ -455,10 +455,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 /* Landing banner: the one celebratory moment, so it may overshoot. */
 .landing {
   position: fixed;
-  top: 60%;
+  top: 50%;
   left: 50%;
-  transform: translateX(-50%);
-  padding: 12px 24px 14px;
+  transform: translate(-50%, -50%);
+  min-width: min(340px, calc(100% - 40px));
+  padding: 22px 40px 24px;
   text-align: center;
   z-index: 4;
   pointer-events: none;
@@ -467,11 +468,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-top: 5px solid var(--tier, var(--paper-edge));
   box-shadow: var(--shadow-paper);
   animation: pop 320ms var(--ease-pop) both;
-  white-space: nowrap;
+  white-space: normal;
 }
-.landing-tier { font-family: var(--serif); font-size: 28px; font-weight: 650; }
-.landing-points { font-size: 15px; font-weight: 700; letter-spacing: 0.06em; margin-top: 2px; color: var(--ink-soft); }
-.landing-answer { font-size: 14px; color: var(--ink-soft); margin-top: 4px; }
+.landing-tier { font-family: var(--serif); font-size: clamp(32px, 7vw, 44px); font-weight: 650; line-height: 1.1; }
+.landing-points { font-size: 22px; font-weight: 700; letter-spacing: 0.02em; margin-top: 6px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+.landing-answer { font-size: 17px; color: var(--ink-soft); margin-top: 8px; }
 .landing-answer:empty { display: none; }
 .next-wrap {
   position: fixed;
@@ -624,8 +625,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   to { opacity: 0; transform: translate(-50%, 8px); }
 }
 @keyframes pop {
-  from { opacity: 0; transform: translate(-50%, 8px) scale(0.94); }
-  to { opacity: 1; transform: translate(-50%, 0) scale(1); }
+  from { opacity: 0; transform: translate(-50%, calc(-50% + 10px)) scale(0.94); }
+  to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
 }
 @keyframes panel-in {
   from { opacity: 0; transform: translateY(10px) scale(0.98); }
