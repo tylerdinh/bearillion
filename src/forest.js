@@ -1167,6 +1167,10 @@ export class Forest {
     fx.dust = Array.from({length: 40}, () => ({mesh: piece(ellipse(0, 0, 1), dustMat), born: -1e9}));
     const streakMat = this.paper('#fbf5e6', false);
     fx.streaks = Array.from({length: 10}, () => piece(roundRect(-0.5, -0.02, 1, 0.04, 0.02), streakMat));
+    // Paper Z's drifting up from a sleeping bear.
+    const zee = poly2([[-0.4, 0.5], [0.4, 0.5], [0.4, 0.32], [-0.15, -0.32], [0.4, -0.32], [0.4, -0.5],
+      [-0.4, -0.5], [-0.4, -0.32], [0.15, 0.32], [-0.4, 0.32]]);
+    fx.zees = Array.from({length: 3}, () => piece(zee, this.paper('#4a3a2c', false)));
     this.nextDust = 0;
     this.fx = fx;
   }
@@ -1352,7 +1356,7 @@ export class Forest {
   play(kind) {
     this.effect = kind;
     this.effectAt = performance.now();
-    this.mood = kind === 'miss' ? 'sad' : kind === 'reject' ? 'plain' : 'happy';
+    this.mood = kind === 'miss' ? 'asleep' : kind === 'reject' ? 'plain' : 'happy';
   }
 
   /** Clears per-run state. */
@@ -1569,7 +1573,6 @@ export class Forest {
     if (this.mood === 'happy' && t < 0.6) {
       hop = Math.sin((t / 0.6) * Math.PI) * (0.18 + 0.42 * (this.landPower || 0));
     }
-    if (this.mood === 'sad') headTilt = -0.4 * Math.min(1, t / 0.4);
     if (this.effect === 'reject' && t < 0.5) headShake = Math.sin(t * 36) * 0.25 * (1 - t / 0.5);
 
     // Blend from a walk (diagonal legs) into a gallop (legs in pairs, a
@@ -1614,6 +1617,20 @@ export class Forest {
       b.legs[1].rotation.z -= 0.3 * k;
       b.legs[3].rotation.z -= 0.3 * k;
     }
+    // Overslept: the bear lies down, paws out front, and breathes slowly.
+    const sleepTarget = this.mood === 'asleep' ? 1 : 0;
+    this.sleep = (this.sleep || 0) + (sleepTarget - (this.sleep || 0)) * Math.min(1, dt * 3.5);
+    const sl = easeInOut(this.sleep);
+    if (sl > 0.001) {
+      b.legs[0].rotation.z += 1.45 * sl;
+      b.legs[2].rotation.z += 1.35 * sl;
+      b.legs[1].rotation.z -= 1.4 * sl;
+      b.legs[3].rotation.z -= 1.3 * sl;
+      lift -= 0.33 * sl;
+      lean -= 0.04 * sl;
+      squash -= Math.sin(now / 1000 * 1.7) * 0.35 * sl;
+      headTilt = -0.32 * sl;
+    }
     b.body.position.y = lift;
     b.body.rotation.z = lean;
     b.body.scale.set(1 + squash * 0.08, 1 - squash * 0.07, 1);
@@ -1634,7 +1651,7 @@ export class Forest {
     }
     this.lastStep = step;
     this.run = run;
-    b.eye.scale.y = Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
+    b.eye.scale.y = sl > 0.5 || Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
 
     for (const key of ['fur', 'dark', 'light']) {
       const mat = b.mats[key];
@@ -1675,6 +1692,19 @@ export class Forest {
       s.scale.set(len, 0.6 + run * 0.8, 1);
       s.position.set(bearX - dir * (1.0 + len / 2 + (k % 4) * 0.3 + flicker * 0.4),
           0.25 + (k / fx.streaks.length) * 1.35, 0.25 + (k % 2) * 0.1);
+    });
+
+    // Z's rise from the sleeping bear's head, one after another.
+    const sl = this.sleep || 0;
+    fx.zees.forEach((z, i) => {
+      const age = ((now / 1000 + i * 0.9) % 2.7) / 2.7;
+      z.visible = sl > 0.6;
+      if (!z.visible) return;
+      const size = 0.26 * Math.sin(Math.min(1, age * 3) * Math.PI * 0.5) * (1 - smoothstep01((age - 0.7) / 0.3)) *
+        (0.75 + i * 0.15);
+      z.position.set(bearX + dir * (0.95 + age * 0.55) + Math.sin(age * 7 + i) * 0.06, 1.2 + age * 1.1, 0.3);
+      z.rotation.set(0, 0, -0.25 + Math.sin(age * 5 + i) * 0.15);
+      z.scale.setScalar(Math.max(0.001, size));
     });
 
     // Every landing: a burst of red and green paper confetti.
