@@ -417,10 +417,13 @@ function bearsDen(k, x) {
 
 /**
  * Brookings Hall: plain wings under long slate roofs with chimneys, and a
- * gate tower framed by four octagonal turrets around a small Tudor arch.
+ * gate tower framed by four octagonal turrets around a small Tudor arch,
+ * up on its hill at the head of a broad two-flight granite stair.
  */
 function brookingsHall(k, x) {
   const z = k.Z.mid + 0.05;
+  const hill = 0.75;
+  const first = k.scene.children.length;
   const granite = '#7d6157';
   const facet = '#6a5048';
   const slate = '#929c9c';
@@ -452,6 +455,47 @@ function brookingsHall(k, x) {
     k.cut(battlemented(tx - 0.25, 0.5, 4.4, 0.1), facet, z + 0.06);
     k.cut(rect(tx - 0.13, 0, 0.26, 4.4), granite, z + 0.09);
     for (let q = 0; q < 6; q++) k.cut(rect(tx - 0.25, 0.15 + q * 0.7, 0.12, 0.2), lime, z + 0.1);
+  }
+  for (const m of k.scene.children.slice(first)) m.position.y += hill;
+  brookingsSteps(k, x, hill, z);
+}
+
+/**
+ * The lawn Brookings Hall stands on and the stair up to its arch: a lower
+ * flight, a landing, and a narrower upper flight between granite cheek walls.
+ * @param {!Object} k
+ * @param {number} x
+ * @param {number} hill Height of the terrace.
+ * @param {number} z
+ */
+function brookingsSteps(k, x, hill, z) {
+  const lawn = new THREE.Shape();
+  lawn.moveTo(x - 6.4, 0);
+  lawn.bezierCurveTo(x - 5.6, 0, x - 5.4, hill, x - 4.5, hill);
+  lawn.lineTo(x + 4.5, hill);
+  lawn.bezierCurveTo(x + 5.4, hill, x + 5.6, 0, x + 6.4, 0);
+  lawn.lineTo(x - 6.4, 0);
+  k.cut(lawn, '#7f9862', z + 0.12);
+  const landing = hill * 0.5;
+  const flights = [[0, landing, 1.35], [landing + 0.08, hill, 0.95]];
+  const tread = 0.088;
+  for (const [y0, y1, half] of flights) {
+    const n = Math.round((y1 - y0) / tread);
+    for (let i = 0; i < n; i++) {
+      // Each step reads a touch wider than the one above it.
+      const w = half + (n - i) * 0.03;
+      const y = y0 + (i * (y1 - y0)) / n;
+      k.cut(rect(x - w, y, w * 2, (y1 - y0) / n), '#b9ae9c', z + 0.15);
+      k.cut(rect(x - w, y + (y1 - y0) / n - 0.025, w * 2, 0.025), '#ddd5c6', z + 0.17);
+    }
+  }
+  k.cut(rect(x - 1.45, landing, 2.9, 0.08), '#ddd5c6', z + 0.15);
+  for (const side of [-1, 1]) {
+    for (const [y0, y1, half] of [[0, landing + 0.12, 1.6], [landing, hill + 0.12, 1.12]]) {
+      const cx = x + side * half;
+      k.cut(rect(cx - 0.13, y0, 0.26, y1 - y0), '#7d6157', z + 0.19);
+      k.cut(rect(cx - 0.16, y1 - 0.06, 0.32, 0.07), '#d8d0c0', z + 0.21);
+    }
   }
 }
 
@@ -1042,7 +1086,7 @@ function eadsBridge(k, x) {
 export const LANDMARKS = [
   {at: 48, reserve: {}, build: postClock, scale: 0.62},
   {at: 1160, reserve: {near: [1105, 1210], hedge: [1108, 1205]}, build: bearsDen, scale: 2.3},
-  {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall, scale: 1.65},
+  {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall, scale: 1.45},
   {at: 2060, reserve: {far: [2030, 2090], mid: [2020, 2100], near: [2025, 2095]}, build: grahamChapel, scale: 1.35},
   {at: 2500, reserve: {}, build: walkOfFame, scale: 1},
   {at: 2750, reserve: {near: [2725, 2775]}, build: tivoli, scale: 2.2},
