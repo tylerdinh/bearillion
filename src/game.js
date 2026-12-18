@@ -426,7 +426,7 @@ function saveRun() {
 /** @return {string} */
 function shareText() {
   const title = state.mode === 'free' ? 'Bearillion (unlimited)' :
-    `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (past day)' : ''}`;
+    `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (past)' : ''}`;
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
   const url = location.origin + location.pathname;
   return `${title} 🐻\n${state.score}/700, ${fmt(state.depth)} m\n${emojis}\n${url}`;
@@ -456,7 +456,7 @@ async function shareResult() {
 function showResults() {
   const band = BANDS.find((b) => state.score >= b.min);
   const title = state.mode === 'free' ? 'Unlimited' :
-    state.mode === 'archive' ? `Past day #${state.dayNumber}` : `#${state.dayNumber}`;
+    state.mode === 'archive' ? `Past #${state.dayNumber}` : `#${state.dayNumber}`;
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 

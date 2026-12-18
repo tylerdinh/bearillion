@@ -23,7 +23,7 @@ An unofficial student project. Not affiliated with Washington University in St. 
   Sophomore is the trap: the "obscure" pick everyone else thought of too. Each prompt has exactly one One in a Bearillion answer.
 - Distance is points × 10 m, so a perfect day covers 7,000 m. The walk starts on the South 40, then passes Brookings Quadrangle, the Delmar Loop, Forest Park and Downtown, and ends at the Gateway Arch and the riverfront. Afternoon turns to night along the way. Your rank is the stretch you reach: South 40, Brookings Quadrangle, The Loop, Forest Park or Downtown.
 - After the seventh prompt, the results screen shows your log, rank, share text and every accepted answer for each prompt.
-- Modes: Daily, Unlimited (random sets, as many as you like) and Past days (replay earlier daily sets).
+- Modes: Daily, Unlimited (random sets, as many as you like) and Past (replay earlier daily sets).
 
 ## Run it
 
