@@ -68,7 +68,9 @@ The daily rotation shuffles the pool and uses every prompt once before repeating
 
 - `src/game.js`: round flow, HUD, results, saved progress (localStorage)
 - `src/forest.js`: three.js paper diorama, the bear puppet and the tier signposts
+- `src/landmarks.js`: the paper-cut St. Louis landmarks along the walk
 - `src/config.js`: tiers, timing, the route's zones and their paper palettes, score bands
 - `src/match.js`: answer matching and typo suggestions
 - `src/daily.js`: day numbering and prompt rotation
 - `docs/research/krillion.md`: notes on the rare-answer format this game's mechanics are modeled on
+- `docs/research/st-louis-locations.md`: what each stop on the walk looks like, with sources

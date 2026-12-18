@@ -7,6 +7,8 @@
 
 import * as THREE from 'three';
 
+import {LANDMARKS} from './landmarks.js';
+
 /** World units per metre walked. */
 const U = 0.07;
 const END_M = 7000;
@@ -64,7 +66,7 @@ function parseZones(zones) {
 
 /**
  * Blends the palettes of the two zones that bracket a distance. Each zone
- * holds its look for its first half, then eases toward the next.
+ * holds its look for most of its stretch, then eases toward the next.
  * @param {!Array<{from: number, palette: !Object}>} zones
  * @param {number} depth Metres walked.
  * @param {!Object=} out Reused result object.
@@ -76,7 +78,7 @@ function paletteAt(zones, depth, out = {}) {
   const a = zones[i];
   const b = zones[Math.min(i + 1, zones.length - 1)];
   const span = b.from - a.from;
-  const raw = span > 0 ? clamp01(((depth - a.from) / span - 0.5) / 0.5) : 0;
+  const raw = span > 0 ? clamp01(((depth - a.from) / span - 0.72) / 0.28) : 0;
   const t = raw * raw * (3 - 2 * raw);
   for (const key of Object.keys(a.palette)) {
     const va = a.palette[key];
@@ -400,12 +402,18 @@ const Cut = {
    * @param {number} w
    * @param {number} h
    * @param {number} b
-   * @param {{gothic: boolean, sc: number, seed: number, windows: boolean}} o
+   * @param {{gothic: boolean, gable: boolean, sc: number, seed: number,
+   *     windows: boolean}} o
    */
   building(s, x, w, h, b, o) {
     s.lineTo(x, b + h);
     const sc = o.sc;
-    if (o.gothic) {
+    if (o.gable) {
+      s.lineTo(x + w * 0.04, b + h);
+      s.lineTo(x + w * 0.5, b + h + Math.min(w * 0.32, 0.9 * sc));
+      s.lineTo(x + w * 0.96, b + h);
+      s.lineTo(x + w, b + h);
+    } else if (o.gothic) {
       const cw = 0.14 * sc;
       for (let px = x; px < x + w - cw * 1.5; px += cw * 2) {
         s.lineTo(px, b + h + cw);
@@ -598,6 +606,8 @@ export class Forest {
     this.scene.add(this.backdrop);
     this.buildSheets();
     this.buildGround();
+    this.idlers = [];
+    this.buildLandmarks();
     this.buildHangings();
     this.buildLamps();
     this.buildParticles();
@@ -689,6 +699,7 @@ export class Forest {
       let sheetStart = x;
       let shape = null;
       let lit = [];
+      const awnings = [];
       const open = (from) => {
         shape = new THREE.Shape();
         shape.moveTo(from, SHEET_BOTTOM);
@@ -720,18 +731,16 @@ export class Forest {
       };
       open(x);
 
-      // The campus gate hall marks the start of Brookings Quadrangle.
-      let gateDone = layer.key !== 'mid';
-      const gateX = 1560 * U;
+      // Landmarks own some stretches; leave those bare.
+      const reserved = LANDMARKS.map((l) => l.reserve[layer.key])
+          .filter(Boolean).map(([a, b]) => [a * U, b * U]);
 
       while (x < end) {
         k++;
-        if (!gateDone && x >= gateX) {
-          const gw = 6.4;
-          Cut.gate(shape, x, gw, 1.9, 0, sc);
-          lit.push([x, gw, 1.9]);
-          x += gw;
-          gateDone = true;
+        const hold = reserved.find(([a, b]) => x + 2.5 * sc > a && x < b);
+        if (hold) {
+          shape.lineTo(hold[1], 0);
+          x = hold[1];
           continue;
         }
         at(x);
@@ -760,9 +769,10 @@ export class Forest {
         } else if (kind === 'building') {
           w = (1.1 + h1 * 1.5) * sc;
           const h = Math.min(9, (1.3 + h2 * 1.6 + h2 ** 4 * 2.6) * sc * p.towers);
-          Cut.building(shape, x, w, h, 0, {gothic: p.gothic > 0.5, sc, seed: k * 7 + layer.seed,
-            windows: layer.key !== 'hedge'});
+          Cut.building(shape, x, w, h, 0, {gothic: p.gothic > 0.5, gable: p.gable > 0.5, sc,
+            seed: k * 7 + layer.seed, windows: layer.key !== 'hedge'});
           lit.push([x, w, h]);
+          if (layer.key === 'near' && p.awnings > 0.5) awnings.push([x, w, k]);
         } else if (kind === 'hill') {
           w = (5 + h1 * 6) * sc;
           Cut.hill(shape, x, w, (0.9 + h2 * 1.1) * sc, 0);
@@ -783,27 +793,86 @@ export class Forest {
         }
       }
       close(x);
+
+      // Striped shop awnings along the Loop's storefronts.
+      const colors = ['#B8402F', '#3F7F73', '#C9772F'];
+      for (const [ax, aw, ak] of awnings) {
+        const a = new THREE.Shape();
+        const top = 0.95;
+        a.moveTo(ax + 0.08, top);
+        a.lineTo(ax + aw - 0.08, top);
+        a.lineTo(ax + aw - 0.02, top - 0.22);
+        for (let px = ax + aw - 0.02; px > ax + 0.1; px -= 0.16) {
+          a.quadraticCurveTo(px - 0.08, top - 0.32, px - 0.16, top - 0.22);
+        }
+        a.lineTo(ax + 0.08, top);
+        this.sheet(a, this.paper(colors[ak % colors.length]), layer.z + 0.13);
+      }
     }
 
-    // The Gateway Arch, cut as a weighted catenary between the back sheets.
-    const ax = 6800 * U + 2;
-    const half = 3.3;
-    const height = 6.6;
-    const curve = (h, s) => h * (1 - (Math.cosh(1.6 * s) - 1) / (Math.cosh(1.6) - 1));
-    const arch = new THREE.Shape();
-    for (let i = 0; i <= 48; i++) {
-      const s = -1 + (2 * i) / 48;
-      if (i) arch.lineTo(ax + s * half, curve(height, s));
-      else arch.moveTo(ax + s * half, curve(height, s));
-    }
-    for (let i = 48; i >= 0; i--) {
-      const s = -1 + (2 * i) / 48;
-      arch.lineTo(ax + s * (half - 0.5), curve(height - 0.3, s));
-    }
-    const archMat = this.paper('#d3d7e2', false);
-    archMat.emissive.set('#6f7790');
-    archMat.emissiveIntensity = 0.35;
-    this.sheet(arch, archMat, -4.4);
+  }
+
+  /** Cuts each St. Louis landmark with a small paper toolkit. */
+  buildLandmarks() {
+    const glowDark = new THREE.Color('#2e2a3a');
+    const glowWarm = new THREE.Color('#ffd68a');
+    const p = {};
+    const kit = {
+      U,
+      Z: Object.fromEntries(LANDMARKS.length ? LAYERS.map((l) => [l.key, l.z]) : []),
+      scene: this.scene,
+      /** Cuts a shape from paper of one color, onto the scene or a parent. */
+      cut: (shape, color, z, parent = null) => {
+        // Thin card, so stacked details (trim, signs, clock hands) sit proud.
+        const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.008), {...EXTRUDE, depth: 0.035}),
+            this.paper(color, false));
+        m.position.z = z;
+        m.face = m.material[0] || m.material;
+        (parent || this.scene).add(m);
+        return m;
+      },
+      /** Warm light behind cut-out windows, brighter where night has fallen. */
+      glow: (x, y, w, h, z, min = 0) => {
+        paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({
+          color: glowDark.clone().lerp(glowWarm, Math.max(min, p.glow))}));
+        m.position.set(x + w / 2, y + h / 2, z - 0.06);
+        this.scene.add(m);
+      },
+      /** A small glowing paper bulb. */
+      bulb: (x, y, z, color = '#FFD47A') => {
+        const mat = this.paper(color, false);
+        mat.emissive.set(color);
+        mat.emissiveIntensity = 1.6;
+        const m = paperMesh(new THREE.ExtrudeGeometry(handCut(ellipse(0, 0, 0.04), 0.003),
+            {...THIN, depth: 0.03}), mat);
+        m.position.set(x, y, z);
+        m.face = mat;
+        this.scene.add(m);
+        return m;
+      },
+      /** Vertical sign lettering, painted onto the paper. */
+      text: (word, x, y, w, h, z, color) => {
+        const c = document.createElement('canvas');
+        c.width = 64;
+        c.height = 320;
+        const g = c.getContext('2d');
+        g.fillStyle = color;
+        g.font = '700 46px Georgia, serif';
+        g.textAlign = 'center';
+        g.textBaseline = 'middle';
+        [...word].forEach((ch, i) => g.fillText(ch, 32, ((i + 0.5) * 320) / word.length));
+        const tex = new THREE.CanvasTexture(c);
+        tex.colorSpace = THREE.SRGBColorSpace;
+        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
+            new THREE.MeshStandardMaterial({map: tex, transparent: true, roughness: 0.9}));
+        m.position.set(x, y, z);
+        this.scene.add(m);
+        return m;
+      },
+      idle: (fn) => this.idlers.push(fn),
+    };
+    for (const landmark of LANDMARKS) landmark.build(kit, landmark.at * U);
   }
 
   /** The ground strip the bear walks on, the foreground, and the river. */
@@ -1342,6 +1411,7 @@ export class Forest {
       w.position.x = Math.sin(time * 0.5 + i) * 0.15;
     });
     this.lampMat.opacity = p.lamps;
+    for (const fn of this.idlers) fn(time);
 
     this.updateParticles(p, baseX, time);
     this.updateBear(now, dt, bearX, p);
