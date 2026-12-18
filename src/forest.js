@@ -488,7 +488,7 @@ export class Forest {
       ctx.fillRect(w / 2 - s * 2.5, bearScreenY - s * 2.5, s * 5, s * 5);
     }
     let spin = 0;
-    if (this.effect === 'tryhard') {
+    if (this.effect === 'sophomore') {
       const t = (now - this.effectAt) / 900;
       if (t < 1) spin = easeOut(t) * Math.PI * 2;
     }
@@ -792,7 +792,7 @@ export class Forest {
     const {ctx, w, h} = this;
     const t = (now - this.effectAt) / 1000;
     const cx = w / 2;
-    if (this.effect === 'archive' && t < 2.6) {
+    if (this.effect === 'supersenior' && t < 2.6) {
       // Thurtene carnival string lights over a dimmed forest.
       const a = Math.min(1, t / 0.4) * (t > 2 ? 1 - (t - 2) / 0.6 : 1);
       ctx.fillStyle = css([6, 6, 16], 0.45 * a);
@@ -814,7 +814,7 @@ export class Forest {
         ctx.fill();
       }
     }
-    if (this.effect === 'uncommon' && t < 1.8) {
+    if (this.effect === 'senior' && t < 1.8) {
       // Paint splashes, after the student-painted Underpass.
       const a = t < 1.2 ? 1 : 1 - (t - 1.2) / 0.6;
       const colors = [[242, 92, 84], [255, 196, 61], [80, 200, 170], [96, 140, 255], [220, 110, 220]];
@@ -830,7 +830,7 @@ export class Forest {
         ctx.fillRect(sx - 2, sy, 4, r * 1.6 * grow);
       }
     }
-    if (this.effect === 'tryhard' && t < 1.6) {
+    if (this.effect === 'sophomore' && t < 1.6) {
       const grow = t < 0.6 ? easeOut(t / 0.6) : t > 1.1 ? 1 - (t - 1.1) / 0.5 : 1;
       for (const side of [-1, 1]) {
         const startX = side < 0 ? 0 : w;
@@ -872,8 +872,8 @@ export class Forest {
     const {ctx, w, h} = this;
     const t = (now - this.effectAt) / 1000;
     const cx = w / 2;
-    if (this.effect === 'common' && t < 1.8) {
-      // Campus bunnies hop past: they are everywhere, like common answers.
+    if (this.effect === 'freshman' && t < 1.8) {
+      // Campus bunnies hop past.
       for (let k = 0; k < 3; k++) {
         const f = clamp01((t - k * 0.18) / 1.3);
         if (f <= 0 || f >= 1) continue;
@@ -896,7 +896,7 @@ export class Forest {
         ctx.fill();
       }
     }
-    if (this.effect === 'solid' && t < 1.2) {
+    if (this.effect === 'junior' && t < 1.2) {
       const f = t / 1.2;
       ctx.lineWidth = 3;
       ctx.strokeStyle = css([200, 40, 40], 0.7 * (1 - f));

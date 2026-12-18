@@ -15,7 +15,7 @@ import {
 import {Forest} from './forest.js';
 import {Matcher} from './match.js';
 
-const STORE_KEY = 'bearillion:v3';
+const STORE_KEY = 'bearillion:v4';
 const $ = (id) => document.getElementById(id);
 
 const el = {

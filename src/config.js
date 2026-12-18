@@ -21,26 +21,26 @@ export const TIME_ZONE = 'America/Chicago';
  * takes to fall to that tier's line.
  */
 export const TIERS = [
-  {id: 'common', name: 'Common', pts: 10, emoji: '🐇', color: '#d9ccb4', dropMs: 2600},
-  {id: 'tryhard', name: 'Try-Hard', pts: 15, emoji: '🌿', color: '#86cf7c', dropMs: 2600},
-  {id: 'solid', name: 'Solid', pts: 30, emoji: '🧱', color: '#e8ae6c', dropMs: 2800},
-  {id: 'uncommon', name: 'Uncommon', pts: 60, emoji: '🎨', color: '#f2705d', dropMs: 3200},
-  {id: 'archive', name: 'Archive Pull', pts: 85, emoji: '📜', color: '#b9a2ff', dropMs: 3800},
+  {id: 'freshman', name: 'Freshman', pts: 10, emoji: '🐣', color: '#d9ccb4', dropMs: 2600},
+  {id: 'sophomore', name: 'Sophomore', pts: 15, emoji: '📚', color: '#86cf7c', dropMs: 2600},
+  {id: 'junior', name: 'Junior', pts: 30, emoji: '☕', color: '#e8ae6c', dropMs: 2800},
+  {id: 'senior', name: 'Senior', pts: 60, emoji: '🎓', color: '#f2705d', dropMs: 3200},
+  {id: 'supersenior', name: 'Super Senior', pts: 85, emoji: '🦉', color: '#b9a2ff', dropMs: 3800},
   {id: 'bearillion', name: 'One in a Bearillion', pts: 100, emoji: '🐻', color: '#f2c14e', dropMs: 4400},
 ];
 
-export const MISS = {id: 'miss', name: 'Missed', pts: 0, emoji: '💤', color: '#7d8590', dropMs: 900};
+export const MISS = {id: 'miss', name: 'Overslept', pts: 0, emoji: '💤', color: '#7d8590', dropMs: 900};
 
 /** @type {!Object<string, !Object>} */
 export const TIER_BY_ID = Object.fromEntries([...TIERS, MISS].map((t) => [t.id, t]));
 
 /** Verdicts for a day's total, highest first. */
 export const BANDS = [
-  {min: 450, name: 'Commencement'},
-  {min: 351, name: 'Senior'},
-  {min: 251, name: 'Junior'},
-  {min: 151, name: 'Sophomore'},
-  {min: 0, name: 'First-Year'},
+  {min: 450, name: 'The Old Woods'},
+  {min: 351, name: 'Night Woods'},
+  {min: 251, name: 'Kennedy Forest'},
+  {min: 151, name: 'Understory'},
+  {min: 0, name: 'Treetops'},
 ];
 
 /** Forest interior color by depth in metres, top to bottom. */

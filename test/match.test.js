@@ -4,12 +4,12 @@ import {test} from 'node:test';
 import {Matcher} from '../src/match.js';
 
 const answers = [
-  {name: 'Lee Hall', aliases: ['lee'], tier: 'common'},
-  {name: 'Beaumont Hall', aliases: ['beaumont'], tier: 'solid'},
-  {name: 'Liggett House', aliases: ['liggett'], tier: 'uncommon'},
-  {name: 'Koenig House', aliases: ['koenig'], tier: 'uncommon'},
-  {name: 'Olin Library', aliases: ['olin'], tier: 'common'},
-  {name: 'Olin Business School', aliases: ['olin business'], tier: 'solid'},
+  {name: 'Lee Hall', aliases: ['lee'], tier: 'freshman'},
+  {name: 'Beaumont Hall', aliases: ['beaumont'], tier: 'junior'},
+  {name: 'Liggett House', aliases: ['liggett'], tier: 'senior'},
+  {name: 'Koenig House', aliases: ['koenig'], tier: 'senior'},
+  {name: 'Olin Library', aliases: ['olin'], tier: 'freshman'},
+  {name: 'Olin Business School', aliases: ['olin business'], tier: 'junior'},
 ];
 
 test('matches names, aliases and filler-word variants; suggests near misses', () => {
@@ -31,8 +31,8 @@ test('matches names, aliases and filler-word variants; suggests near misses', ()
 
 test('a loose key shared by two answers does not silently pick one', () => {
   const m = new Matcher([
-    {name: 'Olin Hall', tier: 'common'},
-    {name: 'Olin School', tier: 'solid'},
+    {name: 'Olin Hall', tier: 'freshman'},
+    {name: 'Olin School', tier: 'junior'},
   ]);
   // Both collapse to "olin" once filler words go; exact names still work.
   assert.equal(m.check('Olin Hall').answer.name, 'Olin Hall');
