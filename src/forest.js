@@ -720,17 +720,20 @@ export class Forest {
       };
       open(x);
 
-      if (layer.key === 'mid') {
-        // The campus gate hall stands right behind the start.
-        const gw = 6.4;
-        shape.lineTo(-2.4, 0);
-        Cut.gate(shape, -2.4, gw, 1.9, 0, sc);
-        x = -2.4 + gw;
-        lit.push([-2.4, gw, 1.9]);
-      }
+      // The campus gate hall marks the start of Brookings Quadrangle.
+      let gateDone = layer.key !== 'mid';
+      const gateX = 1560 * U;
 
       while (x < end) {
         k++;
+        if (!gateDone && x >= gateX) {
+          const gw = 6.4;
+          Cut.gate(shape, x, gw, 1.9, 0, sc);
+          lit.push([x, gw, 1.9]);
+          x += gw;
+          gateDone = true;
+          continue;
+        }
         at(x);
         const r = hash2(k, layer.seed);
         const weights = layer.key === 'hedge' ?

@@ -37,14 +37,14 @@ export const TIER_BY_ID = Object.fromEntries([...TIERS, MISS].map((t) => [t.id, 
 /** Verdicts for a day's total, named for where that score ends up. */
 export const BANDS = [
   {min: 450, name: 'Downtown'},
-  {min: 351, name: 'Grand Center'},
-  {min: 251, name: 'Central West End'},
-  {min: 151, name: 'Grand Basin'},
-  {min: 0, name: 'Brookings Quadrangle'},
+  {min: 351, name: 'Forest Park'},
+  {min: 251, name: 'The Loop'},
+  {min: 151, name: 'Brookings Quadrangle'},
+  {min: 0, name: 'South 40'},
 ];
 
 /**
- * Stops on the walk from WashU across St. Louis to the river. Each palette
+ * Stops on the walk from the South 40 across St. Louis to the river. Each palette
  * colors the paper layers of the diorama, back to front: `far`, `mid`,
  * `near`, `hedge`, `ground`, `fore`. `trees`, `city` and `hills` set what the
  * layers are cut into, `towers` scales building height, `gothic` adds
@@ -53,42 +53,32 @@ export const BANDS = [
  * different paper.
  */
 export const ZONES = [
-  {from: 0, name: 'Brookings Quadrangle', palette: {
-    sky: '#f4e9d3', far: '#e7c9a3', mid: '#b9714f', near: '#93a97a', hedge: '#6f8a5c',
-    ground: '#d9c39b', fore: '#7d9260', light: '#fff1da', lightPower: 2.6, hemi: 1.0,
-    orb: '#fff6e0', orbY: 0.85, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.03,
+  {from: 0, name: 'South 40', palette: {
+    sky: '#f4ead6', far: '#e9cfae', mid: '#a8603f', near: '#93a97a', hedge: '#6f8a5c',
+    ground: '#d9c39b', fore: '#7d9260', light: '#fff3de', lightPower: 2.7, hemi: 1.0,
+    orb: '#fff7e4', orbY: 0.9, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.03,
+    trees: 0.5, city: 0.8, towers: 0.85, gothic: 0, hills: 0.2}},
+  {from: 1500, name: 'Brookings Quadrangle', palette: {
+    sky: '#f4e6cc', far: '#e7c9a3', mid: '#b9714f', near: '#8fa676', hedge: '#6c8656',
+    ground: '#d6bf95', fore: '#7a8f5c', light: '#ffeccc', lightPower: 2.6, hemi: 0.98,
+    orb: '#fff3d8', orbY: 0.78, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.03,
     trees: 0.45, city: 0.85, towers: 1, gothic: 1, hills: 0.2}},
-  {from: 300, name: 'Skinker Boulevard', palette: {
-    sky: '#f5dfc0', far: '#e8bf98', mid: '#c27c5b', near: '#8ea672', hedge: '#6c8656',
-    ground: '#d4b98c', fore: '#738a58', light: '#ffe6c4', lightPower: 2.5, hemi: 0.95,
-    orb: '#ffefcf', orbY: 0.72, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.03,
-    trees: 0.7, city: 0.2, towers: 0.9, gothic: 0.5, hills: 0.6}},
-  {from: 800, name: 'Art Hill', palette: {
-    sky: '#f7cfa4', far: '#eba47f', mid: '#8f9a6a', near: '#6f8452', hedge: '#566b40',
-    ground: '#c8a273', fore: '#5a6e3f', light: '#ffd6a8', lightPower: 2.3, hemi: 0.85,
-    orb: '#ffd9a0', orbY: 0.5, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.032,
+  {from: 2500, name: 'The Loop', palette: {
+    sky: '#f6d2a6', far: '#e6b089', mid: '#c46e52', near: '#5f7189', hedge: '#4f5a6e',
+    ground: '#b99a7c', fore: '#566070', light: '#ffd8a6', lightPower: 2.3, hemi: 0.85,
+    orb: '#ffdca6', orbY: 0.55, stars: 0, fireflies: 0, glow: 0.45, lamps: 0.6, fog: 0.032,
+    trees: 0.2, city: 0.95, towers: 0.8, gothic: 0, hills: 0}},
+  {from: 3500, name: 'Forest Park', palette: {
+    sky: '#efa486', far: '#d77f69', mid: '#7f7462', near: '#5f6e48', hedge: '#4b5838',
+    ground: '#b48a62', fore: '#48563a', light: '#ffb48a', lightPower: 1.9, hemi: 0.72,
+    orb: '#ffc58a', orbY: 0.28, stars: 0.1, fireflies: 0.4, glow: 0.1, lamps: 0.2, fog: 0.034,
     trees: 0.85, city: 0, towers: 0.9, gothic: 0, hills: 1}},
-  {from: 1400, name: 'Grand Basin', palette: {
-    sky: '#f0a98a', far: '#d9806a', mid: '#7f7462', near: '#5f6e48', hedge: '#4b5838',
-    ground: '#b48a62', fore: '#48563a', light: '#ffb98a', lightPower: 2.0, hemi: 0.75,
-    orb: '#ffc58a', orbY: 0.3, stars: 0.1, fireflies: 0.3, glow: 0.1, lamps: 0.3, fog: 0.034,
-    trees: 0.8, city: 0, towers: 0.9, gothic: 0, hills: 0.8}},
-  {from: 2200, name: 'Central West End', palette: {
-    sky: '#b9849a', far: '#8c6a8a', mid: '#a0563f', near: '#6e4e5e', hedge: '#4c4250',
-    ground: '#8f7a6e', fore: '#4a3e48', light: '#f2b8a0', lightPower: 1.6, hemi: 0.6,
-    orb: '#ffe2c0', orbY: 0.15, stars: 0.25, fireflies: 0.1, glow: 0.6, lamps: 0.8, fog: 0.036,
-    trees: 0.35, city: 0.9, towers: 1.1, gothic: 0, hills: 0}},
-  {from: 3100, name: 'Grand Center', palette: {
-    sky: '#5e5a8a', far: '#4a4878', mid: '#7a5a6a', near: '#3e3a5e', hedge: '#2f2d48',
-    ground: '#5e5868', fore: '#2c2a42', light: '#c7b8e8', lightPower: 1.3, hemi: 0.5,
-    orb: '#f3ecdc', orbY: 0.82, stars: 0.45, fireflies: 0, glow: 0.85, lamps: 1, fog: 0.04,
-    trees: 0.15, city: 0.95, towers: 1.7, gothic: 0, hills: 0}},
-  {from: 4300, name: 'Downtown', palette: {
+  {from: 4500, name: 'Downtown', palette: {
     sky: '#2e3460', far: '#3a3f6e', mid: '#4a4f7a', near: '#2a2d50', hedge: '#20223e',
     ground: '#3e3e58', fore: '#1c1d36', light: '#b9c4f0', lightPower: 1.1, hemi: 0.45,
     orb: '#f4eedc', orbY: 0.86, stars: 0.5, fireflies: 0, glow: 1, lamps: 1, fog: 0.042,
     trees: 0.05, city: 1, towers: 3.2, gothic: 0, hills: 0}},
-  {from: 5700, name: 'Gateway Arch', palette: {
+  {from: 6000, name: 'Gateway Arch', palette: {
     sky: '#232850', far: '#353a66', mid: '#3a4068', near: '#262a4c', hedge: '#1d2a32',
     ground: '#343a4e', fore: '#1a2230', light: '#c3cdf2', lightPower: 1.0, hemi: 0.42,
     orb: '#f4eedc', orbY: 0.9, stars: 0.6, fireflies: 0.4, glow: 0.9, lamps: 1, fog: 0.042,
