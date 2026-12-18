@@ -22,7 +22,7 @@ An unofficial student project. Not affiliated with or endorsed by Washington Uni
   | One in a Bearillion | 1,000 m |
   | Overslept | 0 m; the bear lies down and naps |
 
-  Each question has exactly one One in a Bearillion answer. It isn't simply the rarest answer: it's the beloved insider pick that is most fun to land on, such as Karl Schaefer for "Name a WashU professor."
+  Each question has exactly one One in a Bearillion answer. It isn't simply the rarest answer.
 - Distance is the score; a perfect day covers 7,000 m. The walk starts on the South 40, then passes Brookings Quadrangle, the Delmar Loop, Forest Park and Downtown, and ends at the Gateway Arch and the riverfront. Afternoon turns to night along the way. Your rank is the stretch you reach.
 - After the seventh question, a results ticket shows your distance, each round, the route bar, your stats and share text. Tap a round to see every accepted answer.
 - Modes: Today, Unlimited (random sets, as many as you like) and Past (replay earlier days).
