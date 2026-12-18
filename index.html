@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <title>Bearillion</title>
-  <meta name="description" content="A daily WashU word game. Rarer answers go deeper into Forest Park.">
-  <meta name="theme-color" content="#7ab2dc">
+  <meta name="description" content="A daily WashU word game. Rarer answers walk the bear farther across St. Louis.">
+  <meta name="theme-color" content="#7fb8e6">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐻</text></svg>">
   <link rel="stylesheet" href="src/style.css">
 </head>
@@ -15,7 +15,7 @@
 
   <header class="hud" id="hud" hidden>
     <div class="stat">
-      <span class="stat-label">Depth</span>
+      <span class="stat-label">Distance</span>
       <span class="stat-value" id="hud-depth">0 m</span>
     </div>
     <div class="progress">
@@ -89,7 +89,7 @@
   <section class="overlay" id="howto" hidden>
     <div class="panel panel-howto">
       <h2 class="panel-title">How to play</h2>
-      <p class="rule">7 WashU prompts. 25 seconds each. Type any valid answer. Rarer answers go deeper. 1 point is 10 m.</p>
+      <p class="rule">7 WashU prompts. 25 seconds each. Type any valid answer. Rarer answers walk farther. 1 point is 10 m.</p>
       <div class="tier-table" id="tier-table"></div>
       <button class="btn" type="button" data-act="close-howto">Close</button>
     </div>
@@ -112,6 +112,9 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script type="importmap">
+    {"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}
+  </script>
   <script type="module" src="src/game.js"></script>
 </body>
 </html>

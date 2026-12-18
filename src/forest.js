@@ -1,13 +1,34 @@
 /**
- * @fileoverview Canvas renderer for the descent into Forest Park: a sky and
- * skyline above the treetops, ever-darker woods below, tier lines, and the
- * bear. Text labels live in a DOM layer that scrolls with the camera.
+ * @fileoverview A paper-cut shadow-box diorama of the walk from WashU across
+ * St. Louis, built with three.js. Every layer is an extruded paper
+ * silhouette; the bear is a jointed paper puppet. Text labels are DOM
+ * elements projected from 3D.
  */
 
-const BEAR_Y = 0.42;
-const INTRO_CANOPY_Y = 0.66;
-const SKY_TOP = [122, 178, 220];
-const SKY_LOW = [214, 232, 240];
+import * as THREE from 'three';
+
+/** World units per metre walked. */
+const U = 0.04;
+const END_M = 7000;
+/** Where the land ends and the river begins, in metres. */
+const SHORE_M = 7180;
+const FOV = 32;
+const POST_Z = -0.45;
+const SCREEN_BEAR_X = 0.3;
+/** Length of one paper sheet; colors step from sheet to sheet. */
+const SHEET = 14;
+const SHEET_BOTTOM = -3.5;
+const EXTRUDE = {depth: 0.1, bevelEnabled: true, bevelSize: 0.01, bevelThickness: 0.01,
+  bevelSegments: 1, curveSegments: 6};
+const THIN = {...EXTRUDE, depth: 0.05};
+
+/** Paper layers from back to front. `scale` sizes what is cut into them. */
+const LAYERS = [
+  {key: 'far', z: -5, scale: 1.45, seed: 11},
+  {key: 'mid', z: -3.6, scale: 1.1, seed: 23},
+  {key: 'near', z: -2.2, scale: 0.85, seed: 37},
+  {key: 'hedge', z: -1.05, scale: 0.4, seed: 53},
+];
 
 /**
  * Returns a deterministic pseudo-random number in [0, 1) for a pair of ints.
@@ -22,271 +43,1062 @@ function hash2(a, b) {
   return (h >>> 0) / 4294967296;
 }
 
-/**
- * @param {string} hex
- * @return {!Array<number>}
- */
-function hexToRgb(hex) {
-  const n = parseInt(hex.slice(1), 16);
-  return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
-}
-
-/**
- * @param {!Array<number>} a
- * @param {!Array<number>} b
- * @param {number} t
- * @return {!Array<number>}
- */
-function mix(a, b, t) {
-  return [0, 1, 2].map((i) => a[i] + (b[i] - a[i]) * t);
-}
-
-/**
- * @param {!Array<number>} c
- * @param {number=} alpha
- * @return {string}
- */
-function css(c, alpha = 1) {
-  return `rgba(${c[0] | 0},${c[1] | 0},${c[2] | 0},${alpha})`;
-}
-
 const clamp01 = (t) => Math.max(0, Math.min(1, t));
 const easeInOut = (t) => (t < 0.5 ? 4 * t ** 3 : 1 - (-2 * t + 2) ** 3 / 2);
 const easeOut = (t) => 1 - (1 - t) ** 3;
 
 /**
- * 0 before `a`, 1 after `b`, linear between.
- * @param {number} x
- * @param {number} a
- * @param {number} b
- * @return {number}
+ * Pre-parses zone palettes so blending needs no string work per frame.
+ * @param {!Array<!Object>} zones
+ * @return {!Array<{from: number, palette: !Object}>}
  */
-const ramp = (x, a, b) => clamp01((x - a) / (b - a));
+function parseZones(zones) {
+  return zones.map((z) => {
+    const palette = {};
+    for (const [k, v] of Object.entries(z.palette)) {
+      palette[k] = typeof v === 'string' ? new THREE.Color(v) : v;
+    }
+    return {from: z.from, palette};
+  });
+}
 
 /**
- * @param {!CanvasRenderingContext2D} ctx
+ * Blends the palettes of the two zones that bracket a distance. Each zone
+ * holds its look for its first half, then eases toward the next.
+ * @param {!Array<{from: number, palette: !Object}>} zones
+ * @param {number} depth Metres walked.
+ * @param {!Object=} out Reused result object.
+ * @return {!Object}
+ */
+function paletteAt(zones, depth, out = {}) {
+  let i = 0;
+  while (i < zones.length - 1 && depth >= zones[i + 1].from) i++;
+  const a = zones[i];
+  const b = zones[Math.min(i + 1, zones.length - 1)];
+  const span = b.from - a.from;
+  const raw = span > 0 ? clamp01(((depth - a.from) / span - 0.5) / 0.5) : 0;
+  const t = raw * raw * (3 - 2 * raw);
+  for (const key of Object.keys(a.palette)) {
+    const va = a.palette[key];
+    const vb = b.palette[key];
+    if (va.isColor) out[key] = (out[key] || new THREE.Color()).copy(va).lerp(vb, t);
+    else out[key] = va + (vb - va) * t;
+  }
+  return out;
+}
+
+/**
+ * Wavy offset used to make cut edges look hand-cut rather than machined.
+ * @param {number} x
+ * @param {number} y
+ * @param {number} seed
+ * @return {number} Roughly in [-1, 1].
+ */
+function wobble(x, y, seed) {
+  return Math.sin(x * 7.3 + y * 3.1 + seed) * 0.6 + Math.sin(x * 17.9 - y * 11.3 + seed * 2.1) * 0.4;
+}
+
+/**
+ * Redraws a shape's outline with small irregularities, as if cut by hand.
+ * Points depend only on position, so shared edges stay matched.
+ * @param {!THREE.Shape|!Array<!THREE.Shape>} shape
+ * @param {number} amp How far edges wander.
+ * @return {!THREE.Shape|!Array<!THREE.Shape>}
+ */
+function handCut(shape, amp) {
+  if (Array.isArray(shape)) return shape.map((one) => handCut(one, amp));
+  const {shape: outline, holes} = shape.extractPoints(6);
+  const rough = (pts, step, a) => {
+    const out = [];
+    const n = pts.length - (pts[0].equals(pts[pts.length - 1]) ? 1 : 0);
+    for (let i = 0; i < n; i++) {
+      const p0 = pts[i];
+      const p1 = pts[(i + 1) % n];
+      const len = p0.distanceTo(p1);
+      const parts = step ? Math.max(1, Math.ceil(len / step)) : 1;
+      for (let k = 0; k < parts; k++) {
+        const x = p0.x + ((p1.x - p0.x) * k) / parts;
+        const y = p0.y + ((p1.y - p0.y) * k) / parts;
+        out.push(new THREE.Vector2(x + wobble(x, y, 1) * a, y + wobble(x, y, 5) * a));
+      }
+    }
+    return out;
+  };
+  const cut = new THREE.Shape(rough(outline, 0.08, amp));
+  cut.holes = holes.map((h) => new THREE.Path(rough(h, 0, amp * 0.4)));
+  return cut;
+}
+
+/** @return {{color: !THREE.CanvasTexture, bump: !THREE.CanvasTexture}} */
+function paperTextures() {
+  const size = 512;
+  const canvas = () => {
+    const c = document.createElement('canvas');
+    c.width = c.height = size;
+    return [c, c.getContext('2d')];
+  };
+  const fibers = (g, n, light, dark) => {
+    g.lineWidth = 1;
+    for (let i = 0; i < n; i++) {
+      const x = hash2(i, 1) * size;
+      const y = hash2(i, 2) * size;
+      const a = hash2(i, 3) * Math.PI;
+      const len = 5 + hash2(i, 4) * 22;
+      g.strokeStyle = hash2(i, 5) > 0.45 ? light : dark;
+      g.beginPath();
+      g.moveTo(x, y);
+      g.quadraticCurveTo(x + Math.cos(a + 0.6) * len * 0.5, y + Math.sin(a + 0.6) * len * 0.5,
+          x + Math.cos(a) * len, y + Math.sin(a) * len);
+      g.stroke();
+    }
+  };
+  const blotches = (g, n, color) => {
+    for (let i = 0; i < n; i++) {
+      const r = 12 + hash2(i, 11) * 70;
+      const grad = g.createRadialGradient(0, 0, 0, 0, 0, r);
+      grad.addColorStop(0, color);
+      grad.addColorStop(1, 'rgba(0,0,0,0)');
+      g.save();
+      g.translate(hash2(i, 12) * size, hash2(i, 13) * size);
+      g.fillStyle = grad;
+      g.fillRect(-r, -r, r * 2, r * 2);
+      g.restore();
+    }
+  };
+
+  const [hc, hg] = canvas();
+  const img = hg.createImageData(size, size);
+  for (let i = 0; i < size * size; i++) {
+    const v = 150 + (hash2(i, 7) - 0.5) * 60;
+    img.data.set([v, v, v, 255], i * 4);
+  }
+  hg.putImageData(img, 0, 0);
+  blotches(hg, 140, 'rgba(255,255,255,0.10)');
+  fibers(hg, 2200, 'rgba(255,255,255,0.45)', 'rgba(0,0,0,0.35)');
+
+  const [cc, cg] = canvas();
+  cg.fillStyle = '#fbf8f2';
+  cg.fillRect(0, 0, size, size);
+  blotches(cg, 180, 'rgba(110,90,60,0.06)');
+  fibers(cg, 1400, 'rgba(255,255,255,0.55)', 'rgba(120,100,80,0.16)');
+  for (let i = 0; i < 900; i++) {
+    cg.fillStyle = `rgba(80,64,48,${0.1 + hash2(i, 21) * 0.2})`;
+    cg.fillRect(hash2(i, 22) * size, hash2(i, 23) * size, 1, 1);
+  }
+
+  const wrap = (c, colorSpace) => {
+    const tex = new THREE.CanvasTexture(c);
+    tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
+    tex.repeat.set(0.2, 0.2);
+    tex.colorSpace = colorSpace;
+    tex.anisotropy = 4;
+    return tex;
+  };
+  return {color: wrap(cc, THREE.SRGBColorSpace), bump: wrap(hc, THREE.NoColorSpace)};
+}
+
+/** Paper core showing at a cut edge: lighter than the face. */
+const EDGE_CREAM = new THREE.Color('#fbf5e6');
+
+/**
+ * Keeps a paper material's cut-edge color in step with its face.
+ * @param {!THREE.Material} mat
+ */
+function syncEdge(mat) {
+  if (mat.userData.edge) mat.userData.edge.color.copy(mat.color).lerp(EDGE_CREAM, 0.6);
+}
+
+/**
+ * Mesh for an extruded paper piece: faces get the paper, sides the lighter
+ * cut edge.
+ * @param {!THREE.BufferGeometry} geo
+ * @param {!THREE.Material} mat
+ * @return {!THREE.Mesh}
+ */
+function paperMesh(geo, mat) {
+  const m = new THREE.Mesh(geo, mat.userData.edge ? [mat, mat.userData.edge] : mat);
+  m.castShadow = true;
+  m.receiveShadow = true;
+  return m;
+}
+
+/** @return {!THREE.CanvasTexture} A soft round glow. */
+function glowTexture() {
+  const c = document.createElement('canvas');
+  c.width = c.height = 64;
+  const g = c.getContext('2d');
+  const grad = g.createRadialGradient(32, 32, 0, 32, 32, 32);
+  grad.addColorStop(0, 'rgba(255,255,255,1)');
+  grad.addColorStop(0.35, 'rgba(255,255,255,0.5)');
+  grad.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = grad;
+  g.fillRect(0, 0, 64, 64);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+/* ---------- 2D silhouettes ---------- */
+
+/**
+ * @param {number} cx
+ * @param {number} cy
+ * @param {number} rx
+ * @param {number=} ry
+ * @return {!THREE.Shape}
+ */
+function ellipse(cx, cy, rx, ry = rx) {
+  const s = new THREE.Shape();
+  s.absellipse(cx, cy, rx, ry, 0, Math.PI * 2, false);
+  return s;
+}
+
+/**
  * @param {number} x
  * @param {number} y
  * @param {number} w
  * @param {number} h
  * @param {number} r
+ * @return {!THREE.Shape}
  */
-function fillRoundRect(ctx, x, y, w, h, r) {
-  ctx.beginPath();
-  ctx.roundRect(x, y, w, h, r);
-  ctx.fill();
+function roundRect(x, y, w, h, r) {
+  const s = new THREE.Shape();
+  s.moveTo(x + r, y);
+  s.lineTo(x + w - r, y);
+  s.quadraticCurveTo(x + w, y, x + w, y + r);
+  s.lineTo(x + w, y + h - r);
+  s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  s.lineTo(x + r, y + h);
+  s.quadraticCurveTo(x, y + h, x, y + h - r);
+  s.lineTo(x, y + r);
+  s.quadraticCurveTo(x, y, x + r, y);
+  return s;
 }
 
 /**
- * Draws the bear facing the viewer, centered on (0, 0).
- * @param {!CanvasRenderingContext2D} ctx Already translated and rotated.
- * @param {number} s Size in px.
- * @param {{falling: number, mood: string, gold: number, shade: number,
- *     time: number}} pose
+ * @param {number} r Outer radius.
+ * @return {!THREE.Shape} A five-point star.
  */
-function drawBear(ctx, s, pose) {
-  const tint = (base) => mix(mix(base, [222, 176, 76], pose.gold * 0.8), [18, 16, 22],
-      pose.shade * (1 - pose.gold * 0.6));
-  const fur = css(tint([128, 82, 48]));
-  const furDark = css(tint([96, 60, 36]));
-  const light = css(tint([206, 166, 122]));
-  const scarf = css(mix([165, 20, 23], [70, 18, 22], pose.shade * 0.6));
-  const stripe = css(mix([0, 110, 74], [8, 44, 34], pose.shade * 0.6));
-  const arm = pose.falling;
+function star(r) {
+  const s = new THREE.Shape();
+  for (let i = 0; i < 10; i++) {
+    const a = Math.PI / 2 + (i * Math.PI) / 5;
+    const rr = i % 2 ? r * 0.45 : r;
+    if (i) s.lineTo(Math.cos(a) * rr, Math.sin(a) * rr);
+    else s.moveTo(Math.cos(a) * rr, Math.sin(a) * rr);
+  }
+  return s;
+}
 
-  // Arms swing up as the bear drops.
-  for (const side of [-1, 1]) {
-    ctx.save();
-    ctx.translate(side * s * 0.34, -s * 0.12);
-    ctx.rotate(side * (0.35 + arm * 2.1));
-    ctx.fillStyle = furDark;
-    fillRoundRect(ctx, -s * 0.09, 0, s * 0.18, s * 0.42, s * 0.09);
-    ctx.restore();
-  }
-  ctx.fillStyle = furDark;
-  for (const side of [-1, 1]) {
-    ctx.beginPath();
-    ctx.ellipse(side * s * 0.2, s * 0.42, s * 0.13, s * 0.1 + arm * s * 0.03, 0, 0, Math.PI * 2);
-    ctx.fill();
-  }
-  ctx.fillStyle = fur;
-  ctx.beginPath();
-  ctx.ellipse(0, s * 0.1, s * 0.4, s * 0.42, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = light;
-  ctx.beginPath();
-  ctx.ellipse(0, s * 0.18, s * 0.24, s * 0.26, 0, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.fillStyle = fur;
-  for (const side of [-1, 1]) {
-    ctx.beginPath();
-    ctx.arc(side * s * 0.27, -s * 0.78, s * 0.13, 0, Math.PI * 2);
-    ctx.fill();
-  }
-  ctx.fillStyle = furDark;
-  for (const side of [-1, 1]) {
-    ctx.beginPath();
-    ctx.arc(side * s * 0.27, -s * 0.78, s * 0.065, 0, Math.PI * 2);
-    ctx.fill();
-  }
-  ctx.fillStyle = fur;
-  ctx.beginPath();
-  ctx.arc(0, -s * 0.52, s * 0.36, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = light;
-  ctx.beginPath();
-  ctx.ellipse(0, -s * 0.4, s * 0.17, s * 0.13, 0, 0, Math.PI * 2);
-  ctx.fill();
-  ctx.fillStyle = '#1b1414';
-  ctx.beginPath();
-  ctx.ellipse(0, -s * 0.46, s * 0.07, s * 0.05, 0, 0, Math.PI * 2);
-  ctx.fill();
-
-  ctx.strokeStyle = '#1b1414';
-  ctx.fillStyle = '#1b1414';
-  ctx.lineWidth = Math.max(1.5, s * 0.045);
-  ctx.lineCap = 'round';
-  for (const side of [-1, 1]) {
-    const ex = side * s * 0.15;
-    const ey = -s * 0.6;
-    ctx.beginPath();
-    if (pose.mood === 'happy') {
-      ctx.arc(ex, ey + s * 0.03, s * 0.05, Math.PI * 1.15, Math.PI * 1.85);
-      ctx.stroke();
-    } else if (pose.mood === 'sad') {
-      ctx.arc(ex, ey - s * 0.04, s * 0.05, Math.PI * 0.15, Math.PI * 0.85);
-      ctx.stroke();
-    } else {
-      ctx.arc(ex, ey, s * 0.042, 0, Math.PI * 2);
-      ctx.fill();
+/**
+ * Adds a window grid to a shape as holes.
+ * @param {!THREE.Shape} s
+ * @param {number} x Left of the wall.
+ * @param {number} w
+ * @param {number} y0 Bottom of the wall.
+ * @param {number} h
+ * @param {number} sc Layer scale.
+ * @param {number} seed
+ * @param {boolean} tall Narrow Gothic windows.
+ */
+function addWindows(s, x, w, y0, h, sc, seed, tall) {
+  const ww = (tall ? 0.09 : 0.12) * sc;
+  const wh = (tall ? 0.26 : 0.17) * sc;
+  const gx = 0.3 * sc;
+  const gy = (tall ? 0.5 : 0.36) * sc;
+  const margin = 0.18 * sc;
+  const cols = Math.floor((w - 2 * margin + (gx - ww)) / gx);
+  const rows = Math.floor((h - 0.45 * sc) / gy);
+  if (cols < 1 || rows < 1) return;
+  const offset = x + (w - (cols * gx - (gx - ww))) / 2;
+  let made = 0;
+  for (let r = 0; r < rows && made < 36; r++) {
+    for (let c = 0; c < cols && made < 36; c++) {
+      if (hash2(seed * 31 + r, c * 17 + seed) > 0.62) continue;
+      const hx = offset + c * gx;
+      const hy = y0 + 0.3 * sc + r * gy;
+      const hole = new THREE.Path();
+      hole.moveTo(hx, hy);
+      hole.lineTo(hx + ww, hy);
+      hole.lineTo(hx + ww, hy + wh);
+      hole.lineTo(hx, hy + wh);
+      hole.lineTo(hx, hy);
+      s.holes.push(hole);
+      made++;
     }
   }
+}
+
+/** Draws silhouette features along a sheet's top edge, left to right. */
+const Cut = {
+  /** Pine: stacked tiers on a short trunk. */
+  pine(s, x, w, h, b) {
+    const c = x + w / 2;
+    s.lineTo(c - w * 0.07, b);
+    s.lineTo(c - w * 0.07, b + h * 0.12);
+    s.lineTo(x, b + h * 0.12);
+    s.lineTo(c - w * 0.18, b + h * 0.42);
+    s.lineTo(x + w * 0.1, b + h * 0.42);
+    s.lineTo(c - w * 0.12, b + h * 0.7);
+    s.lineTo(x + w * 0.22, b + h * 0.7);
+    s.lineTo(c, b + h);
+    s.lineTo(x + w * 0.78, b + h * 0.7);
+    s.lineTo(c + w * 0.12, b + h * 0.7);
+    s.lineTo(x + w * 0.9, b + h * 0.42);
+    s.lineTo(c + w * 0.18, b + h * 0.42);
+    s.lineTo(x + w, b + h * 0.12);
+    s.lineTo(c + w * 0.07, b + h * 0.12);
+    s.lineTo(c + w * 0.07, b);
+    s.lineTo(x + w, b);
+  },
+
+  /** Oak: a lobed crown on a trunk. */
+  oak(s, x, w, h, b) {
+    const c = x + w / 2;
+    const tw = w * 0.07;
+    s.lineTo(c - tw, b);
+    s.lineTo(c - tw, b + h * 0.36);
+    s.quadraticCurveTo(x + w * 0.08, b + h * 0.3, x + w * 0.04, b + h * 0.56);
+    s.quadraticCurveTo(x, b + h * 0.86, x + w * 0.3, b + h * 0.88);
+    s.quadraticCurveTo(x + w * 0.36, b + h * 1.06, c + w * 0.04, b + h);
+    s.quadraticCurveTo(x + w * 0.86, b + h * 1.04, x + w * 0.88, b + h * 0.74);
+    s.quadraticCurveTo(x + w, b + h * 0.52, x + w * 0.8, b + h * 0.4);
+    s.quadraticCurveTo(c + w * 0.14, b + h * 0.3, c + tw, b + h * 0.36);
+    s.lineTo(c + tw, b);
+    s.lineTo(x + w, b);
+  },
+
+  /** Bush: a low lumpy mound. */
+  bush(s, x, w, h, b) {
+    s.quadraticCurveTo(x + w * 0.02, b + h * 0.9, x + w * 0.35, b + h * 0.82);
+    s.quadraticCurveTo(x + w * 0.5, b + h * 1.2, x + w * 0.7, b + h * 0.9);
+    s.quadraticCurveTo(x + w, b + h * 0.9, x + w, b);
+  },
+
+  /** Hill: one smooth swell. */
+  hill(s, x, w, h, b) {
+    s.quadraticCurveTo(x + w / 2, b + h * 2, x + w, b);
+  },
+
+  /** Picket fence. */
+  wall(s, x, w, h, b) {
+    s.lineTo(x, b + h);
+    for (let px = x + 0.12; px < x + w - 0.12; px += 0.24) {
+      s.lineTo(px, b + h);
+      s.lineTo(px, b + h * 1.35);
+      s.lineTo(px + 0.06, b + h * 1.35);
+      s.lineTo(px + 0.06, b + h);
+    }
+    s.lineTo(x + w, b + h);
+    s.lineTo(x + w, b);
+  },
+
+  /**
+   * Building with battlements, a spire or a cornice, and window holes.
+   * @param {!THREE.Shape} s
+   * @param {number} x
+   * @param {number} w
+   * @param {number} h
+   * @param {number} b
+   * @param {{gothic: boolean, sc: number, seed: number, windows: boolean}} o
+   */
+  building(s, x, w, h, b, o) {
+    s.lineTo(x, b + h);
+    const sc = o.sc;
+    if (o.gothic) {
+      const cw = 0.14 * sc;
+      for (let px = x; px < x + w - cw * 1.5; px += cw * 2) {
+        s.lineTo(px, b + h + cw);
+        s.lineTo(px + cw, b + h + cw);
+        s.lineTo(px + cw, b + h);
+        s.lineTo(px + cw * 2, b + h);
+      }
+      s.lineTo(x + w, b + h);
+    } else if (h > 3.5 * sc && hash2(o.seed, 9) > 0.55) {
+      s.lineTo(x + w * 0.3, b + h);
+      s.lineTo(x + w * 0.5, b + h + w * 0.45);
+      s.lineTo(x + w * 0.7, b + h);
+      s.lineTo(x + w, b + h);
+    } else {
+      s.lineTo(x + w * 0.08, b + h);
+      s.lineTo(x + w * 0.08, b + h + 0.08 * sc);
+      s.lineTo(x + w * 0.92, b + h + 0.08 * sc);
+      s.lineTo(x + w * 0.92, b + h);
+      s.lineTo(x + w, b + h);
+    }
+    s.lineTo(x + w, b);
+    if (o.windows) addWindows(s, x, w, b, h, sc, o.seed, o.gothic);
+  },
+
+  /** A Collegiate Gothic gate hall with a central tower and archway. */
+  gate(s, x, w, h, b, sc) {
+    const c = x + w / 2;
+    const tw = 1.5 * sc;
+    const cw = 0.14 * sc;
+    const crenels = (from, to, y) => {
+      for (let px = from; px < to - cw * 1.5; px += cw * 2) {
+        s.lineTo(px, y + cw);
+        s.lineTo(px + cw, y + cw);
+        s.lineTo(px + cw, y);
+        s.lineTo(px + cw * 2, y);
+      }
+      s.lineTo(to, y);
+    };
+    const t0 = c - tw / 2 - 0.3 * sc;
+    const t1 = c + tw / 2 + 0.3 * sc;
+    s.lineTo(x, b + h);
+    crenels(x, t0, b + h);
+    s.lineTo(t0, b + h * 1.95);
+    s.lineTo(c - tw / 2, b + h * 1.95);
+    s.lineTo(c - tw / 2, b + h * 1.7);
+    crenels(c - tw / 2, c + tw / 2, b + h * 1.7);
+    s.lineTo(c + tw / 2, b + h * 1.95);
+    s.lineTo(t1, b + h * 1.95);
+    s.lineTo(t1, b + h);
+    crenels(t1, x + w, b + h);
+    s.lineTo(x + w, b);
+    const arch = new THREE.Path();
+    const ar = 0.32 * sc;
+    arch.moveTo(c - ar, b + 0.05);
+    arch.lineTo(c + ar, b + 0.05);
+    arch.lineTo(c + ar, b + h * 0.42);
+    arch.absarc(c, b + h * 0.42, ar, 0, Math.PI, false);
+    arch.lineTo(c - ar, b + 0.05);
+    s.holes.push(arch);
+    addWindows(s, x + 0.1, t0 - x - 0.2, b + 0.2, h - 0.3, sc, 5, true);
+    addWindows(s, t1 + 0.1, x + w - t1 - 0.2, b + 0.2, h - 0.3, sc, 6, true);
+  },
+};
+
+/* ---------- The paper bear ---------- */
+
+/**
+ * Builds the bear as a jointed paper puppet facing +x, feet at the origin.
+ * @param {function(string): !THREE.Material} paper
+ * @return {!Object}
+ */
+function buildBear(paper) {
+  const mats = {
+    fur: paper('#8a5a36'), dark: paper('#6a4128'), light: paper('#dcb68c'),
+    black: paper('#1d1717'), scarf: paper('#a51417'), stripe: paper('#0f6e4a'),
+  };
+  const piece = (shape, mat, z, parent) => {
+    const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.006), THIN), mat);
+    m.position.z = z;
+    parent.add(m);
+    return m;
+  };
+  const group = new THREE.Group();
+  const body = new THREE.Group();
+  group.add(body);
+
+  const legs = [];
+  const leg = (x, z, mat) => {
+    const pivot = new THREE.Group();
+    pivot.position.set(x, 0.52, z);
+    piece(roundRect(-0.12, -0.52, 0.24, 0.56, 0.1), mat, 0, pivot);
+    body.add(pivot);
+    legs.push(pivot);
+  };
+  leg(0.36, -0.09, mats.dark);
+  leg(-0.38, -0.09, mats.dark);
+  piece(ellipse(-0.66, 0.84, 0.1), mats.fur, -0.03, body);
+  piece(ellipse(0, 0.7, 0.68, 0.38), mats.fur, 0, body);
+  leg(0.32, 0.07, mats.fur);
+  leg(-0.42, 0.07, mats.fur);
+
+  const head = new THREE.Group();
+  head.position.set(0.58, 1.0, 0.04);
+  body.add(head);
+  piece(ellipse(0.12, 0.33, 0.11), mats.dark, -0.05, head);
+  piece(ellipse(0.06, 0.06, 0.32), mats.fur, 0, head);
+  piece(ellipse(-0.08, 0.32, 0.11), mats.fur, 0.04, head);
+  piece(ellipse(-0.08, 0.32, 0.055), mats.light, 0.08, head);
+  piece(ellipse(0.32, -0.02, 0.17, 0.12), mats.light, 0.05, head);
+  piece(ellipse(0.47, 0.02, 0.06, 0.045), mats.black, 0.1, head);
+  const eye = new THREE.Group();
+  eye.position.set(0.17, 0.12, 0);
+  head.add(eye);
+  piece(ellipse(0, 0, 0.038), mats.black, 0.09, eye);
 
   // Scarf in WashU red with a green stripe.
-  ctx.fillStyle = scarf;
-  fillRoundRect(ctx, -s * 0.3, -s * 0.24, s * 0.6, s * 0.13, s * 0.06);
-  ctx.save();
-  ctx.translate(s * 0.14, -s * 0.15);
-  ctx.rotate(0.15 + Math.sin(pose.time * 6) * 0.12 * arm);
-  fillRoundRect(ctx, -s * 0.06, 0, s * 0.12, s * 0.3, s * 0.04);
-  ctx.fillStyle = stripe;
-  ctx.fillRect(-s * 0.06, s * 0.2, s * 0.12, s * 0.04);
-  ctx.restore();
-  ctx.fillStyle = stripe;
-  ctx.fillRect(-s * 0.3, -s * 0.19, s * 0.6, s * 0.03);
+  const scarf = new THREE.Group();
+  scarf.position.set(0.44, 0.9, 0.1);
+  scarf.rotation.z = -0.55;
+  body.add(scarf);
+  piece(roundRect(-0.1, -0.25, 0.2, 0.5, 0.06), mats.scarf, 0, scarf);
+  piece(roundRect(-0.1, -0.03, 0.2, 0.06, 0.01), mats.stripe, 0.03, scarf);
+  const tail = new THREE.Group();
+  tail.position.set(0.34, 0.8, 0.13);
+  body.add(tail);
+  piece(roundRect(-0.06, -0.32, 0.12, 0.32, 0.04), mats.scarf, 0, tail);
+  piece(roundRect(-0.06, -0.3, 0.12, 0.06, 0.01), mats.stripe, 0.03, tail);
+
+  const base = Object.fromEntries(Object.entries(mats).map(([k, m]) => [k, m.color.clone()]));
+  return {group, body, head, legs, tail, eye, mats, base};
 }
 
 /**
- * Draws a Collegiate Gothic hall with a central gate tower, in silhouette.
- * @param {!CanvasRenderingContext2D} ctx
- * @param {number} cx
- * @param {number} base
- * @param {number} u Unit size in px.
- */
-function drawHall(ctx, cx, base, u) {
-  ctx.beginPath();
-  ctx.rect(cx - u * 9, base - u * 3.2, u * 18, u * 3.2);
-  ctx.rect(cx - u * 2.2, base - u * 6.2, u * 4.4, u * 6.2);
-  for (const side of [-1, 1]) {
-    ctx.rect(cx + side * u * 2.2 - (side > 0 ? 0 : u * 0.7), base - u * 7, u * 0.7, u * 7);
-    for (let k = 0; k < 6; k++) {
-      const x = side > 0 ? cx + u * 3 + k * u * 1.05 : cx - u * 3.55 - k * u * 1.05;
-      ctx.rect(x, base - u * 3.6, u * 0.55, u * 0.4);
-    }
-  }
-  for (let k = 0; k < 4; k++) ctx.rect(cx - u * 1.9 + k * u * 1.1, base - u * 6.6, u * 0.6, u * 0.4);
-  ctx.fill();
-  ctx.save();
-  ctx.globalCompositeOperation = 'destination-out';
-  ctx.beginPath();
-  ctx.moveTo(cx - u * 0.8, base);
-  ctx.lineTo(cx - u * 0.8, base - u * 1.6);
-  ctx.quadraticCurveTo(cx, base - u * 2.6, cx + u * 0.8, base - u * 1.6);
-  ctx.lineTo(cx + u * 0.8, base);
-  ctx.fill();
-  ctx.restore();
-}
-
-/**
- * A dashed line marking where one tier would land.
+ * A signpost marking where one tier would land.
  * @typedef {{depth: number, label: string, sub: string, color: string,
- *     target: boolean, crossed: boolean, born: number}}
+ *     target: boolean, crossed: boolean, born: number, el: !HTMLElement,
+ *     post: !Object}}
  */
 let TierLine;
 
-/** Animated descent scene bound to one canvas and one label layer. */
+/** The diorama bound to one canvas and one label layer. */
 export class Forest {
   /**
    * @param {!HTMLCanvasElement} canvas
-   * @param {!HTMLElement} layer Element whose children are world labels.
-   * @param {!Array<!Array>} colors [depth, hex] stops.
+   * @param {!HTMLElement} layer Holds labels projected from the scene.
+   * @param {!Array<!Object>} zones Zone configs with `from` and `palette`.
    */
-  constructor(canvas, layer, colors) {
+  constructor(canvas, layer, zones) {
     this.canvas = canvas;
-    this.ctx = canvas.getContext('2d');
     this.layer = layer;
-    this.colors = colors.map(([d, hex]) => [d, hexToRgb(hex)]);
+    this.zones = parseZones(zones);
+    this.pal = {};
     this.depth = 0;
     this.introMix = 1;
     this.tween = null;
     this.viewTween = null;
+    this.facing = 0;
+    this.walkPhase = 0;
+    this.speed = 0;
+    this.moving = 0;
+    this.lead = 0;
     this.gold = 0;
     this.goldTarget = 0;
-    this.falling = 0;
     this.mood = 'plain';
-    /** @type {!Array<!TierLine>} */
-    this.lines = [];
     this.effect = null;
     this.effectAt = 0;
-    this.bobAt = 0;
-    /** @type {!Array<{depth: number, el: !HTMLElement}>} */
+    this.sway = new THREE.Vector2();
+    this.swayTarget = new THREE.Vector2();
+    /** @type {!Array<!TierLine>} */
+    this.lines = [];
+    /** @type {!Array<{pos: !THREE.Vector3, el: !HTMLElement}>} */
     this.labels = [];
     /** @type {?function(!TierLine)} */
     this.onCross = null;
     /** @type {?function(number)} */
     this.onDepth = null;
     this.reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.small = Math.min(window.innerWidth, window.innerHeight) < 700;
+    this.tmp = new THREE.Vector3();
+    this.white = new THREE.Color(1, 1, 1);
+    this.goldColor = new THREE.Color('#e2b24c');
     this.last = performance.now();
+
+    this.renderer = new THREE.WebGLRenderer({canvas, antialias: true});
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+    this.renderer.shadowMap.enabled = true;
+    // PCFSoftShadowMap was removed in r186; PCF with a blur radius gives the soft edge.
+    this.renderer.shadowMap.type = THREE.PCFShadowMap;
+    this.scene = new THREE.Scene();
+    this.scene.background = new THREE.Color();
+    this.scene.fog = new THREE.FogExp2(0xffffff, 0.03);
+    this.camera = new THREE.PerspectiveCamera(FOV, 1, 0.1, 200);
+    this.tex = paperTextures();
+    this.glow = glowTexture();
+    this.paperCache = new Map();
+
+    this.buildLights();
+    this.backdropMat = this.paper('#f4e9d3', false);
+    this.backdropMat.fog = false;
+    this.backdrop = new THREE.Mesh(new THREE.PlaneGeometry(90, 34), this.backdropMat);
+    this.backdrop.position.z = -6.8;
+    this.backdrop.receiveShadow = true;
+    this.scene.add(this.backdrop);
+    this.buildSheets();
+    this.buildGround();
+    this.buildHangings();
+    this.buildLamps();
+    this.buildParticles();
+    this.buildPosts();
+    this.buildEffects();
+    this.bear = buildBear((hex) => this.paper(hex, false));
+    this.scene.add(this.bear.group);
+
+    window.addEventListener('pointermove', (e) => {
+      this.swayTarget.set((e.clientX / window.innerWidth - 0.5) * 2,
+          (e.clientY / window.innerHeight - 0.5) * 2);
+    });
     new ResizeObserver(() => this.resize()).observe(canvas);
     this.resize();
     requestAnimationFrame((t) => this.frame(t));
   }
 
-  /** Matches the backing store to the canvas's CSS size. */
-  resize() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const rect = this.canvas.getBoundingClientRect();
-    this.w = rect.width;
-    this.h = rect.height;
-    this.canvas.width = Math.round(rect.width * dpr);
-    this.canvas.height = Math.round(rect.height * dpr);
-    this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    // The best single answer (1,000 m) spans about half the screen.
-    this.ppm = (this.h * 0.46) / 1000;
-    for (const label of this.labels) label.el.style.top = `${label.depth * this.ppm}px`;
+  /**
+   * Matte cardstock material, shared per color unless asked otherwise.
+   * @param {string|!THREE.Color} color
+   * @param {boolean=} shared
+   * @return {!THREE.MeshStandardMaterial}
+   */
+  paper(color, shared = true) {
+    const key = typeof color === 'string' ? color : `#${color.getHexString()}`;
+    if (shared && this.paperCache.has(key)) return this.paperCache.get(key);
+    const make = (c, rough) => new THREE.MeshStandardMaterial({color: c, roughness: rough,
+      metalness: 0, map: this.tex.color, bumpMap: this.tex.bump, bumpScale: 1.6});
+    const mat = make(key, 0.94);
+    mat.userData.edge = make(new THREE.Color(key).lerp(EDGE_CREAM, 0.6), 1);
+    if (shared) this.paperCache.set(key, mat);
+    return mat;
   }
 
   /**
-   * Places text labels in the world at their depths.
+   * Extrudes a shape into a paper sheet at depth z.
+   * @param {!THREE.Shape|!Array<!THREE.Shape>} shape
+   * @param {!THREE.Material} mat
+   * @param {number} z
+   * @param {!Object=} opts
+   * @return {!THREE.Mesh}
+   */
+  sheet(shape, mat, z, opts = EXTRUDE) {
+    const first = shape.getPoint(0);
+    const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.018), opts), mat);
+    // Neighboring sheets sit a hair apart and off-true, like separate pieces.
+    const jitter = hash2(Math.round(first.x * 10), Math.round(z * 10));
+    m.position.z = z + (jitter - 0.5) * 0.04;
+    m.rotation.y = (jitter - 0.5) * 0.006;
+    this.scene.add(m);
+    return m;
+  }
+
+  /* ---------- Scene construction ---------- */
+
+  buildLights() {
+    this.hemi = new THREE.HemisphereLight(0xffffff, 0x887766, 1);
+    this.scene.add(this.hemi);
+    this.sun = new THREE.DirectionalLight(0xffffff, 2.5);
+    this.sun.castShadow = true;
+    const size = this.small ? 1024 : 2048;
+    this.sun.shadow.mapSize.set(size, size);
+    this.sun.shadow.radius = 6;
+    this.sun.shadow.bias = -0.0004;
+    this.sun.shadow.normalBias = 0.02;
+    this.sun.shadow.camera.near = 0.5;
+    this.sun.shadow.camera.far = 50;
+    this.scene.add(this.sun, this.sun.target);
+    // Warm light between the back sheets, so their edges glow.
+    this.backLight = new THREE.PointLight(0xffd6a8, 6, 16, 1.6);
+    this.scene.add(this.backLight);
+    this.bearLight = new THREE.PointLight(0xffd9a0, 0, 7, 1.6);
+    this.scene.add(this.bearLight);
+  }
+
+  /** Cuts the background layers into silhouettes along the whole route. */
+  buildSheets() {
+    const p = {};
+    const at = (x) => paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
+    const shore = SHORE_M * U;
+    const glowDark = new THREE.Color('#2e2a3a');
+    const glowWarm = new THREE.Color('#ffd68a');
+
+    for (const layer of LAYERS) {
+      const sc = layer.scale;
+      const end = layer.key === 'far' ? shore + 40 : shore - 0.6;
+      let x = -24;
+      let k = 0;
+      let sheetStart = x;
+      let shape = null;
+      let lit = [];
+      const open = (from) => {
+        shape = new THREE.Shape();
+        shape.moveTo(from, SHEET_BOTTOM);
+        shape.lineTo(from, 0);
+        sheetStart = from;
+        lit = [];
+      };
+      const close = (to) => {
+        shape.lineTo(to, 0);
+        shape.lineTo(to, SHEET_BOTTOM);
+        shape.lineTo(sheetStart, SHEET_BOTTOM);
+        at((sheetStart + to) / 2);
+        this.sheet(shape, this.paper(p[layer.key].clone()), layer.z);
+        if (lit.length) {
+          // Warm light behind each building's cut-out windows, brighter as
+          // night falls. One quad per building so the sky stays clear.
+          const pos = [];
+          const z = layer.z - 0.06;
+          for (const [bx, bw, bh] of lit) {
+            const x0 = bx + 0.05;
+            const x1 = bx + bw - 0.05;
+            pos.push(x0, 0, z, x1, 0, z, x1, bh - 0.05, z, x0, 0, z, x1, bh - 0.05, z, x0, bh - 0.05, z);
+          }
+          const geo = new THREE.BufferGeometry();
+          geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+          this.scene.add(new THREE.Mesh(geo,
+              new THREE.MeshBasicMaterial({color: glowDark.clone().lerp(glowWarm, p.glow)})));
+        }
+      };
+      open(x);
+
+      if (layer.key === 'mid') {
+        // The campus gate hall stands right behind the start.
+        const gw = 6.4;
+        shape.lineTo(-2.4, 0);
+        Cut.gate(shape, -2.4, gw, 1.9, 0, sc);
+        x = -2.4 + gw;
+        lit.push([-2.4, gw, 1.9]);
+      }
+
+      while (x < end) {
+        k++;
+        at(x);
+        const r = hash2(k, layer.seed);
+        const weights = layer.key === 'hedge' ?
+          [['bush', 0.6 + p.trees * 0.5], ['wall', p.city * 0.6], ['gap', 0.45]] :
+          [['tree', p.trees], ['building', p.city],
+            ['hill', layer.key === 'far' ? p.hills * 0.8 : 0], ['gap', 0.22]];
+        const total = weights.reduce((sum, [, wt]) => sum + wt, 0);
+        let pick = r * total;
+        let kind = 'gap';
+        for (const [name, wt] of weights) {
+          if (pick < wt) {
+            kind = name;
+            break;
+          }
+          pick -= wt;
+        }
+        const h1 = hash2(k, layer.seed + 1);
+        const h2 = hash2(k, layer.seed + 2);
+        let w;
+        if (kind === 'tree') {
+          w = (1.2 + h1 * 0.9) * sc;
+          const h = (2.0 + h2 * 1.5) * sc;
+          (hash2(k, layer.seed + 3) < 0.55 ? Cut.oak : Cut.pine)(shape, x, w, h, 0);
+        } else if (kind === 'building') {
+          w = (1.1 + h1 * 1.5) * sc;
+          const h = Math.min(9, (1.3 + h2 * 1.6 + h2 ** 4 * 2.6) * sc * p.towers);
+          Cut.building(shape, x, w, h, 0, {gothic: p.gothic > 0.5, sc, seed: k * 7 + layer.seed,
+            windows: layer.key !== 'hedge'});
+          lit.push([x, w, h]);
+        } else if (kind === 'hill') {
+          w = (5 + h1 * 6) * sc;
+          Cut.hill(shape, x, w, (0.9 + h2 * 1.1) * sc, 0);
+        } else if (kind === 'bush') {
+          w = (0.8 + h1 * 1.2) * sc * 2;
+          Cut.bush(shape, x, w, (0.5 + h2 * 0.6) * sc * 1.6, 0);
+        } else if (kind === 'wall') {
+          w = (1.2 + h1 * 1.6) * sc * 2;
+          Cut.wall(shape, x, w, 0.55 * sc, 0);
+        } else {
+          w = (0.25 + h1 * 0.9) * sc;
+          shape.lineTo(x + w, 0);
+        }
+        x += w;
+        if (x - sheetStart > SHEET && x < end) {
+          close(x);
+          open(x);
+        }
+      }
+      close(x);
+    }
+
+    // The Gateway Arch, cut as a weighted catenary between the back sheets.
+    const ax = 6800 * U + 2;
+    const half = 3.3;
+    const height = 6.6;
+    const curve = (h, s) => h * (1 - (Math.cosh(1.6 * s) - 1) / (Math.cosh(1.6) - 1));
+    const arch = new THREE.Shape();
+    for (let i = 0; i <= 48; i++) {
+      const s = -1 + (2 * i) / 48;
+      if (i) arch.lineTo(ax + s * half, curve(height, s));
+      else arch.moveTo(ax + s * half, curve(height, s));
+    }
+    for (let i = 48; i >= 0; i--) {
+      const s = -1 + (2 * i) / 48;
+      arch.lineTo(ax + s * (half - 0.5), curve(height - 0.3, s));
+    }
+    const archMat = this.paper('#d3d7e2', false);
+    archMat.emissive.set('#6f7790');
+    archMat.emissiveIntensity = 0.35;
+    this.sheet(arch, archMat, -4.4);
+  }
+
+  /** The ground strip the bear walks on, the foreground, and the river. */
+  buildGround() {
+    const p = {};
+    const at = (x) => paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
+    const shore = SHORE_M * U;
+    for (let x0 = -24; x0 < shore; x0 += SHEET) {
+      const x1 = Math.min(shore, x0 + SHEET);
+      at((x0 + x1) / 2);
+      const grassy = p.trees > 0.3 && p.city < 0.5;
+      const s = new THREE.Shape();
+      s.moveTo(x0, -4);
+      s.lineTo(x0, 0.06);
+      for (let x = x0 + 0.2; x < x1 - 0.4; x += 0.3) {
+        if (grassy && hash2(Math.round(x * 10), 3) > 0.45) {
+          s.lineTo(x, 0.06);
+          s.lineTo(x + 0.05, 0.16);
+          s.lineTo(x + 0.1, 0.07);
+          s.lineTo(x + 0.15, 0.13);
+          s.lineTo(x + 0.2, 0.06);
+        }
+      }
+      s.lineTo(x1, 0.06);
+      s.lineTo(x1, -4);
+      s.lineTo(x0, -4);
+      this.sheet(s, this.paper(p.ground.clone()), 0.55);
+
+      const f = new THREE.Shape();
+      f.moveTo(x0, -4);
+      f.lineTo(x0, -0.55);
+      let x = x0;
+      let k = Math.round(x0 * 7);
+      while (x < x1 - 1.6) {
+        k++;
+        const w = 0.6 + hash2(k, 61) * 0.9;
+        if (hash2(k, 62) < 0.45) Cut.bush(f, x, w, 0.45 + hash2(k, 63) * 0.4, -0.55);
+        else f.lineTo(x + w, -0.55);
+        x += w;
+      }
+      f.lineTo(x1, -0.55);
+      f.lineTo(x1, -4);
+      f.lineTo(x0, -4);
+      this.sheet(f, this.paper(p.fore.clone()), 1.4);
+    }
+
+    // The Mississippi: two wavy sheets of blue paper past the shore.
+    this.waves = [];
+    for (const [z, y, color] of [[0.55, -0.1, '#2c3d6e'], [1.2, -0.45, '#1f2c55']]) {
+      const s = new THREE.Shape();
+      s.moveTo(shore, -4);
+      s.lineTo(shore, y);
+      for (let x = shore; x < shore + 60; x += 0.6) {
+        s.quadraticCurveTo(x + 0.3, y + 0.14, x + 0.6, y);
+      }
+      s.lineTo(shore + 60, -4);
+      s.lineTo(shore, -4);
+      this.waves.push(this.sheet(s, this.paper(color, false), z));
+    }
+  }
+
+  /** Paper clouds on strings, the sun or moon, and paper birds. */
+  buildHangings() {
+    const p = {};
+    const stringMat = new THREE.MeshBasicMaterial({color: '#5a5048'});
+    const stringGeo = new THREE.BoxGeometry(0.012, 1, 0.012);
+    const cloudShape = (w) => {
+      const s = new THREE.Shape();
+      s.moveTo(-w / 2, 0);
+      s.quadraticCurveTo(-w / 2 - 0.1, 0.3, -w * 0.28, 0.32);
+      s.quadraticCurveTo(-w * 0.2, 0.72, w * 0.05, 0.58);
+      s.quadraticCurveTo(w * 0.22, 0.86, w * 0.34, 0.4);
+      s.quadraticCurveTo(w / 2 + 0.12, 0.36, w / 2, 0);
+      s.lineTo(-w / 2, 0);
+      return s;
+    };
+    this.clouds = [];
+    for (let k = 0; k * 7 < SHORE_M * U + 20; k++) {
+      const x = k * 7 - 6 + hash2(k, 71) * 3;
+      paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
+      const pivot = new THREE.Group();
+      pivot.position.set(x, 9.5, -4.3 - hash2(k, 72) * 0.6);
+      const drop = 3.6 + hash2(k, 73) * 1.4;
+      const w = 1.3 + hash2(k, 74) * 1.1;
+      const cloud = paperMesh(new THREE.ExtrudeGeometry(handCut(cloudShape(w), 0.012), THIN),
+          this.paper(p.sky.clone().lerp(this.white, 0.55)));
+      cloud.position.y = -drop;
+      const str = new THREE.Mesh(stringGeo, stringMat);
+      str.scale.y = drop;
+      str.position.y = -drop / 2 + 0.3;
+      pivot.add(cloud, str);
+      this.scene.add(pivot);
+      this.clouds.push({pivot, phase: hash2(k, 75) * 6.28});
+    }
+
+    this.orbPivot = new THREE.Group();
+    this.orbMat = this.paper('#fff6e0', false);
+    this.orbMat.emissive.set('#fff2d0');
+    this.orbMat.emissiveIntensity = 0.25;
+    this.orb = paperMesh(new THREE.ExtrudeGeometry(handCut(ellipse(0, 0, 0.55), 0.01), THIN), this.orbMat);
+    this.orbString = new THREE.Mesh(stringGeo, stringMat);
+    this.orbPivot.add(this.orb, this.orbString);
+    this.scene.add(this.orbPivot);
+
+    const wing = new THREE.Shape();
+    wing.moveTo(0, 0);
+    wing.quadraticCurveTo(0.12, 0.16, 0.3, 0.05);
+    wing.lineTo(0, 0);
+    const wingGeo = new THREE.ExtrudeGeometry(wing, {...THIN, depth: 0.02});
+    const birdMat = this.paper('#3b3946', false);
+    this.birds = Array.from({length: 5}, (_, i) => {
+      const g = new THREE.Group();
+      const left = new THREE.Mesh(wingGeo, birdMat);
+      const right = new THREE.Mesh(wingGeo, birdMat);
+      right.scale.x = -1;
+      g.add(left, right);
+      this.scene.add(g);
+      return {g, left, right, seed: i};
+    });
+  }
+
+  /** Paper streetlamps wherever the route turns to city. */
+  buildLamps() {
+    const p = {};
+    const lampMat = this.paper('#2c2b36', false);
+    const lamp = new THREE.Shape();
+    lamp.moveTo(-0.03, 0);
+    lamp.lineTo(0.03, 0);
+    lamp.lineTo(0.03, 1.7);
+    lamp.lineTo(0.12, 1.72);
+    lamp.lineTo(0.08, 1.86);
+    lamp.lineTo(-0.08, 1.86);
+    lamp.lineTo(-0.12, 1.72);
+    lamp.lineTo(-0.03, 1.7);
+    lamp.lineTo(-0.03, 0);
+    const geo = new THREE.ExtrudeGeometry(handCut(lamp, 0.004), THIN);
+    const heads = [];
+    for (let x = 1.5; x < SHORE_M * U - 1; x += 3.1) {
+      paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
+      if (p.lamps < 0.2) continue;
+      const m = paperMesh(geo, lampMat);
+      m.position.set(x, 0, -0.8);
+      this.scene.add(m);
+      heads.push(x, 1.76, -0.72);
+    }
+    const g = new THREE.BufferGeometry();
+    g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(heads), 3));
+    this.lampMat = new THREE.PointsMaterial({color: 0xffe0a0, size: 0.9, map: this.glow,
+      transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, opacity: 0});
+    this.scene.add(new THREE.Points(g, this.lampMat));
+  }
+
+  buildParticles() {
+    const points = (n, color, size) => {
+      const geo = new THREE.BufferGeometry();
+      geo.setAttribute('position', new THREE.BufferAttribute(new Float32Array(n * 3), 3));
+      const mat = new THREE.PointsMaterial({color, size, map: this.glow, transparent: true,
+        depthWrite: false, fog: false, blending: THREE.AdditiveBlending, opacity: 0});
+      const pts = new THREE.Points(geo, mat);
+      pts.frustumCulled = false;
+      this.scene.add(pts);
+      return pts;
+    };
+    this.flies = points(this.small ? 30 : 60, 0xd6ff8c, 0.16);
+    this.stars = points(140, 0xfffbe8, 0.14);
+  }
+
+  buildPosts() {
+    this.posts = [];
+    const postMat = this.paper('#8a6a48', false);
+    const sign = new THREE.Shape();
+    sign.moveTo(-0.3, 1.36);
+    sign.lineTo(0.22, 1.36);
+    sign.lineTo(0.36, 1.5);
+    sign.lineTo(0.22, 1.64);
+    sign.lineTo(-0.3, 1.64);
+    sign.lineTo(-0.3, 1.36);
+    const postGeo = new THREE.ExtrudeGeometry(handCut(roundRect(-0.04, 0, 0.08, 1.62, 0.02), 0.004), THIN);
+    const signGeo = new THREE.ExtrudeGeometry(handCut(sign, 0.006), THIN);
+    for (let i = 0; i < 6; i++) {
+      const g = new THREE.Group();
+      const post = paperMesh(postGeo, postMat);
+      const signMat = this.paper('#efe4cf', false);
+      const board = paperMesh(signGeo, signMat);
+      board.position.z = 0.05;
+      g.add(post, board);
+      g.position.z = POST_Z;
+      g.visible = false;
+      this.scene.add(g);
+      this.posts.push({group: g, signMat});
+    }
+  }
+
+  buildEffects() {
+    const fx = {};
+    const piece = (shape, mat) => {
+      const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.005), {...THIN, depth: 0.03}), mat);
+      m.visible = false;
+      this.scene.add(m);
+      return m;
+    };
+    const bunnyMat = this.paper('#f3ecdc', false);
+    const bunny = [ellipse(0, 0.16, 0.2, 0.13), ellipse(0.18, 0.27, 0.1),
+      roundRect(0.13, 0.32, 0.05, 0.18, 0.02), roundRect(0.2, 0.32, 0.05, 0.17, 0.02),
+      ellipse(-0.2, 0.2, 0.06)];
+    fx.bunnies = [0, 1, 2].map(() => piece(bunny, bunnyMat));
+
+    const leaf = new THREE.Shape();
+    leaf.moveTo(0, -0.1);
+    leaf.quadraticCurveTo(0.08, 0, 0, 0.12);
+    leaf.quadraticCurveTo(-0.08, 0, 0, -0.1);
+    fx.ivy = Array.from({length: 16}, (_, i) => piece(leaf, this.paper(i % 2 ? '#5fb65a' : '#3f8f47')));
+
+    fx.confetti = Array.from({length: 28}, (_, i) => ({
+      mesh: piece(roundRect(-0.04, -0.06, 0.08, 0.12, 0.01), this.paper(i % 2 ? '#a51417' : '#0f6e4a')),
+      vx: (hash2(i, 41) - 0.5) * 5, vy: 3 + hash2(i, 42) * 3, spin: (hash2(i, 43) - 0.5) * 12,
+    }));
+
+    const paint = ['#f25c54', '#ffc43d', '#50c8aa', '#608cff', '#dc6edc'];
+    fx.splats = Array.from({length: 14}, (_, i) => ({
+      mesh: piece(ellipse(0, 0, 0.1), this.paper(paint[i % 5])),
+      vx: (hash2(i, 3) - 0.25) * 5, vy: 2.5 + hash2(i, 4) * 3,
+    }));
+
+    fx.bulbs = Array.from({length: 15}, (_, i) => {
+      const mat = this.paper(paint[i % 5], false);
+      mat.emissive.set(paint[i % 5]);
+      return piece(ellipse(0, 0, 0.07), mat);
+    });
+
+    const goldMat = this.paper('#f2c14e', false);
+    goldMat.emissive.set('#c98f1e');
+    goldMat.emissiveIntensity = 0.6;
+    fx.stars = Array.from({length: 10}, () => piece(star(0.12), goldMat));
+    this.fx = fx;
+  }
+
+  /* ---------- Public API ---------- */
+
+  /** Matches the renderer and camera to the canvas's CSS size. */
+  resize() {
+    const rect = this.canvas.getBoundingClientRect();
+    this.w = rect.width;
+    this.h = rect.height;
+    if (!this.w || !this.h) return;
+    this.renderer.setSize(this.w, this.h, false);
+    this.camera.aspect = this.w / this.h;
+    this.camera.updateProjectionMatrix();
+    const tanHalf = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
+    // Show about 10 units (250 m) across on wide screens; pull back on
+    // narrow ones so the bear and the posts ahead still fit.
+    this.camDist = THREE.MathUtils.clamp(10 / (2 * tanHalf * this.camera.aspect), 11.5, 20);
+    this.visibleW = 2 * this.camDist * tanHalf * this.camera.aspect;
+    this.camBaseY = 1.7;
+    const sc = this.sun.shadow.camera;
+    const reach = this.visibleW * 0.9 + 6;
+    sc.left = -reach;
+    sc.right = reach;
+    sc.top = 10;
+    sc.bottom = -6;
+    sc.updateProjectionMatrix();
+  }
+
+  /**
+   * Places text labels in the world at their distances.
    * @param {!Array<{depth: number, text: string, kind: string}>} labels
    */
   setLabels(labels) {
     this.layer.replaceChildren();
     let facts = 0;
-    this.labels = labels.map((l) => {
+    const rank = {zone: 0, tick: 1, fact: 2};
+    const sorted = [...labels].sort((a, b) => rank[a.kind] - rank[b.kind] || a.depth - b.depth);
+    this.labels = sorted.map((l) => {
       const el = document.createElement('div');
-      const side = l.kind === 'fact' ? (facts++ % 2 ? ' right' : ' left') : '';
-      el.className = `world-label world-${l.kind}${side}`;
+      el.className = `world-label world-${l.kind}`;
       el.textContent = l.text;
-      el.style.top = `${l.depth * this.ppm}px`;
       this.layer.appendChild(el);
-      return {depth: l.depth, el};
+      const y = l.kind === 'zone' ? 4.3 : l.kind === 'tick' ? -0.35 : (facts++ % 2 ? 3.55 : 2.95);
+      const z = l.kind === 'tick' ? 0.7 : -1.6;
+      return {pos: new THREE.Vector3(l.depth * U, y, z), el};
     });
   }
 
   /**
-   * Moves the camera between the title view above the trees and play.
+   * Moves the camera between the title framing and play.
    * @param {string} view 'intro' or 'play'.
    * @param {number=} ms
    * @return {!Promise<void>}
@@ -303,22 +1115,44 @@ export class Forest {
   }
 
   /**
-   * Shows dashed lines below the bear, one per tier.
+   * Plants a paper signpost ahead of the bear for each tier.
    * @param {!Array<{depth: number, label: string, sub: string, color: string,
    *     target: boolean}>} lines
    */
   showLines(lines) {
+    this.clearLines();
     const now = performance.now();
-    this.lines = lines.map((l, i) => ({...l, crossed: false, born: now + i * 60}));
+    this.lines = lines.map((l, i) => {
+      const el = document.createElement('div');
+      el.className = 'post-label';
+      const name = document.createElement('span');
+      name.textContent = l.label;
+      const pts = document.createElement('b');
+      pts.textContent = l.sub;
+      el.append(name, pts);
+      el.style.setProperty('--tier', l.color);
+      this.layer.appendChild(el);
+      const post = this.posts[i];
+      post.group.position.x = l.depth * U;
+      post.group.visible = true;
+      post.signMat.color.set('#efe4cf');
+      post.signMat.emissive.set('#000000');
+      syncEdge(post.signMat);
+      return {...l, crossed: false, born: now + i * 70, el, post};
+    });
   }
 
-  /** Removes the tier lines. */
+  /** Removes the signposts. */
   clearLines() {
+    for (const line of this.lines) {
+      line.el.remove();
+      line.post.group.visible = false;
+    }
     this.lines = [];
   }
 
   /**
-   * Drops the bear to a depth.
+   * Runs the bear to a distance.
    * @param {number} depth
    * @param {number} ms
    * @return {!Promise<void>}
@@ -326,13 +1160,14 @@ export class Forest {
   dropTo(depth, ms) {
     if (this.reducedMotion) ms = 200;
     this.mood = 'plain';
+    this.facing = 0;
     return new Promise((resolve) => {
       this.tween = {from: this.depth, to: depth, start: performance.now(), ms, ease: easeInOut, resolve};
     });
   }
 
   /**
-   * Floats back up to the treetops and then to the title view.
+   * Turns around and heads back to campus, then frames the title.
    * @param {number} ms
    * @return {!Promise<void>}
    */
@@ -340,9 +1175,13 @@ export class Forest {
     this.clearLines();
     this.effect = null;
     this.mood = 'plain';
+    this.facing = Math.PI;
     return new Promise((resolve) => {
       this.tween = {from: this.depth, to: 0, start: performance.now(), ms, ease: easeInOut,
-        resolve: () => this.setView('intro', 1000).then(resolve)};
+        resolve: () => {
+          this.facing = 0;
+          this.setView('intro', 1000).then(resolve);
+        }};
     });
   }
 
@@ -354,7 +1193,6 @@ export class Forest {
     this.effect = kind;
     this.effectAt = performance.now();
     this.mood = kind === 'miss' ? 'sad' : kind === 'reject' ? 'plain' : 'happy';
-    if (kind === 'miss') this.bobAt = performance.now();
   }
 
   /** Turns the bear gold for the rest of the run. */
@@ -371,16 +1209,19 @@ export class Forest {
     this.clearLines();
     this.tween = null;
     this.depth = 0;
+    this.facing = 0;
   }
 
   /**
-   * Jumps straight to a depth, for showing a finished walk.
+   * Jumps straight to a distance.
    * @param {number} depth
    */
   setDepth(depth) {
     this.tween = null;
     this.depth = depth;
   }
+
+  /* ---------- Per frame ---------- */
 
   /** @param {number} now */
   frame(now) {
@@ -408,522 +1249,292 @@ export class Forest {
       }
     }
 
-    const dropping = this.depth > before + 0.01;
+    const forward = this.depth > before + 0.01;
     for (const line of this.lines) {
-      if (!line.crossed && dropping && this.depth >= line.depth - 0.5) {
+      if (!line.crossed && forward && this.depth >= line.depth - 0.5) {
         line.crossed = true;
+        line.el.classList.add('lit');
+        line.post.signMat.color.set(line.color);
+        line.post.signMat.emissive.set(line.color).multiplyScalar(0.25);
+        syncEdge(line.post.signMat);
         if (this.onCross) this.onCross(line);
       }
     }
-    if (this.depth !== before && this.onDepth) this.onDepth(this.depth);
-    this.falling += ((dropping ? 1 : 0) - this.falling) * Math.min(1, dt * 6);
+    if (this.depth !== before && this.onDepth && this.facing === 0) this.onDepth(this.depth);
+
+    const unitsPerSec = (Math.abs(this.depth - before) * U) / Math.max(dt, 1e-3);
+    this.speed += (unitsPerSec - this.speed) * Math.min(1, dt * 8);
+    this.moving += ((this.speed > 0.1 ? 1 : 0) - this.moving) * Math.min(1, dt * 10);
+    this.walkPhase += dt * Math.min(22, 7 + this.speed * 1.4) * this.moving;
     this.gold += (this.goldTarget - this.gold) * Math.min(1, dt * 1.5);
-    if (this.w > 0) this.draw(now);
+    if (this.reducedMotion) this.sway.set(0, 0);
+    else this.sway.lerp(this.swayTarget, Math.min(1, dt * 3));
+
+    if (this.w > 0) this.render(now, dt);
     requestAnimationFrame((t) => this.frame(t));
   }
 
   /**
-   * Forest interior color at a depth.
-   * @param {number} depth
-   * @return {!Array<number>}
+   * @param {number} now
+   * @param {number} dt
    */
-  colorAt(depth) {
-    const stops = this.colors;
-    if (depth <= stops[0][0]) return stops[0][1];
-    for (let i = 1; i < stops.length; i++) {
-      if (depth <= stops[i][0]) {
-        const [d0, c0] = stops[i - 1];
-        const [d1, c1] = stops[i];
-        return mix(c0, c1, (depth - d0) / (d1 - d0));
-      }
-    }
-    return stops[stops.length - 1][1];
-  }
-
-  /**
-   * Background color at a world y (px, 0 at the treetops).
-   * @param {number} worldY
-   * @return {!Array<number>}
-   */
-  bgAt(worldY) {
-    if (worldY < 0) return mix(SKY_LOW, SKY_TOP, clamp01(-worldY / (this.h * 0.75)));
-    return this.colorAt(worldY / this.ppm);
-  }
-
-  /** @param {number} now */
-  draw(now) {
-    const {ctx, w, h, ppm} = this;
+  render(now, dt) {
     const time = now / 1000;
-    const bobT = (now - this.bobAt) / 900;
-    const bobOffset = bobT >= 0 && bobT < 1 ? Math.sin(bobT * Math.PI) * 16 : 0;
-    const playTop = this.depth * ppm - h * BEAR_Y;
-    const camTop = playTop + (-h * INTRO_CANOPY_Y - playTop) * this.introMix;
-    const bearScreenY = this.depth * ppm - camTop + bobOffset;
-    const midDepth = Math.max(0, (camTop + h / 2) / ppm);
-    const night = ramp(midDepth, 1200, 5200);
-    this.layer.style.transform = `translate3d(0, ${-camTop}px, 0)`;
-    this.layer.style.opacity = String(1 - this.introMix);
+    const p = paletteAt(this.zones, this.depth, this.pal);
+    const bearX = this.depth * U;
+    // Lead the camera ahead of a running bear so upcoming posts come into view.
+    const leadTarget = this.facing === 0 ? Math.min(this.visibleW * 0.28, this.speed * 0.35) : 0;
+    this.lead += (leadTarget - this.lead) * Math.min(1, dt * 2.5);
+    const mix = this.introMix;
+    const playX = bearX + this.visibleW * (0.5 - SCREEN_BEAR_X) + this.lead;
+    const baseX = playX + (bearX - playX) * mix;
+    const baseY = this.camBaseY + mix * 1.1;
+    this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist);
+    this.camera.lookAt(baseX + this.sway.x * 0.12, baseY + mix * 0.4 - this.sway.y * 0.06, 0);
 
-    const bg = ctx.createLinearGradient(0, 0, 0, h);
-    for (let k = 0; k <= 4; k++) bg.addColorStop(k / 4, css(this.bgAt(camTop + (k / 4) * h)));
-    ctx.fillStyle = bg;
-    ctx.fillRect(0, 0, w, h);
+    this.scene.background.copy(p.sky);
+    this.backdrop.position.set(baseX, 3, -6.8);
+    this.backdropMat.color.copy(p.sky);
+    this.scene.fog.color.copy(p.sky);
+    this.scene.fog.density = p.fog;
+    this.hemi.color.copy(p.sky).lerp(this.white, 0.4);
+    this.hemi.groundColor.copy(p.ground);
+    const light = this.lightScale(now);
+    this.hemi.intensity = p.hemi * 0.75 * light;
+    this.sun.color.copy(p.light);
+    this.sun.intensity = p.lightPower * light;
+    this.sun.position.set(baseX - 7, 7.5, 8);
+    this.sun.target.position.set(baseX + 1, 1, -2);
+    this.backLight.position.set(baseX, 3, -4.3);
+    this.backLight.color.copy(p.light).lerp(p.orb, 0.5);
+    this.backLight.intensity = 5 + p.glow * 8;
 
-    const canopyY = -camTop;
-    if (canopyY > -h * 0.2) this.drawSky(canopyY, time);
-    if (canopyY < h) this.drawWoods(camTop, canopyY, midDepth, night, time);
-    if (canopyY > -h * 0.25 && canopyY < h * 1.2) this.drawCanopy(canopyY, time);
-    if (canopyY < h) this.drawRuler(camTop);
+    this.orbPivot.position.set(baseX + this.visibleW * 0.3, 9.5, -4.8);
+    const drop = 9.5 - (2.9 + p.orbY * 3.4);
+    this.orb.position.y = -drop;
+    this.orbString.scale.y = drop;
+    this.orbString.position.y = -drop / 2 + 0.4;
+    this.orbMat.color.copy(p.orb);
+    this.orbMat.emissive.copy(p.orb);
+    syncEdge(this.orbMat);
+    this.orbPivot.rotation.z = Math.sin(time * 0.6) * 0.025;
+    for (const c of this.clouds) c.pivot.rotation.z = Math.sin(time * 0.5 + c.phase) * 0.03;
 
-    this.drawLines(now, camTop);
-    this.drawEffectsBehind(now, bearScreenY);
-
-    const s = Math.min(h * 0.075, 58);
-    const sway = Math.sin(time * 3.2) * 0.12 * this.falling + Math.sin(time * 1.3) * 0.03;
-    if (this.gold > 0.02) {
-      const g = ctx.createRadialGradient(w / 2, bearScreenY, 0, w / 2, bearScreenY, s * 2.4);
-      g.addColorStop(0, css([255, 214, 110], 0.3 * this.gold));
-      g.addColorStop(1, css([255, 214, 110], 0));
-      ctx.fillStyle = g;
-      ctx.fillRect(w / 2 - s * 2.5, bearScreenY - s * 2.5, s * 5, s * 5);
+    for (const bird of this.birds) {
+      const t = ((time * (1.2 + bird.seed * 0.15) + bird.seed * 9) % 40) / 40;
+      bird.g.visible = p.stars < 0.3;
+      bird.g.position.set(baseX - 12 + t * 26,
+          4.6 + bird.seed * 0.35 + Math.sin(time + bird.seed) * 0.15, -3 + bird.seed * 0.2);
+      const flap = Math.sin(time * 9 + bird.seed) * 0.7;
+      bird.left.rotation.x = flap;
+      bird.right.rotation.x = flap;
     }
-    let spin = 0;
-    if (this.effect === 'sophomore') {
-      const t = (now - this.effectAt) / 900;
-      if (t < 1) spin = easeOut(t) * Math.PI * 2;
-    }
-    ctx.save();
-    ctx.translate(w / 2, bearScreenY);
-    ctx.rotate(sway + spin);
-    drawBear(ctx, s, {falling: this.falling, mood: this.mood, gold: this.gold,
-      shade: night * 0.55, time});
-    ctx.restore();
+    this.waves.forEach((w, i) => {
+      w.position.y = Math.sin(time * 0.8 + i * 1.7) * 0.05;
+      w.position.x = Math.sin(time * 0.5 + i) * 0.15;
+    });
+    this.lampMat.opacity = p.lamps;
 
-    this.drawEffectsFront(now, bearScreenY, s);
-
-    const vig = ctx.createRadialGradient(w / 2, h * 0.45, h * 0.25, w / 2, h * 0.45, Math.max(w, h) * 0.8);
-    vig.addColorStop(0, 'rgba(0,0,0,0)');
-    vig.addColorStop(1, css([0, 0, 0], 0.15 + night * 0.45));
-    ctx.fillStyle = vig;
-    ctx.fillRect(0, 0, w, h);
+    this.updateParticles(p, baseX, time);
+    this.updateBear(now, dt, bearX, p);
+    this.updateEffects(now, bearX);
+    this.renderer.render(this.scene, this.camera);
+    this.updateLabels(now);
   }
 
   /**
-   * @param {number} canopyY Screen y of the treetops.
-   * @param {number} time
-   */
-  drawSky(canopyY, time) {
-    const {ctx, w, h} = this;
-    const sunX = w * 0.8;
-    const sunY = canopyY - h * 0.5;
-    const glow = ctx.createRadialGradient(sunX, sunY, 0, sunX, sunY, h * 0.3);
-    glow.addColorStop(0, 'rgba(255,244,200,0.55)');
-    glow.addColorStop(1, 'rgba(255,244,200,0)');
-    ctx.fillStyle = glow;
-    ctx.fillRect(0, 0, w, h);
-    ctx.fillStyle = '#fff3c4';
-    ctx.beginPath();
-    ctx.arc(sunX, sunY, Math.min(48, h * 0.055), 0, Math.PI * 2);
-    ctx.fill();
-
-    ctx.fillStyle = 'rgba(255,255,255,0.85)';
-    for (let i = 0; i < 6; i++) {
-      const cw = 90 + hash2(i, 4) * 120;
-      const cx = ((hash2(i, 5) * (w + 300) + time * (6 + hash2(i, 6) * 8)) % (w + 300)) - 150;
-      const cy = canopyY - h * (0.3 + hash2(i, 7) * 0.45);
-      ctx.beginPath();
-      ctx.ellipse(cx, cy, cw * 0.5, cw * 0.14, 0, 0, Math.PI * 2);
-      ctx.ellipse(cx - cw * 0.15, cy - cw * 0.08, cw * 0.22, cw * 0.15, 0, 0, Math.PI * 2);
-      ctx.ellipse(cx + cw * 0.12, cy - cw * 0.1, cw * 0.26, cw * 0.17, 0, 0, Math.PI * 2);
-      ctx.fill();
-    }
-
-    const u = Math.min(w / 46, 13);
-    ctx.fillStyle = 'rgba(120,138,160,0.75)';
-    drawHall(ctx, w * 0.3, canopyY - h * 0.02, u);
-    ctx.fillStyle = 'rgba(120,138,160,0.55)';
-    ctx.fillRect(w * 0.58, canopyY - h * 0.02 - u * 2.4, u * 7, u * 2.4);
-    ctx.fillRect(w * 0.62, canopyY - h * 0.02 - u * 3.6, u * 1.6, u * 1.2);
-  }
-
-  /**
-   * @param {number} canopyY
-   * @param {number} time
-   */
-  drawCanopy(canopyY, time) {
-    const {ctx, w, h} = this;
-    const r = Math.max(34, h * 0.06);
-    const layers = [
-      {dy: -r * 0.3, col: '#79ad5e', seed: 3},
-      {dy: r * 0.25, col: '#5f9a52', seed: 9},
-    ];
-    for (const layer of layers) {
-      ctx.fillStyle = layer.col;
-      ctx.beginPath();
-      for (let x = -r, i = 0; x < w + r; x += r * 1.2, i++) {
-        const rr = r * (0.75 + hash2(i, layer.seed) * 0.5);
-        const sway = Math.sin(time * 0.8 + i) * 1.5;
-        ctx.moveTo(x + rr + sway, canopyY + layer.dy);
-        ctx.arc(x + sway, canopyY + layer.dy, rr, 0, Math.PI * 2);
-      }
-      ctx.fill();
-    }
-    // The underside of the leaves fades into the woods below.
-    const under = ctx.createLinearGradient(0, canopyY + r * 0.25, 0, canopyY + r * 1.6);
-    under.addColorStop(0, 'rgba(95,154,82,1)');
-    under.addColorStop(1, 'rgba(95,154,82,0)');
-    ctx.fillStyle = under;
-    ctx.fillRect(0, canopyY + r * 0.25, w, r * 1.35);
-  }
-
-  /**
-   * Tree trunks, branches, light shafts and the creatures of the woods.
-   * @param {number} camTop
-   * @param {number} canopyY
-   * @param {number} midDepth
-   * @param {number} night
-   * @param {number} time
-   */
-  drawWoods(camTop, canopyY, midDepth, night, time) {
-    const {ctx, w, h} = this;
-    const top = Math.max(0, canopyY);
-    const bgMid = this.bgAt(camTop + h / 2);
-
-    const rays = 1 - ramp(midDepth, 300, 1600);
-    if (rays > 0.01) {
-      ctx.save();
-      ctx.globalCompositeOperation = 'lighter';
-      for (let i = 0; i < 5; i++) {
-        const x = w * (0.1 + i * 0.22) + Math.sin(time * 0.2 + i) * 20;
-        const g = ctx.createLinearGradient(0, top, 0, top + h * 0.9);
-        g.addColorStop(0, css([255, 246, 200], 0.1 * rays));
-        g.addColorStop(1, css([255, 246, 200], 0));
-        ctx.fillStyle = g;
-        ctx.beginPath();
-        ctx.moveTo(x, top);
-        ctx.lineTo(x + 40, top);
-        ctx.lineTo(x + 160, top + h);
-        ctx.lineTo(x + 60, top + h);
-        ctx.fill();
-      }
-      ctx.restore();
-    }
-
-    // Far trunks scroll slower than the camera for a sense of depth.
-    const farShift = camTop * 0.45;
-    ctx.fillStyle = css(mix(bgMid, [0, 0, 0], 0.28), 0.7);
-    for (let i = 0; i < 9; i++) {
-      const x = (hash2(i, 31) * 1.1 - 0.05) * w;
-      const tw = 10 + hash2(i, 32) * 18;
-      ctx.fillRect(x, top + 10, tw, h);
-      for (let k = Math.floor(farShift / 240) - 1; k < (farShift + h) / 240 + 1; k++) {
-        if (hash2(i * 97 + k, 33) > 0.4) continue;
-        const by = k * 240 - farShift + hash2(i, k) * 120;
-        if (by < top + 20) continue;
-        const dir = hash2(i, k + 5) > 0.5 ? 1 : -1;
-        ctx.beginPath();
-        ctx.moveTo(x + tw / 2, by);
-        ctx.lineTo(x + tw / 2 + dir * 60, by - 30);
-        ctx.lineTo(x + tw / 2 + dir * 60, by - 26);
-        ctx.lineTo(x + tw / 2, by + 6);
-        ctx.fill();
-      }
-    }
-
-    const eyes = ramp(midDepth, 3200, 5200);
-    if (eyes > 0.01) {
-      for (let k = Math.floor(farShift / 300) - 1; k < (farShift + h) / 300 + 1; k++) {
-        if (hash2(k, 71) > 0.5) continue;
-        const ex = hash2(k, 72) * (w - 60) + 30;
-        const ey = k * 300 - farShift + hash2(k, 73) * 200;
-        if (ey < top) continue;
-        const blink = Math.sin(time * 0.6 + k * 2.3) > 0.94 ? 0.1 : 1;
-        ctx.fillStyle = css([255, 210, 110], eyes * blink * 0.85);
-        ctx.fillRect(ex, ey, 3, 3);
-        ctx.fillRect(ex + 8, ey, 3, 3);
-      }
-    }
-
-    const nearCol = mix(bgMid, [10, 8, 6], 0.45);
-    const leafCol = mix(bgMid, [150, 210, 120], 0.25 * (1 - night));
-    const trunkW = Math.min(90, w * 0.13);
-    for (const side of [-1, 1]) {
-      const x0 = side < 0 ? -trunkW * 0.35 : w - trunkW * 0.65;
-      ctx.fillStyle = css(nearCol);
-      ctx.fillRect(x0, top, trunkW, h);
-      ctx.fillStyle = css(mix(nearCol, [0, 0, 0], 0.25));
-      for (let k = Math.floor(camTop / 70) - 1; k < (camTop + h) / 70 + 1; k++) {
-        const y = k * 70 - camTop;
-        if (y < top) continue;
-        ctx.fillRect(x0 + trunkW * (0.2 + hash2(k, side + 9) * 0.5), y, 2, 30 + hash2(k, side) * 30);
-      }
-      for (let k = Math.floor(camTop / 260) - 1; k < (camTop + h) / 260 + 1; k++) {
-        if (hash2(k, side + 41) > 0.55) continue;
-        const y = k * 260 - camTop + hash2(k, side + 42) * 80;
-        if (y < top + 10) continue;
-        const len = 70 + hash2(k, side + 43) * Math.min(160, w * 0.25);
-        const sx = side < 0 ? x0 + trunkW : x0;
-        const ex = sx - side * len;
-        ctx.strokeStyle = css(nearCol);
-        ctx.lineWidth = 7;
-        ctx.lineCap = 'round';
-        ctx.beginPath();
-        ctx.moveTo(sx, y + 16);
-        ctx.quadraticCurveTo((sx + ex) / 2, y - 10, ex, y);
-        ctx.stroke();
-        ctx.fillStyle = css(leafCol);
-        for (let j = 0; j < 4; j++) {
-          ctx.beginPath();
-          ctx.arc(ex + side * j * 12 + (hash2(k, j) - 0.5) * 20, y - 8 + (hash2(j, k) - 0.5) * 18,
-              12 + hash2(k + j, 7) * 10, 0, Math.PI * 2);
-          ctx.fill();
-        }
-      }
-    }
-
-    const leaves = 1 - ramp(midDepth, 1800, 3000);
-    if (leaves > 0.01) {
-      for (let i = 0; i < 16; i++) {
-        const lx = (hash2(i, 51) * w + Math.sin(time * 0.9 + i) * 40 + w) % w;
-        const ly = ((hash2(i, 52) * h + time * (25 + hash2(i, 53) * 25) - camTop * 0.3) % h + h) % h;
-        if (ly < top) continue;
-        ctx.save();
-        ctx.translate(lx, ly);
-        ctx.rotate(time * 2 + i);
-        ctx.fillStyle = css(i % 3 ? [196, 140, 60] : [150, 70, 40], 0.75 * leaves);
-        ctx.beginPath();
-        ctx.ellipse(0, 0, 5, 2.5, 0, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.restore();
-      }
-    }
-
-    const flies = ramp(midDepth, 1400, 3000) * (1 - ramp(midDepth, 6300, 7000) * 0.4);
-    if (flies > 0.01) {
-      ctx.save();
-      ctx.globalCompositeOperation = 'lighter';
-      const n = w < 700 ? 14 : 24;
-      for (let i = 0; i < n; i++) {
-        const fx = (hash2(i, 61) * w + Math.sin(time * 0.5 + i) * 30 + w) % w;
-        const fy = ((hash2(i, 62) * h - camTop * 0.6 + Math.cos(time * 0.7 + i) * 14) % h + h) % h;
-        if (fy < top) continue;
-        const a = flies * (0.45 + 0.55 * Math.sin(time * 2.1 + i * 1.7));
-        const g = ctx.createRadialGradient(fx, fy, 0, fx, fy, 10);
-        g.addColorStop(0, css([214, 255, 140], a));
-        g.addColorStop(1, css([214, 255, 140], 0));
-        ctx.fillStyle = g;
-        ctx.fillRect(fx - 10, fy - 10, 20, 20);
-      }
-      ctx.restore();
-    }
-
-    const den = ramp(midDepth, 6400, 7000);
-    if (den > 0.01) {
-      ctx.save();
-      ctx.globalCompositeOperation = 'lighter';
-      for (let i = 0; i < 30; i++) {
-        const mx = hash2(i, 81) * w;
-        const my = ((hash2(i, 82) * h - time * 12 - camTop * 0.2) % h + h) % h;
-        ctx.fillStyle = css([255, 200, 90], den * 0.5 * (0.5 + 0.5 * Math.sin(time * 1.7 + i)));
-        ctx.fillRect(mx, my, 2, 2);
-      }
-      ctx.restore();
-    }
-  }
-
-  /** @param {number} camTop */
-  drawRuler(camTop) {
-    const {ctx, w, h, ppm} = this;
-    const x = w - 14;
-    const first = Math.max(0, Math.floor(camTop / ppm / 100) * 100);
-    ctx.font = '500 10px ui-sans-serif, system-ui, -apple-system, sans-serif';
-    ctx.textAlign = 'right';
-    for (let d = first; d <= (camTop + h) / ppm + 100; d += 100) {
-      const y = d * ppm - camTop;
-      const major = d % 500 === 0;
-      ctx.fillStyle = `rgba(240,236,226,${major ? 0.55 : 0.25})`;
-      ctx.fillRect(x - (major ? 10 : 5), y, major ? 10 : 5, 1);
-      if (major) ctx.fillText(`${d.toLocaleString('en-US')}m`, x - 14, y + 3.5);
-    }
-  }
-
-  /**
+   * Scales the light for effects that dim or flash the scene.
    * @param {number} now
-   * @param {number} camTop
+   * @return {number}
    */
-  drawLines(now, camTop) {
-    const {ctx, w, ppm} = this;
-    const colW = Math.min(480, w - 56);
-    const x0 = (w - colW) / 2;
-    let prevY = -Infinity;
-    ctx.font = '600 12px ui-sans-serif, system-ui, -apple-system, sans-serif';
-    for (const line of this.lines) {
-      const a = clamp01((now - line.born) / 300);
-      if (a <= 0) continue;
-      const y = line.depth * ppm - camTop;
-      const col = hexToRgb(line.color);
-      const lit = line.crossed;
-      ctx.globalAlpha = a;
-      ctx.strokeStyle = css(lit ? col : [240, 236, 226], lit ? 0.95 : 0.35);
-      ctx.lineWidth = lit && line.target ? 2 : 1.25;
-      ctx.setLineDash([6, 6]);
-      ctx.beginPath();
-      ctx.moveTo(x0, y);
-      ctx.lineTo(x0 + colW, y);
-      ctx.stroke();
-      ctx.setLineDash([]);
-      // Tiers 10 and 15 sit close together; drop the second label below its line.
-      const labelY = y - 6 < prevY + 14 ? y + 15 : y - 6;
-      prevY = labelY;
-      ctx.fillStyle = css(lit ? col : [240, 236, 226], lit ? 1 : 0.6);
-      ctx.textAlign = 'left';
-      ctx.fillText(line.label, x0, labelY);
-      ctx.textAlign = 'right';
-      ctx.fillText(line.sub, x0 + colW, labelY);
-      ctx.globalAlpha = 1;
-    }
-  }
-
-  /**
-   * @param {number} now
-   * @param {number} by Bear screen y.
-   */
-  drawEffectsBehind(now, by) {
-    const {ctx, w, h} = this;
+  lightScale(now) {
     const t = (now - this.effectAt) / 1000;
-    const cx = w / 2;
     if (this.effect === 'supersenior' && t < 2.6) {
-      // Thurtene carnival string lights over a dimmed forest.
-      const a = Math.min(1, t / 0.4) * (t > 2 ? 1 - (t - 2) / 0.6 : 1);
-      ctx.fillStyle = css([6, 6, 16], 0.45 * a);
-      ctx.fillRect(0, 0, w, h);
-      const spot = ctx.createRadialGradient(cx, by, 0, cx, by, 140);
-      spot.addColorStop(0, css([255, 240, 200], 0.22 * a));
-      spot.addColorStop(1, css([255, 240, 200], 0));
-      ctx.fillStyle = spot;
-      ctx.fillRect(cx - 150, by - 150, 300, 300);
-      const colors = [[255, 92, 92], [255, 206, 84], [110, 220, 140], [120, 170, 255], [220, 130, 255]];
-      for (let k = 0; k < 13; k++) {
-        const f = k / 12;
-        const bx = cx - 130 + f * 260;
-        const byy = by - 64 - Math.sin(f * Math.PI) * 26;
-        const on = Math.sin(t * 9 + k) > -0.2 ? 1 : 0.3;
-        ctx.fillStyle = css(colors[k % colors.length], a * on);
-        ctx.beginPath();
-        ctx.arc(bx, byy, 4, 0, Math.PI * 2);
-        ctx.fill();
-      }
+      return 1 - 0.6 * Math.min(1, t / 0.4) * (t > 2 ? 1 - (t - 2) / 0.6 : 1);
     }
-    if (this.effect === 'senior' && t < 1.8) {
-      // Paint splashes, after the student-painted Underpass.
-      const a = t < 1.2 ? 1 : 1 - (t - 1.2) / 0.6;
-      const colors = [[242, 92, 84], [255, 196, 61], [80, 200, 170], [96, 140, 255], [220, 110, 220]];
-      for (let k = 0; k < 9; k++) {
-        const grow = easeOut(clamp01((t - k * 0.04) / 0.25));
-        const sx = cx + (hash2(k, 11) - 0.5) * Math.min(w * 0.8, 420);
-        const sy = by + (hash2(k, 12) - 0.5) * 220;
-        const r = (14 + hash2(k, 13) * 22) * grow;
-        ctx.fillStyle = css(colors[k % colors.length], 0.85 * a);
-        ctx.beginPath();
-        ctx.arc(sx, sy, r, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillRect(sx - 2, sy, 4, r * 1.6 * grow);
-      }
+    if (this.effect === 'bearillion' && t < 0.7) return 1 + 1.2 * (1 - t / 0.7);
+    return 1;
+  }
+
+  /**
+   * @param {!Object} p
+   * @param {number} camX
+   * @param {number} time
+   */
+  updateParticles(p, camX, time) {
+    const wrap = (base, period) => camX + ((((base - camX) % period) + period) % period) - period / 2;
+    const fly = this.flies.geometry.attributes.position;
+    for (let i = 0; i < fly.count; i++) {
+      fly.setXYZ(i, wrap(hash2(i, 11) * 40 + Math.sin(time * 0.4 + i) * 0.6, 22),
+          0.2 + hash2(i, 12) * 2.6 + Math.sin(time * 0.9 + i * 1.7) * 0.2,
+          -2.8 + hash2(i, 13) * 3.2);
     }
-    if (this.effect === 'sophomore' && t < 1.6) {
-      const grow = t < 0.6 ? easeOut(t / 0.6) : t > 1.1 ? 1 - (t - 1.1) / 0.5 : 1;
-      for (const side of [-1, 1]) {
-        const startX = side < 0 ? 0 : w;
-        const endX = cx + side * 60;
-        ctx.strokeStyle = 'rgba(70,140,70,0.9)';
-        ctx.lineWidth = 3;
-        ctx.beginPath();
-        const steps = 30;
-        const leaves = [];
-        for (let k = 0; k <= steps * grow; k++) {
-          const f = k / steps;
-          const x = startX + (endX - startX) * f;
-          const y = by + Math.sin(f * 9) * 16;
-          if (k === 0) ctx.moveTo(x, y);
-          else ctx.lineTo(x, y);
-          if (k % 4 === 2) leaves.push([x, y, f]);
-        }
-        ctx.stroke();
-        ctx.fillStyle = 'rgba(110,190,100,0.95)';
-        for (const [x, y, f] of leaves) {
-          ctx.save();
-          ctx.translate(x, y);
-          ctx.rotate(f * 6);
-          ctx.beginPath();
-          ctx.ellipse(0, -7, 5, 8, 0, 0, Math.PI * 2);
-          ctx.fill();
-          ctx.restore();
-        }
-      }
+    fly.needsUpdate = true;
+    this.flies.material.opacity = p.fireflies * (0.7 + 0.3 * Math.sin(time * 2.3));
+
+    const st = this.stars.geometry.attributes.position;
+    for (let i = 0; i < st.count; i++) {
+      st.setXYZ(i, camX + (hash2(i, 21) - 0.5) * 34, 3.4 + hash2(i, 22) * 6, -6.5);
     }
+    st.needsUpdate = true;
+    this.stars.material.opacity = p.stars * (0.8 + 0.2 * Math.sin(time * 1.3));
   }
 
   /**
    * @param {number} now
-   * @param {number} by Bear screen y.
-   * @param {number} s Bear size.
+   * @param {number} dt
+   * @param {number} bearX
+   * @param {!Object} p
    */
-  drawEffectsFront(now, by, s) {
-    const {ctx, w, h} = this;
+  updateBear(now, dt, bearX, p) {
+    const b = this.bear;
     const t = (now - this.effectAt) / 1000;
-    const cx = w / 2;
-    if (this.effect === 'freshman' && t < 1.8) {
-      // Campus bunnies hop past.
-      for (let k = 0; k < 3; k++) {
-        const f = clamp01((t - k * 0.18) / 1.3);
-        if (f <= 0 || f >= 1) continue;
-        const x = -30 + f * (w + 60);
-        const hop = Math.abs(Math.sin(f * Math.PI * 5)) * 26;
-        const y = by + s * 1.1 - hop + k * 10;
-        ctx.fillStyle = 'rgba(236,228,214,0.95)';
-        ctx.beginPath();
-        ctx.ellipse(x, y, 11, 8, 0, 0, Math.PI * 2);
-        ctx.moveTo(x + 16, y - 6);
-        ctx.arc(x + 10, y - 6, 6, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.beginPath();
-        ctx.ellipse(x + 10, y - 16, 2.4, 7, 0.2, 0, Math.PI * 2);
-        ctx.ellipse(x + 14, y - 15, 2.4, 7, 0.5, 0, Math.PI * 2);
-        ctx.fill();
-        ctx.fillStyle = '#fff';
-        ctx.beginPath();
-        ctx.arc(x - 11, y - 2, 3.5, 0, Math.PI * 2);
-        ctx.fill();
-      }
+    let hop = 0;
+    let spin = 0;
+    let headTilt = 0;
+    let headShake = 0;
+    if (this.mood === 'happy' && t < 0.6) {
+      const k = this.effect === 'bearillion' ? 1.6 : this.effect === 'freshman' ? 0.6 : 1;
+      hop = Math.sin((t / 0.6) * Math.PI) * 0.35 * k;
     }
-    if (this.effect === 'junior' && t < 1.2) {
-      const f = t / 1.2;
-      ctx.lineWidth = 3;
-      ctx.strokeStyle = css([200, 40, 40], 0.7 * (1 - f));
-      ctx.beginPath();
-      ctx.arc(cx, by, s * (1 + f * 2.2), 0, Math.PI * 2);
-      ctx.stroke();
-      ctx.strokeStyle = css([40, 160, 110], 0.7 * (1 - f));
-      ctx.beginPath();
-      ctx.arc(cx, by, s * (0.8 + f * 1.6), 0, Math.PI * 2);
-      ctx.stroke();
+    if (this.effect === 'sophomore' && t < 0.9) spin = easeOut(t / 0.9) * Math.PI * 2;
+    if (this.mood === 'sad') headTilt = -0.4 * Math.min(1, t / 0.4);
+    if (this.effect === 'reject' && t < 0.5) headShake = Math.sin(t * 36) * 0.25 * (1 - t / 0.5);
+
+    // Break into a run at speed: longer strides, more bounce, a forward lean.
+    const run = clamp01((this.speed - 2) / 6);
+    b.group.position.set(bearX, hop, 0);
+    if (spin) b.group.rotation.y = spin;
+    else b.group.rotation.y += (this.facing - b.group.rotation.y) * Math.min(1, dt * 8);
+    const stride = (0.5 + run * 0.35) * this.moving;
+    const swing = Math.sin(this.walkPhase) * stride;
+    b.legs[0].rotation.z = swing;
+    b.legs[3].rotation.z = swing;
+    b.legs[1].rotation.z = -swing;
+    b.legs[2].rotation.z = -swing;
+    b.body.position.y = Math.abs(Math.sin(this.walkPhase)) * (0.04 + run * 0.08) * this.moving;
+    b.body.rotation.z = -run * 0.1 * this.moving;
+    b.head.rotation.z += (headTilt + headShake - b.head.rotation.z) * Math.min(1, dt * 12);
+    b.tail.rotation.z = 0.2 + Math.sin(this.walkPhase * 0.8) * (0.2 + run * 0.3) * this.moving;
+    b.eye.scale.y = Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
+
+    for (const key of ['fur', 'dark', 'light']) {
+      const mat = b.mats[key];
+      mat.color.copy(b.base[key]).lerp(this.goldColor, this.gold * 0.85);
+      mat.emissive.copy(this.goldColor).multiplyScalar(this.gold * 0.22);
+      syncEdge(mat);
     }
-    if (this.effect === 'bearillion' && t < 3) {
-      const flash = Math.max(0, 1 - t / 0.6);
-      if (flash > 0) {
-        ctx.fillStyle = css([255, 222, 140], 0.35 * flash);
-        ctx.fillRect(0, 0, w, h);
+    this.bearLight.position.set(bearX + 0.3, 2.2, 1.2);
+    this.bearLight.intensity = p.lamps * 3 + this.gold * 3;
+  }
+
+  /**
+   * @param {number} now
+   * @param {number} bearX
+   */
+  updateEffects(now, bearX) {
+    const fx = this.fx;
+    const t = (now - this.effectAt) / 1000;
+    const e = this.effect;
+
+    // Freshman: paper bunnies hop past.
+    fx.bunnies.forEach((bun, k) => {
+      const f = clamp01((t - k * 0.18) / 1.6);
+      bun.visible = e === 'freshman' && f > 0 && f < 1;
+      if (bun.visible) bun.position.set(bearX - 3 + f * 8, Math.abs(Math.sin(f * Math.PI * 6)) * 0.35, 0.25);
+    });
+
+    // Sophomore: ivy leaves swirl while the bear spins.
+    fx.ivy.forEach((leaf, k) => {
+      leaf.visible = e === 'sophomore' && t < 1.6;
+      if (!leaf.visible) return;
+      const ang = t * 5 + (k / fx.ivy.length) * Math.PI * 2;
+      const r = 0.3 + easeOut(Math.min(1, t / 0.6)) * 0.9;
+      leaf.position.set(bearX + Math.cos(ang) * r, 0.3 + (k / fx.ivy.length) * 1.4 + t * 0.3,
+          Math.sin(ang) * r * 0.4 + 0.2);
+      leaf.rotation.set(0, 0, ang);
+    });
+
+    // Junior: red and green confetti.
+    fx.confetti.forEach((c) => {
+      c.mesh.visible = e === 'junior' && t < 2;
+      if (!c.mesh.visible) return;
+      const y = 1.2 + c.vy * t - 3.2 * t * t;
+      c.mesh.position.set(bearX + c.vx * t * 0.6 + Math.sin(t * 6 + c.spin) * 0.1, Math.max(0.05, y), 0.3);
+      c.mesh.rotation.set(t * c.spin * 0.5, 0, t * c.spin);
+    });
+
+    // Senior: paint flies out and sticks to the hedge.
+    fx.splats.forEach((s) => {
+      s.mesh.visible = e === 'senior' && t < 1.8;
+      if (!s.mesh.visible) return;
+      const f = Math.min(1, t / 0.45);
+      s.mesh.position.set(bearX + s.vx * f * 0.6, 0.9 + s.vy * f * 0.35 - f * f * 0.6, 0.2 - f * 1.1);
+      const grow = t > 0.45 ? 1.8 + Math.min(1, (t - 0.45) * 4) * 0.8 : 1;
+      s.mesh.scale.set(grow, grow, 1);
+    });
+
+    // Super Senior: a string of carnival bulbs while the lights dim.
+    fx.bulbs.forEach((bulb, k) => {
+      bulb.visible = e === 'supersenior' && t < 2.6;
+      if (!bulb.visible) return;
+      const f = k / (fx.bulbs.length - 1);
+      bulb.position.set(bearX - 1.4 + f * 2.8, 2.25 - Math.sin(f * Math.PI) * 0.45, 0.2);
+      bulb.material.emissiveIntensity = Math.sin(t * 9 + k) > -0.2 ? 1.6 : 0.2;
+    });
+
+    // One in a Bearillion: gold paper stars orbit the bear.
+    fx.stars.forEach((s, k) => {
+      s.visible = e === 'bearillion' && t < 3;
+      if (!s.visible) return;
+      const ang = t * 2.4 + (k / fx.stars.length) * Math.PI * 2;
+      s.position.set(bearX + Math.cos(ang) * 1.1, 0.8 + Math.sin(ang * 2) * 0.2 + (k % 3) * 0.25,
+          Math.sin(ang) * 0.6 + 0.2);
+      s.rotation.z = t * 3;
+    });
+    if (e === 'bearillion' && t < 1) this.bearLight.intensity += 14 * (1 - t);
+    if (e === 'supersenior' && t < 2.6) this.bearLight.intensity += 5 * Math.min(1, t / 0.3);
+  }
+
+  /**
+   * Projects world labels and post labels to the screen.
+   * @param {number} now
+   */
+  updateLabels(now) {
+    const {w, h, tmp} = this;
+    this.layer.style.opacity = String(1 - this.introMix);
+    // Show labels in priority order, skipping any that would overlap one
+    // already placed so nearby facts never pile up.
+    const placed = [];
+    for (const label of this.labels) {
+      tmp.copy(label.pos).project(this.camera);
+      let visible = tmp.z < 1 && tmp.x > -1.2 && tmp.x < 1.2;
+      const x = (tmp.x * 0.5 + 0.5) * w;
+      const y = (tmp.y * -0.5 + 0.5) * h;
+      if (visible) {
+        const bw = (label.el.offsetWidth || 160) / 2 + 6;
+        const bh = (label.el.offsetHeight || 34) / 2 + 4;
+        const box = [x - bw, y - bh, x + bw, y + bh];
+        visible = !placed.some((o) => box[0] < o[2] && box[2] > o[0] && box[1] < o[3] && box[3] > o[1]);
+        if (visible) placed.push(box);
       }
-      const a = t > 2.3 ? 1 - (t - 2.3) / 0.7 : 1;
-      for (let k = 0; k < 12; k++) {
-        const ang = t * 2.2 + (k / 12) * Math.PI * 2;
-        ctx.save();
-        ctx.translate(cx + Math.cos(ang) * s * 1.5, by + Math.sin(ang) * s * 1.1);
-        ctx.rotate(Math.PI / 4);
-        ctx.fillStyle = css([255, 226, 130], a);
-        ctx.fillRect(-3, -3, 6, 6);
-        ctx.restore();
-      }
+      label.el.style.visibility = visible ? 'visible' : 'hidden';
+      if (visible) label.el.style.transform = `translate(-50%, -50%) translate(${x}px, ${y}px)`;
+    }
+    let prevRight = -Infinity;
+    let prevRaised = false;
+    for (const line of this.lines) {
+      tmp.set(line.depth * U, 1.72, POST_Z).project(this.camera);
+      const x = (tmp.x * 0.5 + 0.5) * w;
+      const y = (tmp.y * -0.5 + 0.5) * h;
+      const half = (line.el.offsetWidth || 90) / 2;
+      // Close tiers (10 and 15) would overlap; lift every other crowded label.
+      const raised = x - half < prevRight + 4 && !prevRaised;
+      prevRight = x + half;
+      prevRaised = raised;
+      line.el.style.opacity = String(clamp01((now - line.born) / 300));
+      line.el.style.transform =
+        `translate(-50%, -100%) translate(${x}px, ${y - (raised ? 40 : 0)}px)`;
     }
   }
 }

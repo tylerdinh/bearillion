@@ -1,6 +1,6 @@
 # Bearillion
 
-A daily WashU word game. Each day brings seven prompts about Washington University in St. Louis. Type one answer per prompt. Any valid answer counts, but rarer answers walk the bear deeper into Forest Park.
+A daily WashU word game. Each day brings seven prompts about Washington University in St. Louis. Type one answer per prompt. Any valid answer counts, but rarer answers send the bear farther on its walk from campus across St. Louis to the river.
 
 An unofficial student project. Not affiliated with Washington University in St. Louis.
 
@@ -21,13 +21,13 @@ An unofficial student project. Not affiliated with Washington University in St. 
   | 💤 Overslept | 0 | 0 m |
 
   Sophomore is the trap: the "obscure" pick everyone else thought of too. Each prompt has exactly one One in a Bearillion answer.
-- Depth is points × 10 m, so a perfect day reaches 7,000 m. The bear descends from the treetops of Forest Park through the understory, Kennedy Forest, the night woods and the old woods to the Den.
+- Distance is points × 10 m, so a perfect day covers 7,000 m. The walk starts at Brookings Quadrangle, crosses Forest Park (Art Hill, the Grand Basin), the Central West End, Grand Center and Downtown, and ends at the Gateway Arch and the riverfront. Afternoon turns to night along the way.
 - After the seventh prompt, the results screen shows your log, rank, share text and every accepted answer for each prompt.
 - Modes: Daily, Wander (unlimited random walks) and Archive (past days).
 
 ## Run it
 
-It is a static site with no build step.
+It is a static site with no build step. The scene is a paper-cut diorama drawn with three.js, loaded from a CDN through an import map.
 
 ```sh
 npm start      # serves on http://localhost:8000
@@ -56,8 +56,7 @@ All content lives in `src/prompts.json`:
     {"id": "halls", "prompt": "Name a residence hall on the South 40",
      "source": "https://...",
      "answers": [{"name": "Lee Hall", "aliases": ["lee"], "tier": "freshman"}]}
-  ],
-  "landmarks": [{"depth": 450, "text": "A WashU fact placed in the world at 450 m"}]
+  ]
 }
 ```
 
@@ -68,8 +67,8 @@ The daily rotation shuffles the pool and uses every prompt once before repeating
 ## Layout
 
 - `src/game.js`: round flow, HUD, results, saved progress (localStorage)
-- `src/forest.js`: canvas scene, bear and tier lines
-- `src/config.js`: tiers, timing, zones, score bands
+- `src/forest.js`: three.js paper diorama, the bear puppet and the tier signposts
+- `src/config.js`: tiers, timing, the route's zones and their paper palettes, score bands
 - `src/match.js`: answer matching and typo suggestions
 - `src/daily.js`: day numbering and prompt rotation
 - `docs/research/krillion.md`: notes on the rare-answer format this game's mechanics are modeled on

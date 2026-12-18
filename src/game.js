@@ -5,7 +5,7 @@
 
 import {isMuted, setMuted, sfx} from './audio.js';
 import {
-  ANSWER_MS, BANDS, DEPTH_COLORS, HOT_MS, MAX_ANSWER_LENGTH, MAX_DEPTH,
+  ANSWER_MS, BANDS, HOT_MS, MAX_ANSWER_LENGTH, MAX_DEPTH,
   METRES_PER_POINT, MISS, PREVIEW_MS, TIERS, TIER_BY_ID, ZONES,
 } from './config.js';
 import {
@@ -691,11 +691,13 @@ function trackKeyboard() {
 
 /** @return {!Array<{depth: number, text: string, kind: string}>} */
 function worldLabels() {
-  const zones = ZONES.map((z) => ({depth: z.depth, text: z.name, kind: 'zone'}));
-  const facts = (state.pack.landmarks || [])
-      .filter((l) => l.depth > 150 && l.depth < MAX_DEPTH)
-      .map((l) => ({depth: l.depth, text: l.text, kind: 'fact'}));
-  return [...zones, ...facts];
+  const zones = ZONES.filter((z) => z.from > 0 && z.from <= MAX_DEPTH)
+      .map((z) => ({depth: z.from, text: z.name, kind: 'zone'}));
+  const ticks = [];
+  for (let d = 500; d <= MAX_DEPTH; d += 500) {
+    ticks.push({depth: d, text: `${d.toLocaleString('en-US')} m`, kind: 'tick'});
+  }
+  return [...zones, ...ticks];
 }
 
 function wire() {
@@ -768,7 +770,7 @@ async function main() {
   store.load();
   setMuted(Boolean(store.data.muted));
   updateMuteIcon();
-  forest = new Forest($('scene'), $('world'), DEPTH_COLORS);
+  forest = new Forest($('scene'), $('world'), ZONES);
   forest.onDepth = (d) => {
     el.hudDepth.textContent = `${fmt(d)} m`;
   };
