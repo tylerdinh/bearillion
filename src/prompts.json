@@ -2,7 +2,7 @@
  "prompts": [
   {
    "id": "sports",
-   "prompt": "Name a WashU varsity sport",
+   "prompt": "Name a WashU varsity sport.",
    "source": "https://washubears.com/",
    "answers": [
     {
@@ -85,7 +85,7 @@
   },
   {
    "id": "uaa",
-   "prompt": "Name a school in WashU's athletic conference, the UAA",
+   "prompt": "Name a school in WashU's athletic conference, the UAA.",
    "source": "https://en.wikipedia.org/wiki/University_Athletic_Association",
    "answers": [
     {
@@ -156,7 +156,7 @@
   },
   {
    "id": "schools",
-   "prompt": "Name one of WashU's schools",
+   "prompt": "Name one of WashU's schools.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -250,7 +250,7 @@
   },
   {
    "id": "majors",
-   "prompt": "Name a major in WashU's College of Arts & Sciences",
+   "prompt": "Name a major in WashU's College of Arts & Sciences.",
    "source": "https://bulletin.wustl.edu/undergrad/artsci/majors/",
    "answers": [
     {
@@ -596,7 +596,7 @@
   },
   {
    "id": "engmajors",
-   "prompt": "Name a BS major in WashU's McKelvey School of Engineering",
+   "prompt": "Name a BS major in WashU's McKelvey School of Engineering.",
    "source": "https://bulletin.wustl.edu/undergrad/engineering/majors/",
    "answers": [
     {
@@ -709,7 +709,7 @@
   },
   {
    "id": "olinmajors",
-   "prompt": "Name a BSBA major at WashU's Olin Business School",
+   "prompt": "Name a BSBA major at WashU's Olin Business School.",
    "source": "https://bulletin.wustl.edu/undergrad/business/majors/",
    "answers": [
     {
@@ -773,7 +773,7 @@
   },
   {
    "id": "halls",
-   "prompt": "Name a WashU undergraduate residence hall or house",
+   "prompt": "Name a WashU undergraduate residence hall or house.",
    "source": "https://reslife.washu.edu/category/residence-halls/",
    "answers": [
     {
@@ -953,7 +953,7 @@
   },
   {
    "id": "communities",
-   "prompt": "Name a residential community (res college) on the South 40",
+   "prompt": "Name a residential community (res college) on the South 40.",
    "source": "https://reslife.washu.edu/category/residence-halls/",
    "answers": [
     {
@@ -1043,7 +1043,7 @@
   },
   {
    "id": "buildings",
-   "prompt": "Name a building on WashU's Danforth Campus",
+   "prompt": "Name a building on WashU's Danforth Campus.",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -1461,7 +1461,7 @@
   },
   {
    "id": "fairbuildings",
-   "prompt": "Name a WashU building the 1904 World's Fair used",
+   "prompt": "Name a WashU building the 1904 World's Fair used.",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -1545,7 +1545,7 @@
   },
   {
    "id": "olympicsports",
-   "prompt": "Name a sport contested at the 1904 Olympics on what is now WashU's campus",
+   "prompt": "Name a sport contested at the 1904 Olympics on what is now WashU's campus.",
    "source": "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
    "answers": [
     {
@@ -1633,7 +1633,7 @@
   },
   {
    "id": "olympians",
-   "prompt": "Name an athlete who competed at the 1904 Olympics on what is now Francis Olympic Field",
+   "prompt": "Name an athlete who competed at the 1904 Olympics on what is now Francis Olympic Field.",
    "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
    "answers": [
     {
@@ -1738,7 +1738,7 @@
   },
   {
    "id": "chancellors",
-   "prompt": "Name a WashU chancellor, past or present",
+   "prompt": "Name a WashU chancellor, past or present.",
    "source": "https://libguides.wustl.edu/wustl-faq/chancellor",
    "answers": [
     {
@@ -1892,7 +1892,7 @@
   },
   {
    "id": "nobel",
-   "prompt": "Name a Nobel laureate with ties to WashU",
+   "prompt": "Name a Nobel laureate with ties to WashU.",
    "source": "https://libguides.wustl.edu/wustl-faq/nobel-prize",
    "answers": [
     {
@@ -2104,7 +2104,7 @@
   },
   {
    "id": "commencement",
-   "prompt": "Name a WashU Commencement speaker",
+   "prompt": "Name a WashU Commencement speaker.",
    "source": "https://libguides.wustl.edu/wustl-commencement/speakers",
    "answers": [
     {
@@ -2388,7 +2388,7 @@
   },
   {
    "id": "debates",
-   "prompt": "Name a candidate or moderator from a debate held at WashU",
+   "prompt": "Name a candidate or moderator from a debate held at WashU.",
    "source": "https://source.washu.edu/2016/08/washu-debate-history/",
    "answers": [
     {
@@ -2514,7 +2514,7 @@
   },
   {
    "id": "acappella",
-   "prompt": "Name a WashU a cappella group",
+   "prompt": "Name a WashU a cappella group.",
    "source": "https://acac.wustl.edu/groups/",
    "answers": [
     {
@@ -2605,7 +2605,7 @@
   },
   {
    "id": "media",
-   "prompt": "Name a WashU student-run media outlet",
+   "prompt": "Name a WashU student-run media outlet.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -2667,7 +2667,7 @@
   },
   {
    "id": "libraries",
-   "prompt": "Name a WashU library, past or present",
+   "prompt": "Name a WashU library, past or present.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_Libraries",
    "answers": [
     {
@@ -2778,7 +2778,7 @@
   },
   {
    "id": "traditions",
-   "prompt": "Name a WashU student tradition or annual event",
+   "prompt": "Name a WashU student tradition or annual event.",
    "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
    "answers": [
     {
@@ -2918,7 +2918,7 @@
   },
   {
    "id": "alumni_arts",
-   "prompt": "Name a WashU alum or former student from film, TV, or letters",
+   "prompt": "Name a WashU alum or former student from film, TV, or letters.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3031,7 +3031,7 @@
   },
   {
    "id": "alumni_public",
-   "prompt": "Name a WashU alum known for politics, law, or public service",
+   "prompt": "Name a WashU alum known for politics, law, or public service.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3145,7 +3145,7 @@
   },
   {
    "id": "alumni_science",
-   "prompt": "Name a WashU alum known for science, technology, or business",
+   "prompt": "Name a WashU alum known for science, technology, or business.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3273,7 +3273,7 @@
   },
   {
    "id": "faculty",
-   "prompt": "Name a notable WashU faculty member, past or present",
+   "prompt": "Name a notable WashU faculty member, past or present.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3479,7 +3479,7 @@
   },
   {
    "id": "medcampus",
-   "prompt": "Name an institution on the WashU Medical Campus",
+   "prompt": "Name an institution on the WashU Medical Campus.",
    "source": "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
    "answers": [
     {
@@ -3600,7 +3600,7 @@
   },
   {
    "id": "venues",
-   "prompt": "Name a WashU athletics or recreation facility",
+   "prompt": "Name a WashU athletics or recreation facility.",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -3676,7 +3676,7 @@
   },
   {
    "id": "dining",
-   "prompt": "Name a place to eat on WashU's campus",
+   "prompt": "Name a place to eat on WashU's campus.",
    "source": "https://admissions.washu.edu/life-at-washu/dining-services/",
    "answers": [
     {
@@ -3780,7 +3780,7 @@
   },
   {
    "id": "mascotnames",
-   "prompt": "Name a name ever used or proposed for WashU's teams or bear",
+   "prompt": "Name a name ever used or proposed for WashU's teams or bear.",
    "source": "https://libguides.wustl.edu/wustl-faq/bear",
    "answers": [
     {
@@ -3849,7 +3849,7 @@
   },
   {
    "id": "outdoor",
-   "prompt": "Name an outdoor space on WashU's Danforth Campus",
+   "prompt": "Name an outdoor space on WashU's Danforth Campus.",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
