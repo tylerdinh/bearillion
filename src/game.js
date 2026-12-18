@@ -21,7 +21,7 @@ const $ = (id) => document.getElementById(id);
 const el = {
   hud: $('hud'), hudDepth: $('hud-depth'), hudScore: $('hud-score'),
   hudRound: $('hud-round'), segments: $('hud-segments'),
-  card: $('prompt-card'), cardRound: $('card-round'), cardPrompt: $('card-prompt'),
+  card: $('prompt-card'), cardPrompt: $('card-prompt'),
   preview: $('preview-pill'),
   dock: $('dock'), input: $('answer'), message: $('dock-message'),
   timerText: $('timer-text'), timerFill: $('timer-fill'), fuse: $('fuse-fill'),
@@ -233,7 +233,6 @@ function startRound(index) {
   el.card.hidden = true;
   void el.card.offsetWidth;
   el.card.hidden = false;
-  el.cardRound.textContent = `Prompt ${index + 1}`;
   el.cardPrompt.textContent = state.prompts[index].prompt;
   el.preview.hidden = false;
 
@@ -513,7 +512,7 @@ function showResults() {
       <div><b>${Math.round(book.average)}</b><span>Average</span></div>
       <div><b>${book.best}</b><span>Best</span></div>
     </div>` : ''}
-    <p class="countdown">New prompts in <b id="countdown"></b></p>
+    <p class="countdown">New questions in <b id="countdown"></b></p>
     <div class="share-row">
       <button class="btn" type="button" data-act="free">Unlimited</button>
       <button class="btn btn-ghost" type="button" data-act="home">Home</button>
