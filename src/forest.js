@@ -480,7 +480,7 @@ const Cut = {
 function buildBear(paper) {
   const mats = {
     fur: paper('#8a5a36'), dark: paper('#6a4128'), light: paper('#dcb68c'),
-    black: paper('#1d1717'), scarf: paper('#a51417'), stripe: paper('#0f6e4a'),
+    black: paper('#1d1717'),
   };
   const piece = (shape, mat, z, parent) => {
     const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.006), THIN), mat);
@@ -521,21 +521,8 @@ function buildBear(paper) {
   head.add(eye);
   piece(ellipse(0, 0, 0.038), mats.black, 0.09, eye);
 
-  // Scarf in WashU red with a green stripe.
-  const scarf = new THREE.Group();
-  scarf.position.set(0.44, 0.9, 0.1);
-  scarf.rotation.z = -0.55;
-  body.add(scarf);
-  piece(roundRect(-0.1, -0.25, 0.2, 0.5, 0.06), mats.scarf, 0, scarf);
-  piece(roundRect(-0.1, -0.03, 0.2, 0.06, 0.01), mats.stripe, 0.03, scarf);
-  const tail = new THREE.Group();
-  tail.position.set(0.34, 0.8, 0.13);
-  body.add(tail);
-  piece(roundRect(-0.06, -0.32, 0.12, 0.32, 0.04), mats.scarf, 0, tail);
-  piece(roundRect(-0.06, -0.3, 0.12, 0.06, 0.01), mats.stripe, 0.03, tail);
-
   const base = Object.fromEntries(Object.entries(mats).map(([k, m]) => [k, m.color.clone()]));
-  return {group, body, head, legs, tail, eye, mats, base};
+  return {group, body, head, legs, eye, mats, base};
 }
 
 /**
@@ -1415,7 +1402,6 @@ export class Forest {
     b.body.position.y = Math.abs(Math.sin(this.walkPhase)) * (0.04 + run * 0.08) * this.moving;
     b.body.rotation.z = -run * 0.1 * this.moving;
     b.head.rotation.z += (headTilt + headShake - b.head.rotation.z) * Math.min(1, dt * 12);
-    b.tail.rotation.z = 0.2 + Math.sin(this.walkPhase * 0.8) * (0.2 + run * 0.3) * this.moving;
     b.eye.scale.y = Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
 
     for (const key of ['fur', 'dark', 'light']) {
