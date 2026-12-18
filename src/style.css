@@ -357,6 +357,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .panel-title { margin: 0; font-family: var(--serif); font-size: 26px; }
 .panel-about { margin-top: 12vh; display: grid; gap: 12px; justify-items: start; }
 .panel-about p { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
+.panel-about a { color: var(--ink); text-underline-offset: 2px; }
 .rule { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.5; }
 
 /* Results */
