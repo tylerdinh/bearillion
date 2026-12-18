@@ -525,46 +525,88 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .panel-about p { margin: 0; color: var(--ink-soft); font-size: 15px; line-height: 1.55; }
 .panel-about a { color: var(--ink); text-underline-offset: 2px; }
 
-/* Results */
-.panel-results { width: min(480px, 100%); margin: 56px 0 24px; }
-.result-head { text-align: center; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+/* Results: a two-part ticket, a stub with the score over the round log,
+   torn along a perforation with a notch on each side. The shadow is a
+   drop-shadow on the wrapper so it follows the notches. */
+.panel-results {
+  width: min(480px, 100%);
+  margin: auto 0;
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  filter: drop-shadow(0 2px 0 var(--paper-edge)) drop-shadow(0 10px 18px rgba(70, 45, 20, 0.24));
+}
+.ticket-stub, .ticket-body { background: var(--paper); }
+.ticket-stub {
+  padding: 22px 26px 18px;
+  text-align: center;
+  border-radius: var(--r-panel) var(--r-panel) 0 0;
+  mask: radial-gradient(circle 11px at 0 100%, #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 11px at 100% 100%, #0000 98%, #000) right / 51% 100% no-repeat;
+}
+.ticket-body {
+  position: relative;
+  padding: 10px 26px 20px;
+  border-radius: 0 0 var(--r-panel) var(--r-panel);
+  mask: radial-gradient(circle 11px at 0 0, #0000 98%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 11px at 100% 0, #0000 98%, #000) right / 51% 100% no-repeat;
+}
+.ticket-body::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 18px;
+  right: 18px;
+  border-top: 2px dashed var(--line);
+}
 .eyebrow { margin: 0; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-faint); }
 .result-score {
   font-family: var(--serif);
-  font-size: 64px;
+  font-size: clamp(44px, 12vw, 56px);
   font-weight: 650;
   line-height: 1;
-  margin-top: 8px;
+  margin-top: 6px;
   font-variant-numeric: tabular-nums;
 }
-.result-depth { margin-top: 6px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
-.result-band { margin-top: 10px; font-weight: 650; color: var(--gold); }
-.result-strip { margin: 14px auto 0; display: grid; grid-template-columns: repeat(7, 28px); gap: 5px; justify-content: center; }
+.result-band { margin-top: 6px; font-weight: 650; color: var(--gold); }
+.result-strip { margin: 12px auto 0; display: grid; grid-template-columns: repeat(7, 28px); gap: 5px; justify-content: center; }
 .strip-seg { height: 6px; border-radius: 3px; }
-.section-title { margin: 22px 0 10px; font-size: 11.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-faint); }
 .log-row {
   display: grid;
-  grid-template-columns: 12px 1fr auto;
+  grid-template-columns: 12px minmax(0, 1fr) auto;
   gap: 10px;
   align-items: center;
-  padding: 8px 0;
-  border-bottom: 1px solid var(--line);
+  padding: 7px 0;
   font-size: 14px;
 }
-.log-row:last-child { border-bottom: none; }
-.log-mark { width: 4px; height: 30px; border-radius: 2px; justify-self: center; }
-.log-prompt { color: var(--ink-soft); font-size: 12.5px; }
-.log-answer { font-weight: 600; }
-.log-pts { font-variant-numeric: tabular-nums; color: var(--ink-soft); }
-.bands { display: grid; gap: 4px; font-size: 14px; }
-.band { display: flex; justify-content: space-between; padding: 7px 10px; border-radius: var(--r-control); color: var(--ink-faint); }
-.band.mine { background: var(--gold-wash); color: var(--gold); font-weight: 650; }
-.share-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 18px; }
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center; }
-.stats b { display: block; font-size: 22px; font-variant-numeric: tabular-nums; }
+.log-mark { width: 4px; align-self: stretch; border-radius: 2px; justify-self: center; }
+.log-prompt { color: var(--ink-faint); font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.reveal[open] .log-prompt { white-space: normal; }
+.log-answer { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.log-pts { font-variant-numeric: tabular-nums; color: var(--ink-soft); font-size: 13.5px; }
+.route { margin-top: 14px; }
+.route-bar { display: flex; gap: 3px; }
+.route-seg { height: 8px; border-radius: 2px; background: var(--line); overflow: hidden; }
+.route-seg i { display: block; height: 100%; background: var(--ink-faint); }
+.route-seg.mine i { background: var(--gold); }
+.route-note { margin: 7px 0 0; font-size: 13px; color: var(--ink-soft); text-align: center; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center; margin-top: 16px; }
+.stats b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; }
 .stats span { font-size: 12px; color: var(--ink-faint); }
-.countdown { margin-top: 18px; text-align: center; color: var(--ink-soft); font-size: 14px; }
+.countdown { margin: 14px 0 0; text-align: center; color: var(--ink-soft); font-size: 13px; }
 .countdown b { font-variant-numeric: tabular-nums; color: var(--ink); }
+.ticket-actions { display: grid; grid-template-columns: repeat(4, auto); justify-content: center; gap: 8px; margin-top: 14px; }
+@media (max-width: 640px) {
+  .panel-results { margin: 36px 0 auto; }
+  .ticket-stub { padding: 16px 18px 14px; }
+  .ticket-body { padding: 6px 18px 16px; }
+  .log-row { padding: 6px 0; }
+  .route { margin-top: 12px; }
+  .stats { margin-top: 12px; }
+  .stats b { font-size: 16px; }
+  .ticket-actions { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .ticket-actions .btn { padding: 10px 6px; font-size: 14px; }
+}
 
 /* Rounds arrive one after another. */
 .log .reveal { animation: row-in var(--dur-ui) var(--ease-out) both; animation-delay: calc(var(--i, 0) * 40ms); }
@@ -674,7 +716,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   .stat-value { font-size: 15px; }
   .card { top: calc(env(safe-area-inset-top) + 72px); padding: 14px 16px 16px; }
   .panel { padding: 22px 18px; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
+  .panel-results { padding: 0; }
   .world-label { font-size: 11px; max-width: 46vw; }
 }
 

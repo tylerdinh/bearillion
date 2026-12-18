@@ -470,11 +470,17 @@ function showResults() {
   const strip = state.log.map((l) =>
     `<span class="strip-seg" style="background:${TIER_BY_ID[l.tier].color}"></span>`).join('');
 
-  const bands = [...BANDS].reverse().map((b, i, arr) => {
-    const hi = i < arr.length - 1 ? arr[i + 1].min - 1 : 700;
-    return `<div class="band${b === band ? ' mine' : ''}"><span>${esc(b.name)}</span>
-      <span>${fmt(b.min * METRES_PER_POINT)}–${metres(hi)}</span></div>`;
+  // The route as one bar, a segment per stretch, filled as far as you got.
+  const stretches = [...BANDS].reverse();
+  const route = stretches.map((b, i) => {
+    const hi = i < stretches.length - 1 ? stretches[i + 1].min : 700;
+    const fill = Math.min(1, Math.max(0, (state.score - b.min) / (hi - b.min)));
+    return `<span class="route-seg${b === band ? ' mine' : ''}" style="flex: ${hi - b.min}"
+      title="${esc(b.name)}"><i style="width: ${(fill * 100).toFixed(1)}%"></i></span>`;
   }).join('');
+  const next = stretches.find((b) => b.min > state.score);
+  const routeNote = next ? `Next: ${esc(next.name)} at ${metres(next.min)}` :
+    'Made it all the way Downtown';
 
   // One row per round: what you said, and every accepted answer behind it.
   const rounds = state.prompts.map((p, i) => {
@@ -500,31 +506,31 @@ function showResults() {
   }).join('');
 
   el.resultsBody.innerHTML = `
-    <div class="result-head">
+    <div class="ticket-stub">
       <p class="eyebrow">${esc(title)}</p>
       <div class="result-score">${metres(state.score)}</div>
       <div class="result-band">${esc(band.name)}</div>
       <div class="result-strip">${strip}</div>
-      <div class="share-row">
+    </div>
+    <div class="ticket-body">
+      <div class="log">${rounds}</div>
+      <div class="route">
+        <div class="route-bar">${route}</div>
+        <p class="route-note">${routeNote}</p>
+      </div>
+      ${state.mode === 'daily' ? `<div class="stats">
+        <div><b>${streak()}</b><span>Streak</span></div>
+        <div><b>${book.played}</b><span>Played</span></div>
+        <div><b>${metres(Math.round(book.average))}</b><span>Average</span></div>
+        <div><b>${metres(book.best)}</b><span>Best</span></div>
+      </div>` : ''}
+      <p class="countdown">New questions in <b id="countdown"></b></p>
+      <div class="ticket-actions">
         <button class="btn btn-primary" type="button" data-act="share">Share</button>
         <button class="btn" type="button" data-act="copy">Copy</button>
+        <button class="btn" type="button" data-act="free">Unlimited</button>
+        <button class="btn btn-ghost" type="button" data-act="home">Home</button>
       </div>
-    </div>
-    <h3 class="section-title">Answers</h3>
-    <div class="log">${rounds}</div>
-    <h3 class="section-title">Rank</h3>
-    <div class="bands">${bands}</div>
-    ${state.mode === 'daily' ? `<h3 class="section-title">Stats</h3>
-    <div class="stats">
-      <div><b>${streak()}</b><span>Streak</span></div>
-      <div><b>${book.played}</b><span>Played</span></div>
-      <div><b>${metres(Math.round(book.average))}</b><span>Average</span></div>
-      <div><b>${metres(book.best)}</b><span>Best</span></div>
-    </div>` : ''}
-    <p class="countdown">New questions in <b id="countdown"></b></p>
-    <div class="share-row">
-      <button class="btn" type="button" data-act="free">Unlimited</button>
-      <button class="btn btn-ghost" type="button" data-act="home">Home</button>
     </div>`;
 
   el.resultsBody.querySelectorAll('.reveal').forEach(wireReveal);
