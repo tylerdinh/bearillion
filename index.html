@@ -91,10 +91,21 @@
         <span class="intro-streak" id="intro-streak"></span>
         <button class="btn btn-ghost" type="button" data-act="free">Unlimited</button>
         <button class="btn btn-ghost" type="button" data-act="archive">Past days</button>
+        <button class="btn btn-ghost" type="button" data-act="about">About</button>
       </div>
     </div>
   </section>
 
+
+  <section class="overlay" id="about" hidden>
+    <div class="panel panel-about">
+      <h2 class="panel-title">About</h2>
+      <p>Bearillion is a daily WashU word game. Each day has seven prompts. You get 25 seconds to type any valid answer, and rarer answers send the bear farther on its walk from the South 40 to the riverfront.</p>
+      <p>New prompts unlock at midnight, St. Louis time.</p>
+      <p>Inspired by Krillion. Unofficial, and not affiliated with Washington University in St. Louis.</p>
+      <button class="btn" type="button" data-act="close-about">Close</button>
+    </div>
+  </section>
 
   <section class="overlay" id="results" hidden>
     <div class="panel panel-results" id="results-body"></div>
@@ -105,6 +116,7 @@
       <button class="menu-item" type="button" data-action="daily">Today</button>
       <button class="menu-item" type="button" data-action="free">Unlimited</button>
       <button class="menu-item" type="button" data-action="archive">Past days</button>
+      <button class="menu-item" type="button" data-action="about">About</button>
       <div class="archive-list" id="archive-list" hidden></div>
       <p class="menu-foot">Unofficial. Not affiliated with WashU.</p>
     </div>

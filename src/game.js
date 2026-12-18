@@ -29,7 +29,7 @@ const el = {
   landingPoints: $('landing-points'), landingAnswer: $('landing-answer'),
   nextWrap: $('next-wrap'), next: $('next-btn'),
   intro: $('intro'), introStreak: $('intro-streak'),
-  startBtn: $('start-btn'),
+  startBtn: $('start-btn'), about: $('about'),
   results: $('results'), resultsBody: $('results-body'),
   menu: $('menu'), menuBtn: $('menu-btn'), muteBtn: $('mute-btn'),
   archiveList: $('archive-list'), toast: $('toast'),
@@ -212,6 +212,7 @@ async function beginRun(mode, dayNumber) {
 
 function closeOverlays() {
   el.results.hidden = true;
+  el.about.hidden = true;
   closeMenu();
 }
 
@@ -656,6 +657,11 @@ function menuAction(action) {
     renderArchive();
     return;
   }
+  if (action === 'about') {
+    closeMenu();
+    el.about.hidden = false;
+    return;
+  }
   if (midRun() && !confirm('Leave this game?')) return;
   abandonRun();
   closeMenu();
@@ -710,7 +716,10 @@ function wire() {
   });
   el.next.addEventListener('click', next);
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeMenu();
+    if (e.key === 'Escape') {
+      closeMenu();
+      el.about.hidden = true;
+    }
     if (e.key === 'Enter' && state.phase === 'landed' && e.target !== el.next) {
       e.preventDefault();
       next();
@@ -731,6 +740,9 @@ function wire() {
       beginRun('archive', Number(dayBtn.dataset.day));
     }
   });
+  el.about.addEventListener('click', (e) => {
+    if (e.target === el.about) el.about.hidden = true;
+  });
   el.muteBtn.addEventListener('click', () => {
     setMuted(!isMuted());
     if (!isMuted()) unlock();
@@ -746,6 +758,8 @@ function wire() {
     else if (act === 'review') reviewToday();
     else if (act === 'free') beginRun('free', 0);
     else if (act === 'share') shareResult();
+    else if (act === 'about') el.about.hidden = false;
+    else if (act === 'close-about') el.about.hidden = true;
     else if (act === 'copy') copyResult();
     else if (act === 'home') showIntro();
     else if (act === 'archive') {
