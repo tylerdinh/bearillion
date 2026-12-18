@@ -121,7 +121,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 }
 .intro-actions {
   position: absolute;
-  top: 70vh;
+  bottom: calc(env(safe-area-inset-bottom) + 5vh);
   left: 50%;
   transform: translateX(-50%);
   width: min(560px, calc(100% - 24px));

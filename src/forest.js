@@ -1413,9 +1413,10 @@ export class Forest {
     const mix = this.introMix;
     const playX = bearX + this.visibleW * (0.5 - SCREEN_BEAR_X) + this.lead;
     const baseX = playX + (bearX - playX) * mix;
-    const baseY = this.camBaseY + mix * 1.1;
+    // The title view sits a little lower so the bear stays in frame under the buttons.
+    const baseY = this.camBaseY - mix * 0.5;
     this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist * this.pull);
-    this.camera.lookAt(baseX + this.sway.x * 0.12, baseY + mix * 0.4 - this.sway.y * 0.06, 0);
+    this.camera.lookAt(baseX + this.sway.x * 0.12, baseY - this.sway.y * 0.06, 0);
 
     this.scene.background.copy(p.sky);
     this.backdrop.position.set(baseX, 3, -6.8);
