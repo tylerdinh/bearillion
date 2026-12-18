@@ -296,7 +296,7 @@ function clockHands(k, x, y, r, z, color) {
 
 /**
  * The South 40 clock, drawn from a photo: a green cast-iron post clock on a
- * tall fluted pedestal with a two-faced head and finial, standing in a wide
+ * tall fluted pedestal with a round clock head and finial, standing in a wide
  * round brick planter with a pale cap and red and white flowers.
  */
 function postClock(k, x) {
@@ -320,18 +320,15 @@ function postClock(k, x) {
   k.cut(rect(x - 0.06, 1.68, 0.12, 0.95), green, z);
   for (const ry of [1.68, 2.15]) k.cut(rect(x - 0.08, ry, 0.16, 0.05), gold, z + 0.04);
   k.cut(poly([[x - 0.06, 2.55], [x + 0.06, 2.55], [x + 0.2, 2.72], [x - 0.2, 2.72]]), green, z);
-  // Two-faced head: one face toward us, the other turned to the side.
-  k.cut(disc(x + 0.3, 3.05, 0.22, 0.38), dark, z - 0.03);
-  k.cut(disc(x + 0.31, 3.05, 0.16, 0.3), '#f3ebdd', z);
-  k.cut(disc(x - 0.05, 3.05, 0.38), green, z + 0.02);
-  k.cut(disc(x - 0.05, 3.05, 0.3), '#f3ebdd', z + 0.06);
-  k.cut(disc(x - 0.05, 3.05, 0.31), gold, z + 0.04);
-  k.cut(disc(x - 0.05, 3.05, 0.29), '#f3ebdd', z + 0.07);
-  clockHands(k, x - 0.05, 3.05, 0.27, z + 0.1, '#1d1d1d');
+  // Clock head, centered on the post.
+  k.cut(disc(x, 3.05, 0.38), green, z + 0.02);
+  k.cut(disc(x, 3.05, 0.31), gold, z + 0.04);
+  k.cut(disc(x, 3.05, 0.29), '#f3ebdd', z + 0.07);
+  clockHands(k, x, 3.05, 0.27, z + 0.1, '#1d1d1d');
   // Cap and finial.
-  k.cut(dome(x + 0.05, 3.42, 0.34, 0.14), green, z);
-  k.cut(disc(x + 0.05, 3.62, 0.07), green, z + 0.02);
-  k.cut(poly([[x + 0.02, 3.66], [x + 0.08, 3.66], [x + 0.05, 3.85]]), gold, z + 0.02);
+  k.cut(dome(x, 3.42, 0.3, 0.14), green, z);
+  k.cut(disc(x, 3.62, 0.07), green, z + 0.02);
+  k.cut(poly([[x - 0.03, 3.66], [x + 0.03, 3.66], [x, 3.85]]), gold, z + 0.02);
 }
 
 /**
@@ -351,6 +348,35 @@ function bearsDen(k, x) {
   for (let c = 0; c <= 6; c++) k.cut(rect(x - 2.0 + c * 0.483 - 0.03, 1.3, 0.06, 1.95), '#f6f1e7', z + 0.04);
   k.cut(rect(x - 2.0, 3.22, 3.0, 0.09), '#d9cfbe', z + 0.04);
   k.cut(rect(x - 2.0, 0, 3.0, 1.3), '#d9cfbe', z + 0.02);
+  // Peach section on the left with balconies, and the entrance door under
+  // red striped awnings at its foot.
+  const left = rect(x - 3.4, 0, 1.4, 3.15);
+  grid(left, x - 3.32, 1.35, 1.24, 1.65, 2, 3, 0.3, 0.42);
+  left.holes.push(rectHole(x - 2.95, 0.02, 0.5, 0.9));
+  k.glow(x - 3.32, 1.35, 1.24, 1.65, z, 0.75);
+  k.glow(x - 2.95, 0.02, 0.5, 0.9, z, 0.85);
+  k.cut(left, '#e9c9a6', z - 0.01);
+  k.cut(rect(x - 3.45, 3.1, 1.5, 0.08), '#d6b48e', z + 0.03);
+  for (let r = 0; r < 3; r++) {
+    for (let c = 0; c < 2; c++) {
+      const rail = rect(x - 3.32 + c * 0.62 + 0.11, 1.42 + r * 0.55, 0.4, 0.14);
+      grid(rail, x - 3.32 + c * 0.62 + 0.13, 1.44 + r * 0.55, 0.36, 0.1, 6, 1, 0.035, 0.1);
+      k.cut(rail, '#1f2124', z + 0.05);
+    }
+  }
+  const door = rect(x - 2.95, 0.02, 0.5, 0.9);
+  door.holes.push(rectHole(x - 2.89, 0.08, 0.17, 0.7), rectHole(x - 2.68, 0.08, 0.17, 0.7));
+  k.cut(door, '#2f4a3a', z + 0.06);
+  for (const ax of [-3.3, -2.45]) {
+    const top = 1.12;
+    const aw = poly([[x + ax - 0.06, top], [x + ax + 0.42, top], [x + ax + 0.46, top - 0.24], [x + ax - 0.1, top - 0.24]]);
+    k.cut(aw, '#b8402f', z + 0.09);
+    for (let st = 0; st < 3; st++) k.cut(rect(x + ax + 0.02 + st * 0.15, top - 0.22, 0.06, 0.2), '#f1e9da', z + 0.12);
+  }
+  for (const px of [-3.25, -2.3]) {
+    k.cut(poly([[x + px - 0.12, 0], [x + px + 0.12, 0], [x + px + 0.15, 0.22], [x + px - 0.15, 0.22]]), '#a0583a', z + 0.25);
+    k.cut(disc(x + px, 0.34, 0.17, 0.14), '#4f7a45', z + 0.24);
+  }
   // Glass pavilions under hipped metal canopies.
   for (const [x0, w, frame] of [[-1.95, 0.95, '#5f7d62'], [-0.95, 0.8, '#b0322c'], [-0.1, 1.05, '#5f7d62']]) {
     const bay = rect(x + x0, 0, w, 1.0);
@@ -377,7 +403,7 @@ function bearsDen(k, x) {
   }
   // Black lantern posts and café tables out front.
   const front = z + 0.3;
-  for (const px of [x - 2.25, x + 0.75, x + 1.75]) {
+  for (const px of [x - 2.05, x + 0.75, x + 1.75]) {
     k.cut(rect(px - 0.03, 0, 0.06, 1.55), '#1f2124', front);
     k.cut(poly([[px - 0.09, 1.55], [px + 0.09, 1.55], [px + 0.06, 1.75], [px - 0.06, 1.75]]), '#1f2124', front);
     k.bulb(px, 1.63, front + 0.05, '#fff0c0');
@@ -1012,7 +1038,7 @@ function eadsBridge(k, x) {
  */
 export const LANDMARKS = [
   {at: 48, reserve: {}, build: postClock},
-  {at: 1160, reserve: {near: [1120, 1210], hedge: [1125, 1205]}, build: bearsDen},
+  {at: 1160, reserve: {near: [1105, 1210], hedge: [1108, 1205]}, build: bearsDen},
   {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall},
   {at: 2060, reserve: {far: [2030, 2090], mid: [2020, 2100], near: [2025, 2095]}, build: grahamChapel},
   {at: 2500, reserve: {}, build: walkOfFame},
