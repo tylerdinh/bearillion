@@ -642,7 +642,8 @@ function renderArchive() {
       <small>${played ? played.score : dateOfDay(n).slice(5)}</small></button>`);
   }
   el.archiveList.innerHTML = items.join('');
-  el.archiveList.hidden = false;
+  // With no past days there is nothing to show, so the menu stays as it is.
+  el.archiveList.hidden = items.length === 0;
 }
 
 /** @return {boolean} Whether a walk is in progress. */
