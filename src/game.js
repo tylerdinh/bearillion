@@ -13,7 +13,7 @@ import {
   randomPrompts,
 } from './daily.js';
 import {Forest} from './forest.js';
-import {Matcher} from './match.js';
+import {Matcher, normalize} from './match.js';
 
 const STORE_KEY = 'bearillion:v4';
 const $ = (id) => document.getElementById(id);
@@ -59,6 +59,8 @@ const store = {
 
 const state = {
   pack: null,
+  schedule: {days: {}},
+  missed: new Set(),
   mode: 'daily',
   dayNumber: 1,
   prompts: [],
@@ -168,6 +170,34 @@ function track(name, title) {
   }
 }
 
+/**
+ * Reports an answer the game did not accept, once per round, so missing
+ * answers can be found and added (see scripts/misses.js).
+ * @param {string} typed
+ */
+function trackMiss(typed) {
+  const slug = normalize(typed).replace(/ /g, '-').slice(0, 40);
+  const key = `${state.round}:${slug}`;
+  if (!slug || state.missed.has(key)) return;
+  state.missed.add(key);
+  track(`miss/${state.prompts[state.round].id}/${slug}`, 'Answer not accepted');
+}
+
+/**
+ * The questions for a day: from the published schedule, or, for a day
+ * beyond it, picked from the active questions by day number.
+ * @param {number} day
+ * @return {!Array<!Object>}
+ */
+function promptsOf(day) {
+  const all = state.pack.prompts;
+  const byId = new Map(all.map((p) => [p.id, p]));
+  const ids = (state.schedule.days || {})[dateOfDay(day)];
+  if (ids && ids.every((id) => byId.has(id))) return ids.map((id) => byId.get(id));
+  const active = all.filter((p) => !p.retired);
+  return promptsForDay(day, active.length).map((i) => active[i]);
+}
+
 /* ---------- HUD ---------- */
 
 function renderHud() {
@@ -198,13 +228,12 @@ function bumpDistance() {
  * @param {number} dayNumber
  */
 async function beginRun(mode, dayNumber) {
-  const pool = state.pack.prompts;
-  const indices = mode === 'free' ?
-    randomPrompts(pool.length) :
-    promptsForDay(dayNumber, pool.length);
+  const active = state.pack.prompts.filter((p) => !p.retired);
   Object.assign(state, {
     mode, dayNumber, round: 0, score: 0, depth: 0, log: [], phase: 'starting',
-    prompts: indices.map((i) => pool[i]),
+    missed: new Set(),
+    prompts: mode === 'free' ?
+      randomPrompts(active.length).map((i) => active[i]) : promptsOf(dayNumber),
   });
   state.matchers = state.prompts.map((p) => new Matcher(p.answers));
   forest.resetRun();
@@ -306,6 +335,7 @@ function submit() {
     return;
   }
   el.message.textContent = 'Not accepted';
+  trackMiss(typed);
   el.input.classList.remove('shake');
   void el.input.offsetWidth;
   el.input.classList.add('shake');
@@ -315,6 +345,7 @@ function submit() {
 
 function timeUp() {
   const result = state.matchers[state.round].check(el.input.value);
+  if (result.kind !== 'match') trackMiss(el.input.value);
   finishRound(result.kind === 'match' ? result.answer : null, el.input.value);
 }
 
@@ -610,10 +641,9 @@ function showIntro() {
 function reviewToday() {
   const day = today();
   const saved = store.data.days[day];
-  const pool = state.pack.prompts;
   Object.assign(state, {
     mode: 'daily', dayNumber: day, score: saved.score,
-    prompts: promptsForDay(day, pool.length).map((i) => pool[i]),
+    prompts: promptsOf(day),
     depth: saved.score * METRES_PER_POINT,
     log: saved.tiers.map((tier, i) => ({tier, answer: saved.answers[i] || '', typed: ''})),
     phase: 'results',
@@ -795,6 +825,7 @@ async function main() {
   updateMuteIcon();
   // Start fetching prompts before building the scene; the page preloads it.
   const promptsReq = fetch('src/prompts.json');
+  const scheduleReq = fetch('src/schedule.json');
   forest = new Forest($('scene'), $('world'), ZONES);
   forest.onDepth = (d) => {
     el.hudDepth.textContent = `${fmt(d)} m`;
@@ -803,8 +834,9 @@ async function main() {
   forest.onStep = (speed) => sfx.step(speed);
   wire();
   try {
-    const res = await promptsReq;
+    const [res, sched] = await Promise.all([promptsReq, scheduleReq]);
     state.pack = await res.json();
+    state.schedule = sched.ok ? await sched.json() : {days: {}};
   } catch (e) {
     el.startBtn.textContent = 'Could not load. Refresh.';
     el.startBtn.disabled = true;

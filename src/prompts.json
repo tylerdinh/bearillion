@@ -3,7 +3,11 @@
   {
    "id": "sports",
    "prompt": "Name a WashU varsity sport.",
-   "source": "https://washubears.com/",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://washubears.com/",
+    "https://en.wikipedia.org/wiki/Washington_University_Bears"
+   ],
    "answers": [
     {
      "name": "Basketball",
@@ -77,16 +81,15 @@
      ],
      "tier": "bearillion"
     }
-   ],
-   "sources": [
-    "https://washubears.com/",
-    "https://en.wikipedia.org/wiki/Washington_University_Bears"
    ]
   },
   {
    "id": "uaa",
    "prompt": "Name a school in WashU's athletic conference, the UAA.",
-   "source": "https://en.wikipedia.org/wiki/University_Athletic_Association",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_Athletic_Association"
+   ],
    "answers": [
     {
      "name": "University of Chicago",
@@ -157,7 +160,10 @@
   {
    "id": "schools",
    "prompt": "Name one of WashU's schools.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis"
+   ],
    "answers": [
     {
      "name": "College of Arts & Sciences",
@@ -251,7 +257,10 @@
   {
    "id": "majors",
    "prompt": "Name a major in WashU's College of Arts & Sciences.",
-   "source": "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ],
    "answers": [
     {
      "name": "Biology",
@@ -597,7 +606,10 @@
   {
    "id": "engmajors",
    "prompt": "Name a BS major in WashU's McKelvey School of Engineering.",
-   "source": "https://bulletin.wustl.edu/undergrad/engineering/majors/",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/majors/"
+   ],
    "answers": [
     {
      "name": "Computer Science",
@@ -710,7 +722,10 @@
   {
    "id": "olinmajors",
    "prompt": "Name a BSBA major at WashU's Olin Business School.",
-   "source": "https://bulletin.wustl.edu/undergrad/business/majors/",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/majors/"
+   ],
    "answers": [
     {
      "name": "Finance",
@@ -772,3085 +787,15 @@
    ]
   },
   {
-   "id": "halls",
-   "prompt": "Name a WashU undergraduate residence hall or house.",
-   "source": "https://reslife.washu.edu/category/residence-halls/",
-   "answers": [
-    {
-     "name": "Umrath House",
-     "aliases": [
-      "umrath"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Lee Hall",
-     "aliases": [
-      "lee"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Beaumont Hall",
-     "aliases": [
-      "beaumont"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Village House",
-     "aliases": [
-      "the village",
-      "village"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Thomas Eliot House",
-     "aliases": [
-      "thomas eliot",
-      "thomas eliot a",
-      "thomas eliot b",
-      "eliot a",
-      "eliot b"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Liggett House",
-     "aliases": [
-      "liggett"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Koenig House",
-     "aliases": [
-      "koenig"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Park House",
-     "aliases": [
-      "park"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Mudd House",
-     "aliases": [
-      "mudd"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Dardick House",
-     "aliases": [
-      "dardick"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Nemerov House",
-     "aliases": [
-      "nemerov"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Danforth House",
-     "aliases": [
-      "danforth"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Shepley House",
-     "aliases": [
-      "shepley"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Wheeler House",
-     "aliases": [
-      "wheeler"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Lien House",
-     "aliases": [
-      "lien"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Gregg House",
-     "aliases": [
-      "gregg"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Hitzeman Hall",
-     "aliases": [
-      "hitzeman"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Hurd Hall",
-     "aliases": [
-      "hurd"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Myers Hall",
-     "aliases": [
-      "myers"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Rutledge Hall",
-     "aliases": [
-      "rutledge"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Dauten Hall",
-     "aliases": [
-      "dauten"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Shanedling Hall",
-     "aliases": [
-      "shanedling"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Lopata House",
-     "aliases": [
-      "lopata"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Zetcher House",
-     "aliases": [
-      "zetcher"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "communities",
-   "prompt": "Name a residential community (res college) on the South 40.",
-   "source": "https://reslife.washu.edu/category/residence-halls/",
-   "answers": [
-    {
-     "name": "William Greenleaf Eliot",
-     "aliases": [
-      "wge",
-      "william greenleaf eliot college"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Robert S. Brookings",
-     "aliases": [
-      "brookings",
-      "robert brookings"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Liggett-Koenig",
-     "aliases": [
-      "lk",
-      "liggett koenig",
-      "liggett and koenig"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Lee & Beaumont",
-     "aliases": [
-      "leebeau",
-      "lee beaumont",
-      "lee and beaumont"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Park & Mudd",
-     "aliases": [
-      "pudd",
-      "park mudd",
-      "park and mudd"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "HIG",
-     "aliases": [
-      "hitzeman hurd myers",
-      "hitzeman myers hurd"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "JKL",
-     "aliases": [
-      "rutledge dauten shanedling"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Dardick & Nemerov",
-     "aliases": [
-      "darnem",
-      "dardick nemerov",
-      "dardick and nemerov"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Thomas H. Eliot",
-     "aliases": [
-      "thomas eliot",
-      "thomas h eliot college"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Wayman Crow",
-     "aliases": [
-      "crow",
-      "wayman crow college"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "buildings",
-   "prompt": "Name a building on WashU's Danforth Campus.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
-   "answers": [
-    {
-     "name": "Brookings Hall",
-     "aliases": [
-      "brookings"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Olin Library",
-     "aliases": [
-      "olin",
-      "john m olin library"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Danforth University Center",
-     "aliases": [
-      "duc",
-      "danforth center"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Graham Chapel",
-     "aliases": [
-      "graham"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Mallinckrodt Center",
-     "aliases": [
-      "mallinckrodt",
-      "mallinckrodt student center"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Busch Hall",
-     "aliases": [
-      "adolphus busch hall",
-      "busch"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Ridgley Hall",
-     "aliases": [
-      "ridgley"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Cupples I Hall",
-     "aliases": [
-      "cupples i",
-      "cupples 1",
-      "cupples one"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Cupples II Hall",
-     "aliases": [
-      "cupples ii",
-      "cupples 2",
-      "cupples two"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Eads Hall",
-     "aliases": [
-      "eads"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "January Hall",
-     "aliases": [
-      "january"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Duncker Hall",
-     "aliases": [
-      "duncker"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Seigle Hall",
-     "aliases": [
-      "seigle"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Simon Hall",
-     "aliases": [
-      "simon"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Knight Hall",
-     "aliases": [
-      "knight"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Bauer Hall",
-     "aliases": [
-      "bauer"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Anheuser-Busch Hall",
-     "aliases": [
-      "anheuser busch hall",
-      "ab hall"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Steinberg Hall",
-     "aliases": [
-      "steinberg"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Mildred Lane Kemper Art Museum",
-     "aliases": [
-      "kemper",
-      "kemper art museum"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Women's Building",
-     "aliases": [
-      "womens building"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Whitaker Hall",
-     "aliases": [
-      "whitaker"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Lopata Hall",
-     "aliases": [
-      "lopata"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Urbauer Hall",
-     "aliases": [
-      "urbauer"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Jolley Hall",
-     "aliases": [
-      "jolley"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Bryan Hall",
-     "aliases": [
-      "bryan"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Green Hall",
-     "aliases": [
-      "preston m green hall",
-      "preston green hall"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Brauer Hall",
-     "aliases": [
-      "brauer"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Jubel Hall",
-     "aliases": [
-      "jubel"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "McKelvey Hall",
-     "aliases": [
-      "mckelvey",
-      "james m mckelvey sr hall"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Rebstock Hall",
-     "aliases": [
-      "rebstock"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Louderman Hall",
-     "aliases": [
-      "louderman"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "McDonnell Hall",
-     "aliases": [
-      "mcdonnell"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Wrighton Hall",
-     "aliases": [
-      "wrighton",
-      "laboratory sciences building"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Compton Laboratory",
-     "aliases": [
-      "compton",
-      "compton lab",
-      "compton hall"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Wilson Hall",
-     "aliases": [
-      "wilson"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "McMillan Hall",
-     "aliases": [
-      "mcmillan"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Psychology Building",
-     "aliases": [
-      "psych building"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Brown Hall",
-     "aliases": [
-      "brown"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Goldfarb Hall",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Givens Hall",
-     "aliases": [
-      "givens"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Bixby Hall",
-     "aliases": [
-      "bixby"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Walker Hall",
-     "aliases": [
-      "walker"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Weil Hall",
-     "aliases": [
-      "weil"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Sumers Welcome Center",
-     "aliases": [
-      "welcome center",
-      "sumers"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Schnuck Pavilion",
-     "aliases": [
-      "schnuck"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Knight Executive Education & Conference Center",
-     "aliases": [
-      "charles f knight executive education center",
-      "knight exec ed"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Earth and Planetary Sciences Building",
-     "aliases": [
-      "eps building"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Monsanto Laboratory",
-     "aliases": [
-      "monsanto",
-      "monsanto lab"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Goldfarb Plant Growth Facility",
-     "aliases": [
-      "plant growth facility"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Blewett Hall",
-     "aliases": [
-      "blewett"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Tietjens Hall",
-     "aliases": [
-      "tietjens",
-      "tietjens memorial music studio"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Harbison House",
-     "aliases": [
-      "harbison"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Alumni House",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Stix International House",
-     "aliases": [
-      "stix"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Whittemore House",
-     "aliases": [
-      "whittemore"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Crow Hall",
-     "aliases": [
-      "crow"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Danforth_Campus",
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis"
-   ]
-  },
-  {
-   "id": "fairbuildings",
-   "prompt": "Name a WashU building the 1904 World's Fair used.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
-   "answers": [
-    {
-     "name": "Brookings Hall",
-     "aliases": [
-      "brookings",
-      "administration building",
-      "university hall"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Francis Olympic Field",
-     "aliases": [
-      "francis field",
-      "worlds fair stadium"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Francis Gymnasium",
-     "aliases": [
-      "francis gym"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Busch Hall",
-     "aliases": [
-      "busch",
-      "adolphus busch hall"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Ridgley Hall",
-     "aliases": [
-      "ridgley"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Cupples I Hall",
-     "aliases": [
-      "cupples i",
-      "cupples 1",
-      "cupples one"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Eads Hall",
-     "aliases": [
-      "eads"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Cupples II Hall",
-     "aliases": [
-      "cupples ii",
-      "cupples 2",
-      "cupples two",
-      "jefferson guard building"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Prince Hall",
-     "aliases": [
-      "prince"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Danforth_Campus",
-    "https://en.wikipedia.org/wiki/Brookings_Hall",
-    "https://en.wikipedia.org/wiki/Francis_Olympic_Field"
-   ]
-  },
-  {
-   "id": "olympicsports",
-   "prompt": "Name a sport contested at the 1904 Olympics on what is now WashU's campus.",
-   "source": "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
-   "answers": [
-    {
-     "name": "Track and field",
-     "aliases": [
-      "track",
-      "athletics",
-      "marathon",
-      "running"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Tug of war",
-     "aliases": [],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Gymnastics",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Wrestling",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Boxing",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Fencing",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Weightlifting",
-     "aliases": [
-      "weight lifting"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Archery",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Cycling",
-     "aliases": [
-      "bicycling"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Soccer",
-     "aliases": [
-      "football",
-      "association football"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Lacrosse",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Tennis",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Roque",
-     "aliases": [],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
-    "https://en.wikipedia.org/wiki/Danforth_Campus"
-   ]
-  },
-  {
-   "id": "olympians",
-   "prompt": "Name an athlete who competed at the 1904 Olympics on what is now Francis Olympic Field.",
-   "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
-   "answers": [
-    {
-     "name": "Thomas Hicks",
-     "aliases": [
-      "hicks",
-      "tom hicks"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Fred Lorz",
-     "aliases": [
-      "lorz",
-      "frederick lorz"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Felix Carvajal",
-     "aliases": [
-      "carvajal"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Ray Ewry",
-     "aliases": [
-      "ewry"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Archie Hahn",
-     "aliases": [
-      "hahn"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "James Lightbody",
-     "aliases": [
-      "lightbody"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "George Poage",
-     "aliases": [
-      "poage",
-      "george c poage"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Meyer Prinstein",
-     "aliases": [
-      "prinstein"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Harry Hillman",
-     "aliases": [
-      "hillman"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Martin Sheridan",
-     "aliases": [
-      "sheridan"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Ralph Rose",
-     "aliases": [
-      "rose"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Frank Kugler",
-     "aliases": [
-      "kugler"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "George Eyser",
-     "aliases": [
-      "eyser"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
-    "https://en.wikipedia.org/wiki/1904_Summer_Olympics"
-   ]
-  },
-  {
-   "id": "chancellors",
-   "prompt": "Name a WashU chancellor, past or present.",
-   "source": "https://libguides.wustl.edu/wustl-faq/chancellor",
-   "answers": [
-    {
-     "name": "Andrew D. Martin",
-     "aliases": [
-      "andrew martin",
-      "martin"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Mark S. Wrighton",
-     "aliases": [
-      "mark wrighton",
-      "wrighton"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "William H. Danforth",
-     "aliases": [
-      "bill danforth",
-      "william danforth",
-      "danforth"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Arthur Holly Compton",
-     "aliases": [
-      "arthur compton",
-      "compton"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "William Greenleaf Eliot",
-     "aliases": [
-      "wg eliot",
-      "william eliot"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Thomas H. Eliot",
-     "aliases": [
-      "thomas eliot",
-      "tom eliot"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Herbert S. Hadley",
-     "aliases": [
-      "herbert hadley",
-      "hadley"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "William Chauvenet",
-     "aliases": [
-      "chauvenet"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Winfield Scott Chaplin",
-     "aliases": [
-      "winfield chaplin",
-      "chaplin"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "David F. Houston",
-     "aliases": [
-      "david houston",
-      "houston"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Frederic Aldin Hall",
-     "aliases": [
-      "frederic hall"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "George R. Throop",
-     "aliases": [
-      "george throop",
-      "throop"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Ethan A.H. Shepley",
-     "aliases": [
-      "ethan shepley",
-      "shepley"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Carl Tolman",
-     "aliases": [
-      "tolman"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Harry Brookings Wallace",
-     "aliases": [
-      "harry wallace",
-      "wallace"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Marshall Snow",
-     "aliases": [
-      "snow"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Abram Litton",
-     "aliases": [
-      "litton"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Benjamin Tweed",
-     "aliases": [
-      "tweed"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Joseph Gibson Hoyt",
-     "aliases": [
-      "joseph hoyt",
-      "hoyt"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "nobel",
-   "prompt": "Name a Nobel laureate with ties to WashU.",
-   "source": "https://libguides.wustl.edu/wustl-faq/nobel-prize",
-   "answers": [
-    {
-     "name": "Arthur Holly Compton",
-     "aliases": [
-      "arthur compton",
-      "compton"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Gerty Cori",
-     "aliases": [
-      "gerty theresa cori",
-      "gerty"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Carl Cori",
-     "aliases": [
-      "carl f cori",
-      "carl ferdinand cori"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "T.S. Eliot",
-     "aliases": [
-      "ts eliot",
-      "thomas stearns eliot"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Rita Levi-Montalcini",
-     "aliases": [
-      "levi montalcini",
-      "rita levi montalcini"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Arthur Kornberg",
-     "aliases": [
-      "kornberg"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Stanley Cohen",
-     "aliases": [
-      "cohen"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Douglass North",
-     "aliases": [
-      "douglass c north",
-      "douglas north",
-      "north"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Charles M. Rice",
-     "aliases": [
-      "charles rice",
-      "rice"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Philip Dybvig",
-     "aliases": [
-      "phil dybvig",
-      "dybvig"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Edward Doisy",
-     "aliases": [
-      "edward a doisy",
-      "doisy"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Joseph Erlanger",
-     "aliases": [
-      "erlanger"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Herbert Gasser",
-     "aliases": [
-      "gasser"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Severo Ochoa",
-     "aliases": [
-      "ochoa"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Alfred Hershey",
-     "aliases": [
-      "hershey"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Earl Sutherland",
-     "aliases": [
-      "sutherland",
-      "earl w sutherland"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Daniel Nathans",
-     "aliases": [
-      "nathans"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Paul Berg",
-     "aliases": [
-      "berg"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Edwin Krebs",
-     "aliases": [
-      "edwin g krebs",
-      "krebs"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Luis Leloir",
-     "aliases": [
-      "luis f leloir",
-      "leloir"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Christian de Duve",
-     "aliases": [
-      "de duve"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Hamilton O. Smith",
-     "aliases": [
-      "hamilton smith"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "George Snell",
-     "aliases": [
-      "george d snell",
-      "snell"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Robert Furchgott",
-     "aliases": [
-      "furchgott"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Aaron Ciechanover",
-     "aliases": [
-      "ciechanover"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Brian Kobilka",
-     "aliases": [
-      "kobilka"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "W.E. Moerner",
-     "aliases": [
-      "we moerner",
-      "william moerner",
-      "moerner"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "commencement",
-   "prompt": "Name a WashU Commencement speaker.",
-   "source": "https://libguides.wustl.edu/wustl-commencement/speakers",
-   "answers": [
-    {
-     "name": "Simone Biles",
-     "aliases": [
-      "biles"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Jennifer Coolidge",
-     "aliases": [
-      "coolidge"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Andy Cohen",
-     "aliases": [],
-     "tier": "freshman"
-    },
-    {
-     "name": "Kareem Abdul-Jabbar",
-     "aliases": [
-      "kareem",
-      "abdul jabbar",
-      "kareem abdul jabbar"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Sterling K. Brown",
-     "aliases": [
-      "sterling brown"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Mae Jemison",
-     "aliases": [
-      "jemison"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Michael Bloomberg",
-     "aliases": [
-      "michael r bloomberg",
-      "bloomberg"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Ken Burns",
-     "aliases": [
-      "burns"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "John Lewis",
-     "aliases": [
-      "john r lewis"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Elie Wiesel",
-     "aliases": [
-      "wiesel"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Madeleine Albright",
-     "aliases": [
-      "madeline albright",
-      "albright"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Tony La Russa",
-     "aliases": [
-      "la russa",
-      "tony larussa",
-      "larussa"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Cory Booker",
-     "aliases": [
-      "cory a booker",
-      "booker"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Steven Chu",
-     "aliases": [
-      "stephen chu",
-      "chu"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Anna Quindlen",
-     "aliases": [
-      "quindlen"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Anne-Marie Slaughter",
-     "aliases": [
-      "anne marie slaughter",
-      "slaughter"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Julie Gerberding",
-     "aliases": [
-      "gerberding"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Tim Russert",
-     "aliases": [
-      "russert"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Chris Matthews",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Thomas Friedman",
-     "aliases": [
-      "thomas l friedman",
-      "tom friedman",
-      "friedman"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "George Will",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "John Major",
-     "aliases": [
-      "sir john major"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Wendy Kopp",
-     "aliases": [
-      "kopp"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Richard Gephardt",
-     "aliases": [
-      "dick gephardt",
-      "gephardt"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Julian Bond",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Marian Wright Edelman",
-     "aliases": [
-      "marian edelman"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Oscar Arias",
-     "aliases": [
-      "oscar arias sanchez"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Bill Bradley",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Mike Peters",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "John Danforth",
-     "aliases": [
-      "jack danforth",
-      "john c danforth"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Mona Van Duyn",
-     "aliases": [
-      "van duyn"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Thomas Eagleton",
-     "aliases": [
-      "thomas f eagleton",
-      "eagleton"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Henry Hampton",
-     "aliases": [
-      "henry e hampton"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Clark Clifford",
-     "aliases": [
-      "clark m clifford"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "George C. Marshall",
-     "aliases": [
-      "george marshall"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Bernard Baruch",
-     "aliases": [
-      "baruch"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Charles Dawes",
-     "aliases": [
-      "charles gates dawes",
-      "dawes"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "David R. Francis",
-     "aliases": [
-      "david rowland francis",
-      "david francis"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Bob Hope",
-     "aliases": [
-      "hope"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "debates",
-   "prompt": "Name a candidate or moderator from a debate held at WashU.",
-   "source": "https://source.washu.edu/2016/08/washu-debate-history/",
-   "answers": [
-    {
-     "name": "Donald Trump",
-     "aliases": [
-      "trump"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Hillary Clinton",
-     "aliases": [
-      "hillary",
-      "hillary rodham clinton"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Joe Biden",
-     "aliases": [
-      "biden"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Sarah Palin",
-     "aliases": [
-      "palin"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Bill Clinton",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "George W. Bush",
-     "aliases": [
-      "w bush",
-      "dubya",
-      "bush 43",
-      "george w"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "John Kerry",
-     "aliases": [
-      "kerry"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Al Gore",
-     "aliases": [
-      "gore"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "George H.W. Bush",
-     "aliases": [
-      "hw bush",
-      "bush 41",
-      "george bush sr",
-      "george herbert walker bush"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Ross Perot",
-     "aliases": [
-      "perot"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Anderson Cooper",
-     "aliases": [
-      "cooper"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Martha Raddatz",
-     "aliases": [
-      "raddatz"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Gwen Ifill",
-     "aliases": [
-      "ifill"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Charles Gibson",
-     "aliases": [
-      "charlie gibson",
-      "gibson"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Jim Lehrer",
-     "aliases": [
-      "lehrer"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://source.washu.edu/2016/08/washu-debate-history/",
-    "https://en.wikipedia.org/wiki/1992_United_States_presidential_debates",
-    "https://source.washu.edu/2007/11/history-of-presidential-debates-at-washington-university-in-st-louis/",
-    "https://en.wikipedia.org/wiki/2004_United_States_presidential_debates",
-    "https://en.wikipedia.org/wiki/2008_United_States_presidential_debates",
-    "https://en.wikipedia.org/wiki/2016_United_States_presidential_debates"
-   ]
-  },
-  {
-   "id": "acappella",
-   "prompt": "Name a WashU a cappella group.",
-   "source": "https://acac.wustl.edu/groups/",
-   "answers": [
-    {
-     "name": "Mosaic Whispers",
-     "aliases": [
-      "mosaic",
-      "mo whispers"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "The Amateurs",
-     "aliases": [
-      "amateurs"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "The Aristocats",
-     "aliases": [
-      "aristocats"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "The Stereotypes",
-     "aliases": [
-      "stereotypes"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "After Dark",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "The Ghost Lights",
-     "aliases": [
-      "ghost lights"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "The Evergreens",
-     "aliases": [
-      "evergreens"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "More Fools Than Wise",
-     "aliases": [
-      "mftw"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Reverb",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "The Sensasians",
-     "aliases": [
-      "sensasians"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Staam",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Sur Taal Laya",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "The Pikers",
-     "aliases": [
-      "pikers"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "media",
-   "prompt": "Name a WashU student-run media outlet.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-   "answers": [
-    {
-     "name": "Student Life",
-     "aliases": [
-      "studlife",
-      "stud life"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "KWUR",
-     "aliases": [
-      "kwur 903",
-      "kwur radio"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "WUTV",
-     "aliases": [],
-     "tier": "sophomore"
-    },
-    {
-     "name": "The Hatchet",
-     "aliases": [
-      "hatchet"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Washington University Political Review",
-     "aliases": [
-      "wupr",
-      "political review"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Law Review",
-     "aliases": [
-      "washington university law review",
-      "wu law review"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Spires",
-     "aliases": [
-      "spires intercollegiate arts and literary magazine"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://en.wikipedia.org/wiki/Student_Life_(newspaper)"
-   ]
-  },
-  {
-   "id": "libraries",
-   "prompt": "Name a WashU library, past or present.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_Libraries",
-   "answers": [
-    {
-     "name": "Olin Library",
-     "aliases": [
-      "olin",
-      "john m olin library"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Becker Medical Library",
-     "aliases": [
-      "bernard becker medical library",
-      "becker"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Law Library",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "East Asian Library",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Gaylord Music Library",
-     "aliases": [
-      "gaylord",
-      "music library"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Kranzberg Art & Architecture Library",
-     "aliases": [
-      "kranzberg",
-      "art and architecture library"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Kopolow Business Library",
-     "aliases": [
-      "kopolow",
-      "business library"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Brown School Library",
-     "aliases": [
-      "social work library"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "West Campus Library",
-     "aliases": [
-      "west campus"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Julian Edison Department of Special Collections",
-     "aliases": [
-      "special collections"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Film & Media Archive",
-     "aliases": [
-      "film and media archive"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Chemistry Library",
-     "aliases": [],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Pfeiffer Physics Library",
-     "aliases": [
-      "physics library"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Rettner Earth & Planetary Science Library",
-     "aliases": [
-      "rettner"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Ridgley Hall",
-     "aliases": [
-      "ridgley"
-     ],
-     "tier": "bearillion"
-    }
-   ]
-  },
-  {
-   "id": "traditions",
-   "prompt": "Name a WashU student tradition or annual event.",
-   "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
-   "answers": [
-    {
-     "name": "WILD",
-     "aliases": [
-      "walk in lay down",
-      "walk in laydown"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Thurtene Carnival",
-     "aliases": [
-      "thurtene"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Don't step on the seal",
-     "aliases": [
-      "the seal",
-      "stepping on the seal",
-      "brookings seal",
-      "seal"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Convocation",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Commencement",
-     "aliases": [
-      "graduation"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Vertigo",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Residential College Olympics",
-     "aliases": [
-      "rco",
-      "res college olympics",
-      "rescollege olympics"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Black Anthology",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Lunar New Year Festival",
-     "aliases": [
-      "lnyf",
-      "lunar new year"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Diwali",
-     "aliases": [
-      "diwali show"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Carnaval",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Underpass painting",
-     "aliases": [
-      "underpass",
-      "underpass panels"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "WUStock",
-     "aliases": [
-      "wu stock"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Dance Marathon",
-     "aliases": [
-      "wudm"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Relay For Life",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Moonlight Breakfast",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Tuesday Tea",
-     "aliases": [
-      "tuesday tea at 3"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Mx. WashU",
-     "aliases": [
-      "mx washu"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Art Prom",
-     "aliases": [],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://source.washu.edu/2018/08/wild-streak-45-years-of-walking-in-laying-down/",
-    "https://www.thurtene.org/history"
-   ]
-  },
-  {
-   "id": "alumni_arts",
-   "prompt": "Name a WashU alum or former student from film, TV, or letters.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-   "answers": [
-    {
-     "name": "Harold Ramis",
-     "aliases": [
-      "ramis"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Peter Sarsgaard",
-     "aliases": [
-      "sarsgaard"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Tennessee Williams",
-     "aliases": [],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Robert Guillaume",
-     "aliases": [
-      "guillaume"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "V.E. Schwab",
-     "aliases": [
-      "ve schwab",
-      "victoria schwab",
-      "schwab"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Dan Simmons",
-     "aliases": [
-      "simmons"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Steven Sater",
-     "aliases": [
-      "sater"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Fannie Hurst",
-     "aliases": [
-      "hurst"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Mike Peters",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Henry Hampton",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Robert Culp",
-     "aliases": [
-      "culp"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "A.E. Hotchner",
-     "aliases": [
-      "ae hotchner",
-      "hotchner"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Marilyn vos Savant",
-     "aliases": [
-      "vos savant"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Bill Dedman",
-     "aliases": [
-      "dedman"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Dave Garroway",
-     "aliases": [
-      "garroway"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://en.wikipedia.org/wiki/Student_Life_(newspaper)"
-   ]
-  },
-  {
-   "id": "alumni_public",
-   "prompt": "Name a WashU alum known for politics, law, or public service.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-   "answers": [
-    {
-     "name": "William H. Webster",
-     "aliases": [
-      "william webster",
-      "webster"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Rochelle Walensky",
-     "aliases": [
-      "walensky"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Clark Clifford",
-     "aliases": [
-      "clifford"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Jim Talent",
-     "aliases": [
-      "talent"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Phoebe Couzins",
-     "aliases": [
-      "couzins"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Charles Nagel",
-     "aliases": [
-      "nagel"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "David R. Francis",
-     "aliases": [
-      "david rowland francis",
-      "david francis"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Alan J. Dixon",
-     "aliases": [
-      "alan dixon",
-      "dixon"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Jonathan Mann",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Thomas Lamb Eliot",
-     "aliases": [
-      "thomas l eliot"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Abram L. Sachar",
-     "aliases": [
-      "abram sachar",
-      "sachar"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Alexander M. Dockery",
-     "aliases": [
-      "alexander dockery",
-      "dockery"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Siniša Mali",
-     "aliases": [
-      "sinisa mali",
-      "mali"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Walter Moran Farmer",
-     "aliases": [
-      "walter farmer"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://libguides.wustl.edu/wustl-faq/deseg",
-    "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/"
-   ]
-  },
-  {
-   "id": "alumni_science",
-   "prompt": "Name a WashU alum known for science, technology, or business.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-   "answers": [
-    {
-     "name": "Jim McKelvey",
-     "aliases": [
-      "mckelvey",
-      "jim mckelvey jr"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Bob Behnken",
-     "aliases": [
-      "robert behnken",
-      "behnken"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "J.C.R. Licklider",
-     "aliases": [
-      "jcr licklider",
-      "licklider"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Steve Fossett",
-     "aliases": [
-      "fossett"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Avram Glazer",
-     "aliases": [
-      "glazer"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "W.E. Moerner",
-     "aliases": [
-      "we moerner",
-      "moerner"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Clyde Cowan",
-     "aliases": [
-      "cowan"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Earl Sutherland",
-     "aliases": [
-      "sutherland"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Edwin Krebs",
-     "aliases": [
-      "krebs"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Daniel Nathans",
-     "aliases": [
-      "nathans"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Arnold Donald",
-     "aliases": [
-      "arnold w donald"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Gyo Obata",
-     "aliases": [
-      "obata"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "George Hellmuth",
-     "aliases": [
-      "hellmuth"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "George Kassabaum",
-     "aliases": [
-      "kassabaum"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Lorrie Cranor",
-     "aliases": [
-      "cranor"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Julian W. Hill",
-     "aliases": [
-      "julian hill"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://libguides.wustl.edu/wustl-faq/nobel-prize",
-    "https://en.wikipedia.org/wiki/Brookings_Hall"
-   ]
-  },
-  {
-   "id": "faculty",
-   "prompt": "Name a notable WashU faculty member, past or present.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-   "answers": [
-    {
-     "name": "Arthur Holly Compton",
-     "aliases": [
-      "arthur compton",
-      "compton"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Gerty Cori",
-     "aliases": [
-      "gerty"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Rita Levi-Montalcini",
-     "aliases": [
-      "levi montalcini",
-      "rita levi montalcini"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Carl Cori",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Fumihiko Maki",
-     "aliases": [
-      "maki"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Howard Nemerov",
-     "aliases": [
-      "nemerov"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Thomas Eagleton",
-     "aliases": [
-      "eagleton"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Douglass North",
-     "aliases": [
-      "douglas north"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Philip Dybvig",
-     "aliases": [
-      "dybvig"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Buckminster Fuller",
-     "aliases": [
-      "bucky fuller"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "William Inge",
-     "aliases": [
-      "inge"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Mona Van Duyn",
-     "aliases": [
-      "van duyn"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Joseph W. Kennedy",
-     "aliases": [
-      "joseph kennedy"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Virginia E. Johnson",
-     "aliases": [
-      "virginia johnson"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "William Masters",
-     "aliases": [
-      "masters"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Stanley Cohen",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Arthur Kornberg",
-     "aliases": [
-      "kornberg"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Roger Nash Baldwin",
-     "aliases": [
-      "roger baldwin"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Arthur Lovejoy",
-     "aliases": [
-      "arthur o lovejoy",
-      "lovejoy"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Joseph Erlanger",
-     "aliases": [
-      "erlanger"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "H.W. Janson",
-     "aliases": [
-      "hw janson",
-      "janson"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Marcus Raichle",
-     "aliases": [
-      "raichle"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Raymond Arvidson",
-     "aliases": [
-      "arvidson"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Barbara Schaal",
-     "aliases": [
-      "schaal"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Henry Smith Pritchett",
-     "aliases": [
-      "henry pritchett",
-      "pritchett"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Carl Mose",
-     "aliases": [
-      "carl c mose"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Peter Mutharika",
-     "aliases": [
-      "mutharika",
-      "arthur peter mutharika"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://libguides.wustl.edu/wustl-faq/nobel-prize",
-    "https://en.wikipedia.org/wiki/Sam_Fox_School_of_Design_%26_Visual_Arts",
-    "https://en.wikipedia.org/wiki/Mallinckrodt_Institute_of_Radiology",
-    "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
-    "https://en.wikipedia.org/wiki/Washington_University_School_of_Medicine"
-   ]
-  },
-  {
-   "id": "medcampus",
-   "prompt": "Name an institution on the WashU Medical Campus.",
-   "source": "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
-   "answers": [
-    {
-     "name": "Barnes-Jewish Hospital",
-     "aliases": [
-      "barnes",
-      "bjh",
-      "barnes jewish"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "St. Louis Children's Hospital",
-     "aliases": [
-      "childrens hospital",
-      "st louis childrens"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "School of Medicine",
-     "aliases": [
-      "washu medicine",
-      "medical school",
-      "med school"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Siteman Cancer Center",
-     "aliases": [
-      "siteman",
-      "alvin j siteman cancer center"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Mallinckrodt Institute of Radiology",
-     "aliases": [
-      "mir",
-      "mallinckrodt institute"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Becker Medical Library",
-     "aliases": [
-      "becker",
-      "bernard becker medical library"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Goldfarb School of Nursing",
-     "aliases": [
-      "goldfarb",
-      "barnes jewish college"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Center for Advanced Medicine",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Eric P. Newman Education Center",
-     "aliases": [
-      "newman education center"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "BJC Institute of Health",
-     "aliases": [
-      "bjc ioh"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Shriners Hospitals for Children",
-     "aliases": [
-      "shriners",
-      "shriners hospital"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Rehabilitation Institute of St. Louis",
-     "aliases": [
-      "rehab institute"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "University of Health Sciences and Pharmacy",
-     "aliases": [
-      "uhsp",
-      "st louis college of pharmacy",
-      "college of pharmacy"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Central Institute for the Deaf",
-     "aliases": [
-      "cid"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
-    "https://en.wikipedia.org/wiki/Washington_University_School_of_Medicine",
-    "https://en.wikipedia.org/wiki/Mallinckrodt_Institute_of_Radiology",
-    "https://en.wikipedia.org/wiki/Washington_University_Libraries"
-   ]
-  },
-  {
-   "id": "venues",
-   "prompt": "Name a WashU athletics or recreation facility.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
-   "answers": [
-    {
-     "name": "Francis Olympic Field",
-     "aliases": [
-      "francis field"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Field House",
-     "aliases": [
-      "wu field house",
-      "washington university field house"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Sumers Recreation Center",
-     "aliases": [
-      "sumers rec",
-      "sumers",
-      "rec center"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Francis Gymnasium",
-     "aliases": [
-      "francis gym"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Kelly Field",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Athletic Complex",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Millstone Pool",
-     "aliases": [
-      "ie millstone swimming pool",
-      "millstone"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Tao Tennis Courts",
-     "aliases": [
-      "tao tennis",
-      "tao"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Bushyhead Track",
-     "aliases": [
-      "bushyhead"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://en.wikipedia.org/wiki/Danforth_Campus",
-    "https://en.wikipedia.org/wiki/Washington_University_Bears",
-    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
-   ]
-  },
-  {
-   "id": "dining",
-   "prompt": "Name a place to eat on WashU's campus.",
-   "source": "https://admissions.washu.edu/life-at-washu/dining-services/",
-   "answers": [
-    {
-     "name": "Bear's Den",
-     "aliases": [
-      "bears den",
-      "bd"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "DUC dining hall",
-     "aliases": [
-      "duc",
-      "duc dining"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Ibby's",
-     "aliases": [
-      "ibbys"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Café Bergson",
-     "aliases": [
-      "bergson"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Whispers Café",
-     "aliases": [
-      "whispers"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Cherry Tree",
-     "aliases": [
-      "cherry tree cafe"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Paws & Go",
-     "aliases": [
-      "paws and go",
-      "bear mart"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Holmes Lounge",
-     "aliases": [
-      "holmes"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Parkside Café",
-     "aliases": [
-      "parkside"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Corner 17",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Beast Craft BBQ",
-     "aliases": [
-      "beast craft",
-      "beast"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "LaJoy's Coffee Café",
-     "aliases": [
-      "lajoys"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Collins Farms",
-     "aliases": [
-      "collins"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://admissions.washu.edu/life-at-washu/dining-services/",
-    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
-   ]
-  },
-  {
-   "id": "mascotnames",
-   "prompt": "Name a name ever used or proposed for WashU's teams or bear.",
-   "source": "https://libguides.wustl.edu/wustl-faq/bear",
-   "answers": [
-    {
-     "name": "Bears",
-     "aliases": [
-      "bear",
-      "the bear"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Forest",
-     "aliases": [
-      "forest the bear"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Beary McBearface",
-     "aliases": [
-      "bearymcbearface"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Pikers",
-     "aliases": [
-      "piker"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "Battling Bear",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Louie",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Archie",
-     "aliases": [],
-     "tier": "senior"
-    },
-    {
-     "name": "Eagle",
-     "aliases": [
-      "eagles"
-     ],
-     "tier": "supersenior"
-    },
-    {
-     "name": "Bearcat",
-     "aliases": [
-      "bearcats"
-     ],
-     "tier": "bearillion"
-    }
-   ],
-   "sources": [
-    "https://libguides.wustl.edu/wustl-faq/bear",
-    "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
-   ]
-  },
-  {
    "id": "outdoor",
    "prompt": "Name an outdoor space on WashU's Danforth Campus.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danforth_Campus",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
+    "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
+   ],
    "answers": [
     {
      "name": "Brookings Quadrangle",
@@ -3915,12 +860,5391 @@
      "aliases": [],
      "tier": "bearillion"
     }
-   ],
+   ]
+  },
+  {
+   "id": "professors",
+   "prompt": "Name a WashU professor.",
+   "checked": "2026-12-18",
    "sources": [
-    "https://en.wikipedia.org/wiki/Danforth_Campus",
-    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
-    "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
-    "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
+    "https://artsci.washu.edu/faculty-staff/megan-daschbach",
+    "https://www.studlife.com/news/2023/12/06/professors-loomis-and-daschbach-deliver-last-lecture-on-their-learning-philosophy",
+    "https://source.washu.edu/2021/10/seven-faculty-honored-with-emerson-teaching-awards/",
+    "https://artsci.washu.edu/faculty-staff/richard-loomis",
+    "https://www.studlife.com/news/2023/04/26/arts-sciences-council-hosts-faculty-and-staff-award-ceremony",
+    "https://artsci.washu.edu/faculty-staff/timothy-wencewicz",
+    "https://sites.wustl.edu/wencewiczlab/teaching",
+    "https://artsci.washu.edu/faculty-staff/rong-chen",
+    "https://www.studlife.com/news/2024/11/20/professor-no-longer-teaching-organic-chemistry-amidst-allegations-of-inappropriate-touching",
+    "https://artsci.washu.edu/faculty-staff/maria-de-la-cruz",
+    "https://source.washu.edu/2024/11/nine-washu-faculty-recognized-among-top-st-louis-educators-2/",
+    "https://artsci.washu.edu/faculty-staff/jia-luo",
+    "https://artsci.washu.edu/ampersand/recognizing-distinguished-faculty-2025",
+    "https://artsci.washu.edu/faculty-staff/john-heemstra",
+    "https://artsci.washu.edu/faculty-staff/jennifer-heemstra",
+    "https://chemistry.washu.edu/people",
+    "https://chemistry.washu.edu/people?page=1",
+    "https://artsci.washu.edu/faculty-staff/kevin-moeller",
+    "https://artsci.washu.edu/faculty-staff/bryce-sadtler",
+    "https://artsci.washu.edu/faculty-staff/karl-schaefer",
+    "https://math.washu.edu/people",
+    "https://math.washu.edu/syllabi",
+    "https://www.studlife.com/forum/2024/10/11/staff-editorial-our-spring-2025-course-recommendations",
+    "https://math.washu.edu/news/karl-schaefer-wins-2026-arts-sciences-deans-outstanding-teaching-award",
+    "https://www.studlife.com/scene/2026/03/15/confessions-of-a-sidechat-karma-farmer",
+    "https://artsci.washu.edu/faculty-staff/silas-johnson",
+    "https://artsci.washu.edu/faculty-staff/blake-thornton",
+    "https://artsci.washu.edu/faculty-staff/abigail-jager",
+    "https://source.washu.edu/2025/11/ten-washu-faculty-recognized-among-top-st-louis-educators/",
+    "https://artsci.washu.edu/faculty-staff/xiang-tang",
+    "https://artsci.washu.edu/faculty-staff/brett-wick",
+    "https://artsci.washu.edu/faculty-staff/rachel-roberts",
+    "https://artsci.washu.edu/faculty-staff/ari-stern",
+    "https://artsci.washu.edu/faculty-staff/augusto-medeiros-da-rosa",
+    "https://source.washu.edu/2026/12/nine-washu-faculty-recognized-among-top-st-louis-educators-3/",
+    "https://physics.washu.edu/node/16056",
+    "https://artsci.washu.edu/faculty-staff/kathryn-mairin-hynes",
+    "https://artsci.washu.edu/faculty-staff/manel-errando",
+    "https://physics.washu.edu/news/blasting-future-physics-education-washu",
+    "https://artsci.washu.edu/faculty-staff/erik-henriksen",
+    "https://artsci.washu.edu/faculty-staff/wilhelm-cruz",
+    "https://artsci.washu.edu/faculty-staff/barbara-kunkel",
+    "https://artsci.washu.edu/ampersand/honoring-exceptional-faculty",
+    "https://artsci.washu.edu/faculty-staff/elise-walck-shannon",
+    "https://artsci.washu.edu/faculty-staff/kathy-hafer",
+    "https://artsci.washu.edu/faculty-staff/craig-smith",
+    "https://artsci.washu.edu/faculty-staff/anthony-smith",
+    "https://artsci.washu.edu/faculty-staff/eleanor-pardini",
+    "https://source.washu.edu/2023/10/nine-washu-faculty-recognized-among-top-st-louis-educators/",
+    "https://artsci.washu.edu/faculty-staff/jonathan-losos",
+    "https://source.washu.edu/2022/11/seven-faculty-honored-with-2022-emerson-teaching-awards/",
+    "https://artsci.washu.edu/faculty-staff/heather-barton",
+    "https://artsci.washu.edu/faculty-staff/corey-westfall",
+    "https://www.studlife.com/forum/2025/11/05/staff-editorial-our-spring-2026-course-recommendations",
+    "https://artsci.washu.edu/faculty-staff/joan-strassmann",
+    "https://artsci.washu.edu/faculty-staff/david-queller",
+    "https://artsci.washu.edu/faculty-staff/himadri-pakrasi",
+    "https://artsci.washu.edu/faculty-staff/tim-bono",
+    "https://psych.washu.edu/people",
+    "https://psych.washu.edu/people?page=1",
+    "https://source.washu.edu/2016/03/fail-better-tim-bono/",
+    "https://artsci.washu.edu/faculty-staff/emily-cohen-shikora",
+    "https://artsci.washu.edu/faculty-staff/john-nestojko",
+    "https://artsci.washu.edu/faculty-staff/brian-bergstrom",
+    "https://artsci.washu.edu/faculty-staff/mitchell-sommers",
+    "https://artsci.washu.edu/faculty-staff/zachariah-reagh",
+    "https://www.studlife.com/forum/2026/04/08/staff-editorial-our-fall-2026-course-recommendations",
+    "https://artsci.washu.edu/faculty-staff/jeffrey-m-zacks",
+    "https://artsci.washu.edu/faculty-staff/seanna-leath",
+    "https://artsci.washu.edu/faculty-staff/leonard-green",
+    "https://artsci.washu.edu/faculty-staff/andrew-c-butler",
+    "https://artsci.washu.edu/faculty-staff/lori-markson",
+    "https://artsci.washu.edu/faculty-staff/kristin-van-engen",
+    "https://www.studlife.com/scene/2025/11/10/love-scene-professing-love",
+    "https://artsci.washu.edu/faculty-staff/renee-thompson",
+    "https://artsci.washu.edu/faculty-staff/joshua-jackson",
+    "https://artsci.washu.edu/faculty-staff/henry-roediger",
+    "https://engineering.washu.edu/faculty/index.html",
+    "https://engineering.washu.edu/news/2025/Learning-the-language.html",
+    "https://www.studlife.com/scene/2024/04/29/professing-their-love-four-seniors-look-back-on-their-favorite-professors-throughout-their-academic-journeys",
+    "https://artsci.washu.edu/faculty-staff/ian-bogost",
+    "https://www.studlife.com/news/2025/11/13/easy-as-are-grades-inflated-at-washu",
+    "https://artsci.washu.edu/faculty-staff/colin-bassett",
+    "https://artsci.washu.edu/faculty-staff/kasey-grady",
+    "https://artsci.washu.edu/faculty-staff/matthew-shipe",
+    "https://artsci.washu.edu/faculty-staff/gerald-early",
+    "https://artsci.washu.edu/faculty-staff/erin-finneran",
+    "https://artsci.washu.edu/faculty-staff/heather-mcpherson",
+    "https://artsci.washu.edu/faculty-staff/phillip-maciak",
+    "https://www.studlife.com/forum/2025/04/10/staff-editorial-our-fall-2025-course-recommendations",
+    "https://www.studlife.com/forum/2026/10/21/staff-editorial-our-spring-2027-course-recommendations",
+    "https://artsci.washu.edu/faculty-staff/william-j-maxwell",
+    "https://artsci.washu.edu/faculty-staff/bethany-daniels",
+    "https://artsci.washu.edu/faculty-staff/abram-van-engen",
+    "https://artsci.washu.edu/faculty-staff/joe-loewenstein",
+    "https://artsci.washu.edu/faculty-staff/julia-walker",
+    "https://artsci.washu.edu/faculty-staff/danielle-dutton",
+    "https://artsci.washu.edu/faculty-staff/martin-riker",
+    "https://artsci.washu.edu/faculty-staff/vincent-sherry",
+    "https://artsci.washu.edu/faculty-staff/jami-ake",
+    "https://artsci.washu.edu/faculty-staff/william-bubelis",
+    "https://artsci.washu.edu/faculty-staff/lance-jenott",
+    "https://artsci.washu.edu/faculty-staff/nathaniel-b-jones",
+    "https://artsci.washu.edu/faculty-staff/sowande-mustakeem",
+    "https://artsci.washu.edu/faculty-staff/peter-kastor",
+    "https://artsci.washu.edu/faculty-staff/christine-johnson",
+    "https://artsci.washu.edu/faculty-staff/dave-walsh",
+    "https://artsci.washu.edu/faculty-staff/andrew-martin",
+    "https://artsci.washu.edu/faculty-staff/anne-baril",
+    "https://artsci.washu.edu/faculty-staff/kit-wellman",
+    "https://artsci.washu.edu/faculty-staff/jason-gardner",
+    "https://artsci.washu.edu/faculty-staff/carly-wayne",
+    "https://artsci.washu.edu/node/16540",
+    "https://artsci.washu.edu/faculty-staff/zachary-bowersox",
+    "https://artsci.washu.edu/faculty-staff/frank-lovett",
+    "https://artsci.washu.edu/faculty-staff/betsy-sinclair",
+    "https://artsci.washu.edu/faculty-staff/jacob-montgomery",
+    "https://artsci.washu.edu/faculty-staff/jake-rosenfeld",
+    "https://artsci.washu.edu/faculty-staff/adia-harvey-wingfield",
+    "https://artsci.washu.edu/faculty-staff/yannick-coenders",
+    "https://artsci.washu.edu/faculty-staff/david-strait",
+    "https://artsci.washu.edu/faculty-staff/shanti-parikh",
+    "https://artsci.washu.edu/faculty-staff/thomas-cody-prang",
+    "https://artsci.washu.edu/faculty-staff/bret-gustafson",
+    "https://eeps.washu.edu/people/michael-e-wysession",
+    "https://artsci.washu.edu/faculty-staff/jennifer-r-smith",
+    "https://artsci.washu.edu/faculty-staff/maria-canon",
+    "https://artsci.washu.edu/faculty-staff/emilie-mchugh-rivers",
+    "https://artsci.washu.edu/faculty-staff/grace-junhui-yan-johnson",
+    "https://artsci.washu.edu/faculty-staff/lisa-gilbert",
+    "https://artsci.washu.edu/faculty-staff/amanda-carey",
+    "https://artsci.washu.edu/faculty-staff/lynne-tatlock",
+    "https://artsci.washu.edu/faculty-staff/rebecca-messbarger",
+    "https://artsci.washu.edu/faculty-staff/paolo-scartoni",
+    "https://artsci.washu.edu/faculty-staff/nicole-svobodny",
+    "https://poetsandquantsforundergrads.com/news/2025-best-undergraduate-business-professors-jon-bogard-olin-business-school-at-washington-university-in-st-louis/"
+   ],
+   "answers": [
+    {
+     "name": "Megan Daschbach",
+     "aliases": [
+      "Daschbach",
+      "Daschbach Eckhardt",
+      "Megan Daschbach Eckhardt"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Richard Loomis",
+     "aliases": [
+      "Loomis"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Timothy Wencewicz",
+     "aliases": [
+      "Wencewicz"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Rong Chen",
+     "aliases": [
+      "Chen"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Maria de la Cruz",
+     "aliases": [
+      "de la Cruz",
+      "delacruz"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jia Luo",
+     "aliases": [
+      "Luo"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "John Heemstra",
+     "aliases": [
+      "Heemstra"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jennifer Heemstra",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Matthew Kummer",
+     "aliases": [
+      "Kummer"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kevin Moeller",
+     "aliases": [
+      "Moeller"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bryce Sadtler",
+     "aliases": [
+      "Sadtler"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mark S. Wrighton",
+     "aliases": [
+      "Wrighton",
+      "Mark Wrighton",
+      "Chancellor Wrighton"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Karl Schaefer",
+     "aliases": [
+      "Schaefer",
+      "Karl Schaefer"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Silas Johnson",
+     "aliases": [
+      "Johnson"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Blake Thornton",
+     "aliases": [
+      "Thornton"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Abigail Jager",
+     "aliases": [
+      "Jager"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Xiang Tang",
+     "aliases": [
+      "Tang"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Brett Wick",
+     "aliases": [
+      "Wick"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rachel Roberts",
+     "aliases": [
+      "Roberts"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ari Stern",
+     "aliases": [
+      "Stern"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "John E. McCarthy",
+     "aliases": [
+      "McCarthy",
+      "John McCarthy"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gregory Knese",
+     "aliases": [
+      "Knese"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Augusto Medeiros da Rosa",
+     "aliases": [
+      "Medeiros",
+      "da Rosa",
+      "Gus Medeiros",
+      "Gus Medeiros da Rosa",
+      "Augusto Medeiros"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Kathryn Hynes",
+     "aliases": [
+      "Hynes",
+      "Mairin Hynes",
+      "Kathryn Mairin Hynes"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Manel Errando",
+     "aliases": [
+      "Errando"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Reza Khanbabaie",
+     "aliases": [
+      "Khanbabaie"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Erik Henriksen",
+     "aliases": [
+      "Henriksen"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wilhelm Cruz",
+     "aliases": [
+      "Cruz"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Barbara Kunkel",
+     "aliases": [
+      "Kunkel"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Elise Walck-Shannon",
+     "aliases": [
+      "Walck-Shannon",
+      "Walck Shannon"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kathy Hafer",
+     "aliases": [
+      "Hafer"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Craig Smith",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Anthony Smith",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Eleanor Pardini",
+     "aliases": [
+      "Pardini"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jonathan Losos",
+     "aliases": [
+      "Losos"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Stan Braude",
+     "aliases": [
+      "Braude"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Heather Barton",
+     "aliases": [
+      "Barton"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Corey Westfall",
+     "aliases": [
+      "Westfall"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joan Strassmann",
+     "aliases": [
+      "Strassmann"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "David Queller",
+     "aliases": [
+      "Queller"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Himadri Pakrasi",
+     "aliases": [
+      "Pakrasi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tim Bono",
+     "aliases": [
+      "Bono"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Emily Cohen-Shikora",
+     "aliases": [
+      "Cohen-Shikora",
+      "Cohen Shikora",
+      "Cohenshikora"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "John Nestojko",
+     "aliases": [
+      "Nestojko"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Brian Bergstrom",
+     "aliases": [
+      "Bergstrom"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Mitchell Sommers",
+     "aliases": [
+      "Sommers"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Zachariah Reagh",
+     "aliases": [
+      "Reagh"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jeffrey M. Zacks",
+     "aliases": [
+      "Zacks",
+      "Jeffrey Zacks"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Seanna Leath",
+     "aliases": [
+      "Leath"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Leonard Green",
+     "aliases": [
+      "Green"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Andrew C. Butler",
+     "aliases": [
+      "Butler",
+      "Andrew Butler"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lori Markson",
+     "aliases": [
+      "Markson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kristin Van Engen",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Renee Thompson",
+     "aliases": [
+      "Thompson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joshua Jackson",
+     "aliases": [
+      "Jackson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Henry Roediger",
+     "aliases": [
+      "Roediger",
+      "Roddy Roediger"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Doug Shook",
+     "aliases": [
+      "Shook"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Dennis Cosgrove",
+     "aliases": [
+      "Cosgrove"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Todd Sproull",
+     "aliases": [
+      "Sproull"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Ian Bogost",
+     "aliases": [
+      "Bogost"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Marion Neumann",
+     "aliases": [
+      "Neumann"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Bill Siever",
+     "aliases": [
+      "Siever"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jonathan Shidal",
+     "aliases": [
+      "Shidal"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sara Nurollahian",
+     "aliases": [
+      "Nurollahian"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "David Ferry",
+     "aliases": [
+      "Ferry"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kate Holdener",
+     "aliases": [
+      "Holdener"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Steve Cole",
+     "aliases": [
+      "Cole"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "William Yeoh",
+     "aliases": [
+      "Yeoh"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jeff Krampf",
+     "aliases": [
+      "Krampf"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Louis Woodhams",
+     "aliases": [
+      "Woodhams"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jessica Wagenseil",
+     "aliases": [
+      "Wagenseil"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joseph Klaesner",
+     "aliases": [
+      "Klaesner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dennis Barbour",
+     "aliases": [
+      "Barbour"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Janie Brennan",
+     "aliases": [
+      "Brennan"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ray Ehrhard",
+     "aliases": [
+      "Ehrhard"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kristen Wyckoff",
+     "aliases": [
+      "Wyckoff"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vijay Ramani",
+     "aliases": [
+      "Ramani"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sandra Matteucci",
+     "aliases": [
+      "Matteucci"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Aaron Bobick",
+     "aliases": [
+      "Bobick"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Colin Bassett",
+     "aliases": [
+      "Bassett"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kasey Grady",
+     "aliases": [
+      "Grady"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Matthew Shipe",
+     "aliases": [
+      "Shipe"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Gerald Early",
+     "aliases": [
+      "Early"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Erin Finneran",
+     "aliases": [
+      "Finneran"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Heather McPherson",
+     "aliases": [
+      "McPherson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gabi Kirilloff",
+     "aliases": [
+      "Kirilloff"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phillip Maciak",
+     "aliases": [
+      "Maciak"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "William J. Maxwell",
+     "aliases": [
+      "Maxwell",
+      "William Maxwell"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bethany Daniels",
+     "aliases": [
+      "Daniels"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Abram Van Engen",
+     "aliases": [
+      "Van Engen"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joe Loewenstein",
+     "aliases": [
+      "Loewenstein"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Julia A. Walker",
+     "aliases": [
+      "Walker",
+      "Julia Walker"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Danielle Dutton",
+     "aliases": [
+      "Dutton"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Martin Riker",
+     "aliases": [
+      "Riker"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vincent Sherry",
+     "aliases": [
+      "Sherry"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jami Ake",
+     "aliases": [
+      "Ake"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "William Bubelis",
+     "aliases": [
+      "Bubelis"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lance Jenott",
+     "aliases": [
+      "Jenott"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nathaniel B. Jones",
+     "aliases": [
+      "Jones",
+      "Nathaniel Jones"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sowande' Mustakeem",
+     "aliases": [
+      "Mustakeem"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Peter Kastor",
+     "aliases": [
+      "Kastor"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Christine Johnson",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dave Walsh",
+     "aliases": [
+      "Walsh"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Andrew Martin",
+     "aliases": [
+      "Martin",
+      "Chancellor Martin",
+      "Andrew D. Martin"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Anne Baril",
+     "aliases": [
+      "Baril"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kit Wellman",
+     "aliases": [
+      "Wellman"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jason Gardner",
+     "aliases": [
+      "Gardner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Carly Wayne",
+     "aliases": [
+      "Wayne"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Guillermo Rosas",
+     "aliases": [
+      "Rosas"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Zachary Bowersox",
+     "aliases": [
+      "Bowersox"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Frank Lovett",
+     "aliases": [
+      "Lovett"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Betsy Sinclair",
+     "aliases": [
+      "Sinclair"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jacob Montgomery",
+     "aliases": [
+      "Montgomery"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jake Rosenfeld",
+     "aliases": [
+      "Rosenfeld"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Adia Harvey Wingfield",
+     "aliases": [
+      "Wingfield",
+      "Adia Wingfield",
+      "Harvey Wingfield"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Yannick Coenders",
+     "aliases": [
+      "Coenders"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "David Strait",
+     "aliases": [
+      "Strait"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tristram R. Kidder",
+     "aliases": [
+      "Kidder",
+      "Tristram Kidder",
+      "TR Kidder"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shanti Parikh",
+     "aliases": [
+      "Parikh"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Thomas Cody Prang",
+     "aliases": [
+      "Prang",
+      "Cody Prang",
+      "Thomas Prang"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bret Gustafson",
+     "aliases": [
+      "Gustafson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael E. Wysession",
+     "aliases": [
+      "Wysession",
+      "Michael Wysession"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jennifer R. Smith",
+     "aliases": [
+      "Smith",
+      "Jennifer Smith",
+      "Jen Smith"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Maria Canon",
+     "aliases": [
+      "Canon"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Emilie McHugh Rivers",
+     "aliases": [
+      "Rivers",
+      "Emilie Rivers",
+      "McHugh Rivers"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Grace Junhui Yan Johnson",
+     "aliases": [
+      "Grace Johnson",
+      "Grace Yan Johnson"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lisa Gilbert",
+     "aliases": [
+      "Gilbert"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michelle Purdy",
+     "aliases": [
+      "Purdy"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Amanda Carey",
+     "aliases": [
+      "Carey"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mijeong Kim",
+     "aliases": [
+      "Kim"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lynne Tatlock",
+     "aliases": [
+      "Tatlock"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rebecca Messbarger",
+     "aliases": [
+      "Messbarger"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Paolo Scartoni",
+     "aliases": [
+      "Scartoni"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Katherine Kerschen",
+     "aliases": [
+      "Kerschen"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nicole Svobodny",
+     "aliases": [
+      "Svobodny"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tabea Alexa Linhard",
+     "aliases": [
+      "Linhard",
+      "Tabea Linhard"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Liberty Vittert",
+     "aliases": [
+      "Vittert"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jon Bogard",
+     "aliases": [
+      "Bogard"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Doug Villhard",
+     "aliases": [
+      "Villhard"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Andrew Gray",
+     "aliases": [
+      "Gray"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Elanor F. Williams",
+     "aliases": [
+      "Williams",
+      "Elanor Williams"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael Wall",
+     "aliases": [
+      "Wall"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jian Cai",
+     "aliases": [
+      "Cai"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Brett Green",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Todd Gormley",
+     "aliases": [
+      "Gormley"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Meghan Kirkwood",
+     "aliases": [
+      "Kirkwood"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jamie Adams",
+     "aliases": [
+      "Adams"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Heidi Aronson Kolk",
+     "aliases": [
+      "Kolk",
+      "Heidi Kolk"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kelley Van Dyck Murphy",
+     "aliases": [
+      "Murphy",
+      "Kelley Murphy",
+      "Van Dyck Murphy"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michelle L. Hauk",
+     "aliases": [
+      "Hauk",
+      "Michelle Hauk"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Petra Kempf",
+     "aliases": [
+      "Kempf"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shreyas R. Krishnan",
+     "aliases": [
+      "Krishnan",
+      "Shreyas Krishnan"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Josh Azzarella",
+     "aliases": [
+      "Azzarella"
+     ],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "courses",
+   "prompt": "Name a famous or notoriously hard WashU course.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://bulletin.wustl.edu/about/course-numbering/",
+    "https://sunrise.wustl.edu/?p=2928",
+    "https://bulletin.wustl.edu/undergrad/artsci/chemistry/",
+    "https://bulletin.wustl.edu/undergrad/artsci/mathematics/",
+    "https://bulletin.wustl.edu/undergrad/artsci/physics/",
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/undergrad/artsci/biology/",
+    "https://bulletin.wustl.edu/undergrad/artsci/psychologicalandbrainsciences/",
+    "https://bulletin.wustl.edu/undergrad/artsci/economics/",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/college-writing/",
+    "https://bulletin.wustl.edu/undergrad/engineering/mechanical-engineering-materials-science/",
+    "https://bulletin.wustl.edu/undergrad/business/requirements/",
+    "https://bulletin.wustl.edu/undergrad/artsci/philosophy/",
+    "https://sites.wustl.edu/organicchemistry/home/courseinfo/",
+    "https://www.studlife.com/forum/2025/12/10/counterpoint-weed-out-classes-fail-students",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/09/06/dont-be-afraid-to-study-stem-advice-from-a-sophomore-on-freshman-pre-med-courses",
+    "https://www.studlife.com/scene/2026/09/30/save-me-scene-surviving-general-chemistry",
+    "https://artsci.washu.edu/ampersand/general-chemistry-offers-new-course-sequence-welcomes-new-personnel",
+    "https://www.studlife.com/forum/2024/10/11/staff-editorial-our-spring-2025-course-recommendations",
+    "https://math.washu.edu/syllabi-archive",
+    "https://www.studlife.com/news/2020/04/15/arts-sciences-investigates-physics-192-academic-integrity-breach",
+    "https://www.studlife.com/forum/2025/04/10/staff-editorial-our-fall-2025-course-recommendations",
+    "https://classes.engineering.wustl.edu/2019/spring/cse247",
+    "https://summersession.washu.edu/node/13480",
+    "https://psychweb.wustl.edu/courses/wucrsl/L33/100B/SP2019",
+    "https://economics.washu.edu/majors-and-minors-economics",
+    "https://artsci.wustl.edu/praxis-program",
+    "https://courses.wustl.edu/CourseInfo.aspx?sch=B&dept=B53&crs=100"
+   ],
+   "answers": [
+    {
+     "name": "Organic Chemistry",
+     "aliases": [
+      "orgo",
+      "o-chem",
+      "ochem",
+      "organic chem",
+      "Chem 261",
+      "Chem 262",
+      "CHEM 2561",
+      "CHEM 2562",
+      "CHEM 2501",
+      "CHEM 2502"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "General Chemistry",
+     "aliases": [
+      "gen chem",
+      "Chem 111",
+      "Chem 111A",
+      "Chem 112",
+      "Chem 112A",
+      "CHEM 1701",
+      "CHEM 1702"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Principles of General Chemistry",
+     "aliases": [
+      "Chem 105",
+      "Chem 106",
+      "CHEM 1601",
+      "CHEM 1602"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Calculus III",
+     "aliases": [
+      "Calc 3",
+      "Calc III",
+      "Calculus 3",
+      "Math 233",
+      "MATH 2130"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Calculus I / II",
+     "aliases": [
+      "Calculus I",
+      "Calculus II",
+      "Calc 1",
+      "Calc 2",
+      "Calc I",
+      "Calc II",
+      "Math 131",
+      "Math 132",
+      "MATH 1510",
+      "MATH 1520"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Physics I / II",
+     "aliases": [
+      "intro physics",
+      "Physics I",
+      "Physics II",
+      "Physics 191",
+      "Physics 192"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Physics 197 / 198",
+     "aliases": [
+      "Physics 197",
+      "Physics 198",
+      "Focused Physics",
+      "PHYSICS 1760",
+      "PHYSICS 1762",
+      "PHYSICS 1980"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Introduction to Computer Science",
+     "aliases": [
+      "Intro to CS",
+      "Intro to Computer Science",
+      "CSE 131",
+      "CSE 1301"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Data Structures and Algorithms",
+     "aliases": [
+      "DSA",
+      "Data Structures",
+      "CSE 247",
+      "CSE 2407"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Introduction to Computer Engineering",
+     "aliases": [
+      "CSE 1302"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Logic and Discrete Mathematics",
+     "aliases": [
+      "discrete",
+      "discrete math",
+      "CSE 2400"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Rapid Prototype Development and Creative Programming",
+     "aliases": [
+      "Rapid Prototype",
+      "CSE 3300"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Analysis of Algorithms",
+     "aliases": [
+      "algos",
+      "CSE 3407"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Principles of Biology I / II",
+     "aliases": [
+      "intro bio",
+      "Bio 2960",
+      "Bio 2970",
+      "BIOL 2960",
+      "BIOL 2970"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Introduction to Psychology",
+     "aliases": [
+      "intro psych",
+      "Psych 100B",
+      "PSYCH 1000"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Introduction to Microeconomics",
+     "aliases": [
+      "intro micro",
+      "Econ 1011",
+      "ECON 1501"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Introduction to Macroeconomics",
+     "aliases": [
+      "intro macro",
+      "Econ 1021",
+      "ECON 1502"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "College Writing",
+     "aliases": [
+      "first-year writing",
+      "CWP"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Individual in a Managerial Environment",
+     "aliases": [
+      "IME",
+      "MGT 100",
+      "MGT 1000"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dynamics",
+     "aliases": [
+      "MEMS 2520"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Statics and Mechanics of Materials",
+     "aliases": [
+      "statics",
+      "MEMS 2510"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Physical Chemistry",
+     "aliases": [
+      "p-chem",
+      "pchem",
+      "CHEM 4010",
+      "CHEM 4020"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Principles of Financial Accounting",
+     "aliases": [
+      "financial accounting",
+      "ACCT 2610"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Elementary Probability and Statistics",
+     "aliases": [
+      "intro stats",
+      "SDS 2020"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Present Moral Problems",
+     "aliases": [
+      "PMP",
+      "PHIL 1060"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phage Hunters",
+     "aliases": [
+      "Ampersand: Phage Hunters",
+      "BIOL 1910"
+     ],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "buildings",
+   "prompt": "Name a building on WashU's Danforth Campus.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://washu.edu/app/uploads/2024/09/Danforth-Campus-Map.pdf",
+    "https://source.washu.edu/?p=71724",
+    "https://source.washu.edu/2016/09/gary-m-sumers-recreation-center-open-oct-29/",
+    "https://students.washu.edu/2026/11/04/sumers-rec-10/",
+    "https://www.studlife.com/news/2018/08/23/house-5-opens-as-hamsini-living-learning-community",
+    "https://source.washu.edu/?p=312289",
+    "https://source.washu.edu/2019/10/east-end-transformation-dedicated/",
+    "https://cse.washu.edu/about/",
+    "https://washudining.sodexomyway.com/en-us/stations/bears-den"
+   ],
+   "answers": [
+    {
+     "name": "Brookings Hall",
+     "aliases": [
+      "Brookings"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Danforth University Center",
+     "aliases": [
+      "the DUC",
+      "DUC"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Olin Library",
+     "aliases": [
+      "Olin",
+      "Olin Lib"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Graham Chapel",
+     "aliases": [],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Mallinckrodt Center",
+     "aliases": [
+      "Mallinckrodt",
+      "Mallinckrodt Student Center"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Sumers Recreation Center",
+     "aliases": [
+      "Sumers",
+      "the Rec",
+      "Sumers Rec",
+      "Gary M. Sumers Recreation Center"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Zetcher House",
+     "aliases": [
+      "Zetcher",
+      "South 40 House",
+      "Bear's Den",
+      "BD"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Francis Olympic Field",
+     "aliases": [
+      "Francis Field"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Seigle Hall",
+     "aliases": [
+      "Seigle"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Simon Hall",
+     "aliases": [
+      "Simon"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Knight Hall",
+     "aliases": [
+      "Knight"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Bauer Hall",
+     "aliases": [
+      "Bauer"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "McKelvey Hall",
+     "aliases": [
+      "McKelvey"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jubel Hall",
+     "aliases": [
+      "Jubel"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Weil Hall",
+     "aliases": [
+      "Weil"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Hillman Hall",
+     "aliases": [
+      "Hillman"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Eads Hall",
+     "aliases": [
+      "Eads"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Cupples Hall",
+     "aliases": [
+      "Cupples",
+      "Cupples I",
+      "Cupples II",
+      "Cupples 1",
+      "Cupples 2",
+      "Cupples I Hall",
+      "Cupples II Hall"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Wrighton Hall",
+     "aliases": [
+      "Wrighton",
+      "Lab Sciences",
+      "Laboratory Sciences Building"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Kemper Art Museum",
+     "aliases": [
+      "Kemper",
+      "Mildred Lane Kemper",
+      "Mildred Lane Kemper Art Museum"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Holmes Lounge",
+     "aliases": [
+      "Holmes"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Athletic Complex",
+     "aliases": [
+      "the AC",
+      "Francis Gym"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "January Hall",
+     "aliases": [
+      "January"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Rebstock Hall",
+     "aliases": [
+      "Rebstock"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Louderman Hall",
+     "aliases": [
+      "Louderman"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "McDonnell Hall",
+     "aliases": [
+      "McDonnell"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Somers Family Hall",
+     "aliases": [
+      "psych building"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Lopata Hall",
+     "aliases": [
+      "Lopata"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jolley Hall",
+     "aliases": [
+      "Jolley"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Urbauer Hall",
+     "aliases": [
+      "Urbauer"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Whitaker Hall",
+     "aliases": [
+      "Whitaker"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Green Hall",
+     "aliases": [
+      "Preston M. Green Hall"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Brown Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Busch Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Ridgley Hall",
+     "aliases": [
+      "Ridgley"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Bixby Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Givens Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Steinberg Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Walker Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Sumers Welcome Center",
+     "aliases": [
+      "Welcome Center"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Schnuck Pavilion",
+     "aliases": [
+      "Schnuck"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Anheuser-Busch Hall",
+     "aliases": [
+      "AB Hall",
+      "the law school"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Edison Theatre",
+     "aliases": [
+      "Edison"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Risa Commons",
+     "aliases": [
+      "Risa Zwerling Wrighton Commons",
+      "College Hall"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Village House",
+     "aliases": [
+      "the Village"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Village East",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Millbrook Apartments",
+     "aliases": [
+      "Millbrook"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Lopata House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Hamsini House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "University Drive Apartments",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Beaumont House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Danforth House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Dardick House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Dauten House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Eliot House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Gregg House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Hitzeman House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Hurd House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Koenig House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Lee House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Lien House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Liggett House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Mudd House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Myers House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Nemerov House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Park House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Rutledge House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Shanedling House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Shepley House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Umrath House",
+     "aliases": [
+      "Umrath"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Wheeler House",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Duncker Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Umrath Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Women's Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tao Tennis Center",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "East End Garage",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Life Sciences Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rudolph Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Compton Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Crow Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wilson Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bryan Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sever Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Goldfarb Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "McMillan Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Music Classroom Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gaylord Music Library",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alumni House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Stix House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Harbison House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Whittemore House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Academy Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Millbrook Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bayer Laboratory",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Busch Laboratory",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "McMillen Laboratory",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Radiochemistry Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Cyclotron Building",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Power Plant",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Beaumont Pavilion",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Blewett Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tietjens Hall",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "commencement",
+   "prompt": "Name a WashU Commencement speaker since 2014.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://libguides.wustl.edu/wustl-commencement/speakers",
+    "https://source.washu.edu/2026/03/andy-cohen-to-give-washus-165th-commencement-address/",
+    "https://source.washu.edu/2025/03/simone-biles-to-give-washus-164th-commencement-address/",
+    "https://source.washu.edu/2024/03/jennifer-coolidge-to-give-washus-163rd-commencement-address/",
+    "https://source.washu.edu/2023/04/sterling-k-brown-to-give-washus-162nd-commencement-address/",
+    "https://commencement.washu.edu/app/uploads/2020/06/COMM-11712-May-Commencement-program-2022.pdf",
+    "https://source.washu.edu/2021/05/kareem-abdul-jabbars-address-to-the-class-of-2021/"
+   ],
+   "answers": [
+    {
+     "name": "Andy Cohen",
+     "aliases": [
+      "Cohen"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Simone Biles",
+     "aliases": [
+      "Biles",
+      "Simone"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Jennifer Coolidge",
+     "aliases": [
+      "Coolidge"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Sterling K. Brown",
+     "aliases": [
+      "Sterling Brown",
+      "Brown"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Mae Jemison",
+     "aliases": [
+      "Mae C. Jemison",
+      "Dr. Mae Jemison",
+      "Jemison"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kareem Abdul-Jabbar",
+     "aliases": [
+      "Kareem",
+      "Abdul-Jabbar"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Julie Gerberding",
+     "aliases": [
+      "Dr. Gerberding",
+      "Gerberding"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael R. Bloomberg",
+     "aliases": [
+      "Michael Bloomberg",
+      "Mike Bloomberg",
+      "Bloomberg"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Anne-Marie Slaughter",
+     "aliases": [
+      "Slaughter"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Anna Quindlen",
+     "aliases": [
+      "Quindlen"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "John R. Lewis",
+     "aliases": [
+      "John Lewis",
+      "Rep. John Lewis",
+      "Lewis"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Ken Burns",
+     "aliases": [
+      "Burns"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tony La Russa",
+     "aliases": [
+      "La Russa",
+      "LaRussa",
+      "Tony LaRussa"
+     ],
+     "tier": "senior"
+    }
+   ]
+  },
+  {
+   "id": "alumni",
+   "prompt": "Name a famous WashU alum or former student.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://source.washu.edu/2019/09/the-problem-solver-2/",
+    "https://source.washu.edu/2019/01/new-era-in-engineering-to-begin-at-washington-university/",
+    "https://source.washu.edu/?p=233211",
+    "https://www.studlife.com/scene/2024/02/29/remembering-harold-ramis-a-washu-icons-journey-from-campus-to-comedy-stardom",
+    "https://source.washu.edu/2026/03/all-the-way-to-the-show/",
+    "https://www.studlife.com/sports/2025/09/18/caleb-durbin-heading-to-the-playoffs-is-one-happy-brewer",
+    "https://source.washu.edu/2021/10/tennessee-williams-vs-st-louis/",
+    "https://source.washu.edu/2007/11/actor-sarsgaard-to-speak-on-campus-nov-8/",
+    "https://www.studlife.com/scene/2009/04/24/improv-groups-bringing-the-funny-to-wash-u",
+    "https://samfoxschool.washu.edu/the-school/leadership",
+    "https://www.studlife.com/cadenza/2010/10/18/meet-the-jackasses-who-will-make-you-laugh",
+    "https://source.washu.edu/2024/04/arts-sciences-presents-alumni-deans-awards/",
+    "https://artsci.washu.edu/node/24202",
+    "https://source.washu.edu/2019/06/meet-washu-alum-morgan-debaun/",
+    "https://source.washu.edu/2022/08/learning-from-the-best/",
+    "https://source.wustl.edu/2010/05/olin-alumni-to-share-wisdom-with-2010-graduates/",
+    "https://olin.washu.edu/about/leadership/national-council-members.php",
+    "https://source.washu.edu/2017/04/law-alum-becomes-deputy-director-of-fbi/",
+    "https://artsci.washu.edu/ampersand/power-city",
+    "https://source.washu.edu/2022/02/good-as-gold-2/",
+    "https://source.washu.edu/2024/12/full-speed-ahead/",
+    "https://law.washu.edu/news/washu-law-alum-christian-menefee-sworn-in-to-u-s-house-following-special-election-win/",
+    "https://source.washu.edu/2012/03/pulitzer-prizewinning-cartoonist-alum-mike-peters-to-deliver-commencement-address/",
+    "https://source.washu.edu/2014/10/washington-university-alum-shares-nobel-prize-in-chemistry/",
+    "https://olin.washu.edu/about/news-and-media/news/2024/04/students-get-whirlwind-tour-of-sports-organizations.php",
+    "https://source.washu.edu/2016/06/quiz-st-louis-walk-fame/"
+   ],
+   "answers": [
+    {
+     "name": "Jim McKelvey",
+     "aliases": [
+      "McKelvey"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Harold Ramis",
+     "aliases": [
+      "Ramis"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Caleb Durbin",
+     "aliases": [
+      "Durbin"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Tennessee Williams",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Peter Sarsgaard",
+     "aliases": [
+      "Sarsgaard"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jeff Tremaine",
+     "aliases": [
+      "Tremaine"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Rochelle Walensky",
+     "aliases": [
+      "Walensky"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Morgan DeBaun",
+     "aliases": [
+      "DeBaun"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "David Rogier",
+     "aliases": [
+      "Rogier"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Avram Glazer",
+     "aliases": [
+      "Avie Glazer",
+      "Glazer"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Andrew McCabe",
+     "aliases": [
+      "McCabe"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Quinton Lucas",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Kendall Gretsch",
+     "aliases": [
+      "Gretsch"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Christian Menefee",
+     "aliases": [
+      "Menefee"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ryan Loutos",
+     "aliases": [
+      "Loutos"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mike Peters",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "W. E. Moerner",
+     "aliases": [
+      "William Moerner",
+      "WE Moerner",
+      "Moerner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Julie Uhrman",
+     "aliases": [
+      "Uhrman"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dave Garroway",
+     "aliases": [
+      "Garroway"
+     ],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "loop",
+   "prompt": "Name a restaurant or shop on the Delmar Loop.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://visittheloop.com/explore",
+    "https://visittheloop.com/eat-drink",
+    "https://visittheloop.com/business/blueberry-hill-restaurant-music-club",
+    "https://visittheloop.com/business/corner-17",
+    "https://visittheloop.com/business/pin-up-bowl",
+    "https://www.fitzsrootbeer.com/",
+    "https://www.stlpr.org/economy-business/2026-07-01/st-louis-restaurants-opened-closed-june-2026",
+    "https://www.studlife.com/scene/stepping-out/2013/08/22/stepping-out-corner-17",
+    "https://explorestlouis.com/top-five-st-louis-signature-foods"
+   ],
+   "answers": [
+    {
+     "name": "Blueberry Hill",
+     "aliases": [
+      "Blueberry Hill Restaurant & Music Club"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Fitz's",
+     "aliases": [
+      "Fitz's Root Beer",
+      "Fitz's American Grill & Bottling Works"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Corner 17",
+     "aliases": [
+      "Corner Seventeen"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Salt + Smoke",
+     "aliases": [
+      "Salt and Smoke"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Seoul Taco",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Insomnia Cookies",
+     "aliases": [
+      "Insomnia"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Ben & Jerry's",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Ranoush",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Nudo House",
+     "aliases": [
+      "Nudo"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sakatanoya Revolving Sushi",
+     "aliases": [
+      "Sakatanoya",
+      "the conveyor-belt sushi place"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kishimoto Mendo",
+     "aliases": [
+      "Kishimoto"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Katsuya",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sumo",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "G-san kitchen",
+     "aliases": [
+      "G-san"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "K-Bop",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Dumplings Plus",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Zhanglala Beef Noodle",
+     "aliases": [
+      "Zhanglala"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Movoc Hot Pot",
+     "aliases": [
+      "Movoc"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Umami Seasons Hotpot",
+     "aliases": [
+      "Umami Seasons"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Si Kao Life Chinese BBQ",
+     "aliases": [
+      "Si Kao Life"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vegas Wok",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Yan Wu House Chop Suey",
+     "aliases": [
+      "Yan Wu"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Noodle Story",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fork & Stix",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Thai Country Cafe",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Thai Gai Yang Cafe",
+     "aliases": [
+      "Thai Gai Yang"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gokul Indian Restaurant",
+     "aliases": [
+      "Gokul"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Turmeric",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gol Bowl",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Milano Kabob",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gyro House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Africana",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Amigo Sole",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "El Maguey Mexican Restaurant",
+     "aliases": [
+      "El Maguey"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Paris Banh Mi",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Soul 2 Soul",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vails Brothers Shrimp Chicken & Fish",
+     "aliases": [
+      "Vails Brothers"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Eclipse Restaurant",
+     "aliases": [
+      "Eclipse"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "UpLate",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Brew Bites",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kingside Express",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Euphoria Kitchen & Kocktails",
+     "aliases": [
+      "Euphoria"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nobu's",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Papa Johns",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "TOUS les JOURS",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Bridge Bread Bakery",
+     "aliases": [
+      "Bridge Bread"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Blueprint Coffee",
+     "aliases": [
+      "Blueprint"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Meshuggah Café",
+     "aliases": [
+      "Meshuggah"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "MOTW Coffee",
+     "aliases": [
+      "MOTW"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "OME Café",
+     "aliases": [
+      "OME"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "CHA i ENJOY",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sips",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rooftop Twilight Room",
+     "aliases": [
+      "Twilight Room",
+      "the Moonrise rooftop"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Passport Cocktail and Wine Bar",
+     "aliases": [
+      "Passport"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Moonrise Hotel",
+     "aliases": [
+      "Moonrise"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Palomino Lounge",
+     "aliases": [
+      "Palomino"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jekyll & Hyde",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "W Karaoke Lounge",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vintage Vinyl",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Wizard's Wagon",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Subterranean Books",
+     "aliases": [
+      "Subterranean"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Avalon Exchange",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "found. vintage",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Silver Lady",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Baked T's",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sunshine Daydream",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "United Provisions",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Pitaya",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Savvi Formalwear",
+     "aliases": [
+      "Savvi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "CVS",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "The Pageant",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Delmar Hall",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Tivoli Theatre",
+     "aliases": [
+      "the Tivoli",
+      "Tivoli Theater"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Pin-Up Bowl",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Claws Out",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "stlfood",
+   "prompt": "Name a classic St. Louis food.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://explorestlouis.com/top-five-st-louis-signature-foods",
+    "https://en.wikipedia.org/wiki/Cuisine_of_St._Louis",
+    "https://everydaywanderer.com/famous-st-louis-foods",
+    "https://sites.wustl.edu/diso202021/items/type/life-in-the-lou/food/st-louis-quirks",
+    "https://www.guspretzels.com/",
+    "https://www.teddrewes.com/history/"
+   ],
+   "answers": [
+    {
+     "name": "Toasted ravioli",
+     "aliases": [
+      "T-ravs",
+      "T-rav",
+      "toasted ravs",
+      "fried ravioli"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Gooey butter cake",
+     "aliases": [
+      "gooey butter",
+      "gooey cake"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "St. Louis-style pizza",
+     "aliases": [
+      "Imo's pizza",
+      "St. Louis pizza",
+      "square-cut pizza",
+      "thin crust with Provel"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Provel",
+     "aliases": [
+      "Provel cheese"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Frozen custard concrete",
+     "aliases": [
+      "concrete",
+      "Ted Drewes concrete",
+      "frozen custard",
+      "Ted Drewes"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "St. Louis-style ribs",
+     "aliases": [
+      "St. Louis ribs",
+      "St. Louis cut ribs"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "St. Paul sandwich",
+     "aliases": [
+      "St. Paul"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Slinger",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Pork steak",
+     "aliases": [
+      "BBQ pork steak",
+      "pork steaks"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Gerber sandwich",
+     "aliases": [
+      "Gerber"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Red Hot Riplets",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mayfair dressing",
+     "aliases": [
+      "Mayfair salad dressing"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "St. Louis-style Italian salad",
+     "aliases": [
+      "house salad with Provel"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gus' Pretzels",
+     "aliases": [
+      "Gus' pretzel",
+      "pretzel sticks"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Baked mostaccioli",
+     "aliases": [
+      "mostaccioli",
+      "mostaccioli casserole"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bionic apples",
+     "aliases": [
+      "bionic apple"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lion's Choice roast beef",
+     "aliases": [
+      "Lion's Choice"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Fitz's root beer float",
+     "aliases": [
+      "Fitz's root beer"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Straub's chicken salad",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lenten fish fry",
+     "aliases": [
+      "fish fry"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bagels sliced like bread",
+     "aliases": [
+      "Bread Co. bagel"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chop suey",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "forestpark",
+   "prompt": "Name an attraction in Forest Park.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.forestparkforever.org/park-attractions",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/institutions.cfm",
+    "https://www.stlpr.org/show/st-louis-on-the-air/2026-11-30/steinberg-skating-rink-reopens-forest-park-the-glade"
+   ],
+   "answers": [
+    {
+     "name": "Saint Louis Zoo",
+     "aliases": [
+      "St. Louis Zoo",
+      "the zoo"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Saint Louis Art Museum",
+     "aliases": [
+      "SLAM",
+      "St. Louis Art Museum",
+      "the art museum"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Saint Louis Science Center",
+     "aliases": [
+      "St. Louis Science Center",
+      "Science Center"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "James S. McDonnell Planetarium",
+     "aliases": [
+      "the Planetarium",
+      "McDonnell Planetarium"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Missouri History Museum",
+     "aliases": [
+      "History Museum",
+      "MoHist"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Muny",
+     "aliases": [
+      "Muny"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Art Hill",
+     "aliases": [],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Grand Basin",
+     "aliases": [
+      "Emerson Grand Basin"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Apotheosis of St. Louis",
+     "aliases": [
+      "the Saint Louis statue",
+      "King Louis IX statue",
+      "the statue on Art Hill"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Jewel Box",
+     "aliases": [
+      "Jewel Box"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Steinberg Skating Rink",
+     "aliases": [
+      "Steinberg",
+      "Steinberg Rink",
+      "the ice rink"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Glade",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Boathouse",
+     "aliases": [
+      "Boathouse",
+      "Boathouse Restaurant",
+      "Post-Dispatch Lake paddle boats"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "World's Fair Pavilion",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Shakespeare Festival St. Louis",
+     "aliases": [
+      "Shakespeare in the Park",
+      "Shakespeare Festival"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Dennis & Judith Jones Visitor and Education Center",
+     "aliases": [
+      "Visitor Center",
+      "Forest Perk Café"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Cascades",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pagoda Circle",
+     "aliases": [
+      "Nathan Frank Bandstand",
+      "the Bandstand",
+      "Pagoda Lake"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kennedy Forest",
+     "aliases": [
+      "John F. Kennedy Memorial Forest"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Anne O'C. Albrecht Nature Playscape",
+     "aliases": [
+      "Nature Playscape"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Cabanne House",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dwight Davis Tennis Center",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Probstein Golf Course",
+     "aliases": [
+      "Norman K. Probstein Golf Course"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Highlands Golf & Tennis Center",
+     "aliases": [
+      "The Highlands"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Post-Dispatch Lake",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jefferson Lake",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Thomas Jefferson Statue",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "neighborhoods",
+   "prompt": "Name a St. Louis neighborhood.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.stlouis-mo.gov/neighborhoods/index.cfm",
+    "https://sites.wustl.edu/diso202021/items/type/life-in-the-lou/stl-neighborhoods",
+    "https://thegrovestl.com/about",
+    "https://www.cherokeestreet.com/",
+    "https://en.wikipedia.org/wiki/Clayton,_Missouri",
+    "https://www.ucitymo.org/",
+    "https://www.maplewoodmo.gov/",
+    "https://en.wikipedia.org/wiki/Neighborhoods_of_St._Louis"
+   ],
+   "answers": [
+    {
+     "name": "Central West End",
+     "aliases": [
+      "CWE"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "The Hill",
+     "aliases": [],
+     "tier": "freshman"
+    },
+    {
+     "name": "Soulard",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Downtown",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Tower Grove South",
+     "aliases": [
+      "Tower Grove",
+      "TGS"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Tower Grove East",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Lafayette Square",
+     "aliases": [
+      "Laf Square"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Benton Park",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Shaw",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Skinker DeBaliviere",
+     "aliases": [
+      "DeBaliviere"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "DeBaliviere Place",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Forest Park Southeast",
+     "aliases": [
+      "FPSE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Botanical Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Midtown",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Fox Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "St. Louis Hills",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Carondelet",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dutchtown",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bevo Mill",
+     "aliases": [
+      "Bevo"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Compton Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Ville",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Old North St. Louis",
+     "aliases": [
+      "Old North"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Clayton-Tamm",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hi Pointe",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Gate District",
+     "aliases": [
+      "Gate District"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Covenant Blu Grand Center",
+     "aliases": [
+      "Grand Center"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Downtown West",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jeff-Vander-Lou",
+     "aliases": [
+      "JVL"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Clifton Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Franz Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wydown Skinker",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Cheltenham",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kings Oak",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Southwest Garden",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Holly Hills",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Princeton Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lindenwood Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Marine Villa",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "McKinley Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gravois Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Benton Park West",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mount Pleasant",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Patch",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Boulevard Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Southampton",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "LaSalle Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Peabody Darst Webbe",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Columbus Square",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Carr Square",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Near North Riverfront",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "North Riverfront",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "St. Louis Place",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fairground",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "College Hill",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hyde Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fountain Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lewis Place",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Visitation Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "West End",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Academy",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Greater Ville",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vandeventer",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kingsway East",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kingsway West",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wells Goodfellow",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hamilton Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mark Twain",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mark Twain I-70 Industrial",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Walnut Park East",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Walnut Park West",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "North Pointe",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Baden",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Riverview",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "O'Fallon",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "North Hampton",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ellendale",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Penrose",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kosciusko",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tiffany",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Grove",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Cherokee Street",
+     "aliases": [
+      "Cherokee"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dogtown",
+     "aliases": [],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Delmar Loop",
+     "aliases": [
+      "the Loop"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Washington Avenue",
+     "aliases": [
+      "Wash Ave"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "South City",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "North City",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Clayton",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "DeMun",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "University City",
+     "aliases": [
+      "U City"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Maplewood",
+     "aliases": [],
+     "tier": "senior"
+    }
+   ]
+  },
+  {
+   "id": "brands",
+   "prompt": "Name a company or brand founded in St. Louis.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Build-A-Bear_Workshop",
+    "https://en.wikipedia.org/wiki/Anheuser-Busch",
+    "https://en.wikipedia.org/wiki/Panera_Bread",
+    "https://en.wikipedia.org/wiki/Imo%27s_Pizza",
+    "https://www.teddrewes.com/history/",
+    "https://en.wikipedia.org/wiki/Schnucks",
+    "https://en.wikipedia.org/wiki/Enterprise_Holdings",
+    "https://en.wikipedia.org/wiki/Edward_Jones_Investments",
+    "https://en.wikipedia.org/wiki/Nestl%C3%A9_Purina_PetCare",
+    "https://en.wikipedia.org/wiki/Lion%27s_Choice",
+    "https://kaldiscoffee.com/blogs/news/demun-cafe-origin-story",
+    "https://en.wikipedia.org/wiki/Emerson_Electric",
+    "https://en.wikipedia.org/wiki/World_Wide_Technology",
+    "https://en.wikipedia.org/wiki/7_Up",
+    "https://source.washu.edu/2011/06/varsity-tutors-key-to-academic-champions/",
+    "https://en.wikipedia.org/wiki/Schlafly_Beer",
+    "https://en.wikipedia.org/wiki/Express_Scripts",
+    "https://en.wikipedia.org/wiki/Crown_Candy_Kitchen",
+    "https://www.guspretzels.com/",
+    "https://en.wikipedia.org/wiki/Dierbergs_Markets",
+    "https://www.fitzsrootbeer.com/",
+    "https://visittheloop.com/eat-drink"
+   ],
+   "answers": [
+    {
+     "name": "Anheuser-Busch",
+     "aliases": [
+      "AB",
+      "A-B",
+      "Budweiser",
+      "Bud",
+      "Bud Light"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Build-A-Bear Workshop",
+     "aliases": [
+      "Build-A-Bear",
+      "BABW"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Panera Bread",
+     "aliases": [
+      "Panera",
+      "St. Louis Bread Co.",
+      "Bread Co.",
+      "Saint Louis Bread Company"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Imo's Pizza",
+     "aliases": [
+      "Imo's"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Enterprise",
+     "aliases": [
+      "Enterprise Rent-A-Car",
+      "Enterprise Mobility",
+      "Enterprise Holdings"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Purina",
+     "aliases": [
+      "Ralston Purina",
+      "Nestlé Purina"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Edward Jones",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Schnucks",
+     "aliases": [
+      "Schnuck Markets"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Dierbergs",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Ted Drewes",
+     "aliases": [
+      "Ted Drewes Frozen Custard"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Lion's Choice",
+     "aliases": [
+      "Lion's"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Kaldi's Coffee",
+     "aliases": [
+      "Kaldi's"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Emerson",
+     "aliases": [
+      "Emerson Electric"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "World Wide Technology",
+     "aliases": [
+      "WWT"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "7 Up",
+     "aliases": [
+      "7UP",
+      "Seven Up"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Varsity Tutors",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Schlafly",
+     "aliases": [
+      "Schlafly Beer",
+      "Saint Louis Brewery"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Express Scripts",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Crown Candy Kitchen",
+     "aliases": [
+      "Crown Candy"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Gus' Pretzels",
+     "aliases": [
+      "Gus'"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fitz's",
+     "aliases": [
+      "Fitz's Root Beer"
+     ],
+     "tier": "senior"
+    }
+   ]
+  },
+  {
+   "id": "metrolink",
+   "prompt": "Name a MetroLink station.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.metrostlouis.org/metrolink/",
+    "https://www.metrostlouis.org/sports/",
+    "https://en.wikipedia.org/wiki/Skinker_station",
+    "https://en.wikipedia.org/wiki/List_of_MetroLink_stations"
+   ],
+   "answers": [
+    {
+     "name": "Skinker",
+     "aliases": [],
+     "tier": "bearillion"
+    },
+    {
+     "name": "University City-Big Bend",
+     "aliases": [
+      "Big Bend"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Forest Park-DeBaliviere",
+     "aliases": [
+      "Forest Park",
+      "DeBaliviere"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Delmar Loop",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Forsyth",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Clayton",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Central West End",
+     "aliases": [
+      "CWE"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Cortex",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Grand",
+     "aliases": [
+      "Grand MetroLink Station",
+      "Grand MetroLink Station and Scott Avenue Transit Plaza"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Union Station",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Civic Center",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Stadium",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "8th & Pine",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Convention Center",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Laclede's Landing",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lambert Terminal 1",
+     "aliases": [
+      "Lambert",
+      "Airport"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "5th & Missouri",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Belleville",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "College",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "East Riverfront",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Emerson Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fairview Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "JJK Center",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lambert Terminal 2",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Memorial Hospital",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "MidAmerica Airport",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "North Hanley",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Richmond Heights",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rock Road",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shiloh-Scott",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Swansea",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "UMSL North",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "UMSL South",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wellston",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Brentwood I-64",
+     "aliases": [
+      "Brentwood"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Maplewood-Manchester",
+     "aliases": [
+      "Maplewood"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shrewsbury-Lansdowne I-44",
+     "aliases": [
+      "Shrewsbury"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sunnen",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Washington Park",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "dining",
+   "prompt": "Name a place to eat on WashU's campus.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://washudining.sodexomyway.com/en-us/categories/retail-dining",
+    "https://washudining.sodexomyway.com/en-us/stations/bears-den",
+    "https://washudining.sodexomyway.com/en-us/stations/village-house",
+    "https://washudining.sodexomyway.com/en-us/stations/ducdining",
+    "https://washudining.sodexomyway.com/en-us/bear-bodega",
+    "https://universityservices.washu.edu/category/dining-updates/",
+    "https://kaldiscoffee.com/pages/bauer-brew-at-washington-university",
+    "https://www.studlife.com/news/2025/07/17/university-to-open-on-campus-qdoba-in-the-fall",
+    "https://www.studlife.com/news/2026/03/03/beast-craft-bbq-and-qdobas-extended-dining-hours-bring-relief-to-students-but-awareness-remains-low",
+    "https://www.studlife.com/news/2026/01/14/new-24-7-convenience-store-coming-to-the-south-40",
+    "https://www.studlife.com/news/2023/08/30/university-introduces-new-dining-services-changes-old-services",
+    "https://www.studlife.com/news/2025/04/02/washu-ranks-2-in-dining-commits-to-further-improvement-with-2-3-year-overhaul",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://www.studlife.com/tag/sodexo"
+   ],
+   "answers": [
+    {
+     "name": "Bear's Den",
+     "aliases": [
+      "BD",
+      "Bears Den",
+      "The Bear's Den"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "DUC",
+     "aliases": [
+      "DUC Dining",
+      "Danforth University Center"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Village House Dining",
+     "aliases": [
+      "The Village",
+      "Village House",
+      "Village Cafe"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Ibby's Bistro",
+     "aliases": [
+      "Ibby's"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Qdoba",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Cherry Tree Café",
+     "aliases": [
+      "Cherry Tree",
+      "Cherry Tree Cafe",
+      "Kaldi's"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Paws & Go",
+     "aliases": [
+      "Paws",
+      "Paws and Go"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Fattened Caf",
+     "aliases": [
+      "The Fattened Caf",
+      "Fattened Cafe",
+      "Bytes Cafe",
+      "Bytes",
+      "The Fattened Caf at Bytes Cafe"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Whispers Cafe",
+     "aliases": [
+      "Corner 17 at Whispers",
+      "Corner 17 at Whispers Cafe",
+      "Whispers",
+      "Corner 17"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Stanley's Sushi & Tea",
+     "aliases": [
+      "Stanley's",
+      "Stanleys",
+      "Stanley's Sushi"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Beast Craft BBQ",
+     "aliases": [
+      "Beast",
+      "Beast BBQ"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Subway",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Crushed Red",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Kalamata",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Café Bergson",
+     "aliases": [
+      "Cafe Bergson",
+      "Bergson"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Bear Bodega",
+     "aliases": [
+      "Bodega"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Kaldi's at Bauer Brew",
+     "aliases": [
+      "Bauer Brew",
+      "Bauer Cafe"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "LaJoy's at Law Café",
+     "aliases": [
+      "Law Cafe",
+      "Law School Cafe",
+      "LaJoy's"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Parkside Café",
+     "aliases": [
+      "Parkside",
+      "Parkside Cafe"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Collins Farms at Parkside Café",
+     "aliases": [
+      "Collins Farms",
+      "Collins Farm"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Etta's Micro-Mart",
+     "aliases": [
+      "Etta's",
+      "Ettas",
+      "Etta's Micro Mart"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Millbrook Market",
+     "aliases": [
+      "Millbrook"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Coffee Connection",
+     "aliases": [
+      "Village Coffee Connection"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "S40 food trucks",
+     "aliases": [
+      "South 40 food trucks",
+      "food trucks",
+      "food truck"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Coffeestamp at Grounds for Change",
+     "aliases": [
+      "Grounds for Change",
+      "Coffeestamp",
+      "Hillman Cafe"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "West Campus Café",
+     "aliases": [
+      "West Campus Cafe"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bistro Grille",
+     "aliases": [
+      "Bistro Grill"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "L'Chaim",
+     "aliases": [
+      "L'Chaim kosher"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Spice Market",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Neapolitan Pizza",
+     "aliases": [
+      "Neapolitan"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Semolina's Pasta",
+     "aliases": [
+      "Semolina's"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Seasons Salad Bar",
+     "aliases": [
+      "Seasons"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Picadeli",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "halls",
+   "prompt": "Name a South 40 residence hall.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://reslife.washu.edu/living-at-washu/for-students/south-40-buildings/",
+    "https://reslife.washu.edu/category/residence-halls/south-40/",
+    "https://reslife.washu.edu/contact/our-people/residential-education-team/resident-community-directors/",
+    "https://reslife.washu.edu/danforth-house/",
+    "https://washudining.sodexomyway.com/en-us/stations/bears-den"
+   ],
+   "answers": [
+    {
+     "name": "Umrath House",
+     "aliases": [
+      "Umrath"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Zetcher House",
+     "aliases": [
+      "Zetcher"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Gregg House",
+     "aliases": [
+      "Gregg",
+      "Kate M. Gregg House"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Lien House",
+     "aliases": [
+      "Lien"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dardick House",
+     "aliases": [
+      "Dardick"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Nemerov House",
+     "aliases": [
+      "Nemerov",
+      "Howard Nemerov House"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Koenig House",
+     "aliases": [
+      "Koenig"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Liggett House",
+     "aliases": [
+      "Liggett",
+      "John E. Liggett House"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Park House",
+     "aliases": [
+      "Park"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Mudd House",
+     "aliases": [
+      "Mudd"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Danforth House",
+     "aliases": [
+      "Danforth"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Shepley House",
+     "aliases": [
+      "Shepley",
+      "Ethan A.H. Shepley House"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Wheeler House",
+     "aliases": [
+      "Wheeler",
+      "Burton M. Wheeler House"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Thomas Eliot A House",
+     "aliases": [
+      "Eliot A",
+      "Thomas Eliot A",
+      "Thomas Eliot",
+      "Eliot House",
+      "Eliot"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Thomas Eliot B House",
+     "aliases": [
+      "Eliot B",
+      "Thomas Eliot B"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Lee Hall",
+     "aliases": [
+      "Lee"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Beaumont Hall",
+     "aliases": [
+      "Beaumont",
+      "Louis D. Beaumont Hall"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Hitzeman Hall",
+     "aliases": [
+      "Hitzeman"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Hurd Hall",
+     "aliases": [
+      "Hurd"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Myers Hall",
+     "aliases": [
+      "Myers"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Dauten Hall",
+     "aliases": [
+      "Dauten"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Rutledge Hall",
+     "aliases": [
+      "Rutledge"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Shanedling Hall",
+     "aliases": [
+      "Shanedling"
+     ],
+     "tier": "senior"
+    }
+   ]
+  },
+  {
+   "id": "communities",
+   "prompt": "Name a residential community on the South 40.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://reslife.washu.edu/living-at-washu/for-students/south-40-buildings/",
+    "https://reslife.washu.edu/category/residence-halls/south-40/",
+    "https://reslife.washu.edu/contact/our-people/residential-education-team/resident-community-directors/",
+    "https://reslife.washu.edu/danforth-house/"
+   ],
+   "answers": [
+    {
+     "name": "Umrath & Zetcher",
+     "aliases": [
+      "UmZee",
+      "Umrath Zetcher",
+      "Umrath and Zetcher"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Robert S. Brookings",
+     "aliases": [
+      "Brookings",
+      "Robert Brookings",
+      "Robert S. Brookings Residential College",
+      "Brookings Residential College"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Park & Mudd",
+     "aliases": [
+      "Pudd",
+      "Park Mudd",
+      "Park and Mudd"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Liggett & Koenig",
+     "aliases": [
+      "LK",
+      "Liggett Koenig",
+      "Liggett/Koenig",
+      "Liggett and Koenig"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Lee & Beaumont",
+     "aliases": [
+      "LeeBeau",
+      "Lee Beau",
+      "Lee Beaumont",
+      "Lee and Beaumont"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dardick & Nemerov",
+     "aliases": [
+      "DarNem",
+      "Wayman Crow",
+      "Dardick Nemerov",
+      "Dardick and Nemerov"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "HIG",
+     "aliases": [
+      "Hitzeman, Hurd & Myers",
+      "Hitzeman Hurd Myers"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "JKL",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Thomas Eliot",
+     "aliases": [
+      "Eliot",
+      "Thomas H. Eliot"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "William Greenleaf Eliot",
+     "aliases": [
+      "WGE",
+      "Wigee",
+      "Wig-ee",
+      "Greenleaf Eliot",
+      "William Greenleaf"
+     ],
+     "tier": "bearillion"
+    }
+   ]
+  },
+  {
+   "id": "traditions",
+   "prompt": "Name a WashU tradition or annual event.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://www.studlife.com/pdf/special-issues-pdf/2026/08/23/a-guide-to-washus-biggest-events",
+    "https://acac.wustl.edu/groups/",
+    "https://www.studlife.com/news/2026/04/12/the-kid-laroi-announced-as-spring-2026-wild-headliner",
+    "https://source.washu.edu/2026/04/thurtene-debuts-beer-garden-for-washu-community/",
+    "https://www.studlife.com/scene/2026/11/12/classic-dances-new-twists-diwali-2026",
+    "https://www.studlife.com/scene/2026/02/12/bounding-into-the-new-year-at-lnyf",
+    "https://www.studlife.com/scene/2026/02/05/black-anthology-brings-it-home-in-nostalgic-performance-of-its-easy-going",
+    "https://www.studlife.com/forum/2026/04/24/the-afro-erasure-of-carnaval",
+    "https://www.studlife.com/forum/2026/09/03/catching-up-the-freshies-all-the-campus-issues-i-think-you-need-to-know-about",
+    "https://www.studlife.com/scene/2026/04/15/south-40-aglow-with-cross-cultural-harmony-at-asian-american-associations-night-market"
+   ],
+   "answers": [
+    {
+     "name": "WILD",
+     "aliases": [
+      "Walk In Lay Down"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Thurtene Carnival",
+     "aliases": [
+      "Thurtene",
+      "ThurtenE"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Diwali",
+     "aliases": [
+      "Ashoka Diwali"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Lunar New Year Festival",
+     "aliases": [
+      "LNYF",
+      "Lunar New Year"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Black Anthology",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Carnaval",
+     "aliases": [
+      "ALAS Carnaval"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Bear Day",
+     "aliases": [
+      "Bear Days"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Night Market",
+     "aliases": [
+      "AAA Night Market"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dr. G's Fun House",
+     "aliases": [
+      "Fun House",
+      "Dr. G's",
+      "Funhouse",
+      "Dr. G's Funhouse"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Jammin' Toast",
+     "aliases": [
+      "Jamming Toast"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "DUC n' Donuts",
+     "aliases": [
+      "DUC and Donuts",
+      "DUC n Donuts"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "KWUR Week",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Well-being Wednesdays",
+     "aliases": [
+      "Wellbeing Wednesdays",
+      "Well-being Wednesday"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Day of Shame",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Taste of Asia",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "JuggleFest",
+     "aliases": [
+      "Juggle Fest"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "KTalks",
+     "aliases": [
+      "K Talks"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mr. Stereotype",
+     "aliases": [
+      "Mister Stereotype"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Green Eggs and Jam",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "wild",
+   "prompt": "Name a WILD headliner.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.studlife.com/news/2026/04/12/the-kid-laroi-announced-as-spring-2026-wild-headliner",
+    "https://www.studlife.com/news/2025/04/03/flo-rida-set-to-headline-spring-wild",
+    "https://www.studlife.com/news/2024/04/22/joey-bada-set-to-headline-spring-wild",
+    "https://www.studlife.com/news/2023/04/11/flo-milli-announced-as-artist-for-spring-wild",
+    "https://www.studlife.com/news/2019/10/03/aap-ferg-to-headline-fall-wild",
+    "https://www.studlife.com/cadenza/2019/04/24/roy-woods-to-headline-wild-as-last-minute-t-pain-replacement",
+    "https://www.studlife.com/news/2018/09/12/carly-rae-jepsen-to-headline-fall-wild",
+    "https://www.studlife.com/news/2018/04/05/spb-announces-young-the-giant-as-wild-headliner",
+    "https://www.studlife.com/news/2017/09/14/lil-dicky-to-headline-fall-wild",
+    "https://www.studlife.com/forum/staff-editorials/2017/04/02/wild-opener-lives-up-to-hype",
+    "https://www.studlife.com/news/campus-events/2016/03/29/all-american-rejects-to-headline-spring-wild",
+    "https://www.studlife.com/news/campus-events/2015/10/04/kygo-to-headline-fall-wild",
+    "https://www.studlife.com/cadenza/music/2015/03/30/more-white-nonsense-mac-miller-for-wild",
+    "https://www.studlife.com/news/2025/09/30/unwritten-not-anymore-natasha-bedingfield-set-to-headline-nap",
+    "https://www.studlife.com/news/2024/10/27/spb-announces-earthgang-and-bryce-vine-as-co-headliners-for-nap",
+    "https://www.studlife.com/news/2023/10/27/saint-motel-headlining-rebranded-fall-wild-held-off-campus-for-the-first-time"
+   ],
+   "answers": [
+    {
+     "name": "The Kid LAROI",
+     "aliases": [
+      "Kid LAROI",
+      "LAROI"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Flo Rida",
+     "aliases": [],
+     "tier": "freshman"
+    },
+    {
+     "name": "Joey Bada$$",
+     "aliases": [
+      "Joey Badass",
+      "Joey Bada"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Natasha Bedingfield",
+     "aliases": [
+      "Bedingfield"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Flo Milli",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "EarthGang",
+     "aliases": [
+      "Earth Gang"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Bryce Vine",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Zedd",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Saint Motel",
+     "aliases": [
+      "St. Motel"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Carly Rae Jepsen",
+     "aliases": [
+      "Carly Rae",
+      "CRJ"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "A$AP Ferg",
+     "aliases": [
+      "ASAP Ferg"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Young the Giant",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lil Dicky",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jason Derulo",
+     "aliases": [
+      "Derulo"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Roy Woods",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "All-American Rejects",
+     "aliases": [
+      "The All-American Rejects",
+      "All American Rejects"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kygo",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mac Miller",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Icona Pop",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "acappella",
+   "prompt": "Name a WashU a cappella group.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://acac.wustl.edu/groups/",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+   ],
+   "answers": [
+    {
+     "name": "The Pikers",
+     "aliases": [
+      "Pikers"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Mosaic Whispers",
+     "aliases": [
+      "Whispers",
+      "The Whispers",
+      "Mosaic"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Amateurs",
+     "aliases": [
+      "Amateurs"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Aristocats",
+     "aliases": [
+      "Aristocats"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "After Dark",
+     "aliases": [
+      "The After Dark"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Ghost Lights",
+     "aliases": [
+      "Ghost Lights",
+      "Ghostlights",
+      "The Ghostlights"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Stereotypes",
+     "aliases": [
+      "Stereotypes"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Sensasians",
+     "aliases": [
+      "Sensasians"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Evergreens",
+     "aliases": [
+      "Evergreens",
+      "Greenleafs",
+      "The Greenleafs"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "More Fools Than Wise",
+     "aliases": [
+      "Fools",
+      "MFTW"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Staam",
+     "aliases": [
+      "The Staam"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sur Taal Laya",
+     "aliases": [
+      "STL"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [
+      "The Reverb"
+     ],
+     "tier": "senior"
+    }
+   ]
+  },
+  {
+   "id": "performing",
+   "prompt": "Name a WashU student performing group.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://www.studlife.com/scene/2026/11/12/classic-dances-new-twists-diwali-2026",
+    "https://acac.wustl.edu/groups/"
+   ],
+   "answers": [
+    {
+     "name": "Thyrsus",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Cast n' Crew",
+     "aliases": [
+      "Cast and Crew",
+      "Cast n Crew"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "All Student Theatre",
+     "aliases": [
+      "AST",
+      "All Student Theater"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kids on Campus",
+     "aliases": [
+      "KOC"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "K.A.R.L.",
+     "aliases": [
+      "KARL"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "SPISH",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Mama's Pot Roast",
+     "aliases": [
+      "Pot Roast",
+      "Mamas Pot Roast"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "WashU Hip Hop Union",
+     "aliases": [
+      "WUHHU",
+      "Hip Hop Union"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "WashU Dance Collective",
+     "aliases": [
+      "Dance Collective"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WU Sauce",
+     "aliases": [
+      "Sauce"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WU Fuego",
+     "aliases": [
+      "Fuego"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WU Cypher",
+     "aliases": [
+      "Cypher"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Raas",
+     "aliases": [
+      "Raas"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WashU Garba",
+     "aliases": [
+      "Garba"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Bhangra",
+     "aliases": [
+      "Bhangra"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WashU Classi",
+     "aliases": [
+      "Classi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WUSlam",
+     "aliases": [
+      "WU Slam"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Pikers",
+     "aliases": [
+      "Pikers"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Mosaic Whispers",
+     "aliases": [
+      "Whispers",
+      "The Whispers",
+      "Mosaic"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Amateurs",
+     "aliases": [
+      "Amateurs"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Aristocats",
+     "aliases": [
+      "Aristocats"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "After Dark",
+     "aliases": [
+      "The After Dark"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Ghost Lights",
+     "aliases": [
+      "Ghost Lights",
+      "Ghostlights",
+      "The Ghostlights"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Stereotypes",
+     "aliases": [
+      "Stereotypes"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Sensasians",
+     "aliases": [
+      "Sensasians"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Evergreens",
+     "aliases": [
+      "Evergreens",
+      "Greenleafs",
+      "The Greenleafs"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "More Fools Than Wise",
+     "aliases": [
+      "Fools",
+      "MFTW"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Staam",
+     "aliases": [
+      "The Staam"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sur Taal Laya",
+     "aliases": [
+      "STL"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [
+      "The Reverb"
+     ],
+     "tier": "senior"
+    }
    ]
   }
  ],

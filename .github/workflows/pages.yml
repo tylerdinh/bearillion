@@ -29,24 +29,8 @@ jobs:
           node-version: 24
       - name: Test
         run: npm test
-      - name: Check prompts
-        run: |
-          node --input-type=module -e "
-          import {readFileSync} from 'node:fs';
-          import {Matcher} from './src/match.js';
-          const {prompts} = JSON.parse(readFileSync('src/prompts.json', 'utf8'));
-          if (prompts.length < 7) throw new Error('Need at least 7 prompts');
-          for (const p of prompts) {
-            const golden = p.answers.filter((a) => a.tier === 'bearillion').length;
-            if (golden !== 1) throw new Error(p.id + ' has ' + golden + ' top-tier answers');
-            const m = new Matcher(p.answers);
-            for (const a of p.answers) {
-              for (const key of [a.name, ...(a.aliases || [])]) {
-                if (m.check(key).answer !== a) throw new Error(p.id + ': ' + key + ' does not match itself');
-              }
-            }
-          }
-          console.log(prompts.length + ' prompts OK');"
+      - name: Check questions and schedule
+        run: npm run check
       - name: Assemble site
         run: |
           mkdir _site

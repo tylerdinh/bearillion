@@ -1,0 +1,43 @@
+name: Refresh questions
+
+on:
+  schedule:
+    # Mondays at 15:00 UTC, mid-morning in St. Louis.
+    - cron: '0 15 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  id-token: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Report unaccepted answers
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        run: |
+          mkdir -p reports
+          if [ -n "$GOATCOUNTER_TOKEN" ]; then node scripts/misses.js 30 > reports/misses.md; fi
+      - uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+
+            Do this week's Bearillion question refresh. Follow
+            docs/question-pipeline.md exactly, including its weekly checklist.
+            Verify every answer against a source you actually read; leave out
+            anything you cannot verify. Work on a new branch named
+            refresh/<today's date>, commit, push, and open a pull request
+            against main. Do not merge it.
+          claude_args: |
+            --allowedTools "Read,Edit,Write,Glob,Grep,WebSearch,WebFetch,Bash(npm run schedule),Bash(npm run check),Bash(npm test),Bash(git:*),Bash(gh pr create:*)"
