@@ -1,0 +1,4033 @@
+{
+ "prompts": [
+  {
+   "id": "sports",
+   "prompt": "Name a WashU varsity sport",
+   "hint": "19 teams across men's and women's",
+   "source": "https://washubears.com/",
+   "answers": [
+    {
+     "name": "Basketball",
+     "aliases": [
+      "hoops"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Soccer",
+     "aliases": [],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Football",
+     "aliases": [],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Volleyball",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "Tennis",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "Baseball",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Swimming & Diving",
+     "aliases": [
+      "swimming",
+      "swim",
+      "diving",
+      "swim and dive"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Track & Field",
+     "aliases": [
+      "track",
+      "track and field",
+      "indoor track",
+      "outdoor track"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Softball",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Cross Country",
+     "aliases": [
+      "xc",
+      "crosscountry"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Golf",
+     "aliases": [
+      "women's golf"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://washubears.com/",
+    "https://en.wikipedia.org/wiki/Washington_University_Bears"
+   ]
+  },
+  {
+   "id": "uaa",
+   "prompt": "Name a school in WashU's athletic conference, the UAA",
+   "hint": "Private research universities from Boston to Atlanta",
+   "source": "https://en.wikipedia.org/wiki/University_Athletic_Association",
+   "answers": [
+    {
+     "name": "University of Chicago",
+     "aliases": [
+      "uchicago",
+      "chicago",
+      "u chicago"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "New York University",
+     "aliases": [
+      "nyu"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Emory University",
+     "aliases": [
+      "emory"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Carnegie Mellon University",
+     "aliases": [
+      "carnegie mellon",
+      "cmu"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Case Western Reserve University",
+     "aliases": [
+      "case western",
+      "cwru",
+      "case"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "University of Rochester",
+     "aliases": [
+      "rochester",
+      "u of r"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Brandeis University",
+     "aliases": [
+      "brandeis"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Johns Hopkins University",
+     "aliases": [
+      "johns hopkins",
+      "jhu",
+      "hopkins"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "schools",
+   "prompt": "Name one of WashU's schools",
+   "hint": "Undergraduate, graduate or professional",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "College of Arts & Sciences",
+     "aliases": [
+      "arts and sciences",
+      "arts & sciences",
+      "artsci",
+      "cas"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Olin Business School",
+     "aliases": [
+      "olin",
+      "business school",
+      "olin business"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "McKelvey School of Engineering",
+     "aliases": [
+      "mckelvey",
+      "engineering",
+      "school of engineering",
+      "mckelvey engineering",
+      "seas"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "School of Medicine",
+     "aliases": [
+      "medical school",
+      "med school",
+      "washu medicine",
+      "medicine"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "School of Law",
+     "aliases": [
+      "law school",
+      "washu law",
+      "law"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Sam Fox School of Design & Visual Arts",
+     "aliases": [
+      "sam fox",
+      "sam fox school",
+      "art school",
+      "architecture school"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Brown School",
+     "aliases": [
+      "george warren brown school",
+      "brown",
+      "school of social work",
+      "social work"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "School of Continuing & Professional Studies",
+     "aliases": [
+      "caps",
+      "continuing and professional studies",
+      "university college"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bursky School of Public Health",
+     "aliases": [
+      "school of public health",
+      "public health",
+      "bursky"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "majors",
+   "prompt": "Name a major in WashU's College of Arts & Sciences",
+   "hint": "Any first major listed in the A&S Bulletin",
+   "source": "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+   "answers": [
+    {
+     "name": "Biology",
+     "aliases": [
+      "bio"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Economics",
+     "aliases": [
+      "econ"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Psychological & Brain Sciences",
+     "aliases": [
+      "psychology",
+      "psych",
+      "pbs"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Philosophy-Neuroscience-Psychology",
+     "aliases": [
+      "pnp",
+      "philosophy neuroscience psychology"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "English Literature",
+     "aliases": [
+      "english"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Political Science",
+     "aliases": [
+      "poli sci",
+      "polisci"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Chemistry",
+     "aliases": [
+      "chem"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Mathematics",
+     "aliases": [
+      "math"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "History",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Physics",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Anthropology",
+     "aliases": [
+      "anthro"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Biochemistry",
+     "aliases": [
+      "biochem"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Data Science",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Statistics",
+     "aliases": [
+      "stats"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Sociology",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Philosophy",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Spanish",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "French",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Film and Media Studies",
+     "aliases": [
+      "film",
+      "film studies"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Global Studies",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Linguistics",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Public Health & Society",
+     "aliases": [
+      "public health"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Environmental Analysis",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Environmental Biology",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Environmental Policy",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Environmental Science",
+     "aliases": [
+      "enviro sci"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Applied Mathematics",
+     "aliases": [
+      "applied math"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Astrophysics",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Earth Science",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Drama",
+     "aliases": [
+      "theater",
+      "theatre"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Dance",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Music",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Art History and Archaeology",
+     "aliases": [
+      "art history"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Classics",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Educational Studies",
+     "aliases": [
+      "education"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Women, Gender, and Sexuality Studies",
+     "aliases": [
+      "wgss",
+      "gender studies"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "African & African American Studies",
+     "aliases": [
+      "african american studies",
+      "afas"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "American Culture Studies",
+     "aliases": [
+      "amcs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Economics and Computer Science",
+     "aliases": [
+      "econ and cs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Mathematics and Computer Science",
+     "aliases": [
+      "math and cs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Mathematics and Economics",
+     "aliases": [
+      "math and econ"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Religious Studies",
+     "aliases": [
+      "religion"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "East Asian Languages and Cultures",
+     "aliases": [
+      "ealc"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Germanic Languages and Literatures",
+     "aliases": [
+      "german"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Romance Languages and Literatures",
+     "aliases": [
+      "romance languages"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Comparative Literature and Thought",
+     "aliases": [
+      "comp lit",
+      "comparative literature"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Jewish, Islamic, and Middle Eastern Studies",
+     "aliases": [
+      "jimes"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Latin American Studies",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Mathematical Sciences",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Ancient Studies",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Arabic",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Hebrew",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Italian",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Planetary Science",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "engmajors",
+   "prompt": "Name a BS major in WashU's McKelvey School of Engineering",
+   "hint": "Six engineering fields plus the computer science family",
+   "source": "https://bulletin.wustl.edu/undergrad/engineering/majors/",
+   "answers": [
+    {
+     "name": "Computer Science",
+     "aliases": [
+      "cs",
+      "compsci",
+      "comp sci"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Biomedical Engineering",
+     "aliases": [
+      "bme",
+      "biomed",
+      "biomedical"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Mechanical Engineering",
+     "aliases": [
+      "meche",
+      "mechanical",
+      "mech e"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Electrical Engineering",
+     "aliases": [
+      "ee",
+      "electrical"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Chemical Engineering",
+     "aliases": [
+      "cheme",
+      "chemical",
+      "chem e"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Computer Engineering",
+     "aliases": [
+      "compe",
+      "comp e"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Data Science",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Computer Science + Mathematics",
+     "aliases": [
+      "cs math",
+      "cs and math",
+      "computer science and mathematics",
+      "cs + math"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Computer Science + Economics",
+     "aliases": [
+      "cs econ",
+      "cs and econ",
+      "computer science and economics",
+      "cs + econ"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Business and Computer Science",
+     "aliases": [
+      "business and cs",
+      "bcs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Environmental Engineering",
+     "aliases": [
+      "enviro engineering"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Systems Science & Engineering",
+     "aliases": [
+      "systems engineering",
+      "systems science",
+      "sse"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Applied Science",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "olinmajors",
+   "prompt": "Name a BSBA major at WashU's Olin Business School",
+   "hint": "Eight disciplines, plus one second-major-only option",
+   "source": "https://bulletin.wustl.edu/undergrad/business/majors/",
+   "answers": [
+    {
+     "name": "Finance",
+     "aliases": [],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Accounting",
+     "aliases": [],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Marketing",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "Economics and Strategy",
+     "aliases": [
+      "econ and strategy",
+      "economics & strategy"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Entrepreneurship",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Organization and Strategic Management",
+     "aliases": [
+      "osm",
+      "strategic management"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Health Care Management",
+     "aliases": [
+      "healthcare management"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Supply Chain, Operations, and Technology",
+     "aliases": [
+      "supply chain",
+      "scot",
+      "operations"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Financial Engineering",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "halls",
+   "prompt": "Name a WashU undergraduate residence hall or house",
+   "hint": "South 40 and the Village both count",
+   "source": "https://reslife.washu.edu/category/residence-halls/",
+   "answers": [
+    {
+     "name": "Umrath House",
+     "aliases": [
+      "umrath"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Lee Hall",
+     "aliases": [
+      "lee"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Beaumont Hall",
+     "aliases": [
+      "beaumont"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Village House",
+     "aliases": [
+      "the village",
+      "village"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Thomas Eliot House",
+     "aliases": [
+      "thomas eliot",
+      "thomas eliot a",
+      "thomas eliot b",
+      "eliot a",
+      "eliot b"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Liggett House",
+     "aliases": [
+      "liggett"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Koenig House",
+     "aliases": [
+      "koenig"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Park House",
+     "aliases": [
+      "park"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Mudd House",
+     "aliases": [
+      "mudd"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Dardick House",
+     "aliases": [
+      "dardick"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Nemerov House",
+     "aliases": [
+      "nemerov"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Danforth House",
+     "aliases": [
+      "danforth"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Shepley House",
+     "aliases": [
+      "shepley"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Wheeler House",
+     "aliases": [
+      "wheeler"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Lien House",
+     "aliases": [
+      "lien"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Gregg House",
+     "aliases": [
+      "gregg"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Hitzeman Hall",
+     "aliases": [
+      "hitzeman"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Hurd Hall",
+     "aliases": [
+      "hurd"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Myers Hall",
+     "aliases": [
+      "myers"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Rutledge Hall",
+     "aliases": [
+      "rutledge"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Dauten Hall",
+     "aliases": [
+      "dauten"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Shanedling Hall",
+     "aliases": [
+      "shanedling"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Lopata House",
+     "aliases": [
+      "lopata"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Zetcher House",
+     "aliases": [
+      "zetcher"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "communities",
+   "prompt": "Name a residential community (res college) on the South 40",
+   "hint": "Nicknames like \"Pudd\" count",
+   "source": "https://reslife.washu.edu/category/residence-halls/",
+   "answers": [
+    {
+     "name": "William Greenleaf Eliot",
+     "aliases": [
+      "wge",
+      "william greenleaf eliot college"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Robert S. Brookings",
+     "aliases": [
+      "brookings",
+      "robert brookings"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Liggett-Koenig",
+     "aliases": [
+      "lk",
+      "liggett koenig",
+      "liggett and koenig"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Lee & Beaumont",
+     "aliases": [
+      "leebeau",
+      "lee beaumont",
+      "lee and beaumont"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Park & Mudd",
+     "aliases": [
+      "pudd",
+      "park mudd",
+      "park and mudd"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "HIG",
+     "aliases": [
+      "hitzeman hurd myers",
+      "hitzeman myers hurd"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "JKL",
+     "aliases": [
+      "rutledge dauten shanedling"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Dardick & Nemerov",
+     "aliases": [
+      "darnem",
+      "dardick nemerov",
+      "dardick and nemerov"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Thomas H. Eliot",
+     "aliases": [
+      "thomas eliot",
+      "thomas h eliot college"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Wayman Crow",
+     "aliases": [
+      "crow",
+      "wayman crow college"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "buildings",
+   "prompt": "Name a building on WashU's Danforth Campus",
+   "hint": "Academic, administrative or student buildings",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
+   "answers": [
+    {
+     "name": "Brookings Hall",
+     "aliases": [
+      "brookings"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Olin Library",
+     "aliases": [
+      "olin",
+      "john m olin library"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Danforth University Center",
+     "aliases": [
+      "duc",
+      "danforth center"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Graham Chapel",
+     "aliases": [
+      "graham"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Mallinckrodt Center",
+     "aliases": [
+      "mallinckrodt",
+      "mallinckrodt student center"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Busch Hall",
+     "aliases": [
+      "adolphus busch hall",
+      "busch"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Ridgley Hall",
+     "aliases": [
+      "ridgley"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Cupples I Hall",
+     "aliases": [
+      "cupples i",
+      "cupples 1",
+      "cupples one"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Cupples II Hall",
+     "aliases": [
+      "cupples ii",
+      "cupples 2",
+      "cupples two"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Eads Hall",
+     "aliases": [
+      "eads"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "January Hall",
+     "aliases": [
+      "january"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Duncker Hall",
+     "aliases": [
+      "duncker"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Seigle Hall",
+     "aliases": [
+      "seigle"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Simon Hall",
+     "aliases": [
+      "simon"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Knight Hall",
+     "aliases": [
+      "knight"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Bauer Hall",
+     "aliases": [
+      "bauer"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Anheuser-Busch Hall",
+     "aliases": [
+      "anheuser busch hall",
+      "ab hall"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Steinberg Hall",
+     "aliases": [
+      "steinberg"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Mildred Lane Kemper Art Museum",
+     "aliases": [
+      "kemper",
+      "kemper art museum"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Women's Building",
+     "aliases": [
+      "womens building"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Whitaker Hall",
+     "aliases": [
+      "whitaker"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Lopata Hall",
+     "aliases": [
+      "lopata"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Urbauer Hall",
+     "aliases": [
+      "urbauer"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Jolley Hall",
+     "aliases": [
+      "jolley"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Bryan Hall",
+     "aliases": [
+      "bryan"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Green Hall",
+     "aliases": [
+      "preston m green hall",
+      "preston green hall"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Brauer Hall",
+     "aliases": [
+      "brauer"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Jubel Hall",
+     "aliases": [
+      "jubel"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "McKelvey Hall",
+     "aliases": [
+      "mckelvey",
+      "james m mckelvey sr hall"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Rebstock Hall",
+     "aliases": [
+      "rebstock"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Louderman Hall",
+     "aliases": [
+      "louderman"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "McDonnell Hall",
+     "aliases": [
+      "mcdonnell"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Wrighton Hall",
+     "aliases": [
+      "wrighton",
+      "laboratory sciences building"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Compton Laboratory",
+     "aliases": [
+      "compton",
+      "compton lab",
+      "compton hall"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Wilson Hall",
+     "aliases": [
+      "wilson"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "McMillan Hall",
+     "aliases": [
+      "mcmillan"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Psychology Building",
+     "aliases": [
+      "psych building"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Brown Hall",
+     "aliases": [
+      "brown"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Goldfarb Hall",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Givens Hall",
+     "aliases": [
+      "givens"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Bixby Hall",
+     "aliases": [
+      "bixby"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Walker Hall",
+     "aliases": [
+      "walker"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Weil Hall",
+     "aliases": [
+      "weil"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Sumers Welcome Center",
+     "aliases": [
+      "welcome center",
+      "sumers"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Schnuck Pavilion",
+     "aliases": [
+      "schnuck"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Knight Executive Education & Conference Center",
+     "aliases": [
+      "charles f knight executive education center",
+      "knight exec ed"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Earth and Planetary Sciences Building",
+     "aliases": [
+      "eps building"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Monsanto Laboratory",
+     "aliases": [
+      "monsanto",
+      "monsanto lab"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Goldfarb Plant Growth Facility",
+     "aliases": [
+      "plant growth facility"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Blewett Hall",
+     "aliases": [
+      "blewett"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Tietjens Hall",
+     "aliases": [
+      "tietjens",
+      "tietjens memorial music studio"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Harbison House",
+     "aliases": [
+      "harbison"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Alumni House",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Stix International House",
+     "aliases": [
+      "stix"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Whittemore House",
+     "aliases": [
+      "whittemore"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Crow Hall",
+     "aliases": [
+      "crow"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danforth_Campus",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis"
+   ]
+  },
+  {
+   "id": "fairbuildings",
+   "prompt": "Name a WashU building the 1904 World's Fair used",
+   "hint": "The university leased its brand-new campus to the Fair",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
+   "answers": [
+    {
+     "name": "Brookings Hall",
+     "aliases": [
+      "brookings",
+      "administration building",
+      "university hall"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Francis Olympic Field",
+     "aliases": [
+      "francis field",
+      "worlds fair stadium"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Francis Gymnasium",
+     "aliases": [
+      "francis gym"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Busch Hall",
+     "aliases": [
+      "busch",
+      "adolphus busch hall"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Ridgley Hall",
+     "aliases": [
+      "ridgley"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Cupples I Hall",
+     "aliases": [
+      "cupples i",
+      "cupples 1",
+      "cupples one"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Eads Hall",
+     "aliases": [
+      "eads"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Cupples II Hall",
+     "aliases": [
+      "cupples ii",
+      "cupples 2",
+      "cupples two",
+      "jefferson guard building"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Prince Hall",
+     "aliases": [
+      "prince"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danforth_Campus",
+    "https://en.wikipedia.org/wiki/Brookings_Hall",
+    "https://en.wikipedia.org/wiki/Francis_Olympic_Field"
+   ]
+  },
+  {
+   "id": "olympicsports",
+   "prompt": "Name a sport contested at the 1904 Olympics on what is now WashU's campus",
+   "hint": "Francis Field and Francis Gym hosted most of the Games",
+   "source": "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
+   "answers": [
+    {
+     "name": "Track and field",
+     "aliases": [
+      "track",
+      "athletics",
+      "marathon",
+      "running"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Tug of war",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "Gymnastics",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Wrestling",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Boxing",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Fencing",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Weightlifting",
+     "aliases": [
+      "weight lifting"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Archery",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Cycling",
+     "aliases": [
+      "bicycling"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Soccer",
+     "aliases": [
+      "football",
+      "association football"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Lacrosse",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Tennis",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Roque",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
+    "https://en.wikipedia.org/wiki/Danforth_Campus"
+   ]
+  },
+  {
+   "id": "olympians",
+   "prompt": "Name an athlete who competed at the 1904 Olympics on what is now Francis Olympic Field",
+   "hint": "Marathon chaos, standing jumps, a wooden-legged gymnast",
+   "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
+   "answers": [
+    {
+     "name": "Thomas Hicks",
+     "aliases": [
+      "hicks",
+      "tom hicks"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Fred Lorz",
+     "aliases": [
+      "lorz",
+      "frederick lorz"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Felix Carvajal",
+     "aliases": [
+      "carvajal"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Ray Ewry",
+     "aliases": [
+      "ewry"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Archie Hahn",
+     "aliases": [
+      "hahn"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "James Lightbody",
+     "aliases": [
+      "lightbody"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "George Poage",
+     "aliases": [
+      "poage",
+      "george c poage"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Meyer Prinstein",
+     "aliases": [
+      "prinstein"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Harry Hillman",
+     "aliases": [
+      "hillman"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Martin Sheridan",
+     "aliases": [
+      "sheridan"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Ralph Rose",
+     "aliases": [
+      "rose"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Frank Kugler",
+     "aliases": [
+      "kugler"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "George Eyser",
+     "aliases": [
+      "eyser"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
+    "https://en.wikipedia.org/wiki/1904_Summer_Olympics"
+   ]
+  },
+  {
+   "id": "chancellors",
+   "prompt": "Name a WashU chancellor, past or present",
+   "hint": "Acting and interim chancellors count",
+   "source": "https://libguides.wustl.edu/wustl-faq/chancellor",
+   "answers": [
+    {
+     "name": "Andrew D. Martin",
+     "aliases": [
+      "andrew martin",
+      "martin"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Mark S. Wrighton",
+     "aliases": [
+      "mark wrighton",
+      "wrighton"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "William H. Danforth",
+     "aliases": [
+      "bill danforth",
+      "william danforth",
+      "danforth"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Arthur Holly Compton",
+     "aliases": [
+      "arthur compton",
+      "compton"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "William Greenleaf Eliot",
+     "aliases": [
+      "wg eliot",
+      "william eliot"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Thomas H. Eliot",
+     "aliases": [
+      "thomas eliot",
+      "tom eliot"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Herbert S. Hadley",
+     "aliases": [
+      "herbert hadley",
+      "hadley"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "William Chauvenet",
+     "aliases": [
+      "chauvenet"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Winfield Scott Chaplin",
+     "aliases": [
+      "winfield chaplin",
+      "chaplin"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "David F. Houston",
+     "aliases": [
+      "david houston",
+      "houston"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Frederic Aldin Hall",
+     "aliases": [
+      "frederic hall"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "George R. Throop",
+     "aliases": [
+      "george throop",
+      "throop"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Ethan A.H. Shepley",
+     "aliases": [
+      "ethan shepley",
+      "shepley"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Carl Tolman",
+     "aliases": [
+      "tolman"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Harry Brookings Wallace",
+     "aliases": [
+      "harry wallace",
+      "wallace"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Marshall Snow",
+     "aliases": [
+      "snow"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Abram Litton",
+     "aliases": [
+      "litton"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Benjamin Tweed",
+     "aliases": [
+      "tweed"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Joseph Gibson Hoyt",
+     "aliases": [
+      "joseph hoyt",
+      "hoyt"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "nobel",
+   "prompt": "Name a Nobel laureate with ties to WashU",
+   "hint": "Faculty, alumni, residents, and one prep-school graduate",
+   "source": "https://libguides.wustl.edu/wustl-faq/nobel-prize",
+   "answers": [
+    {
+     "name": "Arthur Holly Compton",
+     "aliases": [
+      "arthur compton",
+      "compton"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Gerty Cori",
+     "aliases": [
+      "gerty theresa cori",
+      "gerty"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Carl Cori",
+     "aliases": [
+      "carl f cori",
+      "carl ferdinand cori"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "T.S. Eliot",
+     "aliases": [
+      "ts eliot",
+      "thomas stearns eliot"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Rita Levi-Montalcini",
+     "aliases": [
+      "levi montalcini",
+      "rita levi montalcini"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Arthur Kornberg",
+     "aliases": [
+      "kornberg"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Stanley Cohen",
+     "aliases": [
+      "cohen"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Douglass North",
+     "aliases": [
+      "douglass c north",
+      "douglas north",
+      "north"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Charles M. Rice",
+     "aliases": [
+      "charles rice",
+      "rice"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Philip Dybvig",
+     "aliases": [
+      "phil dybvig",
+      "dybvig"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Edward Doisy",
+     "aliases": [
+      "edward a doisy",
+      "doisy"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Joseph Erlanger",
+     "aliases": [
+      "erlanger"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Herbert Gasser",
+     "aliases": [
+      "gasser"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Severo Ochoa",
+     "aliases": [
+      "ochoa"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Alfred Hershey",
+     "aliases": [
+      "hershey"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Earl Sutherland",
+     "aliases": [
+      "sutherland",
+      "earl w sutherland"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Daniel Nathans",
+     "aliases": [
+      "nathans"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Paul Berg",
+     "aliases": [
+      "berg"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Edwin Krebs",
+     "aliases": [
+      "edwin g krebs",
+      "krebs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Luis Leloir",
+     "aliases": [
+      "luis f leloir",
+      "leloir"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Christian de Duve",
+     "aliases": [
+      "de duve"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Hamilton O. Smith",
+     "aliases": [
+      "hamilton smith"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "George Snell",
+     "aliases": [
+      "george d snell",
+      "snell"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Robert Furchgott",
+     "aliases": [
+      "furchgott"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Aaron Ciechanover",
+     "aliases": [
+      "ciechanover"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Brian Kobilka",
+     "aliases": [
+      "kobilka"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "W.E. Moerner",
+     "aliases": [
+      "we moerner",
+      "william moerner",
+      "moerner"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "commencement",
+   "prompt": "Name a WashU Commencement speaker",
+   "hint": "Universitywide speakers from 1905 to today",
+   "source": "https://libguides.wustl.edu/wustl-commencement/speakers",
+   "answers": [
+    {
+     "name": "Simone Biles",
+     "aliases": [
+      "biles"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Jennifer Coolidge",
+     "aliases": [
+      "coolidge"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Andy Cohen",
+     "aliases": [],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Kareem Abdul-Jabbar",
+     "aliases": [
+      "kareem",
+      "abdul jabbar",
+      "kareem abdul jabbar"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Sterling K. Brown",
+     "aliases": [
+      "sterling brown"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Mae Jemison",
+     "aliases": [
+      "jemison"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Michael Bloomberg",
+     "aliases": [
+      "michael r bloomberg",
+      "bloomberg"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Ken Burns",
+     "aliases": [
+      "burns"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "John Lewis",
+     "aliases": [
+      "john r lewis"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Elie Wiesel",
+     "aliases": [
+      "wiesel"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Madeleine Albright",
+     "aliases": [
+      "madeline albright",
+      "albright"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Tony La Russa",
+     "aliases": [
+      "la russa",
+      "tony larussa",
+      "larussa"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Cory Booker",
+     "aliases": [
+      "cory a booker",
+      "booker"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Steven Chu",
+     "aliases": [
+      "stephen chu",
+      "chu"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Anna Quindlen",
+     "aliases": [
+      "quindlen"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Anne-Marie Slaughter",
+     "aliases": [
+      "anne marie slaughter",
+      "slaughter"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Julie Gerberding",
+     "aliases": [
+      "gerberding"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Tim Russert",
+     "aliases": [
+      "russert"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Chris Matthews",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Thomas Friedman",
+     "aliases": [
+      "thomas l friedman",
+      "tom friedman",
+      "friedman"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "George Will",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "John Major",
+     "aliases": [
+      "sir john major"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Wendy Kopp",
+     "aliases": [
+      "kopp"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Richard Gephardt",
+     "aliases": [
+      "dick gephardt",
+      "gephardt"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Julian Bond",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Marian Wright Edelman",
+     "aliases": [
+      "marian edelman"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Oscar Arias",
+     "aliases": [
+      "oscar arias sanchez"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Bill Bradley",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Mike Peters",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "John Danforth",
+     "aliases": [
+      "jack danforth",
+      "john c danforth"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Mona Van Duyn",
+     "aliases": [
+      "van duyn"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Thomas Eagleton",
+     "aliases": [
+      "thomas f eagleton",
+      "eagleton"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Henry Hampton",
+     "aliases": [
+      "henry e hampton"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Clark Clifford",
+     "aliases": [
+      "clark m clifford"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "George C. Marshall",
+     "aliases": [
+      "george marshall"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bernard Baruch",
+     "aliases": [
+      "baruch"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Charles Dawes",
+     "aliases": [
+      "charles gates dawes",
+      "dawes"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "David R. Francis",
+     "aliases": [
+      "david rowland francis",
+      "david francis"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bob Hope",
+     "aliases": [
+      "hope"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "debates",
+   "prompt": "Name a candidate or moderator from a debate held at WashU",
+   "hint": "Five debates: 1992, 2000, 2004, 2008 (VP), 2016",
+   "source": "https://source.washu.edu/2016/08/washu-debate-history/",
+   "answers": [
+    {
+     "name": "Donald Trump",
+     "aliases": [
+      "trump"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Hillary Clinton",
+     "aliases": [
+      "hillary",
+      "hillary rodham clinton"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Joe Biden",
+     "aliases": [
+      "biden"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Sarah Palin",
+     "aliases": [
+      "palin"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Bill Clinton",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "George W. Bush",
+     "aliases": [
+      "w bush",
+      "dubya",
+      "bush 43",
+      "george w"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "John Kerry",
+     "aliases": [
+      "kerry"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Al Gore",
+     "aliases": [
+      "gore"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "George H.W. Bush",
+     "aliases": [
+      "hw bush",
+      "bush 41",
+      "george bush sr",
+      "george herbert walker bush"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Ross Perot",
+     "aliases": [
+      "perot"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Anderson Cooper",
+     "aliases": [
+      "cooper"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Martha Raddatz",
+     "aliases": [
+      "raddatz"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Gwen Ifill",
+     "aliases": [
+      "ifill"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Charles Gibson",
+     "aliases": [
+      "charlie gibson",
+      "gibson"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Jim Lehrer",
+     "aliases": [
+      "lehrer"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://source.washu.edu/2016/08/washu-debate-history/",
+    "https://en.wikipedia.org/wiki/1992_United_States_presidential_debates",
+    "https://source.washu.edu/2007/11/history-of-presidential-debates-at-washington-university-in-st-louis/",
+    "https://en.wikipedia.org/wiki/2004_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2008_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2016_United_States_presidential_debates"
+   ]
+  },
+  {
+   "id": "acappella",
+   "prompt": "Name a WashU a cappella group",
+   "hint": "The ACAC lists 13",
+   "source": "https://acac.wustl.edu/groups/",
+   "answers": [
+    {
+     "name": "Mosaic Whispers",
+     "aliases": [
+      "mosaic",
+      "mo whispers"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "The Amateurs",
+     "aliases": [
+      "amateurs"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "The Aristocats",
+     "aliases": [
+      "aristocats"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "The Stereotypes",
+     "aliases": [
+      "stereotypes"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "After Dark",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "The Ghost Lights",
+     "aliases": [
+      "ghost lights"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "The Evergreens",
+     "aliases": [
+      "evergreens"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "More Fools Than Wise",
+     "aliases": [
+      "mftw"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "The Sensasians",
+     "aliases": [
+      "sensasians"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Staam",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Sur Taal Laya",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "The Pikers",
+     "aliases": [
+      "pikers"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "media",
+   "prompt": "Name a WashU student-run media outlet",
+   "hint": "Newspaper, radio, TV, yearbook, journals",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "Student Life",
+     "aliases": [
+      "studlife",
+      "stud life"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "KWUR",
+     "aliases": [
+      "kwur 903",
+      "kwur radio"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "WUTV",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "The Hatchet",
+     "aliases": [
+      "hatchet"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Washington University Political Review",
+     "aliases": [
+      "wupr",
+      "political review"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Law Review",
+     "aliases": [
+      "washington university law review",
+      "wu law review"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Spires",
+     "aliases": [
+      "spires intercollegiate arts and literary magazine"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://en.wikipedia.org/wiki/Student_Life_(newspaper)"
+   ]
+  },
+  {
+   "id": "libraries",
+   "prompt": "Name a WashU library, past or present",
+   "hint": "Nine libraries today, plus a few that closed",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_Libraries",
+   "answers": [
+    {
+     "name": "Olin Library",
+     "aliases": [
+      "olin",
+      "john m olin library"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Becker Medical Library",
+     "aliases": [
+      "bernard becker medical library",
+      "becker"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Law Library",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "East Asian Library",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Gaylord Music Library",
+     "aliases": [
+      "gaylord",
+      "music library"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Kranzberg Art & Architecture Library",
+     "aliases": [
+      "kranzberg",
+      "art and architecture library"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Kopolow Business Library",
+     "aliases": [
+      "kopolow",
+      "business library"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Brown School Library",
+     "aliases": [
+      "social work library"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "West Campus Library",
+     "aliases": [
+      "west campus"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Julian Edison Department of Special Collections",
+     "aliases": [
+      "special collections"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Film & Media Archive",
+     "aliases": [
+      "film and media archive"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Chemistry Library",
+     "aliases": [],
+     "tier": "owl"
+    },
+    {
+     "name": "Pfeiffer Physics Library",
+     "aliases": [
+      "physics library"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Rettner Earth & Planetary Science Library",
+     "aliases": [
+      "rettner"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Ridgley Hall",
+     "aliases": [
+      "ridgley"
+     ],
+     "tier": "golden"
+    }
+   ]
+  },
+  {
+   "id": "traditions",
+   "prompt": "Name a WashU student tradition or annual event",
+   "hint": "Concerts, carnivals, cultural shows, superstitions",
+   "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
+   "answers": [
+    {
+     "name": "WILD",
+     "aliases": [
+      "walk in lay down",
+      "walk in laydown"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Thurtene Carnival",
+     "aliases": [
+      "thurtene"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Don't step on the seal",
+     "aliases": [
+      "the seal",
+      "stepping on the seal",
+      "brookings seal",
+      "seal"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Convocation",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Commencement",
+     "aliases": [
+      "graduation"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Vertigo",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Residential College Olympics",
+     "aliases": [
+      "rco",
+      "res college olympics",
+      "rescollege olympics"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Black Anthology",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Lunar New Year Festival",
+     "aliases": [
+      "lnyf",
+      "lunar new year"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Diwali",
+     "aliases": [
+      "diwali show"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Carnaval",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Underpass painting",
+     "aliases": [
+      "underpass",
+      "underpass panels"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "WUStock",
+     "aliases": [
+      "wu stock"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Dance Marathon",
+     "aliases": [
+      "wudm"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Relay For Life",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Moonlight Breakfast",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Tuesday Tea",
+     "aliases": [
+      "tuesday tea at 3"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Mx. WashU",
+     "aliases": [
+      "mx washu"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Art Prom",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://source.washu.edu/2018/08/wild-streak-45-years-of-walking-in-laying-down/",
+    "https://www.thurtene.org/history"
+   ]
+  },
+  {
+   "id": "alumni_arts",
+   "prompt": "Name a WashU alum or former student from film, TV, or letters",
+   "hint": "Some famous names left without a degree",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "Harold Ramis",
+     "aliases": [
+      "ramis"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Peter Sarsgaard",
+     "aliases": [
+      "sarsgaard"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Tennessee Williams",
+     "aliases": [],
+     "tier": "peacock"
+    },
+    {
+     "name": "Robert Guillaume",
+     "aliases": [
+      "guillaume"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "V.E. Schwab",
+     "aliases": [
+      "ve schwab",
+      "victoria schwab",
+      "schwab"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Dan Simmons",
+     "aliases": [
+      "simmons"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Steven Sater",
+     "aliases": [
+      "sater"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Fannie Hurst",
+     "aliases": [
+      "hurst"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Mike Peters",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Henry Hampton",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Robert Culp",
+     "aliases": [
+      "culp"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "A.E. Hotchner",
+     "aliases": [
+      "ae hotchner",
+      "hotchner"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Marilyn vos Savant",
+     "aliases": [
+      "vos savant"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bill Dedman",
+     "aliases": [
+      "dedman"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Dave Garroway",
+     "aliases": [
+      "garroway"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://en.wikipedia.org/wiki/Student_Life_(newspaper)"
+   ]
+  },
+  {
+   "id": "alumni_public",
+   "prompt": "Name a WashU alum known for politics, law, or public service",
+   "hint": "Senators, spy chiefs, a CDC director, a pioneering U.S. Marshal",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "William H. Webster",
+     "aliases": [
+      "william webster",
+      "webster"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Rochelle Walensky",
+     "aliases": [
+      "walensky"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Clark Clifford",
+     "aliases": [
+      "clifford"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Jim Talent",
+     "aliases": [
+      "talent"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Phoebe Couzins",
+     "aliases": [
+      "couzins"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Charles Nagel",
+     "aliases": [
+      "nagel"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "David R. Francis",
+     "aliases": [
+      "david rowland francis",
+      "david francis"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Alan J. Dixon",
+     "aliases": [
+      "alan dixon",
+      "dixon"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Jonathan Mann",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Thomas Lamb Eliot",
+     "aliases": [
+      "thomas l eliot"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Abram L. Sachar",
+     "aliases": [
+      "abram sachar",
+      "sachar"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Alexander M. Dockery",
+     "aliases": [
+      "alexander dockery",
+      "dockery"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Siniša Mali",
+     "aliases": [
+      "sinisa mali",
+      "mali"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Walter Moran Farmer",
+     "aliases": [
+      "walter farmer"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://libguides.wustl.edu/wustl-faq/deseg",
+    "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/"
+   ]
+  },
+  {
+   "id": "alumni_science",
+   "prompt": "Name a WashU alum known for science, technology, or business",
+   "hint": "Astronauts, the internet, nylon, Square",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "Jim McKelvey",
+     "aliases": [
+      "mckelvey",
+      "jim mckelvey jr"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Bob Behnken",
+     "aliases": [
+      "robert behnken",
+      "behnken"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "J.C.R. Licklider",
+     "aliases": [
+      "jcr licklider",
+      "licklider"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Steve Fossett",
+     "aliases": [
+      "fossett"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Avram Glazer",
+     "aliases": [
+      "glazer"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "W.E. Moerner",
+     "aliases": [
+      "we moerner",
+      "moerner"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Clyde Cowan",
+     "aliases": [
+      "cowan"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Earl Sutherland",
+     "aliases": [
+      "sutherland"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Edwin Krebs",
+     "aliases": [
+      "krebs"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Daniel Nathans",
+     "aliases": [
+      "nathans"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Arnold Donald",
+     "aliases": [
+      "arnold w donald"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Gyo Obata",
+     "aliases": [
+      "obata"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "George Hellmuth",
+     "aliases": [
+      "hellmuth"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "George Kassabaum",
+     "aliases": [
+      "kassabaum"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Lorrie Cranor",
+     "aliases": [
+      "cranor"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Julian W. Hill",
+     "aliases": [
+      "julian hill"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://libguides.wustl.edu/wustl-faq/nobel-prize",
+    "https://en.wikipedia.org/wiki/Brookings_Hall"
+   ]
+  },
+  {
+   "id": "faculty",
+   "prompt": "Name a notable WashU faculty member, past or present",
+   "hint": "Nobel winners, poets laureate, architects, a future head of state",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+   "answers": [
+    {
+     "name": "Arthur Holly Compton",
+     "aliases": [
+      "arthur compton",
+      "compton"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Gerty Cori",
+     "aliases": [
+      "gerty"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Rita Levi-Montalcini",
+     "aliases": [
+      "levi montalcini",
+      "rita levi montalcini"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Carl Cori",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Fumihiko Maki",
+     "aliases": [
+      "maki"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Howard Nemerov",
+     "aliases": [
+      "nemerov"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Thomas Eagleton",
+     "aliases": [
+      "eagleton"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Douglass North",
+     "aliases": [
+      "douglas north"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Philip Dybvig",
+     "aliases": [
+      "dybvig"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Buckminster Fuller",
+     "aliases": [
+      "bucky fuller"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "William Inge",
+     "aliases": [
+      "inge"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Mona Van Duyn",
+     "aliases": [
+      "van duyn"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Joseph W. Kennedy",
+     "aliases": [
+      "joseph kennedy"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Virginia E. Johnson",
+     "aliases": [
+      "virginia johnson"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "William Masters",
+     "aliases": [
+      "masters"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Stanley Cohen",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Arthur Kornberg",
+     "aliases": [
+      "kornberg"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Roger Nash Baldwin",
+     "aliases": [
+      "roger baldwin"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Arthur Lovejoy",
+     "aliases": [
+      "arthur o lovejoy",
+      "lovejoy"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Joseph Erlanger",
+     "aliases": [
+      "erlanger"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "H.W. Janson",
+     "aliases": [
+      "hw janson",
+      "janson"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Marcus Raichle",
+     "aliases": [
+      "raichle"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Raymond Arvidson",
+     "aliases": [
+      "arvidson"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Barbara Schaal",
+     "aliases": [
+      "schaal"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Henry Smith Pritchett",
+     "aliases": [
+      "henry pritchett",
+      "pritchett"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Carl Mose",
+     "aliases": [
+      "carl c mose"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Peter Mutharika",
+     "aliases": [
+      "mutharika",
+      "arthur peter mutharika"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://libguides.wustl.edu/wustl-faq/nobel-prize",
+    "https://en.wikipedia.org/wiki/Sam_Fox_School_of_Design_%26_Visual_Arts",
+    "https://en.wikipedia.org/wiki/Mallinckrodt_Institute_of_Radiology",
+    "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
+    "https://en.wikipedia.org/wiki/Washington_University_School_of_Medicine"
+   ]
+  },
+  {
+   "id": "medcampus",
+   "prompt": "Name an institution on the WashU Medical Campus",
+   "hint": "Hospitals, research centers and schools along Kingshighway",
+   "source": "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
+   "answers": [
+    {
+     "name": "Barnes-Jewish Hospital",
+     "aliases": [
+      "barnes",
+      "bjh",
+      "barnes jewish"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "St. Louis Children's Hospital",
+     "aliases": [
+      "childrens hospital",
+      "st louis childrens"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "School of Medicine",
+     "aliases": [
+      "washu medicine",
+      "medical school",
+      "med school"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Siteman Cancer Center",
+     "aliases": [
+      "siteman",
+      "alvin j siteman cancer center"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Mallinckrodt Institute of Radiology",
+     "aliases": [
+      "mir",
+      "mallinckrodt institute"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Becker Medical Library",
+     "aliases": [
+      "becker",
+      "bernard becker medical library"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Goldfarb School of Nursing",
+     "aliases": [
+      "goldfarb",
+      "barnes jewish college"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Center for Advanced Medicine",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Eric P. Newman Education Center",
+     "aliases": [
+      "newman education center"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "BJC Institute of Health",
+     "aliases": [
+      "bjc ioh"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Shriners Hospitals for Children",
+     "aliases": [
+      "shriners",
+      "shriners hospital"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Rehabilitation Institute of St. Louis",
+     "aliases": [
+      "rehab institute"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "University of Health Sciences and Pharmacy",
+     "aliases": [
+      "uhsp",
+      "st louis college of pharmacy",
+      "college of pharmacy"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Central Institute for the Deaf",
+     "aliases": [
+      "cid"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
+    "https://en.wikipedia.org/wiki/Washington_University_School_of_Medicine",
+    "https://en.wikipedia.org/wiki/Mallinckrodt_Institute_of_Radiology",
+    "https://en.wikipedia.org/wiki/Washington_University_Libraries"
+   ]
+  },
+  {
+   "id": "venues",
+   "prompt": "Name a WashU athletics or recreation facility",
+   "hint": "Where the Bears play and students work out",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
+   "answers": [
+    {
+     "name": "Francis Olympic Field",
+     "aliases": [
+      "francis field"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Field House",
+     "aliases": [
+      "wu field house",
+      "washington university field house"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Sumers Recreation Center",
+     "aliases": [
+      "sumers rec",
+      "sumers",
+      "rec center"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Francis Gymnasium",
+     "aliases": [
+      "francis gym"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Kelly Field",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Athletic Complex",
+     "aliases": [],
+     "tier": "deer"
+    },
+    {
+     "name": "Millstone Pool",
+     "aliases": [
+      "ie millstone swimming pool",
+      "millstone"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Tao Tennis Courts",
+     "aliases": [
+      "tao tennis",
+      "tao"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bushyhead Track",
+     "aliases": [
+      "bushyhead"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danforth_Campus",
+    "https://en.wikipedia.org/wiki/Washington_University_Bears",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
+  },
+  {
+   "id": "dining",
+   "prompt": "Name a place to eat on WashU's campus",
+   "hint": "Dining halls, cafes, and markets",
+   "source": "https://admissions.washu.edu/life-at-washu/dining-services/",
+   "answers": [
+    {
+     "name": "Bear's Den",
+     "aliases": [
+      "bears den",
+      "bd"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "DUC dining hall",
+     "aliases": [
+      "duc",
+      "duc dining"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Ibby's",
+     "aliases": [
+      "ibbys"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Café Bergson",
+     "aliases": [
+      "bergson"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Whispers Café",
+     "aliases": [
+      "whispers"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Cherry Tree",
+     "aliases": [
+      "cherry tree cafe"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Paws & Go",
+     "aliases": [
+      "paws and go",
+      "bear mart"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Holmes Lounge",
+     "aliases": [
+      "holmes"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Parkside Café",
+     "aliases": [
+      "parkside"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Corner 17",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Beast Craft BBQ",
+     "aliases": [
+      "beast craft",
+      "beast"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "LaJoy's Coffee Café",
+     "aliases": [
+      "lajoys"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Collins Farms",
+     "aliases": [
+      "collins"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://admissions.washu.edu/life-at-washu/dining-services/",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
+  },
+  {
+   "id": "mascotnames",
+   "prompt": "Name a name ever used or proposed for WashU's teams or bear",
+   "hint": "Official, retired, voted down, or rejected",
+   "source": "https://libguides.wustl.edu/wustl-faq/bear",
+   "answers": [
+    {
+     "name": "Bears",
+     "aliases": [
+      "bear",
+      "the bear"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Forest",
+     "aliases": [
+      "forest the bear"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Beary McBearface",
+     "aliases": [
+      "bearymcbearface"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "Pikers",
+     "aliases": [
+      "piker"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Battling Bear",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Louie",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Archie",
+     "aliases": [],
+     "tier": "fox"
+    },
+    {
+     "name": "Eagle",
+     "aliases": [
+      "eagles"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Bearcat",
+     "aliases": [
+      "bearcats"
+     ],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://libguides.wustl.edu/wustl-faq/bear",
+    "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
+   ]
+  },
+  {
+   "id": "outdoor",
+   "prompt": "Name an outdoor space on WashU's Danforth Campus",
+   "hint": "Quads, lawns, plazas, gardens",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
+   "answers": [
+    {
+     "name": "Brookings Quadrangle",
+     "aliases": [
+      "brookings quad",
+      "the quad",
+      "quad"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "Mudd Field",
+     "aliases": [
+      "mudd"
+     ],
+     "tier": "squirrel"
+    },
+    {
+     "name": "The Swamp",
+     "aliases": [
+      "swamp"
+     ],
+     "tier": "peacock"
+    },
+    {
+     "name": "The Underpass",
+     "aliases": [
+      "underpass"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Bowles Plaza",
+     "aliases": [
+      "bowles"
+     ],
+     "tier": "deer"
+    },
+    {
+     "name": "Tisch Park",
+     "aliases": [
+      "ann and andrew tisch park"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Beaumont Pavilion",
+     "aliases": [
+      "beaumont"
+     ],
+     "tier": "fox"
+    },
+    {
+     "name": "Florence Steinberg Weil Sculpture Garden",
+     "aliases": [
+      "sculpture garden"
+     ],
+     "tier": "owl"
+    },
+    {
+     "name": "Olympian Way",
+     "aliases": [],
+     "tier": "golden"
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Danforth_Campus",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
+    "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
+   ]
+  }
+ ],
+ "landmarks": [
+  {
+   "depth": 0,
+   "text": "WashU's charter passed Feb. 22, 1853: George Washington's birthday.",
+   "source": "https://libguides.wustl.edu/wustl-faq/washington"
+  },
+  {
+   "depth": 450,
+   "text": "Forest Park opened June 24, 1876, before a crowd of about 50,000.",
+   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+  },
+  {
+   "depth": 900,
+   "text": "At 1,326 acres, Forest Park is roughly 500 acres bigger than Central Park.",
+   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+  },
+  {
+   "depth": 1400,
+   "text": "Brookings Hall was the 1904 World's Fair's Administration Building.",
+   "source": "https://en.wikipedia.org/wiki/Brookings_Hall"
+  },
+  {
+   "depth": 1900,
+   "text": "The 1904 Games were the first Olympics held in the Western Hemisphere.",
+   "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/"
+  },
+  {
+   "depth": 2400,
+   "text": "Francis Olympic Field is the only U.S. Olympic venue with \"Olympic\" in its name.",
+   "source": "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
+  },
+  {
+   "depth": 2900,
+   "text": "In 1925, students voted 320-106 to drop \"Pikers\" and become the Bears.",
+   "source": "https://libguides.wustl.edu/wustl-faq/bear"
+  },
+  {
+   "depth": 3400,
+   "text": "The River des Peres still runs under Forest Park, buried in big pipes.",
+   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+  },
+  {
+   "depth": 3900,
+   "text": "Arthur Compton's Nobel-winning 1922 work was done in Eads Hall's basement.",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus"
+  },
+  {
+   "depth": 4400,
+   "text": "The Saint Louis Art Museum's home was the Fair's Palace of Fine Arts.",
+   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+  },
+  {
+   "depth": 4900,
+   "text": "Legend says stepping on the Brookings seal can keep you from graduating.",
+   "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+  },
+  {
+   "depth": 5400,
+   "text": "The zoo's walk-through 1904 Flight Cage was built for the World's Fair.",
+   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+  },
+  {
+   "depth": 5900,
+   "text": "The Danforth Campus was called the Hilltop Campus until 2006.",
+   "source": "https://en.wikipedia.org/wiki/Danforth_Campus"
+  },
+  {
+   "depth": 6400,
+   "text": "Forest Park is the link between WashU's Danforth and Medical campuses.",
+   "source": "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
+  },
+  {
+   "depth": 7000,
+   "text": "After 101 years without a name, the WashU bear became Forest in 2026.",
+   "source": "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
+  }
+ ]
+}
