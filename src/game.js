@@ -580,10 +580,6 @@ function startCountdown() {
 function showIntro() {
   state.phase = 'idle';
   const day = today();
-  // Past days only appear once there is a day before today to replay.
-  document.querySelectorAll('[data-act="archive"], [data-action="archive"]').forEach((b) => {
-    b.hidden = day < 2;
-  });
   const done = store.data.days[day];
   const s = streak();
   el.introStreak.textContent = s ? `${s} day streak` : '';
