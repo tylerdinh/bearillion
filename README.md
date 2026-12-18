@@ -90,3 +90,7 @@ The page loads [GoatCounter](https://www.goatcounter.com) for cookieless, anonym
 - `scripts/`: schedule planning (`plan.js`, `schedule.js`), validation (`check.js`) and the missed-answers report (`misses.js`)
 - `docs/question-pipeline.md`: how questions are written, verified and refreshed
 - `docs/research/`: sources for the questions, notes on the Krillion format the mechanics are modeled on, and reference notes for each landmark
+
+## License
+
+[MIT](LICENSE), © 2026 Tyler Dinh. Bundled third-party files keep their own licenses: three.js is MIT (`src/vendor/LICENSE-three.txt`), and Fraunces and DM Sans are under the SIL Open Font License (`src/fonts/OFL-*.txt`). The license doesn't cover the names or marks of Washington University in St. Louis or Krillion.
