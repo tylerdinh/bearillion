@@ -37,8 +37,8 @@ jobs:
           const {prompts} = JSON.parse(readFileSync('src/prompts.json', 'utf8'));
           if (prompts.length < 7) throw new Error('Need at least 7 prompts');
           for (const p of prompts) {
-            const golden = p.answers.filter((a) => a.tier === 'legend').length;
-            if (golden !== 1) throw new Error(p.id + ' has ' + golden + ' legend answers');
+            const golden = p.answers.filter((a) => a.tier === 'bearillion').length;
+            if (golden !== 1) throw new Error(p.id + ' has ' + golden + ' top-tier answers');
             const m = new Matcher(p.answers);
             for (const a of p.answers) {
               for (const key of [a.name, ...(a.aliases || [])]) {

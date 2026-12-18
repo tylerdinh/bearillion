@@ -15,7 +15,7 @@ import {
 import {Forest} from './forest.js';
 import {Matcher} from './match.js';
 
-const STORE_KEY = 'bearillion:v2';
+const STORE_KEY = 'bearillion:v3';
 const $ = (id) => document.getElementById(id);
 
 const el = {
@@ -346,7 +346,7 @@ async function finishRound(answer, typed) {
   forest.play(tier.id);
   const before = state.score;
   state.score += tier.pts;
-  if (tier.id === 'legend') {
+  if (tier.id === 'bearillion') {
     sfx.legend();
     // The top tier pays out a beat later, once the bear turns gold.
     await wait(900);

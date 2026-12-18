@@ -10,32 +10,32 @@
      "aliases": [
       "hoops"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Soccer",
      "aliases": [],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Football",
      "aliases": [],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Volleyball",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Tennis",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Baseball",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Swimming & Diving",
@@ -45,7 +45,7 @@
       "diving",
       "swim and dive"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Track & Field",
@@ -55,12 +55,12 @@
       "indoor track",
       "outdoor track"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Softball",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Cross Country",
@@ -68,14 +68,14 @@
       "xc",
       "crosscountry"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Golf",
      "aliases": [
       "women's golf"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -95,21 +95,21 @@
       "chicago",
       "u chicago"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "New York University",
      "aliases": [
       "nyu"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Emory University",
      "aliases": [
       "emory"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Carnegie Mellon University",
@@ -117,7 +117,7 @@
       "carnegie mellon",
       "cmu"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Case Western Reserve University",
@@ -126,7 +126,7 @@
       "cwru",
       "case"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "University of Rochester",
@@ -134,14 +134,14 @@
       "rochester",
       "u of r"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Brandeis University",
      "aliases": [
       "brandeis"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Johns Hopkins University",
@@ -150,7 +150,7 @@
       "jhu",
       "hopkins"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -167,7 +167,7 @@
       "artsci",
       "cas"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Olin Business School",
@@ -176,7 +176,7 @@
       "business school",
       "olin business"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "McKelvey School of Engineering",
@@ -187,7 +187,7 @@
       "mckelvey engineering",
       "seas"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "School of Medicine",
@@ -197,7 +197,7 @@
       "washu medicine",
       "medicine"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "School of Law",
@@ -206,7 +206,7 @@
       "washu law",
       "law"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Sam Fox School of Design & Visual Arts",
@@ -216,7 +216,7 @@
       "art school",
       "architecture school"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Brown School",
@@ -226,7 +226,7 @@
       "school of social work",
       "social work"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "School of Continuing & Professional Studies",
@@ -235,7 +235,7 @@
       "continuing and professional studies",
       "university college"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bursky School of Public Health",
@@ -244,7 +244,7 @@
       "public health",
       "bursky"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -258,14 +258,14 @@
      "aliases": [
       "bio"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Economics",
      "aliases": [
       "econ"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Psychological & Brain Sciences",
@@ -274,7 +274,7 @@
       "psych",
       "pbs"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Philosophy-Neuroscience-Psychology",
@@ -282,14 +282,14 @@
       "pnp",
       "philosophy neuroscience psychology"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "English Literature",
      "aliases": [
       "english"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Political Science",
@@ -297,77 +297,77 @@
       "poli sci",
       "polisci"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Chemistry",
      "aliases": [
       "chem"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Mathematics",
      "aliases": [
       "math"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "History",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Physics",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Anthropology",
      "aliases": [
       "anthro"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Biochemistry",
      "aliases": [
       "biochem"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Data Science",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Statistics",
      "aliases": [
       "stats"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Sociology",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Philosophy",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Spanish",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "French",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Film and Media Studies",
@@ -375,63 +375,63 @@
       "film",
       "film studies"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Global Studies",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Linguistics",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Public Health & Society",
      "aliases": [
       "public health"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Environmental Analysis",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Environmental Biology",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Environmental Policy",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Environmental Science",
      "aliases": [
       "enviro sci"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Applied Mathematics",
      "aliases": [
       "applied math"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Astrophysics",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Earth Science",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Drama",
@@ -439,36 +439,36 @@
       "theater",
       "theatre"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Dance",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Music",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Art History and Archaeology",
      "aliases": [
       "art history"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Classics",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Educational Studies",
      "aliases": [
       "education"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Women, Gender, and Sexuality Studies",
@@ -476,7 +476,7 @@
       "wgss",
       "gender studies"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "African & African American Studies",
@@ -484,63 +484,63 @@
       "african american studies",
       "afas"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "American Culture Studies",
      "aliases": [
       "amcs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Economics and Computer Science",
      "aliases": [
       "econ and cs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Mathematics and Computer Science",
      "aliases": [
       "math and cs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Mathematics and Economics",
      "aliases": [
       "math and econ"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Religious Studies",
      "aliases": [
       "religion"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "East Asian Languages and Cultures",
      "aliases": [
       "ealc"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Germanic Languages and Literatures",
      "aliases": [
       "german"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Romance Languages and Literatures",
      "aliases": [
       "romance languages"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Comparative Literature and Thought",
@@ -548,49 +548,49 @@
       "comp lit",
       "comparative literature"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Jewish, Islamic, and Middle Eastern Studies",
      "aliases": [
       "jimes"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Latin American Studies",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Mathematical Sciences",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Ancient Studies",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Arabic",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Hebrew",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Italian",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Planetary Science",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -606,7 +606,7 @@
       "compsci",
       "comp sci"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Biomedical Engineering",
@@ -615,7 +615,7 @@
       "biomed",
       "biomedical"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Mechanical Engineering",
@@ -624,7 +624,7 @@
       "mechanical",
       "mech e"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Electrical Engineering",
@@ -632,7 +632,7 @@
       "ee",
       "electrical"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Chemical Engineering",
@@ -641,7 +641,7 @@
       "chemical",
       "chem e"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Computer Engineering",
@@ -649,12 +649,12 @@
       "compe",
       "comp e"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Data Science",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Computer Science + Mathematics",
@@ -664,7 +664,7 @@
       "computer science and mathematics",
       "cs + math"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Computer Science + Economics",
@@ -674,7 +674,7 @@
       "computer science and economics",
       "cs + econ"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Business and Computer Science",
@@ -682,14 +682,14 @@
       "business and cs",
       "bcs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Environmental Engineering",
      "aliases": [
       "enviro engineering"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Systems Science & Engineering",
@@ -698,12 +698,12 @@
       "systems science",
       "sse"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Applied Science",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -715,17 +715,17 @@
     {
      "name": "Finance",
      "aliases": [],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Accounting",
      "aliases": [],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Marketing",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Economics and Strategy",
@@ -733,12 +733,12 @@
       "econ and strategy",
       "economics & strategy"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Entrepreneurship",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Organization and Strategic Management",
@@ -746,14 +746,14 @@
       "osm",
       "strategic management"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Health Care Management",
      "aliases": [
       "healthcare management"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Supply Chain, Operations, and Technology",
@@ -762,12 +762,12 @@
       "scot",
       "operations"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Financial Engineering",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -781,21 +781,21 @@
      "aliases": [
       "umrath"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Lee Hall",
      "aliases": [
       "lee"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Beaumont Hall",
      "aliases": [
       "beaumont"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Village House",
@@ -803,7 +803,7 @@
       "the village",
       "village"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Thomas Eliot House",
@@ -814,140 +814,140 @@
       "eliot a",
       "eliot b"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Liggett House",
      "aliases": [
       "liggett"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Koenig House",
      "aliases": [
       "koenig"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Park House",
      "aliases": [
       "park"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Mudd House",
      "aliases": [
       "mudd"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Dardick House",
      "aliases": [
       "dardick"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Nemerov House",
      "aliases": [
       "nemerov"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Danforth House",
      "aliases": [
       "danforth"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Shepley House",
      "aliases": [
       "shepley"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Wheeler House",
      "aliases": [
       "wheeler"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Lien House",
      "aliases": [
       "lien"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Gregg House",
      "aliases": [
       "gregg"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Hitzeman Hall",
      "aliases": [
       "hitzeman"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Hurd Hall",
      "aliases": [
       "hurd"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Myers Hall",
      "aliases": [
       "myers"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Rutledge Hall",
      "aliases": [
       "rutledge"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Dauten Hall",
      "aliases": [
       "dauten"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Shanedling Hall",
      "aliases": [
       "shanedling"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Lopata House",
      "aliases": [
       "lopata"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Zetcher House",
      "aliases": [
       "zetcher"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -962,7 +962,7 @@
       "wge",
       "william greenleaf eliot college"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Robert S. Brookings",
@@ -970,7 +970,7 @@
       "brookings",
       "robert brookings"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Liggett-Koenig",
@@ -979,7 +979,7 @@
       "liggett koenig",
       "liggett and koenig"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Lee & Beaumont",
@@ -988,7 +988,7 @@
       "lee beaumont",
       "lee and beaumont"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Park & Mudd",
@@ -997,7 +997,7 @@
       "park mudd",
       "park and mudd"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "HIG",
@@ -1005,14 +1005,14 @@
       "hitzeman hurd myers",
       "hitzeman myers hurd"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "JKL",
      "aliases": [
       "rutledge dauten shanedling"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Dardick & Nemerov",
@@ -1021,7 +1021,7 @@
       "dardick nemerov",
       "dardick and nemerov"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Thomas H. Eliot",
@@ -1029,7 +1029,7 @@
       "thomas eliot",
       "thomas h eliot college"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Wayman Crow",
@@ -1037,7 +1037,7 @@
       "crow",
       "wayman crow college"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -1051,7 +1051,7 @@
      "aliases": [
       "brookings"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Olin Library",
@@ -1059,7 +1059,7 @@
       "olin",
       "john m olin library"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Danforth University Center",
@@ -1067,14 +1067,14 @@
       "duc",
       "danforth center"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Graham Chapel",
      "aliases": [
       "graham"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Mallinckrodt Center",
@@ -1082,7 +1082,7 @@
       "mallinckrodt",
       "mallinckrodt student center"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Busch Hall",
@@ -1090,14 +1090,14 @@
       "adolphus busch hall",
       "busch"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cupples I Hall",
@@ -1106,7 +1106,7 @@
       "cupples 1",
       "cupples one"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cupples II Hall",
@@ -1115,56 +1115,56 @@
       "cupples 2",
       "cupples two"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Eads Hall",
      "aliases": [
       "eads"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "January Hall",
      "aliases": [
       "january"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Duncker Hall",
      "aliases": [
       "duncker"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Seigle Hall",
      "aliases": [
       "seigle"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Simon Hall",
      "aliases": [
       "simon"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Knight Hall",
      "aliases": [
       "knight"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Bauer Hall",
      "aliases": [
       "bauer"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Anheuser-Busch Hall",
@@ -1172,14 +1172,14 @@
       "anheuser busch hall",
       "ab hall"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Steinberg Hall",
      "aliases": [
       "steinberg"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Mildred Lane Kemper Art Museum",
@@ -1187,49 +1187,49 @@
       "kemper",
       "kemper art museum"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Women's Building",
      "aliases": [
       "womens building"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Whitaker Hall",
      "aliases": [
       "whitaker"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Lopata Hall",
      "aliases": [
       "lopata"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Urbauer Hall",
      "aliases": [
       "urbauer"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Jolley Hall",
      "aliases": [
       "jolley"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Bryan Hall",
      "aliases": [
       "bryan"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Green Hall",
@@ -1237,21 +1237,21 @@
       "preston m green hall",
       "preston green hall"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Brauer Hall",
      "aliases": [
       "brauer"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Jubel Hall",
      "aliases": [
       "jubel"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "McKelvey Hall",
@@ -1259,28 +1259,28 @@
       "mckelvey",
       "james m mckelvey sr hall"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Rebstock Hall",
      "aliases": [
       "rebstock"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Louderman Hall",
      "aliases": [
       "louderman"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "McDonnell Hall",
      "aliases": [
       "mcdonnell"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Wrighton Hall",
@@ -1288,7 +1288,7 @@
       "wrighton",
       "laboratory sciences building"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Compton Laboratory",
@@ -1297,68 +1297,68 @@
       "compton lab",
       "compton hall"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Wilson Hall",
      "aliases": [
       "wilson"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "McMillan Hall",
      "aliases": [
       "mcmillan"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Psychology Building",
      "aliases": [
       "psych building"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Brown Hall",
      "aliases": [
       "brown"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Goldfarb Hall",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Givens Hall",
      "aliases": [
       "givens"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Bixby Hall",
      "aliases": [
       "bixby"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Walker Hall",
      "aliases": [
       "walker"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Weil Hall",
      "aliases": [
       "weil"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Sumers Welcome Center",
@@ -1366,14 +1366,14 @@
       "welcome center",
       "sumers"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Schnuck Pavilion",
      "aliases": [
       "schnuck"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Knight Executive Education & Conference Center",
@@ -1381,14 +1381,14 @@
       "charles f knight executive education center",
       "knight exec ed"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Earth and Planetary Sciences Building",
      "aliases": [
       "eps building"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Monsanto Laboratory",
@@ -1396,21 +1396,21 @@
       "monsanto",
       "monsanto lab"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Goldfarb Plant Growth Facility",
      "aliases": [
       "plant growth facility"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Blewett Hall",
      "aliases": [
       "blewett"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Tietjens Hall",
@@ -1418,40 +1418,40 @@
       "tietjens",
       "tietjens memorial music studio"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Harbison House",
      "aliases": [
       "harbison"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Alumni House",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Stix International House",
      "aliases": [
       "stix"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Whittemore House",
      "aliases": [
       "whittemore"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Crow Hall",
      "aliases": [
       "crow"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -1471,7 +1471,7 @@
       "administration building",
       "university hall"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Francis Olympic Field",
@@ -1479,14 +1479,14 @@
       "francis field",
       "worlds fair stadium"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Francis Gymnasium",
      "aliases": [
       "francis gym"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Busch Hall",
@@ -1494,14 +1494,14 @@
       "busch",
       "adolphus busch hall"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cupples I Hall",
@@ -1510,14 +1510,14 @@
       "cupples 1",
       "cupples one"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Eads Hall",
      "aliases": [
       "eads"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Cupples II Hall",
@@ -1527,14 +1527,14 @@
       "cupples two",
       "jefferson guard building"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Prince Hall",
      "aliases": [
       "prince"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -1556,51 +1556,51 @@
       "marathon",
       "running"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Tug of war",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Gymnastics",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Wrestling",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Boxing",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Fencing",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Weightlifting",
      "aliases": [
       "weight lifting"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Archery",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cycling",
      "aliases": [
       "bicycling"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Soccer",
@@ -1608,22 +1608,22 @@
       "football",
       "association football"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Lacrosse",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Tennis",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Roque",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -1642,7 +1642,7 @@
       "hicks",
       "tom hicks"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Fred Lorz",
@@ -1650,35 +1650,35 @@
       "lorz",
       "frederick lorz"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Felix Carvajal",
      "aliases": [
       "carvajal"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Ray Ewry",
      "aliases": [
       "ewry"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Archie Hahn",
      "aliases": [
       "hahn"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "James Lightbody",
      "aliases": [
       "lightbody"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "George Poage",
@@ -1686,49 +1686,49 @@
       "poage",
       "george c poage"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Meyer Prinstein",
      "aliases": [
       "prinstein"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Harry Hillman",
      "aliases": [
       "hillman"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Martin Sheridan",
      "aliases": [
       "sheridan"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Ralph Rose",
      "aliases": [
       "rose"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Frank Kugler",
      "aliases": [
       "kugler"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "George Eyser",
      "aliases": [
       "eyser"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -1747,7 +1747,7 @@
       "andrew martin",
       "martin"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Mark S. Wrighton",
@@ -1755,7 +1755,7 @@
       "mark wrighton",
       "wrighton"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "William H. Danforth",
@@ -1764,7 +1764,7 @@
       "william danforth",
       "danforth"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Arthur Holly Compton",
@@ -1772,7 +1772,7 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "William Greenleaf Eliot",
@@ -1780,7 +1780,7 @@
       "wg eliot",
       "william eliot"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Thomas H. Eliot",
@@ -1788,7 +1788,7 @@
       "thomas eliot",
       "tom eliot"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Herbert S. Hadley",
@@ -1796,14 +1796,14 @@
       "herbert hadley",
       "hadley"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "William Chauvenet",
      "aliases": [
       "chauvenet"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Winfield Scott Chaplin",
@@ -1811,7 +1811,7 @@
       "winfield chaplin",
       "chaplin"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "David F. Houston",
@@ -1819,14 +1819,14 @@
       "david houston",
       "houston"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Frederic Aldin Hall",
      "aliases": [
       "frederic hall"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "George R. Throop",
@@ -1834,7 +1834,7 @@
       "george throop",
       "throop"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Ethan A.H. Shepley",
@@ -1842,14 +1842,14 @@
       "ethan shepley",
       "shepley"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Carl Tolman",
      "aliases": [
       "tolman"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Harry Brookings Wallace",
@@ -1857,28 +1857,28 @@
       "harry wallace",
       "wallace"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Marshall Snow",
      "aliases": [
       "snow"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Abram Litton",
      "aliases": [
       "litton"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Benjamin Tweed",
      "aliases": [
       "tweed"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Joseph Gibson Hoyt",
@@ -1886,7 +1886,7 @@
       "joseph hoyt",
       "hoyt"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -1901,7 +1901,7 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Gerty Cori",
@@ -1909,7 +1909,7 @@
       "gerty theresa cori",
       "gerty"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Carl Cori",
@@ -1917,7 +1917,7 @@
       "carl f cori",
       "carl ferdinand cori"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "T.S. Eliot",
@@ -1925,7 +1925,7 @@
       "ts eliot",
       "thomas stearns eliot"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Rita Levi-Montalcini",
@@ -1933,21 +1933,21 @@
       "levi montalcini",
       "rita levi montalcini"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Arthur Kornberg",
      "aliases": [
       "kornberg"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Stanley Cohen",
      "aliases": [
       "cohen"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Douglass North",
@@ -1956,7 +1956,7 @@
       "douglas north",
       "north"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Charles M. Rice",
@@ -1964,7 +1964,7 @@
       "charles rice",
       "rice"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Philip Dybvig",
@@ -1972,7 +1972,7 @@
       "phil dybvig",
       "dybvig"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Edward Doisy",
@@ -1980,35 +1980,35 @@
       "edward a doisy",
       "doisy"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Joseph Erlanger",
      "aliases": [
       "erlanger"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Herbert Gasser",
      "aliases": [
       "gasser"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Severo Ochoa",
      "aliases": [
       "ochoa"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Alfred Hershey",
      "aliases": [
       "hershey"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Earl Sutherland",
@@ -2016,21 +2016,21 @@
       "sutherland",
       "earl w sutherland"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Daniel Nathans",
      "aliases": [
       "nathans"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Paul Berg",
      "aliases": [
       "berg"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Edwin Krebs",
@@ -2038,7 +2038,7 @@
       "edwin g krebs",
       "krebs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Luis Leloir",
@@ -2046,21 +2046,21 @@
       "luis f leloir",
       "leloir"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Christian de Duve",
      "aliases": [
       "de duve"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Hamilton O. Smith",
      "aliases": [
       "hamilton smith"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "George Snell",
@@ -2068,28 +2068,28 @@
       "george d snell",
       "snell"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Robert Furchgott",
      "aliases": [
       "furchgott"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Aaron Ciechanover",
      "aliases": [
       "ciechanover"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Brian Kobilka",
      "aliases": [
       "kobilka"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "W.E. Moerner",
@@ -2098,7 +2098,7 @@
       "william moerner",
       "moerner"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -2112,19 +2112,19 @@
      "aliases": [
       "biles"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Jennifer Coolidge",
      "aliases": [
       "coolidge"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Andy Cohen",
      "aliases": [],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Kareem Abdul-Jabbar",
@@ -2133,21 +2133,21 @@
       "abdul jabbar",
       "kareem abdul jabbar"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Sterling K. Brown",
      "aliases": [
       "sterling brown"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Mae Jemison",
      "aliases": [
       "jemison"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Michael Bloomberg",
@@ -2155,28 +2155,28 @@
       "michael r bloomberg",
       "bloomberg"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Ken Burns",
      "aliases": [
       "burns"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "John Lewis",
      "aliases": [
       "john r lewis"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Elie Wiesel",
      "aliases": [
       "wiesel"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Madeleine Albright",
@@ -2184,7 +2184,7 @@
       "madeline albright",
       "albright"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Tony La Russa",
@@ -2193,7 +2193,7 @@
       "tony larussa",
       "larussa"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cory Booker",
@@ -2201,7 +2201,7 @@
       "cory a booker",
       "booker"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Steven Chu",
@@ -2209,14 +2209,14 @@
       "stephen chu",
       "chu"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Anna Quindlen",
      "aliases": [
       "quindlen"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Anne-Marie Slaughter",
@@ -2224,26 +2224,26 @@
       "anne marie slaughter",
       "slaughter"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Julie Gerberding",
      "aliases": [
       "gerberding"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Tim Russert",
      "aliases": [
       "russert"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Chris Matthews",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Thomas Friedman",
@@ -2252,26 +2252,26 @@
       "tom friedman",
       "friedman"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "George Will",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "John Major",
      "aliases": [
       "sir john major"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Wendy Kopp",
      "aliases": [
       "kopp"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Richard Gephardt",
@@ -2279,36 +2279,36 @@
       "dick gephardt",
       "gephardt"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Julian Bond",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Marian Wright Edelman",
      "aliases": [
       "marian edelman"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Oscar Arias",
      "aliases": [
       "oscar arias sanchez"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Bill Bradley",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Mike Peters",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "John Danforth",
@@ -2316,14 +2316,14 @@
       "jack danforth",
       "john c danforth"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Mona Van Duyn",
      "aliases": [
       "van duyn"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Thomas Eagleton",
@@ -2331,35 +2331,35 @@
       "thomas f eagleton",
       "eagleton"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Henry Hampton",
      "aliases": [
       "henry e hampton"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Clark Clifford",
      "aliases": [
       "clark m clifford"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "George C. Marshall",
      "aliases": [
       "george marshall"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bernard Baruch",
      "aliases": [
       "baruch"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Charles Dawes",
@@ -2367,7 +2367,7 @@
       "charles gates dawes",
       "dawes"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "David R. Francis",
@@ -2375,14 +2375,14 @@
       "david rowland francis",
       "david francis"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bob Hope",
      "aliases": [
       "hope"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -2396,7 +2396,7 @@
      "aliases": [
       "trump"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Hillary Clinton",
@@ -2404,26 +2404,26 @@
       "hillary",
       "hillary rodham clinton"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Joe Biden",
      "aliases": [
       "biden"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Sarah Palin",
      "aliases": [
       "palin"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Bill Clinton",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "George W. Bush",
@@ -2433,21 +2433,21 @@
       "bush 43",
       "george w"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "John Kerry",
      "aliases": [
       "kerry"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Al Gore",
      "aliases": [
       "gore"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "George H.W. Bush",
@@ -2457,35 +2457,35 @@
       "george bush sr",
       "george herbert walker bush"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Ross Perot",
      "aliases": [
       "perot"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Anderson Cooper",
      "aliases": [
       "cooper"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Martha Raddatz",
      "aliases": [
       "raddatz"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Gwen Ifill",
      "aliases": [
       "ifill"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Charles Gibson",
@@ -2493,14 +2493,14 @@
       "charlie gibson",
       "gibson"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Jim Lehrer",
      "aliases": [
       "lehrer"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -2523,83 +2523,83 @@
       "mosaic",
       "mo whispers"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "The Amateurs",
      "aliases": [
       "amateurs"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "The Aristocats",
      "aliases": [
       "aristocats"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "The Stereotypes",
      "aliases": [
       "stereotypes"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "After Dark",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "The Ghost Lights",
      "aliases": [
       "ghost lights"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "The Evergreens",
      "aliases": [
       "evergreens"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "More Fools Than Wise",
      "aliases": [
       "mftw"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Reverb",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "The Sensasians",
      "aliases": [
       "sensasians"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Staam",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Sur Taal Laya",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "The Pikers",
      "aliases": [
       "pikers"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -2614,7 +2614,7 @@
       "studlife",
       "stud life"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "KWUR",
@@ -2622,19 +2622,19 @@
       "kwur 903",
       "kwur radio"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "WUTV",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "The Hatchet",
      "aliases": [
       "hatchet"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Washington University Political Review",
@@ -2642,7 +2642,7 @@
       "wupr",
       "political review"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Law Review",
@@ -2650,14 +2650,14 @@
       "washington university law review",
       "wu law review"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Spires",
      "aliases": [
       "spires intercollegiate arts and literary magazine"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -2676,7 +2676,7 @@
       "olin",
       "john m olin library"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Becker Medical Library",
@@ -2684,17 +2684,17 @@
       "bernard becker medical library",
       "becker"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Law Library",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "East Asian Library",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Gaylord Music Library",
@@ -2702,7 +2702,7 @@
       "gaylord",
       "music library"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Kranzberg Art & Architecture Library",
@@ -2710,7 +2710,7 @@
       "kranzberg",
       "art and architecture library"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Kopolow Business Library",
@@ -2718,61 +2718,61 @@
       "kopolow",
       "business library"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Brown School Library",
      "aliases": [
       "social work library"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "West Campus Library",
      "aliases": [
       "west campus"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Julian Edison Department of Special Collections",
      "aliases": [
       "special collections"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Film & Media Archive",
      "aliases": [
       "film and media archive"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Chemistry Library",
      "aliases": [],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Pfeiffer Physics Library",
      "aliases": [
       "physics library"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Rettner Earth & Planetary Science Library",
      "aliases": [
       "rettner"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ]
   },
@@ -2787,14 +2787,14 @@
       "walk in lay down",
       "walk in laydown"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Thurtene Carnival",
      "aliases": [
       "thurtene"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Don't step on the seal",
@@ -2804,24 +2804,24 @@
       "brookings seal",
       "seal"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Convocation",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Commencement",
      "aliases": [
       "graduation"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Vertigo",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Residential College Olympics",
@@ -2830,12 +2830,12 @@
       "res college olympics",
       "rescollege olympics"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Black Anthology",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Lunar New Year Festival",
@@ -2843,19 +2843,19 @@
       "lnyf",
       "lunar new year"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Diwali",
      "aliases": [
       "diwali show"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Carnaval",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Underpass painting",
@@ -2863,50 +2863,50 @@
       "underpass",
       "underpass panels"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "WUStock",
      "aliases": [
       "wu stock"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Dance Marathon",
      "aliases": [
       "wudm"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Relay For Life",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Moonlight Breakfast",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Tuesday Tea",
      "aliases": [
       "tuesday tea at 3"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Mx. WashU",
      "aliases": [
       "mx washu"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Art Prom",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -2926,26 +2926,26 @@
      "aliases": [
       "ramis"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Peter Sarsgaard",
      "aliases": [
       "sarsgaard"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Tennessee Williams",
      "aliases": [],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Robert Guillaume",
      "aliases": [
       "guillaume"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "V.E. Schwab",
@@ -2954,45 +2954,45 @@
       "victoria schwab",
       "schwab"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Dan Simmons",
      "aliases": [
       "simmons"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Steven Sater",
      "aliases": [
       "sater"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Fannie Hurst",
      "aliases": [
       "hurst"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Mike Peters",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Henry Hampton",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Robert Culp",
      "aliases": [
       "culp"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "A.E. Hotchner",
@@ -3000,28 +3000,28 @@
       "ae hotchner",
       "hotchner"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Marilyn vos Savant",
      "aliases": [
       "vos savant"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bill Dedman",
      "aliases": [
       "dedman"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Dave Garroway",
      "aliases": [
       "garroway"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3040,42 +3040,42 @@
       "william webster",
       "webster"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Rochelle Walensky",
      "aliases": [
       "walensky"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Clark Clifford",
      "aliases": [
       "clifford"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Jim Talent",
      "aliases": [
       "talent"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Phoebe Couzins",
      "aliases": [
       "couzins"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Charles Nagel",
      "aliases": [
       "nagel"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "David R. Francis",
@@ -3083,7 +3083,7 @@
       "david rowland francis",
       "david francis"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Alan J. Dixon",
@@ -3091,19 +3091,19 @@
       "alan dixon",
       "dixon"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Jonathan Mann",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Thomas Lamb Eliot",
      "aliases": [
       "thomas l eliot"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Abram L. Sachar",
@@ -3111,7 +3111,7 @@
       "abram sachar",
       "sachar"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Alexander M. Dockery",
@@ -3119,7 +3119,7 @@
       "alexander dockery",
       "dockery"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Siniša Mali",
@@ -3127,14 +3127,14 @@
       "sinisa mali",
       "mali"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Walter Moran Farmer",
      "aliases": [
       "walter farmer"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3154,7 +3154,7 @@
       "mckelvey",
       "jim mckelvey jr"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Bob Behnken",
@@ -3162,7 +3162,7 @@
       "robert behnken",
       "behnken"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "J.C.R. Licklider",
@@ -3170,21 +3170,21 @@
       "jcr licklider",
       "licklider"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Steve Fossett",
      "aliases": [
       "fossett"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Avram Glazer",
      "aliases": [
       "glazer"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "W.E. Moerner",
@@ -3192,77 +3192,77 @@
       "we moerner",
       "moerner"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Clyde Cowan",
      "aliases": [
       "cowan"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Earl Sutherland",
      "aliases": [
       "sutherland"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Edwin Krebs",
      "aliases": [
       "krebs"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Daniel Nathans",
      "aliases": [
       "nathans"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Arnold Donald",
      "aliases": [
       "arnold w donald"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Gyo Obata",
      "aliases": [
       "obata"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "George Hellmuth",
      "aliases": [
       "hellmuth"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "George Kassabaum",
      "aliases": [
       "kassabaum"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Lorrie Cranor",
      "aliases": [
       "cranor"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Julian W. Hill",
      "aliases": [
       "julian hill"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3282,14 +3282,14 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Gerty Cori",
      "aliases": [
       "gerty"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Rita Levi-Montalcini",
@@ -3297,108 +3297,108 @@
       "levi montalcini",
       "rita levi montalcini"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Carl Cori",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Fumihiko Maki",
      "aliases": [
       "maki"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Howard Nemerov",
      "aliases": [
       "nemerov"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Thomas Eagleton",
      "aliases": [
       "eagleton"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Douglass North",
      "aliases": [
       "douglas north"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Philip Dybvig",
      "aliases": [
       "dybvig"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Buckminster Fuller",
      "aliases": [
       "bucky fuller"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "William Inge",
      "aliases": [
       "inge"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Mona Van Duyn",
      "aliases": [
       "van duyn"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Joseph W. Kennedy",
      "aliases": [
       "joseph kennedy"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Virginia E. Johnson",
      "aliases": [
       "virginia johnson"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "William Masters",
      "aliases": [
       "masters"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Stanley Cohen",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Arthur Kornberg",
      "aliases": [
       "kornberg"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Roger Nash Baldwin",
      "aliases": [
       "roger baldwin"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Arthur Lovejoy",
@@ -3406,14 +3406,14 @@
       "arthur o lovejoy",
       "lovejoy"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Joseph Erlanger",
      "aliases": [
       "erlanger"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "H.W. Janson",
@@ -3421,28 +3421,28 @@
       "hw janson",
       "janson"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Marcus Raichle",
      "aliases": [
       "raichle"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Raymond Arvidson",
      "aliases": [
       "arvidson"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Barbara Schaal",
      "aliases": [
       "schaal"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Henry Smith Pritchett",
@@ -3450,14 +3450,14 @@
       "henry pritchett",
       "pritchett"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Carl Mose",
      "aliases": [
       "carl c mose"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Peter Mutharika",
@@ -3465,7 +3465,7 @@
       "mutharika",
       "arthur peter mutharika"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3489,7 +3489,7 @@
       "bjh",
       "barnes jewish"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "St. Louis Children's Hospital",
@@ -3497,7 +3497,7 @@
       "childrens hospital",
       "st louis childrens"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "School of Medicine",
@@ -3506,7 +3506,7 @@
       "medical school",
       "med school"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Siteman Cancer Center",
@@ -3514,7 +3514,7 @@
       "siteman",
       "alvin j siteman cancer center"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Mallinckrodt Institute of Radiology",
@@ -3522,7 +3522,7 @@
       "mir",
       "mallinckrodt institute"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Becker Medical Library",
@@ -3530,7 +3530,7 @@
       "becker",
       "bernard becker medical library"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Goldfarb School of Nursing",
@@ -3538,26 +3538,26 @@
       "goldfarb",
       "barnes jewish college"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Center for Advanced Medicine",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Eric P. Newman Education Center",
      "aliases": [
       "newman education center"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "BJC Institute of Health",
      "aliases": [
       "bjc ioh"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Shriners Hospitals for Children",
@@ -3565,14 +3565,14 @@
       "shriners",
       "shriners hospital"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Rehabilitation Institute of St. Louis",
      "aliases": [
       "rehab institute"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "University of Health Sciences and Pharmacy",
@@ -3581,14 +3581,14 @@
       "st louis college of pharmacy",
       "college of pharmacy"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Central Institute for the Deaf",
      "aliases": [
       "cid"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3608,7 +3608,7 @@
      "aliases": [
       "francis field"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Field House",
@@ -3616,7 +3616,7 @@
       "wu field house",
       "washington university field house"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Sumers Recreation Center",
@@ -3625,24 +3625,24 @@
       "sumers",
       "rec center"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Francis Gymnasium",
      "aliases": [
       "francis gym"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Kelly Field",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Athletic Complex",
      "aliases": [],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Millstone Pool",
@@ -3650,7 +3650,7 @@
       "ie millstone swimming pool",
       "millstone"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Tao Tennis Courts",
@@ -3658,14 +3658,14 @@
       "tao tennis",
       "tao"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bushyhead Track",
      "aliases": [
       "bushyhead"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3685,7 +3685,7 @@
       "bears den",
       "bd"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "DUC dining hall",
@@ -3693,35 +3693,35 @@
       "duc",
       "duc dining"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Ibby's",
      "aliases": [
       "ibbys"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Café Bergson",
      "aliases": [
       "bergson"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Whispers Café",
      "aliases": [
       "whispers"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Cherry Tree",
      "aliases": [
       "cherry tree cafe"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Paws & Go",
@@ -3729,26 +3729,26 @@
       "paws and go",
       "bear mart"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Holmes Lounge",
      "aliases": [
       "holmes"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Parkside Café",
      "aliases": [
       "parkside"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Corner 17",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Beast Craft BBQ",
@@ -3756,21 +3756,21 @@
       "beast craft",
       "beast"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "LaJoy's Coffee Café",
      "aliases": [
       "lajoys"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Collins Farms",
      "aliases": [
       "collins"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3789,57 +3789,57 @@
       "bear",
       "the bear"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Forest",
      "aliases": [
       "forest the bear"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Beary McBearface",
      "aliases": [
       "bearymcbearface"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "Pikers",
      "aliases": [
       "piker"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Battling Bear",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Louie",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Archie",
      "aliases": [],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Eagle",
      "aliases": [
       "eagles"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Bearcat",
      "aliases": [
       "bearcats"
      ],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [
@@ -3859,61 +3859,61 @@
       "the quad",
       "quad"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "Mudd Field",
      "aliases": [
       "mudd"
      ],
-     "tier": "bunny"
+     "tier": "common"
     },
     {
      "name": "The Swamp",
      "aliases": [
       "swamp"
      ],
-     "tier": "ivy"
+     "tier": "tryhard"
     },
     {
      "name": "The Underpass",
      "aliases": [
       "underpass"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Bowles Plaza",
      "aliases": [
       "bowles"
      ],
-     "tier": "south40"
+     "tier": "solid"
     },
     {
      "name": "Tisch Park",
      "aliases": [
       "ann and andrew tisch park"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Beaumont Pavilion",
      "aliases": [
       "beaumont"
      ],
-     "tier": "underpass"
+     "tier": "uncommon"
     },
     {
      "name": "Florence Steinberg Weil Sculpture Garden",
      "aliases": [
       "sculpture garden"
      ],
-     "tier": "thurtene"
+     "tier": "archive"
     },
     {
      "name": "Olympian Way",
      "aliases": [],
-     "tier": "legend"
+     "tier": "bearillion"
     }
    ],
    "sources": [

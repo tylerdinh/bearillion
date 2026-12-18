@@ -21,15 +21,15 @@ export const TIME_ZONE = 'America/Chicago';
  * takes to fall to that tier's line.
  */
 export const TIERS = [
-  {id: 'bunny', name: 'Bunny', pts: 10, emoji: '🐇', color: '#d9ccb4', dropMs: 2600},
-  {id: 'ivy', name: 'Ivy of the Midwest', pts: 15, emoji: '🌿', color: '#86cf7c', dropMs: 2600},
-  {id: 'south40', name: 'South 40', pts: 30, emoji: '🏘️', color: '#e8ae6c', dropMs: 2800},
-  {id: 'underpass', name: 'Underpass', pts: 60, emoji: '🎨', color: '#f2705d', dropMs: 3200},
-  {id: 'thurtene', name: 'Thurtene', pts: 85, emoji: '🎡', color: '#b9a2ff', dropMs: 3800},
-  {id: 'legend', name: 'Hilltop Legend', pts: 100, emoji: '🐻', color: '#f2c14e', dropMs: 4400},
+  {id: 'common', name: 'Common', pts: 10, emoji: '🐇', color: '#d9ccb4', dropMs: 2600},
+  {id: 'tryhard', name: 'Try-Hard', pts: 15, emoji: '🌿', color: '#86cf7c', dropMs: 2600},
+  {id: 'solid', name: 'Solid', pts: 30, emoji: '🧱', color: '#e8ae6c', dropMs: 2800},
+  {id: 'uncommon', name: 'Uncommon', pts: 60, emoji: '🎨', color: '#f2705d', dropMs: 3200},
+  {id: 'archive', name: 'Archive Pull', pts: 85, emoji: '📜', color: '#b9a2ff', dropMs: 3800},
+  {id: 'bearillion', name: 'One in a Bearillion', pts: 100, emoji: '🐻', color: '#f2c14e', dropMs: 4400},
 ];
 
-export const MISS = {id: 'miss', name: 'Overslept', pts: 0, emoji: '💤', color: '#7d8590', dropMs: 900};
+export const MISS = {id: 'miss', name: 'Missed', pts: 0, emoji: '💤', color: '#7d8590', dropMs: 900};
 
 /** @type {!Object<string, !Object>} */
 export const TIER_BY_ID = Object.fromEntries([...TIERS, MISS].map((t) => [t.id, t]));

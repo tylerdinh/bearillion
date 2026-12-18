@@ -12,15 +12,15 @@ An unofficial student project. Not affiliated with Washington University in St. 
 
   | Tier | Points | Depth |
   |---|---|---|
-  | 🐇 Bunny | 10 | 100 m |
-  | 🌿 Ivy of the Midwest | 15 | 150 m |
-  | 🏘️ South 40 | 30 | 300 m |
-  | 🎨 Underpass | 60 | 600 m |
-  | 🎡 Thurtene | 85 | 850 m |
-  | 🐻 Hilltop Legend | 100 | 1,000 m |
-  | 💤 Overslept | 0 | 0 m |
+  | 🐇 Common | 10 | 100 m |
+  | 🌿 Try-Hard | 15 | 150 m |
+  | 🧱 Solid | 30 | 300 m |
+  | 🎨 Uncommon | 60 | 600 m |
+  | 📜 Archive Pull | 85 | 850 m |
+  | 🐻 One in a Bearillion | 100 | 1,000 m |
+  | 💤 Missed | 0 | 0 m |
 
-  Ivy of the Midwest is the trap: the "clever" pick everyone else thought of too. Each prompt has exactly one Hilltop Legend.
+  Try-Hard is the trap: the "obscure" pick everyone else thought of too. Each prompt has exactly one One in a Bearillion answer.
 - Depth is points × 10 m, so a perfect day reaches 7,000 m. The bear descends from the treetops of Forest Park through the understory, Kennedy Forest, the night woods and the old woods to the Den.
 - After the seventh prompt, the results screen shows your log, rank, share text and every accepted answer for each prompt.
 - Modes: Daily, Wander (unlimited random walks) and Archive (past days).
@@ -55,7 +55,7 @@ All content lives in `src/prompts.json`:
   "prompts": [
     {"id": "halls", "prompt": "Name a residence hall on the South 40",
      "source": "https://...",
-     "answers": [{"name": "Lee Hall", "aliases": ["lee"], "tier": "bunny"}]}
+     "answers": [{"name": "Lee Hall", "aliases": ["lee"], "tier": "common"}]}
   ],
   "landmarks": [{"depth": 450, "text": "A WashU fact placed in the world at 450 m"}]
 }
