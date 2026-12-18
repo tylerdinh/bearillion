@@ -28,8 +28,8 @@ const el = {
   landing: $('landing'), landingTier: $('landing-tier'),
   landingPoints: $('landing-points'), landingAnswer: $('landing-answer'),
   nextWrap: $('next-wrap'), next: $('next-btn'),
-  intro: $('intro'), introDay: $('intro-day'), introStreak: $('intro-streak'),
-  startBtn: $('start-btn'), howto: $('howto'), tierTable: $('tier-table'),
+  intro: $('intro'), introStreak: $('intro-streak'),
+  startBtn: $('start-btn'),
   results: $('results'), resultsBody: $('results-body'),
   menu: $('menu'), menuBtn: $('menu-btn'), muteBtn: $('mute-btn'),
   archiveList: $('archive-list'), toast: $('toast'),
@@ -212,7 +212,6 @@ async function beginRun(mode, dayNumber) {
 
 function closeOverlays() {
   el.results.hidden = true;
-  el.howto.hidden = true;
   closeMenu();
 }
 
@@ -427,7 +426,7 @@ function saveRun() {
 /** @return {string} */
 function shareText() {
   const title = state.mode === 'free' ? 'Bearillion (unlimited)' :
-    `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (archive)' : ''}`;
+    `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (past day)' : ''}`;
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
   const url = location.origin + location.pathname;
   return `${title} 🐻\n${state.score}/700, ${fmt(state.depth)} m\n${emojis}\n${url}`;
@@ -457,7 +456,7 @@ async function shareResult() {
 function showResults() {
   const band = BANDS.find((b) => state.score >= b.min);
   const title = state.mode === 'free' ? 'Unlimited' :
-    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `#${state.dayNumber}`;
+    state.mode === 'archive' ? `Past day #${state.dayNumber}` : `#${state.dayNumber}`;
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 
@@ -576,16 +575,15 @@ function startCountdown() {
   startCountdown.timer = setInterval(tick, 1000);
 }
 
-/* ---------- Title, menu, how to ---------- */
+/* ---------- Title and menu ---------- */
 
 function showIntro() {
   state.phase = 'idle';
   const day = today();
   const done = store.data.days[day];
   const s = streak();
-  el.introDay.textContent = `#${day}`;
   el.introStreak.textContent = s ? `${s} day streak` : '';
-  el.startBtn.textContent = done ? `Today: ${done.score}` : 'Play';
+  el.startBtn.textContent = done ? `#${day} results` : `Play #${day}`;
   el.startBtn.dataset.act = done ? 'review' : 'begin';
   el.intro.hidden = false;
   el.hud.hidden = true;
@@ -610,13 +608,6 @@ function reviewToday() {
   showResults();
 }
 
-function showHowto() {
-  el.tierTable.innerHTML = [...TIERS].reverse().map((t) =>
-    `<span>${t.emoji}</span><span>${esc(t.name)}</span><span class="pts">${t.pts}</span>`).join('') +
-    `<span>${MISS.emoji}</span><span>${MISS.name}</span><span class="pts">0</span>`;
-  el.howto.hidden = false;
-}
-
 function openMenu() {
   el.menu.hidden = false;
   el.menuBtn.setAttribute('aria-expanded', 'true');
@@ -636,7 +627,7 @@ function renderArchive() {
     items.push(`<button type="button" data-day="${n}">#${n}
       <small>${played ? played.score : dateOfDay(n).slice(5)}</small></button>`);
   }
-  el.archiveList.innerHTML = items.join('') || '<p class="archive-empty">Nothing yet</p>';
+  el.archiveList.innerHTML = items.join('') || '<p class="archive-empty">No past days yet</p>';
   el.archiveList.hidden = false;
 }
 
@@ -663,11 +654,6 @@ function abandonRun() {
 function menuAction(action) {
   if (action === 'archive') {
     renderArchive();
-    return;
-  }
-  if (action === 'howto') {
-    closeMenu();
-    showHowto();
     return;
   }
   if (midRun() && !confirm('Leave this game?')) return;
@@ -724,10 +710,7 @@ function wire() {
   });
   el.next.addEventListener('click', next);
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeMenu();
-      el.howto.hidden = true;
-    }
+    if (e.key === 'Escape') closeMenu();
     if (e.key === 'Enter' && state.phase === 'landed' && e.target !== el.next) {
       e.preventDefault();
       next();
@@ -748,9 +731,6 @@ function wire() {
       beginRun('archive', Number(dayBtn.dataset.day));
     }
   });
-  el.howto.addEventListener('click', (e) => {
-    if (e.target === el.howto) el.howto.hidden = true;
-  });
   el.muteBtn.addEventListener('click', () => {
     setMuted(!isMuted());
     if (!isMuted()) unlock();
@@ -768,8 +748,6 @@ function wire() {
     else if (act === 'share') shareResult();
     else if (act === 'copy') copyResult();
     else if (act === 'home') showIntro();
-    else if (act === 'howto') showHowto();
-    else if (act === 'close-howto') el.howto.hidden = true;
     else if (act === 'archive') {
       openMenu();
       renderArchive();
