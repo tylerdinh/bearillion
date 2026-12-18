@@ -626,7 +626,7 @@ function trolley(k, x) {
   arm2.rotation.z = 0.7;
   k.cut(rect(-0.2, 1.86, 0.4, 0.035), '#2b2a33', 0.03, car);
   car.position.set(x, 0, z);
-  const wire = new THREE.Mesh(new THREE.BoxGeometry(40, 0.014, 0.014),
+  const wire = new THREE.Mesh(new THREE.BoxGeometry(24, 0.014, 0.014),
       new THREE.MeshBasicMaterial({color: '#2b2a33'}));
   wire.position.set(x - 3, 1.91, z);
   k.scene.add(wire);
@@ -1033,27 +1033,30 @@ function eadsBridge(k, x) {
 
 /**
  * Landmarks in walk order. `at` is metres along the walk; `reserve` keeps
- * generic silhouettes out of [from, to] metres on the named layers so the
- * landmark stays in view.
+ * generic silhouettes out of [from, to] metres (before scaling) on the named
+ * layers so the landmark stays in view. `scale` sets real-world size: street
+ * fronts are about 0.45 units per metre (Bear's Den's five stories about
+ * four times the 4.5 m clock), and things on the layers behind are drawn
+ * smaller for their distance.
  */
 export const LANDMARKS = [
-  {at: 48, reserve: {}, build: postClock},
-  {at: 1160, reserve: {near: [1105, 1210], hedge: [1108, 1205]}, build: bearsDen},
-  {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall},
-  {at: 2060, reserve: {far: [2030, 2090], mid: [2020, 2100], near: [2025, 2095]}, build: grahamChapel},
-  {at: 2500, reserve: {}, build: walkOfFame},
-  {at: 2750, reserve: {near: [2725, 2775]}, build: tivoli},
-  {at: 3000, reserve: {mid: [2970, 3025], near: [2975, 3025]}, build: moonrise},
-  {at: 3250, reserve: {}, build: trolley},
-  {at: 3700, reserve: {mid: [3580, 3820], near: [3600, 3800]}, build: artHill},
-  {at: 3880, reserve: {hedge: [3820, 3940], near: [3830, 3930]}, build: grandBasin},
-  {at: 3980, reserve: {far: [3940, 4020], mid: [3950, 4010]}, build: pavilion},
-  {at: 4150, reserve: {near: [4120, 4180]}, build: jewelBox},
-  {at: 4650, reserve: {mid: [4640, 4725], near: [4640, 4725]}, build: unionStation},
-  {at: 5100, reserve: {far: [5080, 5120], mid: [5075, 5125], near: [5080, 5120]}, build: metSquare},
-  {at: 5300, reserve: {far: [5280, 5320], mid: [5275, 5325], near: [5280, 5320]}, build: eagleton},
-  {at: 5560, reserve: {mid: [5490, 5630], near: [5500, 5620]}, build: stadium},
-  {at: 5950, reserve: {mid: [5915, 5985], near: [5915, 5985]}, build: oldCourthouse},
-  {at: 6800, reserve: {mid: [6580, 7020], near: [6640, 6960]}, build: gatewayArch},
-  {at: 7070, reserve: {}, build: eadsBridge},
+  {at: 48, reserve: {}, build: postClock, scale: 0.62},
+  {at: 1160, reserve: {near: [1105, 1210], hedge: [1108, 1205]}, build: bearsDen, scale: 2.3},
+  {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall, scale: 1.65},
+  {at: 2060, reserve: {far: [2030, 2090], mid: [2020, 2100], near: [2025, 2095]}, build: grahamChapel, scale: 1.35},
+  {at: 2500, reserve: {}, build: walkOfFame, scale: 1},
+  {at: 2750, reserve: {near: [2725, 2775]}, build: tivoli, scale: 2.2},
+  {at: 3000, reserve: {mid: [2970, 3025], near: [2975, 3025]}, build: moonrise, scale: 1.5},
+  {at: 3250, reserve: {}, build: trolley, scale: 1.3},
+  {at: 3700, reserve: {mid: [3580, 3820], near: [3600, 3800]}, build: artHill, scale: 1.6},
+  {at: 3880, reserve: {hedge: [3820, 3940], near: [3830, 3930]}, build: grandBasin, scale: 1.8},
+  {at: 3980, reserve: {far: [3940, 4020], mid: [3950, 4010]}, build: pavilion, scale: 1.25},
+  {at: 4150, reserve: {near: [4120, 4180]}, build: jewelBox, scale: 2.1},
+  {at: 4650, reserve: {mid: [4640, 4725], near: [4640, 4725]}, build: unionStation, scale: 1.33},
+  {at: 5100, reserve: {far: [5080, 5120], mid: [5075, 5125], near: [5080, 5120]}, build: metSquare, scale: 1.3},
+  {at: 5300, reserve: {far: [5280, 5320], mid: [5275, 5325], near: [5280, 5320]}, build: eagleton, scale: 1.35},
+  {at: 5560, reserve: {mid: [5490, 5630], near: [5500, 5620]}, build: stadium, scale: 1.6},
+  {at: 5950, reserve: {mid: [5915, 5985], near: [5915, 5985]}, build: oldCourthouse, scale: 1.45},
+  {at: 6800, reserve: {mid: [6580, 7020], near: [6640, 6960]}, build: gatewayArch, scale: 1.55},
+  {at: 7070, reserve: {}, build: eadsBridge, scale: 1.6},
 ];

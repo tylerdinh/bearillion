@@ -26,9 +26,9 @@ const THIN = {...EXTRUDE, depth: 0.05};
 
 /** Paper layers from back to front. `scale` sizes what is cut into them. */
 const LAYERS = [
-  {key: 'far', z: -5, scale: 1.45, seed: 11},
-  {key: 'mid', z: -3.6, scale: 1.1, seed: 23},
-  {key: 'near', z: -2.2, scale: 0.85, seed: 37},
+  {key: 'far', z: -5, scale: 1.75, seed: 11},
+  {key: 'mid', z: -3.6, scale: 1.65, seed: 23},
+  {key: 'near', z: -2.2, scale: 1.7, seed: 37},
   {key: 'hedge', z: -1.05, scale: 0.4, seed: 53},
 ];
 
@@ -752,8 +752,11 @@ export class Forest {
       open(x);
 
       // Landmarks own some stretches; leave those bare.
-      const reserved = LANDMARKS.map((l) => l.reserve[layer.key])
-          .filter(Boolean).map(([a, b]) => [a * U, b * U]);
+      const reserved = LANDMARKS.filter((l) => l.reserve[layer.key]).map((l) => {
+        const [a, b] = l.reserve[layer.key];
+        const sl = l.scale || 1;
+        return [(l.at + (a - l.at) * sl) * U, (l.at + (b - l.at) * sl) * U];
+      });
 
       while (x < end) {
         k++;
@@ -790,7 +793,7 @@ export class Forest {
           w = (1.1 + h1 * 1.5) * sc;
           // Keep the street front low and the skyline under One Metropolitan
           // Square, so landmarks behind stay in view.
-          const cap = {far: 5.0, mid: 4.2, near: 2.8}[layer.key] || 1;
+          const cap = ({far: 7.0, mid: 7.2, near: 7.4}[layer.key] || 1) * (0.78 + 0.22 * h2);
           const h = Math.min(cap, (1.3 + h2 * 1.6 + h2 ** 4 * 2.6) * sc * p.towers);
           Cut.building(shape, x, w, h, 0, {gothic: p.gothic > 0.5, gable: p.gable > 0.5, sc,
             seed: k * 7 + layer.seed, windows: layer.key !== 'hedge'});
@@ -843,68 +846,81 @@ export class Forest {
 
   }
 
-  /** Cuts each St. Louis landmark with a small paper toolkit. */
+  /**
+   * Cuts each St. Louis landmark with a small paper toolkit. Each landmark is
+   * drawn in its own frame, centered on 0, then placed and scaled to its
+   * real size (see LANDMARKS for each one's scale).
+   */
   buildLandmarks() {
     const glowDark = new THREE.Color('#2e2a3a');
     const glowWarm = new THREE.Color('#ffd68a');
     const p = {};
-    const kit = {
-      U,
-      Z: Object.fromEntries(LANDMARKS.length ? LAYERS.map((l) => [l.key, l.z]) : []),
-      scene: this.scene,
-      /** Cuts a shape from paper of one color, onto the scene or a parent. */
-      cut: (shape, color, z, parent = null) => {
-        // Thin card, so stacked details (trim, signs, clock hands) sit proud.
-        const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.008), {...EXTRUDE, depth: 0.035}),
-            this.paper(color, false));
-        m.position.z = z;
-        m.face = m.material[0] || m.material;
-        (parent || this.scene).add(m);
-        return m;
-      },
-      /** Warm light behind cut-out windows, brighter where night has fallen. */
-      glow: (x, y, w, h, z, min = 0) => {
-        paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
-        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({
-          color: glowDark.clone().lerp(glowWarm, Math.max(min, p.glow))}));
-        m.position.set(x + w / 2, y + h / 2, z - 0.06);
-        this.scene.add(m);
-      },
-      /** A small glowing paper bulb. */
-      bulb: (x, y, z, color = '#FFD47A') => {
-        const mat = this.paper(color, false);
-        mat.emissive.set(color);
-        mat.emissiveIntensity = 1.6;
-        const m = paperMesh(new THREE.ExtrudeGeometry(handCut(ellipse(0, 0, 0.04), 0.003),
-            {...THIN, depth: 0.03}), mat);
-        m.position.set(x, y, z);
-        m.face = mat;
-        this.scene.add(m);
-        return m;
-      },
-      /** Sign lettering painted onto the paper, stacked or in a line. */
-      text: (word, x, y, w, h, z, color, vertical = true) => {
-        const c = document.createElement('canvas');
-        c.width = vertical ? 64 : 320;
-        c.height = vertical ? 320 : 64;
-        const g = c.getContext('2d');
-        g.fillStyle = color;
-        g.font = '700 46px Georgia, serif';
-        g.textAlign = 'center';
-        g.textBaseline = 'middle';
-        if (vertical) [...word].forEach((ch, i) => g.fillText(ch, 32, ((i + 0.5) * 320) / word.length));
-        else g.fillText(word, 160, 34);
-        const tex = new THREE.CanvasTexture(c);
-        tex.colorSpace = THREE.SRGBColorSpace;
-        const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
-            new THREE.MeshStandardMaterial({map: tex, transparent: true, roughness: 0.9}));
-        m.position.set(x, y, z);
-        this.scene.add(m);
-        return m;
-      },
-      idle: (fn) => this.idlers.push(fn),
-    };
-    for (const landmark of LANDMARKS) landmark.build(kit, landmark.at * U);
+    const Z = Object.fromEntries(LAYERS.map((l) => [l.key, l.z]));
+    for (const landmark of LANDMARKS) {
+      const s = landmark.scale || 1;
+      const X = landmark.at * U;
+      const group = new THREE.Group();
+      group.position.x = X;
+      group.scale.set(s, s, 1);
+      this.scene.add(group);
+      const kit = {
+        U: U / s,
+        Z,
+        scene: group,
+        /** Cuts a shape from paper of one color, onto the landmark or a parent. */
+        cut: (shape, color, z, parent = null) => {
+          // Thin card, so stacked details (trim, signs, clock hands) sit proud.
+          const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.008 / s), {...EXTRUDE, depth: 0.035}),
+              this.paper(color, false));
+          m.position.z = z;
+          m.face = m.material[0] || m.material;
+          (parent || group).add(m);
+          return m;
+        },
+        /** Warm light behind cut-out windows, brighter where night has fallen. */
+        glow: (x, y, w, h, z, min = 0) => {
+          paletteAt(this.zones, THREE.MathUtils.clamp((X + x * s) / U, 0, END_M), p);
+          const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({
+            color: glowDark.clone().lerp(glowWarm, Math.max(min, p.glow))}));
+          m.position.set(x + w / 2, y + h / 2, z - 0.06);
+          group.add(m);
+        },
+        /** A small glowing paper bulb. */
+        bulb: (x, y, z, color = '#FFD47A') => {
+          const mat = this.paper(color, false);
+          mat.emissive.set(color);
+          mat.emissiveIntensity = 1.6;
+          const m = paperMesh(new THREE.ExtrudeGeometry(handCut(ellipse(0, 0, 0.04), 0.003),
+              {...THIN, depth: 0.03}), mat);
+          m.position.set(x, y, z);
+          m.face = mat;
+          group.add(m);
+          return m;
+        },
+        /** Sign lettering painted onto the paper, stacked or in a line. */
+        text: (word, x, y, w, h, z, color, vertical = true) => {
+          const c = document.createElement('canvas');
+          c.width = vertical ? 64 : 320;
+          c.height = vertical ? 320 : 64;
+          const g = c.getContext('2d');
+          g.fillStyle = color;
+          g.font = '700 46px Georgia, serif';
+          g.textAlign = 'center';
+          g.textBaseline = 'middle';
+          if (vertical) [...word].forEach((ch, i) => g.fillText(ch, 32, ((i + 0.5) * 320) / word.length));
+          else g.fillText(word, 160, 34);
+          const tex = new THREE.CanvasTexture(c);
+          tex.colorSpace = THREE.SRGBColorSpace;
+          const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),
+              new THREE.MeshStandardMaterial({map: tex, transparent: true, roughness: 0.9}));
+          m.position.set(x, y, z);
+          group.add(m);
+          return m;
+        },
+        idle: (fn) => this.idlers.push(fn),
+      };
+      landmark.build(kit, 0);
+    }
   }
 
   /** The ground strip the bear walks on, the foreground, and the river. */
@@ -1163,9 +1179,9 @@ export class Forest {
     const tanHalf = Math.tan(THREE.MathUtils.degToRad(FOV / 2));
     // Show about 10 units (250 m) across on wide screens; pull back on
     // narrow ones so the bear and the posts ahead still fit.
-    this.camDist = THREE.MathUtils.clamp(10 / (2 * tanHalf * this.camera.aspect), 11.5, 20);
+    this.camDist = THREE.MathUtils.clamp(13.2 / (2 * tanHalf * this.camera.aspect), 14.4, 24);
     this.visibleW = 2 * this.camDist * tanHalf * this.camera.aspect;
-    this.camBaseY = 1.7;
+    this.camBaseY = 3.1;
     const sc = this.sun.shadow.camera;
     const reach = this.visibleW * 0.9 + 6;
     sc.left = -reach;
@@ -1189,7 +1205,7 @@ export class Forest {
       el.className = `world-label world-${l.kind}`;
       el.textContent = l.text;
       this.layer.appendChild(el);
-      const y = l.kind === 'zone' ? 4.3 : l.kind === 'tick' ? -0.35 : (facts++ % 2 ? 3.55 : 2.95);
+      const y = l.kind === 'zone' ? 6.9 : l.kind === 'tick' ? -0.35 : (facts++ % 2 ? 3.55 : 2.95);
       const z = l.kind === 'tick' ? 0.7 : -1.6;
       return {pos: new THREE.Vector3(l.depth * U, y, z), el};
     });
