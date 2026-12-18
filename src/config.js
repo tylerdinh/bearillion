@@ -21,12 +21,12 @@ export const TIME_ZONE = 'America/Chicago';
  * takes to fall to that tier's line.
  */
 export const TIERS = [
-  {id: 'freshman', name: 'Freshman', pts: 10, emoji: '🐣', color: '#d9ccb4', dropMs: 2200},
-  {id: 'sophomore', name: 'Sophomore', pts: 15, emoji: '📚', color: '#86cf7c', dropMs: 2400},
-  {id: 'junior', name: 'Junior', pts: 30, emoji: '☕', color: '#e8ae6c', dropMs: 3000},
-  {id: 'senior', name: 'Senior', pts: 60, emoji: '🎓', color: '#f2705d', dropMs: 3800},
-  {id: 'supersenior', name: 'Super Senior', pts: 85, emoji: '🦉', color: '#b9a2ff', dropMs: 4600},
-  {id: 'bearillion', name: 'One in a Bearillion', pts: 100, emoji: '🐻', color: '#f2c14e', dropMs: 5400},
+  {id: 'freshman', name: 'Freshman', pts: 10, emoji: '🐣', color: '#d9ccb4', dropMs: 2400},
+  {id: 'sophomore', name: 'Sophomore', pts: 15, emoji: '📚', color: '#86cf7c', dropMs: 2600},
+  {id: 'junior', name: 'Junior', pts: 30, emoji: '☕', color: '#e8ae6c', dropMs: 3400},
+  {id: 'senior', name: 'Senior', pts: 60, emoji: '🎓', color: '#f2705d', dropMs: 4400},
+  {id: 'supersenior', name: 'Super Senior', pts: 85, emoji: '🦉', color: '#b9a2ff', dropMs: 5200},
+  {id: 'bearillion', name: 'One in a Bearillion', pts: 100, emoji: '🐻', color: '#f2c14e', dropMs: 6000},
 ];
 
 export const MISS = {id: 'miss', name: 'Overslept', pts: 0, emoji: '💤', color: '#7d8590', dropMs: 900};

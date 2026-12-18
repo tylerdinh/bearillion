@@ -8,7 +8,7 @@
 import * as THREE from 'three';
 
 /** World units per metre walked. */
-const U = 0.04;
+const U = 0.07;
 const END_M = 7000;
 /** Where the land ends and the river begins, in metres. */
 const SHORE_M = 7180;
@@ -1035,6 +1035,13 @@ export class Forest {
     goldMat.emissive.set('#c98f1e');
     goldMat.emissiveIntensity = 0.6;
     fx.stars = Array.from({length: 10}, () => piece(star(0.12), goldMat));
+
+    // Paper dust kicked up by the paws, and streaks at a full run.
+    const dustMat = this.paper('#dccbab', false);
+    fx.dust = Array.from({length: 24}, () => ({mesh: piece(ellipse(0, 0, 1), dustMat), born: -1e9}));
+    const streakMat = this.paper('#fbf5e6', false);
+    fx.streaks = Array.from({length: 6}, () => piece(roundRect(-0.5, -0.02, 1, 0.04, 0.02), streakMat));
+    this.nextDust = 0;
     this.fx = fx;
   }
 
@@ -1148,8 +1155,15 @@ export class Forest {
     if (this.reducedMotion) ms = 200;
     this.mood = 'plain';
     this.facing = 0;
+    this.runStart = performance.now();
     return new Promise((resolve) => {
-      this.tween = {from: this.depth, to: depth, start: performance.now(), ms, ease: easeInOut, resolve};
+      this.tween = {from: this.depth, to: depth, start: performance.now(), ms, ease: easeInOut,
+        resolve: () => {
+          this.skidAt = performance.now();
+          const x = this.depth * U;
+          for (let k = 0; k < 5; k++) this.puff(x + 0.4, 0.1, 0.6 + k * 0.35, 0.16 + k * 0.03);
+          resolve();
+        }};
     });
   }
 
@@ -1252,7 +1266,7 @@ export class Forest {
     const unitsPerSec = (Math.abs(this.depth - before) * U) / Math.max(dt, 1e-3);
     this.speed += (unitsPerSec - this.speed) * Math.min(1, dt * 8);
     this.moving += ((this.speed > 0.1 ? 1 : 0) - this.moving) * Math.min(1, dt * 10);
-    this.walkPhase += dt * Math.min(22, 7 + this.speed * 1.4) * this.moving;
+    this.walkPhase += dt * Math.min(32, 7 + this.speed * 1.1) * this.moving;
     this.gold += (this.goldTarget - this.gold) * Math.min(1, dt * 1.5);
     if (this.reducedMotion) this.sway.set(0, 0);
     else this.sway.lerp(this.swayTarget, Math.min(1, dt * 3));
@@ -1270,13 +1284,17 @@ export class Forest {
     const p = paletteAt(this.zones, this.depth, this.pal);
     const bearX = this.depth * U;
     // Lead the camera ahead of a running bear so upcoming posts come into view.
-    const leadTarget = this.facing === 0 ? Math.min(this.visibleW * 0.28, this.speed * 0.35) : 0;
+    // Lead a running bear a little so posts come into view, but never so far
+    // that the bear leaves the screen; pull back at speed for more sense of it.
+    const leadTarget = this.facing === 0 ? Math.min(this.visibleW * 0.14, this.speed * 0.12) : 0;
     this.lead += (leadTarget - this.lead) * Math.min(1, dt * 2.5);
+    const pull = 1 + 0.22 * (this.run || 0);
+    this.pull = (this.pull || 1) + (pull - (this.pull || 1)) * Math.min(1, dt * 2);
     const mix = this.introMix;
     const playX = bearX + this.visibleW * (0.5 - SCREEN_BEAR_X) + this.lead;
     const baseX = playX + (bearX - playX) * mix;
     const baseY = this.camBaseY + mix * 1.1;
-    this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist);
+    this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist * this.pull);
     this.camera.lookAt(baseX + this.sway.x * 0.12, baseY + mix * 0.4 - this.sway.y * 0.06, 0);
 
     this.scene.background.copy(p.sky);
@@ -1368,6 +1386,19 @@ export class Forest {
   }
 
   /**
+   * Kicks up a puff of paper dust.
+   * @param {number} x
+   * @param {number} y
+   * @param {number} vx Drift speed; negative drifts behind a right-facing bear.
+   * @param {number} size
+   */
+  puff(x, y, vx, size) {
+    const d = this.fx.dust[this.nextDust];
+    this.nextDust = (this.nextDust + 1) % this.fx.dust.length;
+    Object.assign(d, {born: performance.now(), x, y, vx, size});
+  }
+
+  /**
    * @param {number} now
    * @param {number} dt
    * @param {number} bearX
@@ -1388,20 +1419,63 @@ export class Forest {
     if (this.mood === 'sad') headTilt = -0.4 * Math.min(1, t / 0.4);
     if (this.effect === 'reject' && t < 0.5) headShake = Math.sin(t * 36) * 0.25 * (1 - t / 0.5);
 
-    // Break into a run at speed: longer strides, more bounce, a forward lean.
-    const run = clamp01((this.speed - 2) / 6);
+    // Blend from a walk (diagonal legs) into a gallop (legs in pairs, a
+    // moment with all four paws off the ground) as the bear speeds up.
+    const run = clamp01((this.speed - 3) / 9) * this.moving;
+    const dir = this.facing === 0 ? 1 : -1;
+    const ph = this.walkPhase;
     b.group.position.set(bearX, hop, 0);
     if (spin) b.group.rotation.y = spin;
     else b.group.rotation.y += (this.facing - b.group.rotation.y) * Math.min(1, dt * 8);
-    const stride = (0.5 + run * 0.35) * this.moving;
-    const swing = Math.sin(this.walkPhase) * stride;
-    b.legs[0].rotation.z = swing;
-    b.legs[3].rotation.z = swing;
-    b.legs[1].rotation.z = -swing;
-    b.legs[2].rotation.z = -swing;
-    b.body.position.y = Math.abs(Math.sin(this.walkPhase)) * (0.04 + run * 0.08) * this.moving;
-    b.body.rotation.z = -run * 0.1 * this.moving;
-    b.head.rotation.z += (headTilt + headShake - b.head.rotation.z) * Math.min(1, dt * 12);
+
+    const walk = Math.sin(ph) * 0.5;
+    const gallop = (offset, amp) => Math.sin(ph + offset) * amp;
+    const legs = [
+      [walk, gallop(0.35, 0.95)],
+      [-walk, gallop(Math.PI * 0.85 + 0.35, 0.9)],
+      [-walk, gallop(0, 0.95)],
+      [walk, gallop(Math.PI * 0.85, 0.9)],
+    ];
+    legs.forEach(([w, g], i) => {
+      b.legs[i].rotation.z = (w * (1 - run) + g * run) * this.moving;
+    });
+
+    const pitch = Math.sin(ph + Math.PI / 2) * 0.16 * run;
+    let lean = -0.14 * run + pitch;
+    let lift = Math.max(0, Math.sin(ph + 0.6)) * 0.3 * run + Math.abs(Math.sin(ph)) * 0.04 * (1 - run) * this.moving;
+    let squash = Math.sin(ph) * run;
+
+    // A crouch before take-off and a lean-back skid when the run ends.
+    const sinceStart = (now - (this.runStart || -1e9)) / 1000;
+    if (sinceStart < 0.25) {
+      const c = Math.sin((sinceStart / 0.25) * Math.PI);
+      lean += 0.16 * c;
+      squash -= 1.4 * c;
+      lift -= 0.05 * c;
+    }
+    const sinceSkid = (now - (this.skidAt || -1e9)) / 1000;
+    if (sinceSkid < 0.5) {
+      const k = easeOut(1 - sinceSkid / 0.5);
+      lean += 0.25 * k;
+      b.legs[0].rotation.z += 0.55 * k;
+      b.legs[2].rotation.z += 0.55 * k;
+      b.legs[1].rotation.z -= 0.3 * k;
+      b.legs[3].rotation.z -= 0.3 * k;
+    }
+    b.body.position.y = lift;
+    b.body.rotation.z = lean;
+    b.body.scale.set(1 + squash * 0.08, 1 - squash * 0.07, 1);
+    const headTarget = headTilt + headShake - pitch * 0.6 + Math.sin(ph * 2) * 0.05 * run;
+    b.head.rotation.z += (headTarget - b.head.rotation.z) * Math.min(1, dt * 14);
+
+    // Dust each time the back paws strike the ground at speed.
+    const stride = Math.floor((ph + Math.PI * 0.85) / (Math.PI * 2));
+    if (stride !== this.lastStride && run > 0.3) {
+      this.puff(bearX - 0.42 * dir, 0.08, -1.6 * dir, 0.12 + run * 0.12);
+      this.puff(bearX - 0.3 * dir, 0.12, -0.9 * dir, 0.08 + run * 0.08);
+    }
+    this.lastStride = stride;
+    this.run = run;
     b.eye.scale.y = Math.sin(now / 1000 * 1.3) > 0.985 ? 0.15 : 1;
 
     for (const key of ['fur', 'dark', 'light']) {
@@ -1422,6 +1496,24 @@ export class Forest {
     const fx = this.fx;
     const t = (now - this.effectAt) / 1000;
     const e = this.effect;
+
+    for (const d of fx.dust) {
+      const age = (now - d.born) / 650;
+      d.mesh.visible = age >= 0 && age < 1;
+      if (!d.mesh.visible) continue;
+      const r = d.size * Math.sin(Math.min(1, age * 1.4) * Math.PI * 0.5) * (1 - age * 0.7);
+      d.mesh.position.set(d.x + d.vx * age * 0.65, d.y + age * 0.35, 0.2);
+      d.mesh.scale.set(r, r * 0.8, 1);
+    }
+    const dir = this.facing === 0 ? 1 : -1;
+    fx.streaks.forEach((s, k) => {
+      const show = (this.run || 0) > 0.45;
+      s.visible = show;
+      if (!show) return;
+      const len = 0.6 + this.run * 2.2 + Math.sin(now / 60 + k * 1.7) * 0.25;
+      s.scale.set(len, 1, 1);
+      s.position.set(bearX - dir * (1.1 + len / 2 + (k % 3) * 0.35), 0.35 + k * 0.17, 0.25);
+    });
 
     // Freshman: paper bunnies hop past.
     fx.bunnies.forEach((bun, k) => {
