@@ -3,7 +3,6 @@
   {
    "id": "sports",
    "prompt": "Name a WashU varsity sport",
-   "hint": "19 teams across men's and women's",
    "source": "https://washubears.com/",
    "answers": [
     {
@@ -11,32 +10,32 @@
      "aliases": [
       "hoops"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Soccer",
      "aliases": [],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Football",
      "aliases": [],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Volleyball",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Tennis",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Baseball",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Swimming & Diving",
@@ -46,7 +45,7 @@
       "diving",
       "swim and dive"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Track & Field",
@@ -56,12 +55,12 @@
       "indoor track",
       "outdoor track"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Softball",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Cross Country",
@@ -69,14 +68,14 @@
       "xc",
       "crosscountry"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Golf",
      "aliases": [
       "women's golf"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -87,7 +86,6 @@
   {
    "id": "uaa",
    "prompt": "Name a school in WashU's athletic conference, the UAA",
-   "hint": "Private research universities from Boston to Atlanta",
    "source": "https://en.wikipedia.org/wiki/University_Athletic_Association",
    "answers": [
     {
@@ -97,21 +95,21 @@
       "chicago",
       "u chicago"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "New York University",
      "aliases": [
       "nyu"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Emory University",
      "aliases": [
       "emory"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Carnegie Mellon University",
@@ -119,7 +117,7 @@
       "carnegie mellon",
       "cmu"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Case Western Reserve University",
@@ -128,7 +126,7 @@
       "cwru",
       "case"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "University of Rochester",
@@ -136,14 +134,14 @@
       "rochester",
       "u of r"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Brandeis University",
      "aliases": [
       "brandeis"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Johns Hopkins University",
@@ -152,14 +150,13 @@
       "jhu",
       "hopkins"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "schools",
    "prompt": "Name one of WashU's schools",
-   "hint": "Undergraduate, graduate or professional",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -170,7 +167,7 @@
       "artsci",
       "cas"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Olin Business School",
@@ -179,7 +176,7 @@
       "business school",
       "olin business"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "McKelvey School of Engineering",
@@ -190,7 +187,7 @@
       "mckelvey engineering",
       "seas"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "School of Medicine",
@@ -200,7 +197,7 @@
       "washu medicine",
       "medicine"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "School of Law",
@@ -209,7 +206,7 @@
       "washu law",
       "law"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Sam Fox School of Design & Visual Arts",
@@ -219,7 +216,7 @@
       "art school",
       "architecture school"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Brown School",
@@ -229,7 +226,7 @@
       "school of social work",
       "social work"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "School of Continuing & Professional Studies",
@@ -238,7 +235,7 @@
       "continuing and professional studies",
       "university college"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bursky School of Public Health",
@@ -247,14 +244,13 @@
       "public health",
       "bursky"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "majors",
    "prompt": "Name a major in WashU's College of Arts & Sciences",
-   "hint": "Any first major listed in the A&S Bulletin",
    "source": "https://bulletin.wustl.edu/undergrad/artsci/majors/",
    "answers": [
     {
@@ -262,14 +258,14 @@
      "aliases": [
       "bio"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Economics",
      "aliases": [
       "econ"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Psychological & Brain Sciences",
@@ -278,7 +274,7 @@
       "psych",
       "pbs"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Philosophy-Neuroscience-Psychology",
@@ -286,14 +282,14 @@
       "pnp",
       "philosophy neuroscience psychology"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "English Literature",
      "aliases": [
       "english"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Political Science",
@@ -301,77 +297,77 @@
       "poli sci",
       "polisci"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Chemistry",
      "aliases": [
       "chem"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Mathematics",
      "aliases": [
       "math"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "History",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Physics",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Anthropology",
      "aliases": [
       "anthro"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Biochemistry",
      "aliases": [
       "biochem"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Data Science",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Statistics",
      "aliases": [
       "stats"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Sociology",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Philosophy",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Spanish",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "French",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Film and Media Studies",
@@ -379,63 +375,63 @@
       "film",
       "film studies"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Global Studies",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Linguistics",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Public Health & Society",
      "aliases": [
       "public health"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Environmental Analysis",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Environmental Biology",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Environmental Policy",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Environmental Science",
      "aliases": [
       "enviro sci"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Applied Mathematics",
      "aliases": [
       "applied math"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Astrophysics",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Earth Science",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Drama",
@@ -443,36 +439,36 @@
       "theater",
       "theatre"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Dance",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Music",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Art History and Archaeology",
      "aliases": [
       "art history"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Classics",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Educational Studies",
      "aliases": [
       "education"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Women, Gender, and Sexuality Studies",
@@ -480,7 +476,7 @@
       "wgss",
       "gender studies"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "African & African American Studies",
@@ -488,63 +484,63 @@
       "african american studies",
       "afas"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "American Culture Studies",
      "aliases": [
       "amcs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Economics and Computer Science",
      "aliases": [
       "econ and cs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Mathematics and Computer Science",
      "aliases": [
       "math and cs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Mathematics and Economics",
      "aliases": [
       "math and econ"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Religious Studies",
      "aliases": [
       "religion"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "East Asian Languages and Cultures",
      "aliases": [
       "ealc"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Germanic Languages and Literatures",
      "aliases": [
       "german"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Romance Languages and Literatures",
      "aliases": [
       "romance languages"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Comparative Literature and Thought",
@@ -552,56 +548,55 @@
       "comp lit",
       "comparative literature"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Jewish, Islamic, and Middle Eastern Studies",
      "aliases": [
       "jimes"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Latin American Studies",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Mathematical Sciences",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Ancient Studies",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Arabic",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Hebrew",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Italian",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Planetary Science",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "engmajors",
    "prompt": "Name a BS major in WashU's McKelvey School of Engineering",
-   "hint": "Six engineering fields plus the computer science family",
    "source": "https://bulletin.wustl.edu/undergrad/engineering/majors/",
    "answers": [
     {
@@ -611,7 +606,7 @@
       "compsci",
       "comp sci"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Biomedical Engineering",
@@ -620,7 +615,7 @@
       "biomed",
       "biomedical"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Mechanical Engineering",
@@ -629,7 +624,7 @@
       "mechanical",
       "mech e"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Electrical Engineering",
@@ -637,7 +632,7 @@
       "ee",
       "electrical"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Chemical Engineering",
@@ -646,7 +641,7 @@
       "chemical",
       "chem e"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Computer Engineering",
@@ -654,12 +649,12 @@
       "compe",
       "comp e"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Data Science",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Computer Science + Mathematics",
@@ -669,7 +664,7 @@
       "computer science and mathematics",
       "cs + math"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Computer Science + Economics",
@@ -679,7 +674,7 @@
       "computer science and economics",
       "cs + econ"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Business and Computer Science",
@@ -687,14 +682,14 @@
       "business and cs",
       "bcs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Environmental Engineering",
      "aliases": [
       "enviro engineering"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Systems Science & Engineering",
@@ -703,35 +698,34 @@
       "systems science",
       "sse"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Applied Science",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "olinmajors",
    "prompt": "Name a BSBA major at WashU's Olin Business School",
-   "hint": "Eight disciplines, plus one second-major-only option",
    "source": "https://bulletin.wustl.edu/undergrad/business/majors/",
    "answers": [
     {
      "name": "Finance",
      "aliases": [],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Accounting",
      "aliases": [],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Marketing",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Economics and Strategy",
@@ -739,12 +733,12 @@
       "econ and strategy",
       "economics & strategy"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Entrepreneurship",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Organization and Strategic Management",
@@ -752,14 +746,14 @@
       "osm",
       "strategic management"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Health Care Management",
      "aliases": [
       "healthcare management"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Supply Chain, Operations, and Technology",
@@ -768,19 +762,18 @@
       "scot",
       "operations"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Financial Engineering",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "halls",
    "prompt": "Name a WashU undergraduate residence hall or house",
-   "hint": "South 40 and the Village both count",
    "source": "https://reslife.washu.edu/category/residence-halls/",
    "answers": [
     {
@@ -788,21 +781,21 @@
      "aliases": [
       "umrath"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Lee Hall",
      "aliases": [
       "lee"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Beaumont Hall",
      "aliases": [
       "beaumont"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Village House",
@@ -810,7 +803,7 @@
       "the village",
       "village"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Thomas Eliot House",
@@ -821,147 +814,146 @@
       "eliot a",
       "eliot b"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Liggett House",
      "aliases": [
       "liggett"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Koenig House",
      "aliases": [
       "koenig"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Park House",
      "aliases": [
       "park"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Mudd House",
      "aliases": [
       "mudd"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Dardick House",
      "aliases": [
       "dardick"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Nemerov House",
      "aliases": [
       "nemerov"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Danforth House",
      "aliases": [
       "danforth"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Shepley House",
      "aliases": [
       "shepley"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Wheeler House",
      "aliases": [
       "wheeler"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Lien House",
      "aliases": [
       "lien"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Gregg House",
      "aliases": [
       "gregg"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Hitzeman Hall",
      "aliases": [
       "hitzeman"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Hurd Hall",
      "aliases": [
       "hurd"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Myers Hall",
      "aliases": [
       "myers"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Rutledge Hall",
      "aliases": [
       "rutledge"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Dauten Hall",
      "aliases": [
       "dauten"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Shanedling Hall",
      "aliases": [
       "shanedling"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Lopata House",
      "aliases": [
       "lopata"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Zetcher House",
      "aliases": [
       "zetcher"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "communities",
    "prompt": "Name a residential community (res college) on the South 40",
-   "hint": "Nicknames like \"Pudd\" count",
    "source": "https://reslife.washu.edu/category/residence-halls/",
    "answers": [
     {
@@ -970,7 +962,7 @@
       "wge",
       "william greenleaf eliot college"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Robert S. Brookings",
@@ -978,7 +970,7 @@
       "brookings",
       "robert brookings"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Liggett-Koenig",
@@ -987,7 +979,7 @@
       "liggett koenig",
       "liggett and koenig"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Lee & Beaumont",
@@ -996,7 +988,7 @@
       "lee beaumont",
       "lee and beaumont"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Park & Mudd",
@@ -1005,7 +997,7 @@
       "park mudd",
       "park and mudd"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "HIG",
@@ -1013,14 +1005,14 @@
       "hitzeman hurd myers",
       "hitzeman myers hurd"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "JKL",
      "aliases": [
       "rutledge dauten shanedling"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Dardick & Nemerov",
@@ -1029,7 +1021,7 @@
       "dardick nemerov",
       "dardick and nemerov"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Thomas H. Eliot",
@@ -1037,7 +1029,7 @@
       "thomas eliot",
       "thomas h eliot college"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Wayman Crow",
@@ -1045,14 +1037,13 @@
       "crow",
       "wayman crow college"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "buildings",
    "prompt": "Name a building on WashU's Danforth Campus",
-   "hint": "Academic, administrative or student buildings",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -1060,7 +1051,7 @@
      "aliases": [
       "brookings"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Olin Library",
@@ -1068,7 +1059,7 @@
       "olin",
       "john m olin library"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Danforth University Center",
@@ -1076,14 +1067,14 @@
       "duc",
       "danforth center"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Graham Chapel",
      "aliases": [
       "graham"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Mallinckrodt Center",
@@ -1091,7 +1082,7 @@
       "mallinckrodt",
       "mallinckrodt student center"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Busch Hall",
@@ -1099,14 +1090,14 @@
       "adolphus busch hall",
       "busch"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cupples I Hall",
@@ -1115,7 +1106,7 @@
       "cupples 1",
       "cupples one"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cupples II Hall",
@@ -1124,56 +1115,56 @@
       "cupples 2",
       "cupples two"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Eads Hall",
      "aliases": [
       "eads"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "January Hall",
      "aliases": [
       "january"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Duncker Hall",
      "aliases": [
       "duncker"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Seigle Hall",
      "aliases": [
       "seigle"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Simon Hall",
      "aliases": [
       "simon"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Knight Hall",
      "aliases": [
       "knight"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Bauer Hall",
      "aliases": [
       "bauer"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Anheuser-Busch Hall",
@@ -1181,14 +1172,14 @@
       "anheuser busch hall",
       "ab hall"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Steinberg Hall",
      "aliases": [
       "steinberg"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Mildred Lane Kemper Art Museum",
@@ -1196,49 +1187,49 @@
       "kemper",
       "kemper art museum"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Women's Building",
      "aliases": [
       "womens building"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Whitaker Hall",
      "aliases": [
       "whitaker"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Lopata Hall",
      "aliases": [
       "lopata"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Urbauer Hall",
      "aliases": [
       "urbauer"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Jolley Hall",
      "aliases": [
       "jolley"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Bryan Hall",
      "aliases": [
       "bryan"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Green Hall",
@@ -1246,21 +1237,21 @@
       "preston m green hall",
       "preston green hall"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Brauer Hall",
      "aliases": [
       "brauer"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Jubel Hall",
      "aliases": [
       "jubel"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "McKelvey Hall",
@@ -1268,28 +1259,28 @@
       "mckelvey",
       "james m mckelvey sr hall"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Rebstock Hall",
      "aliases": [
       "rebstock"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Louderman Hall",
      "aliases": [
       "louderman"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "McDonnell Hall",
      "aliases": [
       "mcdonnell"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Wrighton Hall",
@@ -1297,7 +1288,7 @@
       "wrighton",
       "laboratory sciences building"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Compton Laboratory",
@@ -1306,68 +1297,68 @@
       "compton lab",
       "compton hall"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Wilson Hall",
      "aliases": [
       "wilson"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "McMillan Hall",
      "aliases": [
       "mcmillan"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Psychology Building",
      "aliases": [
       "psych building"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Brown Hall",
      "aliases": [
       "brown"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Goldfarb Hall",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Givens Hall",
      "aliases": [
       "givens"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Bixby Hall",
      "aliases": [
       "bixby"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Walker Hall",
      "aliases": [
       "walker"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Weil Hall",
      "aliases": [
       "weil"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Sumers Welcome Center",
@@ -1375,14 +1366,14 @@
       "welcome center",
       "sumers"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Schnuck Pavilion",
      "aliases": [
       "schnuck"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Knight Executive Education & Conference Center",
@@ -1390,14 +1381,14 @@
       "charles f knight executive education center",
       "knight exec ed"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Earth and Planetary Sciences Building",
      "aliases": [
       "eps building"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Monsanto Laboratory",
@@ -1405,21 +1396,21 @@
       "monsanto",
       "monsanto lab"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Goldfarb Plant Growth Facility",
      "aliases": [
       "plant growth facility"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Blewett Hall",
      "aliases": [
       "blewett"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Tietjens Hall",
@@ -1427,40 +1418,40 @@
       "tietjens",
       "tietjens memorial music studio"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Harbison House",
      "aliases": [
       "harbison"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Alumni House",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Stix International House",
      "aliases": [
       "stix"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Whittemore House",
      "aliases": [
       "whittemore"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Crow Hall",
      "aliases": [
       "crow"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -1471,7 +1462,6 @@
   {
    "id": "fairbuildings",
    "prompt": "Name a WashU building the 1904 World's Fair used",
-   "hint": "The university leased its brand-new campus to the Fair",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -1481,7 +1471,7 @@
       "administration building",
       "university hall"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Francis Olympic Field",
@@ -1489,14 +1479,14 @@
       "francis field",
       "worlds fair stadium"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Francis Gymnasium",
      "aliases": [
       "francis gym"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Busch Hall",
@@ -1504,14 +1494,14 @@
       "busch",
       "adolphus busch hall"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cupples I Hall",
@@ -1520,14 +1510,14 @@
       "cupples 1",
       "cupples one"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Eads Hall",
      "aliases": [
       "eads"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Cupples II Hall",
@@ -1537,14 +1527,14 @@
       "cupples two",
       "jefferson guard building"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Prince Hall",
      "aliases": [
       "prince"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -1556,7 +1546,6 @@
   {
    "id": "olympicsports",
    "prompt": "Name a sport contested at the 1904 Olympics on what is now WashU's campus",
-   "hint": "Francis Field and Francis Gym hosted most of the Games",
    "source": "https://en.wikipedia.org/wiki/Francis_Olympic_Field",
    "answers": [
     {
@@ -1567,51 +1556,51 @@
       "marathon",
       "running"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Tug of war",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Gymnastics",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Wrestling",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Boxing",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Fencing",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Weightlifting",
      "aliases": [
       "weight lifting"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Archery",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cycling",
      "aliases": [
       "bicycling"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Soccer",
@@ -1619,22 +1608,22 @@
       "football",
       "association football"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Lacrosse",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Tennis",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Roque",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -1645,7 +1634,6 @@
   {
    "id": "olympians",
    "prompt": "Name an athlete who competed at the 1904 Olympics on what is now Francis Olympic Field",
-   "hint": "Marathon chaos, standing jumps, a wooden-legged gymnast",
    "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/",
    "answers": [
     {
@@ -1654,7 +1642,7 @@
       "hicks",
       "tom hicks"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Fred Lorz",
@@ -1662,35 +1650,35 @@
       "lorz",
       "frederick lorz"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Felix Carvajal",
      "aliases": [
       "carvajal"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Ray Ewry",
      "aliases": [
       "ewry"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Archie Hahn",
      "aliases": [
       "hahn"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "James Lightbody",
      "aliases": [
       "lightbody"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "George Poage",
@@ -1698,49 +1686,49 @@
       "poage",
       "george c poage"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Meyer Prinstein",
      "aliases": [
       "prinstein"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Harry Hillman",
      "aliases": [
       "hillman"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Martin Sheridan",
      "aliases": [
       "sheridan"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Ralph Rose",
      "aliases": [
       "rose"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Frank Kugler",
      "aliases": [
       "kugler"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "George Eyser",
      "aliases": [
       "eyser"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -1751,7 +1739,6 @@
   {
    "id": "chancellors",
    "prompt": "Name a WashU chancellor, past or present",
-   "hint": "Acting and interim chancellors count",
    "source": "https://libguides.wustl.edu/wustl-faq/chancellor",
    "answers": [
     {
@@ -1760,7 +1747,7 @@
       "andrew martin",
       "martin"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Mark S. Wrighton",
@@ -1768,7 +1755,7 @@
       "mark wrighton",
       "wrighton"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "William H. Danforth",
@@ -1777,7 +1764,7 @@
       "william danforth",
       "danforth"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Arthur Holly Compton",
@@ -1785,7 +1772,7 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "William Greenleaf Eliot",
@@ -1793,7 +1780,7 @@
       "wg eliot",
       "william eliot"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Thomas H. Eliot",
@@ -1801,7 +1788,7 @@
       "thomas eliot",
       "tom eliot"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Herbert S. Hadley",
@@ -1809,14 +1796,14 @@
       "herbert hadley",
       "hadley"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "William Chauvenet",
      "aliases": [
       "chauvenet"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Winfield Scott Chaplin",
@@ -1824,7 +1811,7 @@
       "winfield chaplin",
       "chaplin"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "David F. Houston",
@@ -1832,14 +1819,14 @@
       "david houston",
       "houston"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Frederic Aldin Hall",
      "aliases": [
       "frederic hall"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "George R. Throop",
@@ -1847,7 +1834,7 @@
       "george throop",
       "throop"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Ethan A.H. Shepley",
@@ -1855,14 +1842,14 @@
       "ethan shepley",
       "shepley"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Carl Tolman",
      "aliases": [
       "tolman"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Harry Brookings Wallace",
@@ -1870,28 +1857,28 @@
       "harry wallace",
       "wallace"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Marshall Snow",
      "aliases": [
       "snow"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Abram Litton",
      "aliases": [
       "litton"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Benjamin Tweed",
      "aliases": [
       "tweed"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Joseph Gibson Hoyt",
@@ -1899,14 +1886,13 @@
       "joseph hoyt",
       "hoyt"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "nobel",
    "prompt": "Name a Nobel laureate with ties to WashU",
-   "hint": "Faculty, alumni, residents, and one prep-school graduate",
    "source": "https://libguides.wustl.edu/wustl-faq/nobel-prize",
    "answers": [
     {
@@ -1915,7 +1901,7 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Gerty Cori",
@@ -1923,7 +1909,7 @@
       "gerty theresa cori",
       "gerty"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Carl Cori",
@@ -1931,7 +1917,7 @@
       "carl f cori",
       "carl ferdinand cori"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "T.S. Eliot",
@@ -1939,7 +1925,7 @@
       "ts eliot",
       "thomas stearns eliot"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Rita Levi-Montalcini",
@@ -1947,21 +1933,21 @@
       "levi montalcini",
       "rita levi montalcini"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Arthur Kornberg",
      "aliases": [
       "kornberg"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Stanley Cohen",
      "aliases": [
       "cohen"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Douglass North",
@@ -1970,7 +1956,7 @@
       "douglas north",
       "north"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Charles M. Rice",
@@ -1978,7 +1964,7 @@
       "charles rice",
       "rice"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Philip Dybvig",
@@ -1986,7 +1972,7 @@
       "phil dybvig",
       "dybvig"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Edward Doisy",
@@ -1994,35 +1980,35 @@
       "edward a doisy",
       "doisy"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Joseph Erlanger",
      "aliases": [
       "erlanger"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Herbert Gasser",
      "aliases": [
       "gasser"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Severo Ochoa",
      "aliases": [
       "ochoa"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Alfred Hershey",
      "aliases": [
       "hershey"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Earl Sutherland",
@@ -2030,21 +2016,21 @@
       "sutherland",
       "earl w sutherland"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Daniel Nathans",
      "aliases": [
       "nathans"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Paul Berg",
      "aliases": [
       "berg"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Edwin Krebs",
@@ -2052,7 +2038,7 @@
       "edwin g krebs",
       "krebs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Luis Leloir",
@@ -2060,21 +2046,21 @@
       "luis f leloir",
       "leloir"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Christian de Duve",
      "aliases": [
       "de duve"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Hamilton O. Smith",
      "aliases": [
       "hamilton smith"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "George Snell",
@@ -2082,28 +2068,28 @@
       "george d snell",
       "snell"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Robert Furchgott",
      "aliases": [
       "furchgott"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Aaron Ciechanover",
      "aliases": [
       "ciechanover"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Brian Kobilka",
      "aliases": [
       "kobilka"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "W.E. Moerner",
@@ -2112,14 +2098,13 @@
       "william moerner",
       "moerner"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "commencement",
    "prompt": "Name a WashU Commencement speaker",
-   "hint": "Universitywide speakers from 1905 to today",
    "source": "https://libguides.wustl.edu/wustl-commencement/speakers",
    "answers": [
     {
@@ -2127,19 +2112,19 @@
      "aliases": [
       "biles"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Jennifer Coolidge",
      "aliases": [
       "coolidge"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Andy Cohen",
      "aliases": [],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Kareem Abdul-Jabbar",
@@ -2148,21 +2133,21 @@
       "abdul jabbar",
       "kareem abdul jabbar"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Sterling K. Brown",
      "aliases": [
       "sterling brown"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Mae Jemison",
      "aliases": [
       "jemison"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Michael Bloomberg",
@@ -2170,28 +2155,28 @@
       "michael r bloomberg",
       "bloomberg"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Ken Burns",
      "aliases": [
       "burns"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "John Lewis",
      "aliases": [
       "john r lewis"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Elie Wiesel",
      "aliases": [
       "wiesel"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Madeleine Albright",
@@ -2199,7 +2184,7 @@
       "madeline albright",
       "albright"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Tony La Russa",
@@ -2208,7 +2193,7 @@
       "tony larussa",
       "larussa"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cory Booker",
@@ -2216,7 +2201,7 @@
       "cory a booker",
       "booker"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Steven Chu",
@@ -2224,14 +2209,14 @@
       "stephen chu",
       "chu"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Anna Quindlen",
      "aliases": [
       "quindlen"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Anne-Marie Slaughter",
@@ -2239,26 +2224,26 @@
       "anne marie slaughter",
       "slaughter"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Julie Gerberding",
      "aliases": [
       "gerberding"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Tim Russert",
      "aliases": [
       "russert"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Chris Matthews",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Thomas Friedman",
@@ -2267,26 +2252,26 @@
       "tom friedman",
       "friedman"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "George Will",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "John Major",
      "aliases": [
       "sir john major"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Wendy Kopp",
      "aliases": [
       "kopp"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Richard Gephardt",
@@ -2294,36 +2279,36 @@
       "dick gephardt",
       "gephardt"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Julian Bond",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Marian Wright Edelman",
      "aliases": [
       "marian edelman"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Oscar Arias",
      "aliases": [
       "oscar arias sanchez"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Bill Bradley",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Mike Peters",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "John Danforth",
@@ -2331,14 +2316,14 @@
       "jack danforth",
       "john c danforth"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Mona Van Duyn",
      "aliases": [
       "van duyn"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Thomas Eagleton",
@@ -2346,35 +2331,35 @@
       "thomas f eagleton",
       "eagleton"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Henry Hampton",
      "aliases": [
       "henry e hampton"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Clark Clifford",
      "aliases": [
       "clark m clifford"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "George C. Marshall",
      "aliases": [
       "george marshall"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bernard Baruch",
      "aliases": [
       "baruch"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Charles Dawes",
@@ -2382,7 +2367,7 @@
       "charles gates dawes",
       "dawes"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "David R. Francis",
@@ -2390,21 +2375,20 @@
       "david rowland francis",
       "david francis"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bob Hope",
      "aliases": [
       "hope"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "debates",
    "prompt": "Name a candidate or moderator from a debate held at WashU",
-   "hint": "Five debates: 1992, 2000, 2004, 2008 (VP), 2016",
    "source": "https://source.washu.edu/2016/08/washu-debate-history/",
    "answers": [
     {
@@ -2412,7 +2396,7 @@
      "aliases": [
       "trump"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Hillary Clinton",
@@ -2420,26 +2404,26 @@
       "hillary",
       "hillary rodham clinton"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Joe Biden",
      "aliases": [
       "biden"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Sarah Palin",
      "aliases": [
       "palin"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Bill Clinton",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "George W. Bush",
@@ -2449,21 +2433,21 @@
       "bush 43",
       "george w"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "John Kerry",
      "aliases": [
       "kerry"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Al Gore",
      "aliases": [
       "gore"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "George H.W. Bush",
@@ -2473,35 +2457,35 @@
       "george bush sr",
       "george herbert walker bush"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Ross Perot",
      "aliases": [
       "perot"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Anderson Cooper",
      "aliases": [
       "cooper"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Martha Raddatz",
      "aliases": [
       "raddatz"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Gwen Ifill",
      "aliases": [
       "ifill"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Charles Gibson",
@@ -2509,14 +2493,14 @@
       "charlie gibson",
       "gibson"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Jim Lehrer",
      "aliases": [
       "lehrer"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -2531,7 +2515,6 @@
   {
    "id": "acappella",
    "prompt": "Name a WashU a cappella group",
-   "hint": "The ACAC lists 13",
    "source": "https://acac.wustl.edu/groups/",
    "answers": [
     {
@@ -2540,90 +2523,89 @@
       "mosaic",
       "mo whispers"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "The Amateurs",
      "aliases": [
       "amateurs"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "The Aristocats",
      "aliases": [
       "aristocats"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "The Stereotypes",
      "aliases": [
       "stereotypes"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "After Dark",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "The Ghost Lights",
      "aliases": [
       "ghost lights"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "The Evergreens",
      "aliases": [
       "evergreens"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "More Fools Than Wise",
      "aliases": [
       "mftw"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Reverb",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "The Sensasians",
      "aliases": [
       "sensasians"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Staam",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Sur Taal Laya",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "The Pikers",
      "aliases": [
       "pikers"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "media",
    "prompt": "Name a WashU student-run media outlet",
-   "hint": "Newspaper, radio, TV, yearbook, journals",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -2632,7 +2614,7 @@
       "studlife",
       "stud life"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "KWUR",
@@ -2640,19 +2622,19 @@
       "kwur 903",
       "kwur radio"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "WUTV",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "The Hatchet",
      "aliases": [
       "hatchet"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Washington University Political Review",
@@ -2660,7 +2642,7 @@
       "wupr",
       "political review"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Law Review",
@@ -2668,14 +2650,14 @@
       "washington university law review",
       "wu law review"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Spires",
      "aliases": [
       "spires intercollegiate arts and literary magazine"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -2686,7 +2668,6 @@
   {
    "id": "libraries",
    "prompt": "Name a WashU library, past or present",
-   "hint": "Nine libraries today, plus a few that closed",
    "source": "https://en.wikipedia.org/wiki/Washington_University_Libraries",
    "answers": [
     {
@@ -2695,7 +2676,7 @@
       "olin",
       "john m olin library"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Becker Medical Library",
@@ -2703,17 +2684,17 @@
       "bernard becker medical library",
       "becker"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Law Library",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "East Asian Library",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Gaylord Music Library",
@@ -2721,7 +2702,7 @@
       "gaylord",
       "music library"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Kranzberg Art & Architecture Library",
@@ -2729,7 +2710,7 @@
       "kranzberg",
       "art and architecture library"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Kopolow Business Library",
@@ -2737,68 +2718,67 @@
       "kopolow",
       "business library"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Brown School Library",
      "aliases": [
       "social work library"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "West Campus Library",
      "aliases": [
       "west campus"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Julian Edison Department of Special Collections",
      "aliases": [
       "special collections"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Film & Media Archive",
      "aliases": [
       "film and media archive"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Chemistry Library",
      "aliases": [],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Pfeiffer Physics Library",
      "aliases": [
       "physics library"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Rettner Earth & Planetary Science Library",
      "aliases": [
       "rettner"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Ridgley Hall",
      "aliases": [
       "ridgley"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ]
   },
   {
    "id": "traditions",
    "prompt": "Name a WashU student tradition or annual event",
-   "hint": "Concerts, carnivals, cultural shows, superstitions",
    "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
    "answers": [
     {
@@ -2807,14 +2787,14 @@
       "walk in lay down",
       "walk in laydown"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Thurtene Carnival",
      "aliases": [
       "thurtene"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Don't step on the seal",
@@ -2824,24 +2804,24 @@
       "brookings seal",
       "seal"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Convocation",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Commencement",
      "aliases": [
       "graduation"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Vertigo",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Residential College Olympics",
@@ -2850,12 +2830,12 @@
       "res college olympics",
       "rescollege olympics"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Black Anthology",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Lunar New Year Festival",
@@ -2863,19 +2843,19 @@
       "lnyf",
       "lunar new year"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Diwali",
      "aliases": [
       "diwali show"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Carnaval",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Underpass painting",
@@ -2883,50 +2863,50 @@
       "underpass",
       "underpass panels"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "WUStock",
      "aliases": [
       "wu stock"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Dance Marathon",
      "aliases": [
       "wudm"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Relay For Life",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Moonlight Breakfast",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Tuesday Tea",
      "aliases": [
       "tuesday tea at 3"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Mx. WashU",
      "aliases": [
       "mx washu"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Art Prom",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -2939,7 +2919,6 @@
   {
    "id": "alumni_arts",
    "prompt": "Name a WashU alum or former student from film, TV, or letters",
-   "hint": "Some famous names left without a degree",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -2947,26 +2926,26 @@
      "aliases": [
       "ramis"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Peter Sarsgaard",
      "aliases": [
       "sarsgaard"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Tennessee Williams",
      "aliases": [],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Robert Guillaume",
      "aliases": [
       "guillaume"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "V.E. Schwab",
@@ -2975,45 +2954,45 @@
       "victoria schwab",
       "schwab"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Dan Simmons",
      "aliases": [
       "simmons"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Steven Sater",
      "aliases": [
       "sater"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Fannie Hurst",
      "aliases": [
       "hurst"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Mike Peters",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Henry Hampton",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Robert Culp",
      "aliases": [
       "culp"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "A.E. Hotchner",
@@ -3021,28 +3000,28 @@
       "ae hotchner",
       "hotchner"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Marilyn vos Savant",
      "aliases": [
       "vos savant"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bill Dedman",
      "aliases": [
       "dedman"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Dave Garroway",
      "aliases": [
       "garroway"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3053,7 +3032,6 @@
   {
    "id": "alumni_public",
    "prompt": "Name a WashU alum known for politics, law, or public service",
-   "hint": "Senators, spy chiefs, a CDC director, a pioneering U.S. Marshal",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3062,42 +3040,42 @@
       "william webster",
       "webster"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Rochelle Walensky",
      "aliases": [
       "walensky"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Clark Clifford",
      "aliases": [
       "clifford"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Jim Talent",
      "aliases": [
       "talent"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Phoebe Couzins",
      "aliases": [
       "couzins"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Charles Nagel",
      "aliases": [
       "nagel"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "David R. Francis",
@@ -3105,7 +3083,7 @@
       "david rowland francis",
       "david francis"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Alan J. Dixon",
@@ -3113,19 +3091,19 @@
       "alan dixon",
       "dixon"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Jonathan Mann",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Thomas Lamb Eliot",
      "aliases": [
       "thomas l eliot"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Abram L. Sachar",
@@ -3133,7 +3111,7 @@
       "abram sachar",
       "sachar"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Alexander M. Dockery",
@@ -3141,7 +3119,7 @@
       "alexander dockery",
       "dockery"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Siniša Mali",
@@ -3149,14 +3127,14 @@
       "sinisa mali",
       "mali"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Walter Moran Farmer",
      "aliases": [
       "walter farmer"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3168,7 +3146,6 @@
   {
    "id": "alumni_science",
    "prompt": "Name a WashU alum known for science, technology, or business",
-   "hint": "Astronauts, the internet, nylon, Square",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3177,7 +3154,7 @@
       "mckelvey",
       "jim mckelvey jr"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Bob Behnken",
@@ -3185,7 +3162,7 @@
       "robert behnken",
       "behnken"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "J.C.R. Licklider",
@@ -3193,21 +3170,21 @@
       "jcr licklider",
       "licklider"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Steve Fossett",
      "aliases": [
       "fossett"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Avram Glazer",
      "aliases": [
       "glazer"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "W.E. Moerner",
@@ -3215,77 +3192,77 @@
       "we moerner",
       "moerner"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Clyde Cowan",
      "aliases": [
       "cowan"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Earl Sutherland",
      "aliases": [
       "sutherland"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Edwin Krebs",
      "aliases": [
       "krebs"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Daniel Nathans",
      "aliases": [
       "nathans"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Arnold Donald",
      "aliases": [
       "arnold w donald"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Gyo Obata",
      "aliases": [
       "obata"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "George Hellmuth",
      "aliases": [
       "hellmuth"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "George Kassabaum",
      "aliases": [
       "kassabaum"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Lorrie Cranor",
      "aliases": [
       "cranor"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Julian W. Hill",
      "aliases": [
       "julian hill"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3297,7 +3274,6 @@
   {
    "id": "faculty",
    "prompt": "Name a notable WashU faculty member, past or present",
-   "hint": "Nobel winners, poets laureate, architects, a future head of state",
    "source": "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
    "answers": [
     {
@@ -3306,14 +3282,14 @@
       "arthur compton",
       "compton"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Gerty Cori",
      "aliases": [
       "gerty"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Rita Levi-Montalcini",
@@ -3321,108 +3297,108 @@
       "levi montalcini",
       "rita levi montalcini"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Carl Cori",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Fumihiko Maki",
      "aliases": [
       "maki"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Howard Nemerov",
      "aliases": [
       "nemerov"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Thomas Eagleton",
      "aliases": [
       "eagleton"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Douglass North",
      "aliases": [
       "douglas north"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Philip Dybvig",
      "aliases": [
       "dybvig"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Buckminster Fuller",
      "aliases": [
       "bucky fuller"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "William Inge",
      "aliases": [
       "inge"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Mona Van Duyn",
      "aliases": [
       "van duyn"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Joseph W. Kennedy",
      "aliases": [
       "joseph kennedy"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Virginia E. Johnson",
      "aliases": [
       "virginia johnson"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "William Masters",
      "aliases": [
       "masters"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Stanley Cohen",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Arthur Kornberg",
      "aliases": [
       "kornberg"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Roger Nash Baldwin",
      "aliases": [
       "roger baldwin"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Arthur Lovejoy",
@@ -3430,14 +3406,14 @@
       "arthur o lovejoy",
       "lovejoy"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Joseph Erlanger",
      "aliases": [
       "erlanger"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "H.W. Janson",
@@ -3445,28 +3421,28 @@
       "hw janson",
       "janson"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Marcus Raichle",
      "aliases": [
       "raichle"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Raymond Arvidson",
      "aliases": [
       "arvidson"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Barbara Schaal",
      "aliases": [
       "schaal"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Henry Smith Pritchett",
@@ -3474,14 +3450,14 @@
       "henry pritchett",
       "pritchett"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Carl Mose",
      "aliases": [
       "carl c mose"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Peter Mutharika",
@@ -3489,7 +3465,7 @@
       "mutharika",
       "arthur peter mutharika"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3504,7 +3480,6 @@
   {
    "id": "medcampus",
    "prompt": "Name an institution on the WashU Medical Campus",
-   "hint": "Hospitals, research centers and schools along Kingshighway",
    "source": "https://en.wikipedia.org/wiki/Washington_University_Medical_Campus",
    "answers": [
     {
@@ -3514,7 +3489,7 @@
       "bjh",
       "barnes jewish"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "St. Louis Children's Hospital",
@@ -3522,7 +3497,7 @@
       "childrens hospital",
       "st louis childrens"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "School of Medicine",
@@ -3531,7 +3506,7 @@
       "medical school",
       "med school"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Siteman Cancer Center",
@@ -3539,7 +3514,7 @@
       "siteman",
       "alvin j siteman cancer center"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Mallinckrodt Institute of Radiology",
@@ -3547,7 +3522,7 @@
       "mir",
       "mallinckrodt institute"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Becker Medical Library",
@@ -3555,7 +3530,7 @@
       "becker",
       "bernard becker medical library"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Goldfarb School of Nursing",
@@ -3563,26 +3538,26 @@
       "goldfarb",
       "barnes jewish college"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Center for Advanced Medicine",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Eric P. Newman Education Center",
      "aliases": [
       "newman education center"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "BJC Institute of Health",
      "aliases": [
       "bjc ioh"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Shriners Hospitals for Children",
@@ -3590,14 +3565,14 @@
       "shriners",
       "shriners hospital"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Rehabilitation Institute of St. Louis",
      "aliases": [
       "rehab institute"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "University of Health Sciences and Pharmacy",
@@ -3606,14 +3581,14 @@
       "st louis college of pharmacy",
       "college of pharmacy"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Central Institute for the Deaf",
      "aliases": [
       "cid"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3626,7 +3601,6 @@
   {
    "id": "venues",
    "prompt": "Name a WashU athletics or recreation facility",
-   "hint": "Where the Bears play and students work out",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -3634,7 +3608,7 @@
      "aliases": [
       "francis field"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Field House",
@@ -3642,7 +3616,7 @@
       "wu field house",
       "washington university field house"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Sumers Recreation Center",
@@ -3651,24 +3625,24 @@
       "sumers",
       "rec center"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Francis Gymnasium",
      "aliases": [
       "francis gym"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Kelly Field",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Athletic Complex",
      "aliases": [],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Millstone Pool",
@@ -3676,7 +3650,7 @@
       "ie millstone swimming pool",
       "millstone"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Tao Tennis Courts",
@@ -3684,14 +3658,14 @@
       "tao tennis",
       "tao"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bushyhead Track",
      "aliases": [
       "bushyhead"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3703,7 +3677,6 @@
   {
    "id": "dining",
    "prompt": "Name a place to eat on WashU's campus",
-   "hint": "Dining halls, cafes, and markets",
    "source": "https://admissions.washu.edu/life-at-washu/dining-services/",
    "answers": [
     {
@@ -3712,7 +3685,7 @@
       "bears den",
       "bd"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "DUC dining hall",
@@ -3720,35 +3693,35 @@
       "duc",
       "duc dining"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Ibby's",
      "aliases": [
       "ibbys"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Café Bergson",
      "aliases": [
       "bergson"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Whispers Café",
      "aliases": [
       "whispers"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Cherry Tree",
      "aliases": [
       "cherry tree cafe"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Paws & Go",
@@ -3756,26 +3729,26 @@
       "paws and go",
       "bear mart"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Holmes Lounge",
      "aliases": [
       "holmes"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Parkside Café",
      "aliases": [
       "parkside"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Corner 17",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Beast Craft BBQ",
@@ -3783,21 +3756,21 @@
       "beast craft",
       "beast"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "LaJoy's Coffee Café",
      "aliases": [
       "lajoys"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Collins Farms",
      "aliases": [
       "collins"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3808,7 +3781,6 @@
   {
    "id": "mascotnames",
    "prompt": "Name a name ever used or proposed for WashU's teams or bear",
-   "hint": "Official, retired, voted down, or rejected",
    "source": "https://libguides.wustl.edu/wustl-faq/bear",
    "answers": [
     {
@@ -3817,57 +3789,57 @@
       "bear",
       "the bear"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Forest",
      "aliases": [
       "forest the bear"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Beary McBearface",
      "aliases": [
       "bearymcbearface"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "Pikers",
      "aliases": [
       "piker"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Battling Bear",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Louie",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Archie",
      "aliases": [],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Eagle",
      "aliases": [
       "eagles"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Bearcat",
      "aliases": [
       "bearcats"
      ],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [
@@ -3878,7 +3850,6 @@
   {
    "id": "outdoor",
    "prompt": "Name an outdoor space on WashU's Danforth Campus",
-   "hint": "Quads, lawns, plazas, gardens",
    "source": "https://en.wikipedia.org/wiki/Danforth_Campus",
    "answers": [
     {
@@ -3888,61 +3859,61 @@
       "the quad",
       "quad"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "Mudd Field",
      "aliases": [
       "mudd"
      ],
-     "tier": "squirrel"
+     "tier": "bunny"
     },
     {
      "name": "The Swamp",
      "aliases": [
       "swamp"
      ],
-     "tier": "peacock"
+     "tier": "ivy"
     },
     {
      "name": "The Underpass",
      "aliases": [
       "underpass"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Bowles Plaza",
      "aliases": [
       "bowles"
      ],
-     "tier": "deer"
+     "tier": "south40"
     },
     {
      "name": "Tisch Park",
      "aliases": [
       "ann and andrew tisch park"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Beaumont Pavilion",
      "aliases": [
       "beaumont"
      ],
-     "tier": "fox"
+     "tier": "underpass"
     },
     {
      "name": "Florence Steinberg Weil Sculpture Garden",
      "aliases": [
       "sculpture garden"
      ],
-     "tier": "owl"
+     "tier": "thurtene"
     },
     {
      "name": "Olympian Way",
      "aliases": [],
-     "tier": "golden"
+     "tier": "legend"
     }
    ],
    "sources": [

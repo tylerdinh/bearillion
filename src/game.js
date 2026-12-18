@@ -5,8 +5,8 @@
 
 import {isMuted, setMuted, sfx} from './audio.js';
 import {
-  ANSWER_MS, BANDS, HOT_MS, MAX_ANSWER_LENGTH, METRES_PER_POINT, MISS,
-  PREVIEW_MS, ROUNDS_PER_DAY, TIERS, TIER_BY_ID, ZONES,
+  ANSWER_MS, BANDS, DEPTH_COLORS, HOT_MS, MAX_ANSWER_LENGTH, MAX_DEPTH,
+  METRES_PER_POINT, MISS, PREVIEW_MS, TIERS, TIER_BY_ID, ZONES,
 } from './config.js';
 import {
   dateOfDay, dayNumberOf, localDate, msUntilNextDay, promptsForDay,
@@ -15,24 +15,24 @@ import {
 import {Forest} from './forest.js';
 import {Matcher} from './match.js';
 
-const STORE_KEY = 'bearillion:v1';
+const STORE_KEY = 'bearillion:v2';
 const $ = (id) => document.getElementById(id);
 
 const el = {
   hud: $('hud'), hudDepth: $('hud-depth'), hudScore: $('hud-score'),
   hudRound: $('hud-round'), segments: $('hud-segments'),
   card: $('prompt-card'), cardRound: $('card-round'), cardPrompt: $('card-prompt'),
-  cardHint: $('card-hint'), preview: $('preview-pill'),
+  preview: $('preview-pill'),
   dock: $('dock'), input: $('answer'), message: $('dock-message'),
   timerText: $('timer-text'), timerFill: $('timer-fill'), fuse: $('fuse-fill'),
-  feedback: $('feedback'), fbTier: $('fb-tier'), fbPoints: $('fb-points'),
-  fbAnswer: $('fb-answer'), fbQuip: $('fb-quip'), next: $('next-btn'),
-  intro: $('intro'), introDay: $('intro-day'), introMeta: $('intro-meta'),
-  introActions: $('intro-actions'), tierTable: $('tier-table'),
+  landing: $('landing'), landingTier: $('landing-tier'),
+  landingPoints: $('landing-points'), landingAnswer: $('landing-answer'),
+  nextWrap: $('next-wrap'), next: $('next-btn'),
+  intro: $('intro'), introDay: $('intro-day'), introStreak: $('intro-streak'),
+  startBtn: $('start-btn'), howto: $('howto'), tierTable: $('tier-table'),
   results: $('results'), resultsBody: $('results-body'),
   menu: $('menu'), menuBtn: $('menu-btn'), muteBtn: $('mute-btn'),
-  archiveList: $('archive-list'), zoneToast: $('zone-toast'),
-  landmark: $('landmark'), toast: $('toast'),
+  archiveList: $('archive-list'), toast: $('toast'),
 };
 
 /** Saved progress. */
@@ -72,8 +72,6 @@ const state = {
   timerRaf: 0,
   previewTimer: 0,
   suggestion: null,
-  zoneIndex: 0,
-  seenLandmarks: new Set(),
 };
 
 let forest;
@@ -85,11 +83,10 @@ let forest;
 const fmt = (n) => Math.round(n).toLocaleString('en-US');
 
 /**
- * @param {!Array<T>} list
- * @return {T}
- * @template T
+ * @param {number} ms
+ * @return {!Promise<void>}
  */
-const pick = (list) => list[Math.floor(Math.random() * list.length)];
+const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
  * Escapes text for safe use inside innerHTML.
@@ -143,78 +140,35 @@ function logbook() {
   };
 }
 
-/**
- * @param {number} score
- * @return {!Object}
- */
-function bandFor(score) {
-  return BANDS.find((b) => score >= b.min);
-}
-
-/**
- * @param {number} depth
- * @return {number}
- */
-function zoneIndexAt(depth) {
-  let i = 0;
-  while (i < ZONES.length - 1 && depth >= ZONES[i + 1].from) i++;
-  return i;
-}
-
 /* ---------- HUD ---------- */
 
-function renderSegments() {
+function renderHud() {
+  el.hudScore.textContent = fmt(state.score);
+  el.hudRound.textContent = `${state.round + 1} / ${state.prompts.length}`;
   el.segments.innerHTML = '';
   for (let i = 0; i < state.prompts.length; i++) {
     const seg = document.createElement('div');
     seg.className = 'segment';
     const entry = state.log[i];
-    if (entry) {
-      seg.style.background = TIER_BY_ID[entry.tier].color;
-    } else if (i === state.round) {
-      seg.classList.add('current');
-    }
+    if (entry) seg.style.background = TIER_BY_ID[entry.tier].color;
+    else if (i === state.round) seg.classList.add('current');
     el.segments.appendChild(seg);
   }
 }
 
-function renderHud() {
-  el.hudScore.textContent = fmt(state.score);
-  el.hudRound.textContent = `Prompt ${state.round + 1} of ${state.prompts.length}`;
-  renderSegments();
-}
-
-/** @param {number} depth */
-function onDepth(depth) {
-  if (state.phase === 'home') return;
-  el.hudDepth.textContent = `${fmt(depth)} m`;
-  const zi = zoneIndexAt(depth);
-  if (zi > state.zoneIndex) {
-    state.zoneIndex = zi;
-    showZone(ZONES[zi].name);
-  }
-  for (const lm of state.pack.landmarks || []) {
-    if (depth >= lm.depth && !state.seenLandmarks.has(lm.depth)) {
-      state.seenLandmarks.add(lm.depth);
-      showLandmark(lm.text);
-    }
-  }
-}
-
-/** @param {string} name */
-function showZone(name) {
-  el.zoneToast.innerHTML = `<small>Entering</small>${esc(name)}`;
-  el.zoneToast.classList.remove('show');
-  void el.zoneToast.offsetWidth;
-  el.zoneToast.classList.add('show');
-}
-
-/** @param {string} text */
-function showLandmark(text) {
-  el.landmark.innerHTML = `<strong>Trail note</strong>${esc(text)}`;
-  el.landmark.classList.add('show');
-  clearTimeout(showLandmark.timer);
-  showLandmark.timer = setTimeout(() => el.landmark.classList.remove('show'), 5200);
+/**
+ * Rolls the score display up to a value.
+ * @param {number} from
+ * @param {number} to
+ */
+function countScore(from, to) {
+  const start = performance.now();
+  const step = (now) => {
+    const t = Math.min(1, (now - start) / 700);
+    el.hudScore.textContent = fmt(from + (to - from) * t);
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
 }
 
 /* ---------- Run flow ---------- */
@@ -224,27 +178,30 @@ function showLandmark(text) {
  * @param {string} mode 'daily', 'wander' or 'archive'.
  * @param {number} dayNumber
  */
-function beginRun(mode, dayNumber) {
+async function beginRun(mode, dayNumber) {
   const pool = state.pack.prompts;
   const indices = mode === 'wander' ?
     randomPrompts(pool.length) :
     promptsForDay(dayNumber, pool.length);
   Object.assign(state, {
-    mode, dayNumber, round: 0, score: 0, depth: 0, log: [], phase: 'idle',
-    prompts: indices.map((i) => pool[i]), zoneIndex: 0, seenLandmarks: new Set(),
+    mode, dayNumber, round: 0, score: 0, depth: 0, log: [], phase: 'starting',
+    prompts: indices.map((i) => pool[i]),
   });
   state.matchers = state.prompts.map((p) => new Matcher(p.answers));
   forest.resetRun();
   el.hudDepth.textContent = '0 m';
   closeOverlays();
+  el.intro.hidden = true;
   el.hud.hidden = false;
+  renderHud();
   sfx.begin();
+  await forest.setView('play', 1600);
   startRound(0);
 }
 
 function closeOverlays() {
-  el.intro.hidden = true;
   el.results.hidden = true;
+  el.howto.hidden = true;
   closeMenu();
 }
 
@@ -253,19 +210,20 @@ function startRound(index) {
   state.round = index;
   state.phase = 'preview';
   state.suggestion = null;
-  const prompt = state.prompts[index];
-  forest.clearMarkers();
+  forest.clearLines();
+  forest.mood = 'plain';
+  $('world').classList.remove('dim');
   renderHud();
 
-  el.feedback.hidden = true;
+  el.landing.hidden = true;
+  el.nextWrap.hidden = true;
   el.dock.hidden = true;
-  el.card.hidden = false;
-  el.card.style.animation = 'none';
+  el.card.classList.remove('leaving');
+  el.card.hidden = true;
   void el.card.offsetWidth;
-  el.card.style.animation = '';
+  el.card.hidden = false;
   el.cardRound.textContent = `Prompt ${index + 1}`;
-  el.cardPrompt.textContent = prompt.prompt;
-  el.cardHint.textContent = prompt.hint || 'Any valid answer counts. Rarer ones walk deeper.';
+  el.cardPrompt.textContent = state.prompts[index].prompt;
   el.preview.hidden = false;
 
   const started = performance.now();
@@ -275,7 +233,7 @@ function startRound(index) {
       openAnswering();
       return;
     }
-    el.preview.textContent = `Clock starts in ${left}`;
+    el.preview.textContent = String(left);
     state.previewTimer = setTimeout(tickPreview, 100);
   };
   tickPreview();
@@ -301,7 +259,7 @@ function openAnswering() {
     el.fuse.style.transform = `scaleX(${frac})`;
     const hot = left <= HOT_MS;
     el.dock.classList.toggle('hot', hot);
-    if (hot && secs !== lastSecond) sfx.tick();
+    if (hot && secs !== lastSecond && secs > 0) sfx.warn();
     lastSecond = secs;
     if (left <= 0) {
       timeUp();
@@ -324,15 +282,11 @@ function submit() {
   if (result.kind === 'suggest') {
     state.suggestion = result.answer;
     el.input.value = result.answer.name;
-    el.message.textContent = `Did you mean ${result.answer.name}? Press Enter to confirm.`;
+    el.message.textContent = `${result.answer.name}?`;
     sfx.suggest();
     return;
   }
-  el.message.textContent = pick([
-    'Not on the trail map. Try another.',
-    'The bear doesn’t recognize that one.',
-    'No luck. Keep guessing.',
-  ]);
+  el.message.textContent = 'Not accepted';
   el.input.classList.remove('shake');
   void el.input.offsetWidth;
   el.input.classList.add('shake');
@@ -346,15 +300,16 @@ function timeUp() {
 }
 
 /**
- * Scores the round and walks the bear.
+ * Scores the round and drops the bear to its tier's line.
  * @param {?Object} answer The matched answer, or null for a miss.
  * @param {string} typed
  */
 async function finishRound(answer, typed) {
-  state.phase = 'walking';
+  state.phase = 'dropping';
   cancelAnimationFrame(state.timerRaf);
   el.dock.hidden = true;
   el.input.blur();
+  el.card.classList.add('leaving');
   const tier = answer ? TIER_BY_ID[answer.tier] : MISS;
   state.log.push({
     promptId: state.prompts[state.round].id,
@@ -364,70 +319,81 @@ async function finishRound(answer, typed) {
   });
 
   if (!answer) {
-    forest.play('miss');
     sfx.miss();
-    showFeedback(tier, null);
+    await wait(350);
+    el.card.hidden = true;
+    forest.play('miss');
+    showLanding(tier, null);
     return;
   }
 
   sfx.submit();
+  await wait(350);
+  el.card.hidden = true;
   const base = state.depth;
-  forest.showMarkers(TIERS.map((t) => ({
+  $('world').classList.add('dim');
+  forest.showLines(TIERS.map((t) => ({
     depth: base + t.pts * METRES_PER_POINT,
-    label: t.name,
+    label: `${t.emoji} ${t.name}`,
     sub: `+${t.pts}`,
     color: t.color,
     target: t.id === tier.id,
   })));
-  await new Promise((r) => setTimeout(r, 750));
+  await wait(650);
+  sfx.sink();
   state.depth = base + tier.pts * METRES_PER_POINT;
-  await forest.walkTo(state.depth);
-  state.score += tier.pts;
+  await forest.dropTo(state.depth, tier.dropMs);
   forest.play(tier.id);
-  if (tier.id === 'golden') sfx.golden();
-  else sfx.land(tier.pts);
-  showFeedback(tier, answer);
+  const before = state.score;
+  state.score += tier.pts;
+  if (tier.id === 'legend') {
+    sfx.legend();
+    // The top tier pays out a beat later, once the bear turns gold.
+    await wait(900);
+    forest.goldify();
+  } else {
+    sfx.land(tier.pts);
+  }
+  countScore(before, state.score);
+  showLanding(tier, answer);
 }
 
 /**
  * @param {!Object} tier
  * @param {?Object} answer
  */
-function showFeedback(tier, answer) {
-  state.phase = 'feedback';
+function showLanding(tier, answer) {
+  state.phase = 'landed';
   renderHud();
-  el.fbTier.textContent = `${tier.emoji} ${tier.name}`;
-  el.fbTier.style.color = tier.color;
-  el.fbPoints.textContent = answer ?
-    `+${tier.pts} points, +${fmt(tier.pts * METRES_PER_POINT)} m` :
-    'No steps this round';
-  el.fbAnswer.textContent = answer ? answer.name : '';
-  el.fbAnswer.hidden = !answer;
-  el.fbQuip.textContent = pick(tier.quips);
+  el.hudScore.textContent = fmt(state.score);
+  el.landingTier.textContent = `${tier.emoji} ${tier.name}`;
+  el.landingTier.style.color = tier.color;
+  el.landingPoints.textContent = `+${tier.pts}`;
+  el.landingAnswer.textContent = answer ? answer.name : '';
+  el.landing.hidden = false;
   const last = state.round === state.prompts.length - 1;
-  el.next.textContent = last ? 'Head home' : 'Keep walking';
-  el.feedback.hidden = false;
+  el.next.textContent = last ? 'Finish' : 'Next';
+  el.nextWrap.hidden = false;
   el.next.focus({preventScroll: true});
 }
 
 function next() {
-  if (state.phase !== 'feedback') return;
-  if (state.round < state.prompts.length - 1) {
-    startRound(state.round + 1);
-  } else {
-    finishRun();
-  }
+  if (state.phase !== 'landed') return;
+  sfx.descend();
+  if (state.round < state.prompts.length - 1) startRound(state.round + 1);
+  else finishRun();
 }
 
-async function finishRun() {
-  state.phase = 'home';
-  el.feedback.hidden = true;
-  el.card.hidden = true;
+function finishRun() {
+  state.phase = 'results';
+  el.landing.hidden = true;
+  el.nextWrap.hidden = true;
+  el.hud.hidden = true;
   saveRun();
-  sfx.home();
-  const seconds = Math.min(8, 2.5 + state.depth / 1200);
-  await forest.walkHome(seconds);
+  sfx.surface();
+  // Results show right away while the bear floats back up behind them.
   showResults();
+  forest.surface(Math.min(9000, Math.max(2500, state.depth * 1.3)));
 }
 
 function saveRun() {
@@ -449,17 +415,16 @@ function saveRun() {
 /** @return {string} */
 function shareText() {
   const title = state.mode === 'wander' ? 'Bearillion (wander)' :
-    state.mode === 'archive' ? `Bearillion #${state.dayNumber} (archive)` :
-    `Bearillion #${state.dayNumber}`;
+    `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (archive)' : ''}`;
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
   const url = location.origin + location.pathname;
-  return `${title}\n${state.score} points, ${fmt(state.depth)} m into Forest Park\n${emojis}\n${url}`;
+  return `${title} 🐻\n${state.score}/700, ${fmt(state.depth)} m\n${emojis}\n${url}`;
 }
 
 async function copyResult() {
   try {
     await navigator.clipboard.writeText(shareText());
-    toast('Copied to clipboard');
+    toast('Copied');
   } catch (e) {
     toast('Could not copy');
   }
@@ -478,18 +443,15 @@ async function shareResult() {
 }
 
 function showResults() {
-  state.phase = 'results';
-  el.hud.hidden = true;
-  const band = bandFor(state.score);
-  const title = state.mode === 'wander' ? 'Wander complete' :
-    state.mode === 'archive' ? `Archive walk #${state.dayNumber}` :
-    `Walk #${state.dayNumber} complete`;
+  const band = BANDS.find((b) => state.score >= b.min);
+  const title = state.mode === 'wander' ? 'Wander' :
+    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `Walk #${state.dayNumber}`;
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 
   const logRows = state.log.map((l, i) => {
     const tier = TIER_BY_ID[l.tier];
-    const said = l.answer || (l.typed ? `“${l.typed}” (not accepted)` : 'No answer');
+    const said = l.answer || (l.typed ? `“${l.typed}”` : '—');
     return `<div class="log-row">
       <span class="log-emoji">${tier.emoji}</span>
       <div><div class="log-prompt">${esc(state.prompts[i].prompt)}</div>
@@ -500,51 +462,50 @@ function showResults() {
   const bands = [...BANDS].reverse().map((b, i, arr) => {
     const hi = i < arr.length - 1 ? arr[i + 1].min - 1 : 700;
     return `<div class="band${b === band ? ' mine' : ''}"><span>${esc(b.name)}</span>
-      <span>${b.min} to ${hi}</span></div>`;
+      <span>${b.min}–${hi}</span></div>`;
   }).join('');
 
   const reveals = state.prompts.map((p, i) => `
     <details class="reveal" data-index="${i}">
-      <summary><span>${esc(p.prompt)}</span><span class="count">${p.answers.length} answers</span></summary>
+      <summary><span>${esc(p.prompt)}</span><span class="count">${p.answers.length}</span></summary>
       <div class="reveal-tools">
         <button type="button" class="chip on" data-tier="all">All</button>
         ${TIERS.slice().reverse().map((t) =>
-    `<button type="button" class="chip" data-tier="${t.id}">${t.emoji} ${t.name}</button>`).join('')}
+    `<button type="button" class="chip" data-tier="${t.id}">${t.emoji} ${esc(t.name)}</button>`).join('')}
       </div>
-      <input class="reveal-search" type="search" placeholder="Search answers" aria-label="Search answers">
+      <input class="reveal-search" type="search" placeholder="Search" aria-label="Search answers">
       <div class="answers"></div>
     </details>`).join('');
 
-  const daily = state.mode === 'daily';
   el.resultsBody.innerHTML = `
     <div class="result-head">
       <p class="eyebrow">${esc(title)}</p>
       <div class="result-score">${state.score}</div>
-      <div class="result-depth">${fmt(state.depth)} m into Forest Park</div>
+      <div class="result-depth">${fmt(state.depth)} m</div>
       <div class="result-band">${esc(band.name)}</div>
       <div class="result-emoji">${emojis}</div>
-      <div class="share-row" style="justify-content:center">
+      <div class="share-row">
         <button class="btn btn-primary" type="button" data-act="share">Share</button>
-        <button class="btn" type="button" data-act="copy">Copy result</button>
+        <button class="btn" type="button" data-act="copy">Copy</button>
       </div>
     </div>
-    <h3 class="section-title">Trail log</h3>
+    <h3 class="section-title">Log</h3>
     <div class="log">${logRows}</div>
-    <h3 class="section-title">Where you landed</h3>
+    <h3 class="section-title">Rank</h3>
     <div class="bands">${bands}</div>
-    <h3 class="section-title">Every accepted answer</h3>
+    <h3 class="section-title">Answers</h3>
     ${reveals}
-    ${daily ? `<h3 class="section-title">Logbook</h3>
+    ${state.mode === 'daily' ? `<h3 class="section-title">Stats</h3>
     <div class="stats">
-      <div><b>${streak()}</b><span>Day streak</span></div>
-      <div><b>${book.played}</b><span>Walks</span></div>
+      <div><b>${streak()}</b><span>Streak</span></div>
+      <div><b>${book.played}</b><span>Played</span></div>
       <div><b>${Math.round(book.average)}</b><span>Average</span></div>
       <div><b>${book.best}</b><span>Best</span></div>
     </div>` : ''}
     <p class="countdown">Next walk in <b id="countdown"></b></p>
-    <div class="share-row" style="justify-content:center">
-      <button class="btn" type="button" data-act="wander">Keep wandering</button>
-      <button class="btn btn-quiet" type="button" data-act="archive">Archive</button>
+    <div class="share-row">
+      <button class="btn" type="button" data-act="wander">Wander</button>
+      <button class="btn btn-ghost" type="button" data-act="home">Home</button>
     </div>`;
 
   el.resultsBody.querySelectorAll('.reveal').forEach(wireReveal);
@@ -604,29 +565,21 @@ function startCountdown() {
   startCountdown.timer = setInterval(tick, 1000);
 }
 
-/* ---------- Intro and menu ---------- */
+/* ---------- Title, menu, how to ---------- */
 
 function showIntro() {
   state.phase = 'idle';
   const day = today();
   const done = store.data.days[day];
-  const book = logbook();
+  const s = streak();
   el.introDay.textContent = `Walk #${day}`;
-  el.tierTable.innerHTML = TIERS.slice().reverse().map((t) =>
-    `<span>${t.emoji}</span><span>${t.name}</span><span class="pts">${t.pts} pts</span>`).join('') +
-    `<span>${MISS.emoji}</span><span>No valid answer</span><span class="pts">0 pts</span>`;
-  el.introMeta.innerHTML = `
-    <div><b>${streak()}</b>Day streak</div>
-    <div><b>${book.played}</b>Walks</div>
-    ${done ? `<div><b>${done.score}</b>Today</div>` : ''}`;
-  el.introActions.innerHTML = done ?
-    `<button class="btn btn-primary" type="button" data-act="review">See today’s walk</button>
-     <button class="btn" type="button" data-act="wander">Wander</button>` :
-    `<button class="btn btn-primary" type="button" data-act="begin">Begin today’s walk</button>
-     <button class="btn btn-quiet" type="button" data-act="wander">Wander instead</button>`;
+  el.introStreak.textContent = s ? `${s} day streak` : '';
+  el.startBtn.textContent = done ? `Today: ${done.score}` : 'Into the woods';
+  el.startBtn.dataset.act = done ? 'review' : 'begin';
   el.intro.hidden = false;
-  el.results.hidden = true;
   el.hud.hidden = true;
+  el.results.hidden = true;
+  forest.setView('intro', 900);
 }
 
 /** Rebuilds a finished daily walk from storage and shows its results. */
@@ -634,15 +587,23 @@ function reviewToday() {
   const day = today();
   const saved = store.data.days[day];
   const pool = state.pack.prompts;
-  const prompts = promptsForDay(day, pool.length).map((i) => pool[i]);
   Object.assign(state, {
-    mode: 'daily', dayNumber: day, prompts, score: saved.score,
+    mode: 'daily', dayNumber: day, score: saved.score,
+    prompts: promptsForDay(day, pool.length).map((i) => pool[i]),
     depth: saved.score * METRES_PER_POINT,
     log: saved.tiers.map((tier, i) => ({tier, answer: saved.answers[i] || '', typed: ''})),
+    phase: 'results',
   });
   closeOverlays();
-  forest.setDepth(state.depth);
+  el.intro.hidden = true;
   showResults();
+}
+
+function showHowto() {
+  el.tierTable.innerHTML = [...TIERS].reverse().map((t) =>
+    `<span>${t.emoji}</span><span>${esc(t.name)}</span><span class="pts">${t.pts}</span>`).join('') +
+    `<span>${MISS.emoji}</span><span>${MISS.name}</span><span class="pts">0</span>`;
+  el.howto.hidden = false;
 }
 
 function openMenu() {
@@ -662,30 +623,27 @@ function renderArchive() {
   for (let n = day - 1; n >= 1; n--) {
     const played = store.data.days[n] || store.data.archive[n];
     items.push(`<button type="button" data-day="${n}">#${n}
-      <small>${played ? `${played.score} pts` : dateOfDay(n).slice(5)}</small></button>`);
+      <small>${played ? played.score : dateOfDay(n).slice(5)}</small></button>`);
   }
-  el.archiveList.innerHTML = items.join('') ||
-    '<p class="archive-empty">No past walks yet. Come back tomorrow.</p>';
+  el.archiveList.innerHTML = items.join('') || '<p class="archive-empty">Nothing yet</p>';
   el.archiveList.hidden = false;
 }
 
-/**
- * @return {boolean} Whether leaving now would abandon a walk in progress.
- */
+/** @return {boolean} Whether a walk is in progress. */
 function midRun() {
-  return ['preview', 'answering', 'walking', 'feedback'].includes(state.phase);
+  return ['starting', 'preview', 'answering', 'dropping', 'landed'].includes(state.phase);
 }
 
-/**
- * Stops a walk in progress without saving it.
- */
+/** Stops a walk in progress without saving it. */
 function abandonRun() {
   clearTimeout(state.previewTimer);
   cancelAnimationFrame(state.timerRaf);
   state.phase = 'idle';
   el.card.hidden = true;
   el.dock.hidden = true;
-  el.feedback.hidden = true;
+  el.landing.hidden = true;
+  el.nextWrap.hidden = true;
+  forest.resetRun();
 }
 
 /**
@@ -696,18 +654,16 @@ function menuAction(action) {
     renderArchive();
     return;
   }
-  if (midRun() && !confirm('Leave this walk? Progress on it will be lost.')) return;
+  if (action === 'howto') {
+    closeMenu();
+    showHowto();
+    return;
+  }
+  if (midRun() && !confirm('Leave this walk?')) return;
   abandonRun();
   closeMenu();
-  if (action === 'daily') {
-    if (store.data.days[today()]) reviewToday();
-    else showIntro();
-  } else if (action === 'wander') {
-    beginRun('wander', 0);
-  } else if (action === 'howto') {
-    showIntro();
-    el.intro.querySelector('.howto').open = true;
-  }
+  if (action === 'daily') showIntro();
+  else if (action === 'wander') beginRun('wander', 0);
 }
 
 /* ---------- Wiring ---------- */
@@ -733,6 +689,15 @@ function trackKeyboard() {
   vv.addEventListener('scroll', update);
 }
 
+/** @return {!Array<{depth: number, text: string, kind: string}>} */
+function worldLabels() {
+  const zones = ZONES.map((z) => ({depth: z.depth, text: z.name, kind: 'zone'}));
+  const facts = (state.pack.landmarks || [])
+      .filter((l) => l.depth > 150 && l.depth < MAX_DEPTH)
+      .map((l) => ({depth: l.depth, text: l.text, kind: 'fact'}));
+  return [...zones, ...facts];
+}
+
 function wire() {
   el.dock.addEventListener('submit', (e) => {
     e.preventDefault();
@@ -746,8 +711,11 @@ function wire() {
   });
   el.next.addEventListener('click', next);
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && !el.menu.hidden) closeMenu();
-    if (e.key === 'Enter' && state.phase === 'feedback' && e.target !== el.next) {
+    if (e.key === 'Escape') {
+      closeMenu();
+      el.howto.hidden = true;
+    }
+    if (e.key === 'Enter' && state.phase === 'landed' && e.target !== el.next) {
       e.preventDefault();
       next();
     }
@@ -762,10 +730,13 @@ function wire() {
     if (item) menuAction(item.dataset.action);
     const dayBtn = e.target.closest('[data-day]');
     if (dayBtn) {
-      if (midRun() && !confirm('Leave this walk? Progress on it will be lost.')) return;
+      if (midRun() && !confirm('Leave this walk?')) return;
       abandonRun();
       beginRun('archive', Number(dayBtn.dataset.day));
     }
+  });
+  el.howto.addEventListener('click', (e) => {
+    if (e.target === el.howto) el.howto.hidden = true;
   });
   el.muteBtn.addEventListener('click', () => {
     setMuted(!isMuted());
@@ -782,6 +753,9 @@ function wire() {
     else if (act === 'wander') beginRun('wander', 0);
     else if (act === 'share') shareResult();
     else if (act === 'copy') copyResult();
+    else if (act === 'home') showIntro();
+    else if (act === 'howto') showHowto();
+    else if (act === 'close-howto') el.howto.hidden = true;
     else if (act === 'archive') {
       openMenu();
       renderArchive();
@@ -794,18 +768,21 @@ async function main() {
   store.load();
   setMuted(Boolean(store.data.muted));
   updateMuteIcon();
-  forest = new Forest($('scene'), ZONES);
-  forest.onDepth = onDepth;
-  forest.onCross = (m) => (m.target ? sfx.land(0) : sfx.post());
+  forest = new Forest($('scene'), $('world'), DEPTH_COLORS);
+  forest.onDepth = (d) => {
+    el.hudDepth.textContent = `${fmt(d)} m`;
+  };
+  forest.onCross = (line) => (line.target ? null : sfx.cross());
   wire();
   try {
     const res = await fetch('src/prompts.json', {cache: 'no-cache'});
     state.pack = await res.json();
   } catch (e) {
-    el.introActions.innerHTML = '<p class="lede">Could not load today’s prompts. Refresh to try again.</p>';
-    el.intro.hidden = false;
+    el.startBtn.textContent = 'Could not load. Refresh.';
+    el.startBtn.disabled = true;
     return;
   }
+  forest.setLabels(worldLabels());
   showIntro();
 }
 

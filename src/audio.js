@@ -58,39 +58,53 @@ function tone(freq, start, dur, opts = {}) {
 /** Named effects. */
 export const sfx = {
   begin() {
-    [392, 494, 587].forEach((f, i) => tone(f, i * 0.08, 0.25, {type: 'triangle', gain: 0.08}));
+    [392, 494, 587, 784].forEach((f, i) => tone(f, i * 0.09, 0.3, {type: 'triangle', gain: 0.07}));
   },
-  tick() {
-    tone(1200, 0, 0.04, {type: 'square', gain: 0.025});
+  descend() {
+    tone(330, 0, 0.18, {type: 'triangle', gain: 0.06, slide: 220});
+  },
+  warn() {
+    // Two quick pulses each second while the clock runs out.
+    tone(880, 0, 0.06, {type: 'square', gain: 0.035});
+    tone(880, 0.12, 0.06, {type: 'square', gain: 0.035});
   },
   submit() {
-    tone(520, 0, 0.08, {type: 'triangle', gain: 0.07});
+    tone(1046, 0, 0.12, {type: 'sine', gain: 0.08});
   },
   reject() {
-    tone(220, 0, 0.16, {type: 'sawtooth', gain: 0.05, slide: 150});
+    tone(196, 0, 0.22, {type: 'sawtooth', gain: 0.045, slide: 120});
   },
   suggest() {
     tone(660, 0, 0.08, {type: 'triangle', gain: 0.06});
     tone(560, 0.08, 0.1, {type: 'triangle', gain: 0.06});
   },
-  post() {
-    // A hollow wood-block knock as the bear passes a trail marker.
-    tone(880, 0, 0.06, {type: 'sine', gain: 0.09, slide: 620});
+  sink() {
+    tone(420, 0, 0.9, {type: 'sine', gain: 0.05, slide: 90});
+  },
+  cross() {
+    // A soft wood knock as the bear passes a tier line.
+    tone(900, 0, 0.07, {type: 'triangle', gain: 0.06, slide: 700});
   },
   land(points) {
-    const base = 300 + points * 3;
-    tone(base, 0, 0.18, {type: 'triangle', gain: 0.1});
-    tone(base * 1.5, 0.09, 0.24, {type: 'triangle', gain: 0.08});
+    if (points <= 15) {
+      tone(180, 0, 0.25, {type: 'sine', gain: 0.12, slide: 90});
+      return;
+    }
+    tone(110, 0, 0.5, {type: 'sine', gain: 0.14, slide: 55});
+    tone(392 + points * 2, 0.12, 0.3, {type: 'triangle', gain: 0.07});
+    tone(523 + points * 3, 0.24, 0.35, {type: 'triangle', gain: 0.06});
   },
-  golden() {
-    [523, 659, 784, 1047, 1319].forEach((f, i) =>
-      tone(f, i * 0.07, 0.5, {type: 'sine', gain: 0.07}));
+  legend() {
+    tone(80, 0, 0.8, {type: 'sine', gain: 0.14, slide: 45});
+    [659, 784, 988, 1319, 1568].forEach((f, i) =>
+      tone(f, 0.1 + i * 0.12, 0.6, {type: 'triangle', gain: 0.06}));
   },
   miss() {
-    tone(330, 0, 0.25, {type: 'triangle', gain: 0.07, slide: 220});
-    tone(247, 0.22, 0.35, {type: 'triangle', gain: 0.06, slide: 180});
+    tone(294, 0, 0.3, {type: 'triangle', gain: 0.07, slide: 196});
+    tone(220, 0.25, 0.45, {type: 'triangle', gain: 0.06, slide: 147});
   },
-  home() {
-    [587, 494, 392, 523].forEach((f, i) => tone(f, i * 0.12, 0.3, {type: 'triangle', gain: 0.07}));
+  surface() {
+    tone(160, 0, 1.4, {type: 'sine', gain: 0.07, slide: 640});
+    [523, 659, 784].forEach((f, i) => tone(f, 0.9 + i * 0.12, 0.35, {type: 'triangle', gain: 0.05}));
   },
 };

@@ -10,19 +10,19 @@ An unofficial student project. Not affiliated with Washington University in St. 
 - Each prompt shows for 3 seconds, then you have 25 seconds to answer. Wrong guesses cost only time. Near misses get a "did you mean" you can confirm with Enter.
 - Every valid answer has a rarity tier, and the tier alone sets the score:
 
-  | Tier | Points | Distance |
+  | Tier | Points | Depth |
   |---|---|---|
-  | 🐿️ Squirrel | 10 | 100 m |
-  | 🦚 Peacock | 15 | 150 m |
-  | 🦌 Deer | 30 | 300 m |
-  | 🦊 Fox | 60 | 600 m |
-  | 🦉 Owl | 85 | 850 m |
-  | 🐻 Golden Bear | 100 | 1,000 m |
-  | 🍂 Lost | 0 | 0 m |
+  | 🐇 Bunny | 10 | 100 m |
+  | 🌿 Ivy of the Midwest | 15 | 150 m |
+  | 🏘️ South 40 | 30 | 300 m |
+  | 🎨 Underpass | 60 | 600 m |
+  | 🎡 Thurtene | 85 | 850 m |
+  | 🐻 Hilltop Legend | 100 | 1,000 m |
+  | 💤 Overslept | 0 | 0 m |
 
-  Peacock is the trap: the "clever" pick that everyone else thought of too. Each prompt has exactly one Golden Bear.
-- Depth is points × 10 m, so a perfect day reaches 7,000 m: the Golden Den. Along the way the trail passes Brookings Quadrangle, Skinker Boulevard, Art Hill, Grand Basin, the Jewel Box, Deer Lake, Kennedy Forest and the Old Woods. Day turns to night as you go deeper.
-- After the seventh prompt, the results screen shows your trail log, score band, share text and every accepted answer for each prompt.
+  Ivy of the Midwest is the trap: the "clever" pick everyone else thought of too. Each prompt has exactly one Hilltop Legend.
+- Depth is points × 10 m, so a perfect day reaches 7,000 m. The bear descends from the treetops of Forest Park through the understory, Kennedy Forest, the night woods and the old woods to the Den.
+- After the seventh prompt, the results screen shows your log, rank, share text and every accepted answer for each prompt.
 - Modes: Daily, Wander (unlimited random walks) and Archive (past days).
 
 ## Run it
@@ -53,11 +53,11 @@ All content lives in `src/prompts.json`:
 ```json
 {
   "prompts": [
-    {"id": "halls", "prompt": "Name a residence hall on the South 40", "hint": "",
+    {"id": "halls", "prompt": "Name a residence hall on the South 40",
      "source": "https://...",
-     "answers": [{"name": "Lee Hall", "aliases": ["lee"], "tier": "squirrel"}]}
+     "answers": [{"name": "Lee Hall", "aliases": ["lee"], "tier": "bunny"}]}
   ],
-  "landmarks": [{"depth": 450, "text": "A trail note shown as the bear passes 450 m"}]
+  "landmarks": [{"depth": 450, "text": "A WashU fact placed in the world at 450 m"}]
 }
 ```
 
@@ -68,7 +68,7 @@ The daily rotation shuffles the pool and uses every prompt once before repeating
 ## Layout
 
 - `src/game.js`: round flow, HUD, results, saved progress (localStorage)
-- `src/forest.js`: canvas scene, bear and trail markers
+- `src/forest.js`: canvas scene, bear and tier lines
 - `src/config.js`: tiers, timing, zones, score bands
 - `src/match.js`: answer matching and typo suggestions
 - `src/daily.js`: day numbering and prompt rotation

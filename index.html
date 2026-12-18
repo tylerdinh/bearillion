@@ -4,13 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
   <title>Bearillion</title>
-  <meta name="description" content="A daily WashU walk into Forest Park. Seven prompts, one answer each. The rarer your answer, the deeper the bear goes.">
-  <meta name="theme-color" content="#0f1a12">
+  <meta name="description" content="A daily WashU word game. Rarer answers go deeper into Forest Park.">
+  <meta name="theme-color" content="#7ab2dc">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐻</text></svg>">
   <link rel="stylesheet" href="src/style.css">
 </head>
 <body>
   <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="world-clip" aria-hidden="true"><div class="world" id="world"></div></div>
 
   <header class="hud" id="hud" hidden>
     <div class="stat">
@@ -18,7 +19,7 @@
       <span class="stat-value" id="hud-depth">0 m</span>
     </div>
     <div class="progress">
-      <span class="progress-label" id="hud-round">Prompt 1 of 7</span>
+      <span class="progress-label" id="hud-round">1 / 7</span>
       <div class="segments" id="hud-segments"></div>
     </div>
     <div class="stat stat-right">
@@ -36,23 +37,21 @@
     </button>
   </div>
 
-  <div class="zone-toast" id="zone-toast" aria-live="polite"></div>
-  <div class="landmark" id="landmark" aria-live="polite"></div>
-
   <section class="card" id="prompt-card" hidden>
     <div class="card-round" id="card-round">Prompt 1</div>
     <h2 class="card-prompt" id="card-prompt"></h2>
-    <p class="card-hint" id="card-hint"></p>
-    <div class="preview-pill" id="preview-pill">Clock starts in 3</div>
+    <div class="preview-pill" id="preview-pill">3</div>
   </section>
 
-  <section class="feedback" id="feedback" hidden aria-live="polite">
-    <div class="feedback-tier" id="fb-tier"></div>
-    <div class="feedback-points" id="fb-points"></div>
-    <p class="feedback-answer" id="fb-answer"></p>
-    <p class="feedback-quip" id="fb-quip"></p>
-    <button class="btn btn-primary" id="next-btn" type="button">Keep walking</button>
-  </section>
+  <div class="landing" id="landing" hidden aria-live="polite">
+    <div class="landing-tier" id="landing-tier"></div>
+    <div class="landing-points" id="landing-points"></div>
+    <div class="landing-answer" id="landing-answer"></div>
+  </div>
+
+  <div class="next-wrap" id="next-wrap" hidden>
+    <button class="btn btn-primary btn-wide" id="next-btn" type="button">Next</button>
+  </div>
 
   <form class="dock" id="dock" hidden autocomplete="off">
     <p class="dock-message" id="dock-message" role="status" aria-live="polite"></p>
@@ -64,30 +63,35 @@
         </svg>
         <span id="timer-text">25</span>
       </div>
-      <input id="answer" type="text" maxlength="80" placeholder="Type an answer"
+      <input id="answer" type="text" maxlength="80" placeholder="Your answer"
           autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-label="Your answer">
       <button class="btn btn-primary" id="submit-btn" type="submit">Go</button>
     </div>
     <div class="fuse"><div class="fuse-fill" id="fuse-fill"></div></div>
   </form>
 
-  <section class="overlay" id="intro">
-    <div class="panel panel-intro">
-      <p class="eyebrow" id="intro-day">Walk #1</p>
+  <section class="intro" id="intro">
+    <div class="intro-title">
       <h1 class="wordmark">Bearillion</h1>
-      <p class="lede">Seven WashU prompts. One answer each. The rarer your answer, the deeper the bear walks into Forest Park.</p>
-      <details class="howto">
-        <summary>How to play</summary>
-        <ul>
-          <li>Each prompt names a WashU category. Type any one answer that fits.</li>
-          <li>You have 25 seconds. Wrong guesses cost nothing but time, so keep trying.</li>
-          <li>Common answers earn a few steps. Rare ones go deep. Every point is 10 m.</li>
-          <li>A perfect day reaches 7,000 m, the Golden Den.</li>
-        </ul>
-        <div class="tier-table" id="tier-table"></div>
-      </details>
-      <div class="intro-meta" id="intro-meta"></div>
-      <div class="intro-actions" id="intro-actions"></div>
+    </div>
+    <div class="intro-actions">
+      <button class="btn btn-primary btn-start" id="start-btn" type="button" data-act="begin">Into the woods</button>
+      <div class="intro-row">
+        <span class="intro-day" id="intro-day">Walk #1</span>
+        <span class="intro-streak" id="intro-streak"></span>
+        <button class="btn btn-ghost" type="button" data-act="wander">Wander</button>
+        <button class="btn btn-ghost" type="button" data-act="archive">Archive</button>
+        <button class="btn btn-ghost" type="button" data-act="howto">How to play</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="overlay" id="howto" hidden>
+    <div class="panel panel-howto">
+      <h2 class="panel-title">How to play</h2>
+      <p class="rule">7 WashU prompts. 25 seconds each. Type any valid answer. Rarer answers go deeper. 1 point is 10 m.</p>
+      <div class="tier-table" id="tier-table"></div>
+      <button class="btn" type="button" data-act="close-howto">Close</button>
     </div>
   </section>
 
@@ -97,13 +101,12 @@
 
   <section class="overlay overlay-menu" id="menu" hidden>
     <div class="panel panel-menu">
-      <h2 class="menu-title">Bearillion</h2>
-      <button class="menu-item" type="button" data-action="daily">Today’s walk</button>
-      <button class="menu-item" type="button" data-action="wander">Wander (unlimited)</button>
+      <button class="menu-item" type="button" data-action="daily">Today</button>
+      <button class="menu-item" type="button" data-action="wander">Wander</button>
       <button class="menu-item" type="button" data-action="archive">Archive</button>
       <button class="menu-item" type="button" data-action="howto">How to play</button>
       <div class="archive-list" id="archive-list" hidden></div>
-      <p class="menu-foot">An unofficial game made by and for WashU students. Not affiliated with Washington University in St. Louis.</p>
+      <p class="menu-foot">Unofficial. Not affiliated with WashU.</p>
     </div>
   </section>
 
