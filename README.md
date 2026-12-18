@@ -46,6 +46,10 @@ The daily prompts are chosen in the browser from the date, so the site changes d
 
 One-time setup: in the repo's Settings > Pages, set Source to "GitHub Actions".
 
+## Visitor stats
+
+The page loads [GoatCounter](https://www.goatcounter.com) for cookieless, anonymous visitor counts, using the site code `bearillion` (in `index.html`). It also records an event each time someone finishes a walk: `walk-complete-daily`, `walk-complete-wander` or `walk-complete-archive`. Visits from localhost aren't counted.
+
 ## Editing prompts
 
 All content lives in `src/prompts.json`:

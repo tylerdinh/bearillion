@@ -140,6 +140,17 @@ function logbook() {
   };
 }
 
+/**
+ * Records an anonymous GoatCounter event, if the counter has loaded.
+ * @param {string} name Event name; must not start with '/'.
+ * @param {string} title
+ */
+function track(name, title) {
+  if (window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({path: name, title, event: true});
+  }
+}
+
 /* ---------- HUD ---------- */
 
 function renderHud() {
@@ -390,6 +401,7 @@ function finishRun() {
   el.nextWrap.hidden = true;
   el.hud.hidden = true;
   saveRun();
+  track(`walk-complete-${state.mode}`, `Finished a ${state.mode} walk`);
   sfx.surface();
   // Results show right away while the bear floats back up behind them.
   showResults();
