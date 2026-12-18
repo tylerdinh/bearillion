@@ -224,16 +224,6 @@ function band(curve, width, steps = 64) {
 
 /* ---------- The landmarks, in walk order ---------- */
 
-/** Stone gate pillars at the start of the walk. */
-function startGate(k, x) {
-  const z = -0.78;
-  for (const px of [x - 1.0, x + 1.9]) {
-    k.cut(rect(px - 0.22, 0, 0.44, 1.45), '#D9CDB8', z);
-    k.cut(rect(px - 0.29, 1.45, 0.58, 0.14), '#C9BCA4', z + 0.04);
-    k.cut(rect(px - 0.13, 0.55, 0.26, 0.5), '#BFB29A', z + 0.04);
-  }
-}
-
 /** South 40 clock tower: brick shaft, stone bands, clock, slate cap. */
 function clockTower(k, x) {
   const z = k.Z.mid + 0.05;
@@ -658,11 +648,10 @@ function eadsBridge(k, x) {
  * generic silhouettes out of [from, to] metres on the named layers.
  */
 export const LANDMARKS = [
-  {at: 0, reserve: {}, build: startGate},
-  {at: 700, reserve: {mid: [650, 750]}, build: clockTower},
+  {at: 48, reserve: {mid: [0, 100]}, build: clockTower},
   {at: 1160, reserve: {near: [1100, 1220]}, build: bearsDen},
   {at: 1675, reserve: {mid: [1605, 1745], near: [1640, 1710]}, build: brookingsHall},
-  {at: 2060, reserve: {far: [2010, 2110]}, build: grahamChapel},
+  {at: 2060, reserve: {far: [2010, 2110], mid: [2000, 2120], near: [2015, 2105]}, build: grahamChapel},
   {at: 2500, reserve: {}, build: walkOfFame},
   {at: 2750, reserve: {near: [2715, 2785]}, build: tivoli},
   {at: 3000, reserve: {mid: [2965, 3035]}, build: moonrise},
@@ -677,5 +666,5 @@ export const LANDMARKS = [
   {at: 5560, reserve: {mid: [5480, 5640]}, build: stadium},
   {at: 5950, reserve: {mid: [5895, 6005], near: [5915, 5985]}, build: oldCourthouse},
   {at: 6800, reserve: {mid: [6560, 7040], near: [6620, 6980]}, build: gatewayArch},
-  {at: 7180, reserve: {}, build: eadsBridge},
+  {at: 7070, reserve: {}, build: eadsBridge},
 ];

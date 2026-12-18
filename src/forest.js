@@ -13,7 +13,7 @@ import {LANDMARKS} from './landmarks.js';
 const U = 0.07;
 const END_M = 7000;
 /** Where the land ends and the river begins, in metres. */
-const SHORE_M = 7180;
+const SHORE_M = 7070;
 const FOV = 32;
 const POST_Z = -0.45;
 const SCREEN_BEAR_X = 0.3;
@@ -384,14 +384,16 @@ const Cut = {
 
   /** Picket fence. */
   wall(s, x, w, h, b) {
-    s.lineTo(x, b + h);
+    s.lineTo(x + 0.06, b);
+    s.lineTo(x + 0.06, b + h);
     for (let px = x + 0.12; px < x + w - 0.12; px += 0.24) {
       s.lineTo(px, b + h);
       s.lineTo(px, b + h * 1.35);
       s.lineTo(px + 0.06, b + h * 1.35);
       s.lineTo(px + 0.06, b + h);
     }
-    s.lineTo(x + w, b + h);
+    s.lineTo(x + w - 0.06, b + h);
+    s.lineTo(x + w - 0.06, b);
     s.lineTo(x + w, b);
   },
 
@@ -406,6 +408,12 @@ const Cut = {
    *     windows: boolean}} o
    */
   building(s, x, w, h, b, o) {
+    // A slim gap between neighbors: flush walls would run back over the same
+    // line, and the hand-cut wobble would make those edges cross.
+    const right = x + w;
+    x += 0.06;
+    w -= 0.12;
+    s.lineTo(x, b);
     s.lineTo(x, b + h);
     const sc = o.sc;
     if (o.gable) {
@@ -435,6 +443,7 @@ const Cut = {
       s.lineTo(x + w, b + h);
     }
     s.lineTo(x + w, b);
+    s.lineTo(right, b);
     if (o.windows) addWindows(s, x, w, b, h, sc, o.seed, o.gothic);
   },
 
@@ -653,10 +662,11 @@ export class Forest {
   sheet(shape, mat, z, opts = EXTRUDE) {
     const first = shape.getPoint(0);
     const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.018), opts), mat);
-    // Neighboring sheets sit a hair apart and off-true, like separate pieces.
+    // Neighboring sheets sit a hair apart, like separate pieces. (No tilt:
+    // geometry is in world coordinates, so any rotation would pivot on the
+    // origin and swing distant sheets out of their layer.)
     const jitter = hash2(Math.round(first.x * 10), Math.round(z * 10));
     m.position.z = z + (jitter - 0.5) * 0.04;
-    m.rotation.y = (jitter - 0.5) * 0.006;
     this.scene.add(m);
     return m;
   }
@@ -719,8 +729,9 @@ export class Forest {
           const pos = [];
           const z = layer.z - 0.06;
           for (const [bx, bw, bh] of lit) {
-            const x0 = bx + 0.05;
-            const x1 = bx + bw - 0.05;
+            // Match the building's inset so no glow shows between neighbors.
+            const x0 = bx + 0.12;
+            const x1 = bx + bw - 0.12;
             pos.push(x0, 0, z, x1, 0, z, x1, bh - 0.05, z, x0, 0, z, x1, bh - 0.05, z, x0, bh - 0.05, z);
           }
           const geo = new THREE.BufferGeometry();

@@ -449,33 +449,34 @@ function showResults() {
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 
-  const logRows = state.log.map((l, i) => {
-    const tier = TIER_BY_ID[l.tier];
-    const said = l.answer || (l.typed ? `“${l.typed}”` : '—');
-    return `<div class="log-row">
-      <span class="log-emoji">${tier.emoji}</span>
-      <div><div class="log-prompt">${esc(state.prompts[i].prompt)}</div>
-        <div class="log-answer">${esc(said)}</div></div>
-      <span class="log-pts">+${tier.pts}</span></div>`;
-  }).join('');
-
   const bands = [...BANDS].reverse().map((b, i, arr) => {
     const hi = i < arr.length - 1 ? arr[i + 1].min - 1 : 700;
     return `<div class="band${b === band ? ' mine' : ''}"><span>${esc(b.name)}</span>
       <span>${b.min}–${hi}</span></div>`;
   }).join('');
 
-  const reveals = state.prompts.map((p, i) => `
+  // One row per round: what you said, and every accepted answer behind it.
+  const rounds = state.prompts.map((p, i) => {
+    const l = state.log[i];
+    const tier = TIER_BY_ID[l.tier];
+    const said = l.answer || (l.typed ? `“${l.typed}”` : '—');
+    return `
     <details class="reveal" data-index="${i}">
-      <summary><span>${esc(p.prompt)}</span><span class="count">${p.answers.length}</span></summary>
+      <summary class="log-row">
+        <span class="log-emoji">${tier.emoji}</span>
+        <div><div class="log-prompt">${esc(p.prompt)}</div>
+          <div class="log-answer">${esc(said)}</div></div>
+        <span class="log-pts">+${tier.pts}</span>
+      </summary>
       <div class="reveal-tools">
-        <button type="button" class="chip on" data-tier="all">All</button>
+        <button type="button" class="chip on" data-tier="all">All ${p.answers.length}</button>
         ${TIERS.slice().reverse().map((t) =>
     `<button type="button" class="chip" data-tier="${t.id}">${t.emoji} ${esc(t.name)}</button>`).join('')}
       </div>
       <input class="reveal-search" type="search" placeholder="Search" aria-label="Search answers">
       <div class="answers"></div>
-    </details>`).join('');
+    </details>`;
+  }).join('');
 
   el.resultsBody.innerHTML = `
     <div class="result-head">
@@ -489,12 +490,10 @@ function showResults() {
         <button class="btn" type="button" data-act="copy">Copy</button>
       </div>
     </div>
-    <h3 class="section-title">Log</h3>
-    <div class="log">${logRows}</div>
+    <h3 class="section-title">Answers</h3>
+    <div class="log">${rounds}</div>
     <h3 class="section-title">Rank</h3>
     <div class="bands">${bands}</div>
-    <h3 class="section-title">Answers</h3>
-    ${reveals}
     ${state.mode === 'daily' ? `<h3 class="section-title">Stats</h3>
     <div class="stats">
       <div><b>${streak()}</b><span>Streak</span></div>
