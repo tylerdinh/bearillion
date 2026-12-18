@@ -23,7 +23,7 @@ const el = {
   hudRound: $('hud-round'), segments: $('hud-segments'),
   card: $('prompt-card'), cardPrompt: $('card-prompt'),
   preview: $('preview-pill'),
-  dock: $('dock'), input: $('answer'), message: $('dock-message'),
+  dock: $('dock'), input: $('answer'), message: $('dock-message'), submit: $('submit-btn'),
   timerText: $('timer-text'), timerFill: $('timer-fill'), fuse: $('fuse-fill'),
   landing: $('landing'), landingTier: $('landing-tier'),
   landingPoints: $('landing-points'), landingAnswer: $('landing-answer'),
@@ -173,6 +173,12 @@ function renderHud() {
  * @param {number} to
  */
 function countScore(from, to) {
+  if (to !== from) {
+    // A small pop as the score changes.
+    el.hudScore.classList.remove('bump');
+    void el.hudScore.offsetWidth;
+    el.hudScore.classList.add('bump');
+  }
   const start = performance.now();
   const step = (now) => {
     const t = Math.min(1, (now - start) / 700);
@@ -253,7 +259,8 @@ function openAnswering() {
   state.phase = 'answering';
   el.preview.hidden = true;
   el.dock.hidden = false;
-  el.dock.classList.remove('hot');
+  el.dock.classList.remove('hot', 'leaving', 'accepted');
+  el.submit.textContent = 'Go';
   el.input.value = '';
   el.message.textContent = '';
   el.input.focus({preventScroll: true});
@@ -317,10 +324,22 @@ function timeUp() {
 async function finishRound(answer, typed) {
   state.phase = 'dropping';
   cancelAnimationFrame(state.timerRaf);
-  el.dock.hidden = true;
   el.input.blur();
-  el.card.classList.add('leaving');
+  el.dock.classList.remove('hot');
   const tier = answer ? TIER_BY_ID[answer.tier] : MISS;
+  if (answer) {
+    // A green tick confirms the answer before the dock leaves.
+    sfx.submit();
+    el.dock.classList.add('accepted');
+    el.submit.textContent = '✓';
+    await wait(220);
+  }
+  el.dock.classList.add('leaving');
+  el.card.classList.add('leaving');
+  await wait(200);
+  el.dock.hidden = true;
+  el.dock.classList.remove('leaving', 'accepted');
+  el.card.hidden = true;
   state.log.push({
     promptId: state.prompts[state.round].id,
     tier: tier.id,
@@ -330,16 +349,11 @@ async function finishRound(answer, typed) {
 
   if (!answer) {
     sfx.miss();
-    await wait(350);
-    el.card.hidden = true;
     forest.play('miss');
     showLanding(tier, null);
     return;
   }
 
-  sfx.submit();
-  await wait(350);
-  el.card.hidden = true;
   const base = state.depth;
   $('world').classList.add('dim');
   forest.showLines(TIERS.map((t) => ({
@@ -377,7 +391,7 @@ function showLanding(tier, answer) {
   renderHud();
   el.hudScore.textContent = fmt(state.score);
   el.landingTier.textContent = `${tier.emoji} ${tier.name}`;
-  el.landingTier.style.color = tier.color;
+  el.landing.style.setProperty('--tier', tier.color);
   el.landingPoints.textContent = `+${tier.pts}`;
   el.landingAnswer.textContent = answer ? answer.name : '';
   el.landing.hidden = false;
@@ -472,7 +486,7 @@ function showResults() {
     const tier = TIER_BY_ID[l.tier];
     const said = l.answer || (l.typed ? `“${l.typed}”` : '—');
     return `
-    <details class="reveal" data-index="${i}">
+    <details class="reveal" data-index="${i}" style="--i: ${i}">
       <summary class="log-row">
         <span class="log-emoji">${tier.emoji}</span>
         <div><div class="log-prompt">${esc(p.prompt)}</div>
