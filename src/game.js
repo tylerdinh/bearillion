@@ -786,6 +786,8 @@ async function main() {
   store.load();
   setMuted(Boolean(store.data.muted));
   updateMuteIcon();
+  // Start fetching prompts before building the scene; the page preloads it.
+  const promptsReq = fetch('src/prompts.json');
   forest = new Forest($('scene'), $('world'), ZONES);
   forest.onDepth = (d) => {
     el.hudDepth.textContent = `${fmt(d)} m`;
@@ -793,7 +795,7 @@ async function main() {
   forest.onCross = (line) => (line.target ? null : sfx.cross());
   wire();
   try {
-    const res = await fetch('src/prompts.json', {cache: 'no-cache'});
+    const res = await promptsReq;
     state.pack = await res.json();
   } catch (e) {
     el.startBtn.textContent = 'Could not load. Refresh.';

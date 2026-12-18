@@ -27,7 +27,7 @@ An unofficial student project. Not affiliated with Washington University in St. 
 
 ## Run it
 
-It is a static site with no build step. The scene is a paper-cut diorama drawn with three.js, loaded from a CDN through an import map.
+It is a static site with no build step. The scene is a paper-cut diorama drawn with three.js (r187, bundled in `src/vendor/`, MIT licensed) through an import map. The page preloads every module and the prompts, builds only the opening stretch before the first frame, and cuts the rest of the route a few milliseconds per frame, nearest first.
 
 ```sh
 npm start      # serves on http://localhost:8000

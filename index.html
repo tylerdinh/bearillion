@@ -8,6 +8,17 @@
   <meta name="theme-color" content="#f4ead6">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐻</text></svg>">
   <link rel="stylesheet" href="src/style.css">
+  <!-- Fetch everything the first frame needs in parallel. -->
+  <link rel="modulepreload" href="src/vendor/three.module.min.js">
+  <link rel="modulepreload" href="src/vendor/three.core.js">
+  <link rel="modulepreload" href="src/game.js">
+  <link rel="modulepreload" href="src/forest.js">
+  <link rel="modulepreload" href="src/landmarks.js">
+  <link rel="modulepreload" href="src/config.js">
+  <link rel="modulepreload" href="src/daily.js">
+  <link rel="modulepreload" href="src/match.js">
+  <link rel="modulepreload" href="src/audio.js">
+  <link rel="preload" href="src/prompts.json" as="fetch" crossorigin>
 </head>
 <body>
   <canvas id="scene" aria-hidden="true"></canvas>
@@ -113,7 +124,7 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script type="importmap">
-    {"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js"}}
+    {"imports": {"three": "./src/vendor/three.module.min.js"}}
   </script>
   <script type="module" src="src/game.js"></script>
   <!-- Cookieless visitor counts. Localhost visits are ignored by GoatCounter. -->

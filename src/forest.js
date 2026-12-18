@@ -611,6 +611,11 @@ export class Forest {
     this.scene.fog = new THREE.FogExp2(0xffffff, 0.03);
     this.camera = new THREE.PerspectiveCamera(FOV, 1, 0.1, 200);
     this.tex = paperTextures();
+    // Scenery past the opening stretch is queued and built a few
+    // milliseconds per frame, nearest first, so the first frame is instant.
+    this.jobs = [];
+    this.eagerX = 24;
+    this.camX = 0;
     this.glow = glowTexture();
     this.paperCache = new Map();
 
@@ -667,8 +672,12 @@ export class Forest {
    * @param {!Object=} opts
    * @return {!THREE.Mesh}
    */
-  sheet(shape, mat, z, opts = EXTRUDE) {
+  sheet(shape, mat, z, opts = EXTRUDE, eager = false) {
     const first = shape.getPoint(0);
+    if (!eager && first.x > this.eagerX) {
+      this.jobs.push({x: first.x, run: () => this.sheet(shape, mat, z, opts, true)});
+      return null;
+    }
     const m = paperMesh(new THREE.ExtrudeGeometry(handCut(shape, 0.018), opts), mat);
     // Neighboring sheets sit a hair apart, like separate pieces. (No tilt:
     // geometry is in world coordinates, so any rotation would pivot on the
@@ -743,10 +752,12 @@ export class Forest {
             const x1 = bx + bw - 0.12;
             pos.push(x0, 0, z, x1, 0, z, x1, bh - 0.05, z, x0, 0, z, x1, bh - 0.05, z, x0, bh - 0.05, z);
           }
-          const geo = new THREE.BufferGeometry();
-          geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
-          this.scene.add(new THREE.Mesh(geo,
-              new THREE.MeshBasicMaterial({color: glowDark.clone().lerp(glowWarm, p.glow)})));
+          const color = glowDark.clone().lerp(glowWarm, p.glow);
+          this.later(sheetStart, () => {
+            const geo = new THREE.BufferGeometry();
+            geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+            this.scene.add(new THREE.Mesh(geo, new THREE.MeshBasicMaterial({color})));
+          });
         }
       };
       open(x);
@@ -857,6 +868,20 @@ export class Forest {
     const p = {};
     const Z = Object.fromEntries(LAYERS.map((l) => [l.key, l.z]));
     for (const landmark of LANDMARKS) {
+      this.later(landmark.at * U - 12, () => this.buildLandmark(landmark, glowDark, glowWarm, p, Z));
+    }
+  }
+
+  /**
+   * Cuts one landmark into its own scaled group.
+   * @param {!Object} landmark
+   * @param {!THREE.Color} glowDark
+   * @param {!THREE.Color} glowWarm
+   * @param {!Object} p Scratch palette.
+   * @param {!Object<string, number>} Z Layer depths.
+   */
+  buildLandmark(landmark, glowDark, glowWarm, p, Z) {
+    {
       const s = landmark.scale || 1;
       const X = landmark.at * U;
       const group = new THREE.Group();
@@ -978,7 +1003,7 @@ export class Forest {
       }
       s.lineTo(shore + 60, -4);
       s.lineTo(shore, -4);
-      this.waves.push(this.sheet(s, this.paper(color, false), z));
+      this.waves.push(this.sheet(s, this.paper(color, false), z, EXTRUDE, true));
     }
   }
 
@@ -1003,17 +1028,20 @@ export class Forest {
       paletteAt(this.zones, THREE.MathUtils.clamp(x / U, 0, END_M), p);
       const pivot = new THREE.Group();
       pivot.position.set(x, 9.5, -4.3 - hash2(k, 72) * 0.6);
-      const drop = 3.6 + hash2(k, 73) * 1.4;
-      const w = 1.3 + hash2(k, 74) * 1.1;
-      const cloud = paperMesh(new THREE.ExtrudeGeometry(handCut(cloudShape(w), 0.012), THIN),
-          this.paper(p.sky.clone().lerp(this.white, 0.55)));
-      cloud.position.y = -drop;
-      const str = new THREE.Mesh(stringGeo, stringMat);
-      str.scale.y = drop;
-      str.position.y = -drop / 2 + 0.3;
-      pivot.add(cloud, str);
-      this.scene.add(pivot);
       this.clouds.push({pivot, phase: hash2(k, 75) * 6.28});
+      this.scene.add(pivot);
+      const cloudColor = p.sky.clone().lerp(this.white, 0.55);
+      this.later(x, () => {
+        const drop = 3.6 + hash2(k, 73) * 1.4;
+        const w = 1.3 + hash2(k, 74) * 1.1;
+        const cloud = paperMesh(new THREE.ExtrudeGeometry(handCut(cloudShape(w), 0.012), THIN),
+            this.paper(cloudColor));
+        cloud.position.y = -drop;
+        const str = new THREE.Mesh(stringGeo, stringMat);
+        str.scale.y = drop;
+        str.position.y = -drop / 2 + 0.3;
+        pivot.add(cloud, str);
+      });
     }
 
     this.orbPivot = new THREE.Group();
@@ -1163,6 +1191,34 @@ export class Forest {
     fx.streaks = Array.from({length: 6}, () => piece(roundRect(-0.5, -0.02, 1, 0.04, 0.02), streakMat));
     this.nextDust = 0;
     this.fx = fx;
+  }
+
+  /**
+   * Runs a build step now if it is in the opening stretch, otherwise queues
+   * it by position.
+   * @param {number} x World x the step builds at.
+   * @param {function()} run
+   */
+  later(x, run) {
+    if (x <= this.eagerX) run();
+    else this.jobs.push({x, run});
+  }
+
+  /**
+   * Builds queued scenery: anything near the camera right away, the rest a
+   * few milliseconds per frame, nearest first.
+   */
+  runJobs() {
+    if (!this.jobs.length) return;
+    if (!this.jobsSorted) {
+      this.jobs.sort((a, b) => a.x - b.x);
+      this.jobsSorted = true;
+    }
+    const needed = this.camX + this.visibleW * 1.6 + 8;
+    const start = performance.now();
+    while (this.jobs.length && (this.jobs[0].x < needed || performance.now() - start < 6)) {
+      this.jobs.shift().run();
+    }
   }
 
   /* ---------- Public API ---------- */
@@ -1391,6 +1447,7 @@ export class Forest {
     if (this.reducedMotion) this.sway.set(0, 0);
     else this.sway.lerp(this.swayTarget, Math.min(1, dt * 3));
 
+    this.runJobs();
     if (this.w > 0) this.render(now, dt);
     requestAnimationFrame((t) => this.frame(t));
   }
@@ -1413,6 +1470,7 @@ export class Forest {
     const mix = this.introMix;
     const playX = bearX + this.visibleW * (0.5 - SCREEN_BEAR_X) + this.lead;
     const baseX = playX + (bearX - playX) * mix;
+    this.camX = baseX;
     // The title view sits a little lower so the bear stays in frame under the buttons.
     const baseY = this.camBaseY - mix * 0.5;
     this.camera.position.set(baseX + this.sway.x * 0.55, baseY - this.sway.y * 0.32, this.camDist * this.pull);
