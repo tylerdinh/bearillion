@@ -580,6 +580,10 @@ function startCountdown() {
 function showIntro() {
   state.phase = 'idle';
   const day = today();
+  // Past days only appear once there is a day before today to replay.
+  document.querySelectorAll('[data-act="archive"], [data-action="archive"]').forEach((b) => {
+    b.hidden = day < 2;
+  });
   const done = store.data.days[day];
   const s = streak();
   el.introStreak.textContent = s ? `${s} day streak` : '';
@@ -627,7 +631,7 @@ function renderArchive() {
     items.push(`<button type="button" data-day="${n}">#${n}
       <small>${played ? played.score : dateOfDay(n).slice(5)}</small></button>`);
   }
-  el.archiveList.innerHTML = items.join('') || '<p class="archive-empty">No past days yet</p>';
+  el.archiveList.innerHTML = items.join('');
   el.archiveList.hidden = false;
 }
 
