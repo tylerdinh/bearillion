@@ -89,6 +89,16 @@ const fmt = (n) => Math.round(n).toLocaleString('en-US');
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
 /**
+ * Joins the last two words with a non-breaking space so a wrapped line
+ * never ends with one word alone (for browsers without text-wrap: pretty).
+ * @param {string} text
+ * @return {string}
+ */
+function noOrphan(text) {
+  return String(text).replace(/ (\S+)$/, '\u00a0$1');
+}
+
+/**
  * Escapes text for safe use inside innerHTML.
  * @param {string} text
  * @return {string}
@@ -239,7 +249,7 @@ function startRound(index) {
   el.card.hidden = true;
   void el.card.offsetWidth;
   el.card.hidden = false;
-  el.cardPrompt.textContent = state.prompts[index].prompt;
+  el.cardPrompt.textContent = noOrphan(state.prompts[index].prompt);
   el.preview.hidden = false;
 
   const started = performance.now();
@@ -489,7 +499,7 @@ function showResults() {
     <details class="reveal" data-index="${i}" style="--i: ${i}">
       <summary class="log-row">
         <span class="log-emoji">${tier.emoji}</span>
-        <div><div class="log-prompt">${esc(p.prompt)}</div>
+        <div><div class="log-prompt">${esc(noOrphan(p.prompt))}</div>
           <div class="log-answer">${esc(said)}</div></div>
         <span class="log-pts">+${tier.pts}</span>
       </summary>

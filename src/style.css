@@ -87,6 +87,11 @@ html, body {
 
 [hidden] { display: none !important; }
 
+/* No orphans: balance short headings, and keep a last word from sitting
+   alone on its own line in longer text. */
+h1, h2, h3, .card-prompt, .landing-tier, .panel-title { text-wrap: balance; }
+p, .log-prompt, .log-answer, .answer-item span, .dock-message { text-wrap: pretty; }
+
 #scene { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 
 /* Labels drawn over the scene itself stay light with a soft shadow. */
