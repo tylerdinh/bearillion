@@ -426,7 +426,7 @@ function saveRun() {
 
 /** @return {string} */
 function shareText() {
-  const title = state.mode === 'free' ? 'Bearillion (free play)' :
+  const title = state.mode === 'free' ? 'Bearillion (unlimited)' :
     `Bearillion #${state.dayNumber}${state.mode === 'archive' ? ' (archive)' : ''}`;
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
   const url = location.origin + location.pathname;
@@ -456,8 +456,8 @@ async function shareResult() {
 
 function showResults() {
   const band = BANDS.find((b) => state.score >= b.min);
-  const title = state.mode === 'free' ? 'Free play' :
-    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `Play #${state.dayNumber}`;
+  const title = state.mode === 'free' ? 'Unlimited' :
+    state.mode === 'archive' ? `Archive #${state.dayNumber}` : `#${state.dayNumber}`;
   const book = logbook();
   const emojis = state.log.map((l) => TIER_BY_ID[l.tier].emoji).join('');
 
@@ -515,7 +515,7 @@ function showResults() {
     </div>` : ''}
     <p class="countdown">New prompts in <b id="countdown"></b></p>
     <div class="share-row">
-      <button class="btn" type="button" data-act="free">Free play</button>
+      <button class="btn" type="button" data-act="free">Unlimited</button>
       <button class="btn btn-ghost" type="button" data-act="home">Home</button>
     </div>`;
 
@@ -583,7 +583,7 @@ function showIntro() {
   const day = today();
   const done = store.data.days[day];
   const s = streak();
-  el.introDay.textContent = `Play #${day}`;
+  el.introDay.textContent = `#${day}`;
   el.introStreak.textContent = s ? `${s} day streak` : '';
   el.startBtn.textContent = done ? `Today: ${done.score}` : 'Play';
   el.startBtn.dataset.act = done ? 'review' : 'begin';
