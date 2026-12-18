@@ -293,6 +293,16 @@ function star(r) {
 }
 
 /**
+ * @param {!Array<!Array<number>>} pts
+ * @return {!THREE.Shape}
+ */
+function poly2(pts) {
+  const s = new THREE.Shape();
+  pts.forEach(([x, y], i) => (i ? s.lineTo(x, y) : s.moveTo(x, y)));
+  return s;
+}
+
+/**
  * Adds a window grid to a shape as holes.
  * @param {!THREE.Shape} s
  * @param {number} x Left of the wall.
@@ -417,9 +427,7 @@ const Cut = {
     s.lineTo(x, b + h);
     const sc = o.sc;
     if (o.gable) {
-      s.lineTo(x + w * 0.04, b + h);
-      s.lineTo(x + w * 0.5, b + h + Math.min(w * 0.32, 0.9 * sc));
-      s.lineTo(x + w * 0.96, b + h);
+      s.lineTo(x + w * 0.5, b + h + Math.min(w * 0.75, 1.1 * sc));
       s.lineTo(x + w, b + h);
     } else if (o.gothic) {
       const cw = 0.14 * sc;
@@ -710,6 +718,7 @@ export class Forest {
       let shape = null;
       let lit = [];
       const awnings = [];
+      const roofs = [];
       const open = (from) => {
         shape = new THREE.Shape();
         shape.moveTo(from, SHEET_BOTTOM);
@@ -779,11 +788,15 @@ export class Forest {
           (hash2(k, layer.seed + 3) < 0.55 ? Cut.oak : Cut.pine)(shape, x, w, h, 0);
         } else if (kind === 'building') {
           w = (1.1 + h1 * 1.5) * sc;
-          const h = Math.min(9, (1.3 + h2 * 1.6 + h2 ** 4 * 2.6) * sc * p.towers);
+          // Keep the street front low and the skyline under One Metropolitan
+          // Square, so landmarks behind stay in view.
+          const cap = {far: 5.0, mid: 4.2, near: 2.8}[layer.key] || 1;
+          const h = Math.min(cap, (1.3 + h2 * 1.6 + h2 ** 4 * 2.6) * sc * p.towers);
           Cut.building(shape, x, w, h, 0, {gothic: p.gothic > 0.5, gable: p.gable > 0.5, sc,
             seed: k * 7 + layer.seed, windows: layer.key !== 'hedge'});
           lit.push([x, w, h]);
           if (layer.key === 'near' && p.awnings > 0.5) awnings.push([x, w, k]);
+          if (p.gable > 0.5) roofs.push([x + 0.06, w - 0.12, h]);
         } else if (kind === 'hill') {
           w = (5 + h1 * 6) * sc;
           Cut.hill(shape, x, w, (0.9 + h2 * 1.1) * sc, 0);
@@ -804,6 +817,13 @@ export class Forest {
         }
       }
       close(x);
+
+      // Steep slate roofs over the South 40's brick halls.
+      for (const [rx, rw, rh] of roofs) {
+        const rise = Math.min(rw * 0.75, 1.1 * sc);
+        this.sheet(poly2([[rx - 0.04, rh - 0.02], [rx + rw + 0.04, rh - 0.02], [rx + rw / 2, rh + rise]]),
+            this.paper('#5f6a5b'), layer.z + 0.12);
+      }
 
       // Striped shop awnings along the Loop's storefronts.
       const colors = ['#B8402F', '#3F7F73', '#C9772F'];
@@ -862,17 +882,18 @@ export class Forest {
         this.scene.add(m);
         return m;
       },
-      /** Vertical sign lettering, painted onto the paper. */
-      text: (word, x, y, w, h, z, color) => {
+      /** Sign lettering painted onto the paper, stacked or in a line. */
+      text: (word, x, y, w, h, z, color, vertical = true) => {
         const c = document.createElement('canvas');
-        c.width = 64;
-        c.height = 320;
+        c.width = vertical ? 64 : 320;
+        c.height = vertical ? 320 : 64;
         const g = c.getContext('2d');
         g.fillStyle = color;
         g.font = '700 46px Georgia, serif';
         g.textAlign = 'center';
         g.textBaseline = 'middle';
-        [...word].forEach((ch, i) => g.fillText(ch, 32, ((i + 0.5) * 320) / word.length));
+        if (vertical) [...word].forEach((ch, i) => g.fillText(ch, 32, ((i + 0.5) * 320) / word.length));
+        else g.fillText(word, 160, 34);
         const tex = new THREE.CanvasTexture(c);
         tex.colorSpace = THREE.SRGBColorSpace;
         const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h),

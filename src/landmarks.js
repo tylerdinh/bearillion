@@ -1,6 +1,7 @@
 /**
  * @fileoverview Paper-cut St. Louis landmarks along the walk, drawn from
- * docs/research/st-louis-locations.md. Each entry reserves a stretch of a
+ * docs/research/st-louis-locations.md and checked against reference photos
+ * in docs/research/landmark-verification.md. Each entry reserves a stretch of a
  * background layer (so the generic silhouettes leave room) and cuts its
  * own pieces of paper. Colors are the research file's approximations.
  */
@@ -26,6 +27,28 @@ function poly(pts) {
  */
 function rect(x, y, w, h) {
   return poly([[x, y], [x + w, y], [x + w, y + h], [x, y + h]]);
+}
+
+/**
+ * @param {number} x
+ * @param {number} y
+ * @param {number} w
+ * @param {number} h
+ * @param {number} r
+ * @return {!THREE.Shape}
+ */
+function roundRect(x, y, w, h, r) {
+  const s = new THREE.Shape();
+  s.moveTo(x + r, y);
+  s.lineTo(x + w - r, y);
+  s.quadraticCurveTo(x + w, y, x + w, y + r);
+  s.lineTo(x + w, y + h - r);
+  s.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  s.lineTo(x + r, y + h);
+  s.quadraticCurveTo(x, y + h, x, y + h - r);
+  s.lineTo(x, y + r);
+  s.quadraticCurveTo(x, y, x + r, y);
+  return s;
 }
 
 /**
@@ -223,103 +246,258 @@ function band(curve, width, steps = 64) {
 }
 
 /* ---------- The landmarks, in walk order ---------- */
+/* Shapes follow docs/research/landmark-verification.md, which compares each
+   one against reference photos. */
 
-/** South 40 clock tower: brick shaft, stone bands, clock, slate cap. */
-function clockTower(k, x) {
-  const z = k.Z.mid + 0.05;
-  const body = rect(x - 0.65, 0, 1.3, 4.2);
-  grid(body, x - 0.5, 0.4, 1.0, 2.4, 2, 3, 0.16, 0.42);
-  body.holes.push(arch(x - 0.25, 3.0, 0.26, 0.45), arch(x + 0.25, 3.0, 0.26, 0.45));
-  k.glow(x - 0.6, 0.3, 1.2, 3.3, z);
-  k.cut(body, '#9A4A3A', z);
-  k.cut(poly([[x - 0.8, 4.2], [x + 0.8, 4.2], [x, 5.35]]), '#4E5A5E', z - 0.03);
-  for (const y of [1.45, 2.85]) k.cut(rect(x - 0.72, y, 1.44, 0.1), '#D9CDB8', z + 0.06);
-  k.cut(rect(x - 0.72, 4.12, 1.44, 0.12), '#D9CDB8', z + 0.06);
-  const face = k.cut(disc(0, 0, 0.34), '#F3EBDD', z + 0.09);
-  face.position.set(x, 3.65, face.position.z);
-  const minute = k.cut(rect(-0.02, 0, 0.04, 0.27), '#3A3030', z + 0.12);
-  const hour = k.cut(rect(-0.028, 0, 0.056, 0.18), '#3A3030', z + 0.13);
-  for (const hand of [minute, hour]) hand.position.set(x, 3.65, hand.position.z);
+/**
+ * Small diamond (a square on its point), for diaper brickwork.
+ * @param {number} cx
+ * @param {number} cy
+ * @param {number} r
+ * @return {!THREE.Shape}
+ */
+function diamond(cx, cy, r) {
+  return poly([[cx, cy - r], [cx + r, cy], [cx, cy + r], [cx - r, cy]]);
+}
+
+/**
+ * A Tudor (four-centred) pointed opening, flatter than a Gothic point.
+ * @param {number} cx
+ * @param {number} y0
+ * @param {number} w
+ * @param {number} h
+ * @param {boolean=} hole
+ * @return {!THREE.Path|!THREE.Shape}
+ */
+function tudor(cx, y0, w, h, hole = true) {
+  const r = w / 2;
+  const p = hole ? new THREE.Path() : new THREE.Shape();
+  p.moveTo(cx - r, y0);
+  p.lineTo(cx + r, y0);
+  p.lineTo(cx + r, y0 + h * 0.7);
+  p.quadraticCurveTo(cx + r, y0 + h * 0.86, cx + r * 0.4, y0 + h * 0.93);
+  p.lineTo(cx, y0 + h);
+  p.lineTo(cx - r * 0.4, y0 + h * 0.93);
+  p.quadraticCurveTo(cx - r, y0 + h * 0.86, cx - r, y0 + h * 0.7);
+  p.lineTo(cx - r, y0);
+  return p;
+}
+
+/** Clock hands that keep turning, centered on (x, y). */
+function clockHands(k, x, y, r, z, color) {
+  const minute = k.cut(rect(-r * 0.06, 0, r * 0.12, r * 0.85), color, z);
+  const hour = k.cut(rect(-r * 0.08, 0, r * 0.16, r * 0.55), color, z + 0.01);
+  for (const hand of [minute, hour]) hand.position.set(x, y, hand.position.z);
   k.idle((t) => {
     minute.rotation.z = -t * 0.5;
     hour.rotation.z = -t * 0.042;
   });
 }
 
-/** Bear's Den: a low dining pavilion with a band of glass and wide eaves. */
-function bearsDen(k, x) {
-  const z = k.Z.near + 0.05;
-  const body = rect(x - 1.6, 0, 3.2, 1.05);
-  grid(body, x - 1.45, 0.25, 2.9, 0.55, 5, 1, 0.42, 0.45);
-  k.glow(x - 1.5, 0.2, 3.0, 0.7, z);
-  k.cut(body, '#A4523F', z);
-  k.cut(poly([[x - 1.95, 1.02], [x + 1.95, 1.02], [x + 1.5, 1.42], [x - 1.5, 1.42]]), '#4E5A5E', z + 0.03);
+/**
+ * The South 40 clock: a green cast-iron post clock with a "1853" WU face,
+ * standing in a round brick planter.
+ */
+function postClock(k, x) {
+  const z = -0.75;
+  const green = '#2f5a4a';
+  const gold = '#c9a14a';
+  k.cut(rect(x - 1.0, 0, 2.0, 0.35), '#a8573a', z - 0.06);
+  k.cut(rect(x - 1.05, 0.33, 2.1, 0.07), '#d8cfbf', z - 0.03);
+  k.cut(poly([[x - 0.16, 0.4], [x + 0.16, 0.4], [x + 0.11, 1.0], [x - 0.11, 1.0]]), green, z);
+  for (const fx of [-0.06, 0, 0.06]) k.cut(rect(x + fx - 0.012, 0.48, 0.024, 0.44), '#244a3c', z + 0.04);
+  k.cut(rect(x - 0.04, 1.0, 0.08, 0.78), green, z);
+  k.cut(rect(x - 0.09, 1.0, 0.18, 0.05), gold, z + 0.04);
+  k.cut(rect(x - 0.09, 1.72, 0.18, 0.05), gold, z + 0.04);
+  k.cut(disc(x, 2.02, 0.27, 0.25), green, z);
+  k.cut(disc(x, 2.02, 0.19), '#f3ebdd', z + 0.04);
+  k.cut(rect(x - 0.11, 2.27, 0.22, 0.08), green, z);
+  k.cut(poly([[x - 0.04, 2.35], [x + 0.04, 2.35], [x, 2.5]]), gold, z);
+  k.text('1853', x, 2.12, 0.12, 0.05, z + 0.08, '#2f3a34', false);
+  clockHands(k, x, 2.0, 0.18, z + 0.08, '#1d1d1d');
 }
 
-/** Brookings Hall: granite wings, a turreted gate tower and its archway. */
+/**
+ * Zetcher House, home of Bear's Den: a cream stone block with arched
+ * ground-floor openings, striped awnings and a brick tower bay with
+ * diamond lattice.
+ */
+function zetcherHouse(k, x) {
+  const z = k.Z.near + 0.05;
+  const stone = '#e6dccb';
+  const block = rect(x - 1.7, 0, 2.6, 2.8);
+  for (const ax of [-1.25, -0.4, 0.45]) block.holes.push(arch(x + ax, 0.05, 0.5, 0.75));
+  grid(block, x - 1.6, 1.05, 2.4, 1.6, 5, 3, 0.2, 0.3);
+  k.glow(x - 1.6, 0.05, 2.4, 2.6, z);
+  k.cut(block, stone, z);
+  for (let c = 0; c < 5; c++) {
+    for (let r = 0; r < 3; r++) {
+      const wx = x - 1.6 + c * 0.48 + 0.14;
+      k.cut(rect(wx - 0.05, 1.12 + r * 0.533, 0.04, 0.32), '#3f6b4f', z + 0.04);
+    }
+  }
+  k.cut(rect(x - 1.75, 2.78, 2.7, 0.08), '#cfc3ae', z + 0.04);
+  for (const [ax, color] of [[-1.25, '#b8402f'], [0.45, '#3f7f4f']]) {
+    const top = 0.98;
+    const a = new THREE.Shape();
+    a.moveTo(x + ax - 0.38, top);
+    a.lineTo(x + ax + 0.38, top);
+    a.lineTo(x + ax + 0.42, top - 0.22);
+    for (let px = x + ax + 0.42; px > x + ax - 0.42 + 0.01; px -= 0.14) {
+      a.quadraticCurveTo(px - 0.07, top - 0.3, px - 0.14, top - 0.22);
+    }
+    a.lineTo(x + ax - 0.38, top);
+    k.cut(a, color, z + 0.08);
+    for (let s = 0; s < 3; s++) k.cut(rect(x + ax - 0.28 + s * 0.24, top - 0.2, 0.1, 0.2), '#f1e9da', z + 0.11);
+  }
+  // Brick tower bay with diamond lattice on its top floors.
+  const bay = rect(x + 0.9, 0, 0.95, 3.3);
+  grid(bay, x + 0.95, 0.3, 0.85, 1.5, 2, 3, 0.2, 0.3);
+  k.glow(x + 0.95, 0.3, 0.85, 1.5, z + 0.02);
+  k.cut(bay, '#b5602e', z + 0.03);
+  for (let r = 0; r < 3; r++) {
+    for (let c = 0; c < 3; c++) k.cut(diamond(x + 1.06 + c * 0.32, 2.15 + r * 0.32, 0.1), '#efe6d4', z + 0.07);
+  }
+  k.cut(rect(x + 0.86, 3.28, 1.03, 0.1), '#cfc3ae', z + 0.07);
+}
+
+/**
+ * Brookings Hall: plain wings under long slate roofs with chimneys, and a
+ * gate tower framed by four octagonal turrets around a small Tudor arch.
+ */
 function brookingsHall(k, x) {
   const z = k.Z.mid + 0.05;
-  const granite = '#A0574A';
-  const slate = '#5F6E66';
-  const lime = '#DCCFB4';
+  const granite = '#7d6157';
+  const facet = '#6a5048';
+  const slate = '#929c9c';
+  const lime = '#d8d0c0';
   for (const side of [-1, 1]) {
-    const x0 = side < 0 ? x - 4.3 : x + 0.9;
-    const wing = battlemented(x0, 3.4, 2.0, 0.13);
-    grid(wing, x0 + 0.15, 0.3, 3.1, 1.5, 7, 2, 0.17, 0.46, 'pointed');
-    k.glow(x0 + 0.1, 0.25, 3.2, 1.6, z);
+    const x0 = side < 0 ? x - 4.4 : x + 1.0;
+    k.cut(rect(x0 + 0.1, 1.9, 3.2, 0.9), slate, z - 0.08);
+    for (let c = 0; c < 3; c++) k.cut(rect(x0 + 0.5 + c * 1.1, 2.6, 0.15, 0.55), granite, z - 0.1);
+    const wing = rect(x0, 0, 3.4, 2.0);
+    grid(wing, x0 + 0.1, 0.25, 3.2, 1.5, 10, 2, 0.2, 0.4);
+    k.glow(x0 + 0.1, 0.2, 3.2, 1.6, z);
     k.cut(wing, granite, z);
-    k.cut(poly([[x0 + 0.1, 2.0], [x0 + 3.3, 2.0], [x0 + 2.9, 2.75], [x0 + 0.5, 2.75]]), slate, z - 0.06);
-    k.cut(rect(x0, 1.92, 3.4, 0.09), lime, z + 0.07);
+    for (const sy of [0.33, 1.08]) k.cut(rect(x0 + 0.1, sy, 3.2, 0.05), lime, z + 0.06);
   }
-  const tower = battlemented(x - 0.9, 1.8, 3.9, 0.15);
-  tower.holes.push(arch(x, 0.02, 0.95, 1.6));
-  tower.holes.push(rectHole(x - 0.32, 2.15, 0.64, 0.72));
-  grid(tower, x - 0.6, 3.05, 1.2, 0.55, 3, 1, 0.14, 0.36, 'pointed');
-  k.glow(x - 0.7, 2.05, 1.4, 1.65, z + 0.02);
+  // Rear turrets peek up behind the tower.
+  for (const tx of [x - 0.55, x + 0.55]) k.cut(battlemented(tx - 0.22, 0.44, 4.05, 0.1), facet, z - 0.04);
+  const tower = battlemented(x - 1.0, 2.0, 3.4, 0.15);
+  tower.holes.push(tudor(x, 0.02, 0.75, 1.0));
+  tower.holes.push(rectHole(x - 0.42, 1.6, 0.35, 0.9), rectHole(x + 0.07, 1.6, 0.35, 0.9));
+  k.glow(x - 0.42, 1.6, 0.84, 0.9, z + 0.02);
   k.cut(tower, granite, z + 0.03);
-  for (const tx of [x - 0.9, x + 0.9]) {
-    k.cut(battlemented(tx - 0.19, 0.38, 4.55, 0.09), '#8E4B40', z + 0.05);
+  const surround = tudor(x, 0, 0.98, 1.2, false);
+  surround.holes.push(tudor(x, 0.02, 0.75, 1.0));
+  k.cut(surround, lime, z + 0.07);
+  k.cut(rect(x - 0.48, 1.24, 0.96, 0.24), lime, z + 0.07);
+  k.cut(disc(x, 3.05, 0.17), lime, z + 0.07);
+  // Front octagonal turrets: a lit face between two darker facets.
+  for (const tx of [x - 1.0, x + 1.0]) {
+    k.cut(battlemented(tx - 0.25, 0.5, 4.4, 0.1), facet, z + 0.06);
+    k.cut(rect(tx - 0.13, 0, 0.26, 4.4), granite, z + 0.09);
+    for (let q = 0; q < 6; q++) k.cut(rect(tx - 0.25, 0.15 + q * 0.7, 0.12, 0.2), lime, z + 0.1);
   }
-  const surround = arch(x, 0, 1.28, 1.86, false);
-  surround.holes.push(arch(x, 0.02, 0.95, 1.6));
-  k.cut(surround, lime, z + 0.08);
-  k.cut(rect(x - 0.9, 2.95, 1.8, 0.08), lime, z + 0.08);
-  k.cut(rect(x - 0.38, 2.08, 0.76, 0.08), lime, z + 0.08);
 }
 
-/** Graham Chapel's gable end with its great pointed window. */
+/**
+ * Graham Chapel's front: a low battlemented gable between two octagonal
+ * towers with lanterns, a broad traceried window and a pointed door.
+ */
 function grahamChapel(k, x) {
   const z = k.Z.far + 0.05;
-  const face = poly([[x - 1.3, 0], [x + 1.3, 0], [x + 1.3, 2.2], [x, 3.7], [x - 1.3, 2.2]]);
-  face.holes.push(pointed(x, 0.75, 0.95, 2.2));
-  face.holes.push(arch(x, 0, 0.42, 0.62));
-  k.glow(x - 0.5, 0.7, 1.0, 2.3, z);
-  k.cut(face, '#A0574A', z);
-  for (const px of [x - 1.3, x + 1.3]) {
-    k.cut(poly([[px - 0.12, 0], [px + 0.12, 0], [px + 0.12, 2.6], [px, 3.0], [px - 0.12, 2.6]]), '#8E4B40', z + 0.04);
+  const granite = '#93594a';
+  const lime = '#d8d0c0';
+  const face = new THREE.Shape();
+  face.moveTo(x - 1.0, 0);
+  face.lineTo(x + 1.0, 0);
+  face.lineTo(x + 1.0, 2.8);
+  // Battlemented raking edges up to the apex and back down.
+  const steps = 6;
+  for (let i = 1; i <= steps; i++) {
+    const px = x + 1.0 - (i / steps) * 1.0;
+    const py = 2.8 + (i / steps) * 0.6;
+    face.lineTo(px + 0.08, py - 0.05);
+    face.lineTo(px + 0.08, py + 0.08);
+    face.lineTo(px, py + 0.08);
+  }
+  for (let i = steps - 1; i >= 0; i--) {
+    const px = x - 1.0 + ((steps - i) / steps) * 1.0;
+    const py = 2.8 + (i / steps) * 0.6;
+    face.lineTo(px, py + 0.08);
+    face.lineTo(px - 0.08, py + 0.08);
+    face.lineTo(px - 0.08, py - 0.05);
+  }
+  face.lineTo(x - 1.0, 2.8);
+  face.lineTo(x - 1.0, 0);
+  face.holes.push(tudor(x, 1.1, 1.1, 1.1));
+  face.holes.push(tudor(x, 0, 0.4, 0.62));
+  k.glow(x - 0.55, 1.1, 1.1, 1.1, z);
+  k.cut(face, granite, z);
+  for (const mx of [-0.2, 0.2]) k.cut(rect(x + mx - 0.025, 1.1, 0.05, 0.95), granite, z + 0.05);
+  k.cut(rect(x - 0.3, 0, 0.6, 0.78), lime, z + 0.03);
+  k.cut(tudor(x, 0, 0.36, 0.58, false), '#6b3a20', z + 0.06);
+  k.cut(poly([[x - 0.05, 3.45], [x + 0.05, 3.45], [x, 3.85]]), lime, z);
+  for (const tx of [x - 1.0, x + 1.0]) {
+    const shaft = battlemented(tx - 0.225, 0.45, 3.6, 0.07);
+    k.cut(shaft, '#7f4b3f', z + 0.04);
+    k.cut(rect(tx - 0.11, 0, 0.22, 3.6), granite, z + 0.07);
+    for (let q = 0; q < 5; q++) k.cut(rect(tx - 0.225, 0.2 + q * 0.7, 0.1, 0.18), lime, z + 0.08);
+    const lantern = rect(tx - 0.16, 3.6, 0.32, 0.5);
+    lantern.holes.push(arch(tx, 3.68, 0.14, 0.32));
+    k.cut(lantern, granite, z + 0.04);
+    k.cut(poly([[tx - 0.16, 4.1], [tx + 0.16, 4.1], [tx, 4.45]]), granite, z + 0.04);
   }
 }
 
-/** The Tivoli: tan brick, a bulb-lit marquee, and its tall blade sign. */
+/**
+ * The Tivoli: a four-story buff terra-cotta front with brown bands, a fan
+ * crest, a full-width marquee and a maroon keyhole blade sign.
+ */
 function tivoli(k, x) {
   const z = k.Z.near + 0.06;
-  const facade = rect(x - 1.3, 0, 2.6, 2.05);
-  grid(facade, x - 1.15, 1.45, 2.3, 0.5, 4, 1, 0.2, 0.36, 'arch');
-  k.glow(x - 1.2, 1.4, 2.4, 0.55, z);
-  k.cut(facade, '#C9A27A', z);
-  k.cut(rect(x - 1.18, 0.92, 2.36, 0.38), '#F1E3C2', z + 0.08);
+  const facade = rect(x - 1.3, 0, 2.6, 3.3);
+  for (let r = 0; r < 3; r++) {
+    for (const bx of [-1.05, -0.35, 0.35]) {
+      facade.holes.push(rectHole(x + bx, 1.6 + r * 0.58, 0.22, 0.38), rectHole(x + bx + 0.28, 1.6 + r * 0.58, 0.22, 0.38));
+    }
+  }
+  facade.holes.push(rectHole(x - 1.2, 0.05, 2.4, 0.8));
+  k.glow(x - 1.2, 0.05, 2.4, 3.0, z);
+  k.cut(facade, '#dcc79b', z);
+  for (const by of [1.5, 2.08, 2.66]) k.cut(rect(x - 1.3, by, 2.6, 0.07), '#5b3d2c', z + 0.04);
+  const crest = dome(x + 0.6, 3.3, 0.5, 0.5);
+  k.cut(crest, '#dcc79b', z);
+  for (let f = 0; f < 5; f++) {
+    const a = Math.PI * (0.15 + f * 0.175);
+    const rib = rect(-0.02, 0, 0.04, 0.42);
+    const m = k.cut(rib, '#c4ac7c', z + 0.04);
+    m.position.set(x + 0.6, 3.3, m.position.z);
+    m.rotation.z = a - Math.PI / 2;
+  }
+  k.cut(rect(x - 1.3, 0.88, 2.6, 0.48), '#7a2a2e', z + 0.08);
   const bulbs = [];
-  for (let i = 0; i < 14; i++) {
-    const bx = x - 1.1 + (i / 13) * 2.2;
-    bulbs.push(k.bulb(bx, 1.27, z + 0.12), k.bulb(bx, 0.95, z + 0.12));
+  for (let b = 0; b < 3; b++) {
+    const bx = x - 1.18 + b * 0.82;
+    k.cut(rect(bx, 0.96, 0.72, 0.32), '#f1e3c2', z + 0.11);
+    for (let i = 0; i < 6; i++) bulbs.push(k.bulb(bx + 0.06 + i * 0.12, 0.92, z + 0.13));
   }
-  k.cut(rect(x - 0.24, 1.2, 0.48, 1.9), '#B8402F', z + 0.1);
-  k.cut(rect(x - 0.19, 1.25, 0.38, 1.8), '#F1E3C2', z + 0.12);
-  k.text('TIVOLI', x, 2.15, 0.3, 1.62, z + 0.19, '#B8402F');
-  for (let i = 0; i < 9; i++) {
-    const by = 1.27 + (i / 8) * 1.76;
-    bulbs.push(k.bulb(x - 0.215, by, z + 0.16), k.bulb(x + 0.215, by, z + 0.16));
-  }
+  // Keyhole blade sign: disc above a narrow shaft with a pointed foot.
+  const sx = x + 0.6;
+  const keyhole = (grow) => {
+    const s = new THREE.Shape();
+    s.moveTo(sx, 1.38 - grow);
+    s.lineTo(sx + 0.18 + grow, 1.5);
+    s.lineTo(sx + 0.18 + grow, 3.05);
+    s.absarc(sx, 3.25, 0.28 + grow, -Math.atan2(0.2, 0.18), Math.PI + Math.atan2(0.2, 0.18), false);
+    s.lineTo(sx - 0.18 - grow, 1.5);
+    s.lineTo(sx, 1.38 - grow);
+    return s;
+  };
+  k.cut(keyhole(0.04), '#2f5a3a', z + 0.15);
+  k.cut(keyhole(0), '#7a2a2e', z + 0.18);
+  k.text('TIVOLI', sx, 2.28, 0.26, 1.4, z + 0.24, '#f1e3c2');
   k.idle((t) => {
     bulbs.forEach((b, i) => {
       b.face.emissiveIntensity = (Math.floor(t * 6) + i) % 3 === 0 ? 0.25 : 1.8;
@@ -327,165 +505,231 @@ function tivoli(k, x) {
   });
 }
 
-/** Moonrise Hotel: a brick block with a revolving moon on a rooftop mast. */
+/**
+ * Moonrise Hotel: a tan stucco block with cream floor bands, a glass stair
+ * tower, and a corner pylon carrying the revolving moon and a blue sign.
+ */
 function moonrise(k, x) {
   const z = k.Z.mid + 0.05;
-  const block = rect(x - 1.1, 0, 2.2, 4.6);
-  grid(block, x - 0.95, 0.4, 1.9, 3.9, 5, 7, 0.18, 0.3);
-  k.glow(x - 1.0, 0.35, 2.0, 4.0, z);
-  k.cut(block, '#8A4536', z);
-  k.cut(rect(x - 0.04, 4.6, 0.08, 0.85), '#3A3540', z - 0.02);
-  const moon = k.cut(disc(0, 0, 0.66), '#F4EBD0', z + 0.06);
-  moon.position.set(x, 6.1, moon.position.z);
-  moon.face.emissive.set('#f4e2b0');
+  const block = rect(x - 1.2, 0, 2.0, 4.4);
+  grid(block, x - 1.1, 0.35, 1.8, 3.85, 4, 7, 0.2, 0.3);
+  k.glow(x - 1.1, 0.3, 1.8, 3.9, z);
+  k.cut(block, '#cdb79a', z);
+  for (let b = 0; b < 8; b++) k.cut(rect(x - 1.2, 0.27 + b * 0.55, 2.0, 0.05), '#ece2cf', z + 0.04);
+  k.cut(rect(x - 1.6, 0, 0.4, 4.4), '#7fb5c8', z - 0.02);
+  const cap = k.cut(rect(x - 1.62, 4.4, 0.44, 0.3), '#5fd0d0', z - 0.02);
+  cap.face.emissive.set('#5fd0d0');
+  cap.face.emissiveIntensity = 0.6;
+  const pylon = rect(x + 0.8, 0, 0.55, 5.2);
+  k.cut(pylon, '#c4ad8f', z + 0.03);
+  const sign = poly([[x + 0.95, 1.2], [x + 1.2, 1.2], [x + 1.2, 3.9], [x + 1.075, 4.15], [x + 0.95, 3.9]]);
+  const blue = k.cut(sign, '#2a6fd0', z + 0.07);
+  blue.face.emissive.set('#2a6fd0');
+  blue.face.emissiveIntensity = 0.7;
+  k.text('MOONRISE', x + 1.075, 2.6, 0.18, 2.3, z + 0.12, '#eaf4ff');
+  const moon = k.cut(disc(0, 0, 0.42), '#d9d6cc', z + 0.06);
+  moon.position.set(x + 1.075, 5.62, moon.position.z);
+  moon.face.emissive.set('#e6e2d6');
   moon.face.emissiveIntensity = 0.3;
-  for (const [cx, cy, r] of [[0.2, 0.18, 0.12], [-0.22, -0.1, 0.16], [0.12, -0.3, 0.08]]) {
-    const crater = k.cut(disc(cx, cy, r), '#D9CDAE', 0.03, moon);
-    crater.position.z = 0.06;
+  for (const [cx, cy, r] of [[0.14, 0.12, 0.08], [-0.15, -0.06, 0.1], [0.08, -0.2, 0.05]]) {
+    const crater = k.cut(disc(cx, cy, r), '#b9b5aa', 0.03, moon);
+    crater.position.z = 0.04;
   }
   k.idle((t) => {
     moon.rotation.y = t * 0.6;
   });
 }
 
-/** A heritage trolley that glides back and forth under its wire. */
+/**
+ * A Loop trolley (car 001: red with cream), with a clerestory roof and a
+ * single-arm pantograph under the wire. It glides back and forth.
+ */
 function trolley(k, x) {
   const z = -0.64;
   const car = new THREE.Group();
   k.scene.add(car);
-  const body = new THREE.Shape();
-  body.moveTo(-1.25, 0.2);
-  body.lineTo(1.25, 0.2);
-  body.quadraticCurveTo(1.38, 0.7, 1.2, 1.12);
-  body.lineTo(-1.2, 1.12);
-  body.quadraticCurveTo(-1.38, 0.7, -1.25, 0.2);
-  grid(body, -1.05, 0.68, 2.1, 0.36, 6, 1, 0.26, 0.3);
-  k.cut(rect(-1.1, 0.6, 2.2, 0.5), '#2B2A33', -0.04, car);
-  k.cut(body, '#C9772F', 0, car);
-  k.cut(rect(-1.3, 0.5, 2.6, 0.12), '#F1E3C2', 0.05, car);
-  k.cut(rect(-1.1, 1.12, 2.2, 0.12), '#3A3540', 0.02, car);
-  const wheels = [-0.75, 0.75].map((wx) => {
-    const w = k.cut(disc(0, 0, 0.15), '#2B2A33', 0.04, car);
-    w.position.set(wx, 0.17, 0.04);
+  k.cut(roundRect(-1.3, 0.22, 2.6, 0.9, 0.12), '#a3202c', 0, car);
+  const upper = rect(-1.2, 0.62, 2.4, 0.43);
+  grid(upper, -1.15, 0.66, 2.3, 0.36, 10, 1, 0.16, 0.3, 'arch');
+  k.cut(rect(-1.15, 0.64, 2.3, 0.38), '#e8b860', -0.04, car).face.emissive.set('#6a4a10');
+  k.cut(upper, '#efe3c8', 0.04, car);
+  k.cut(roundRect(-1.28, 1.1, 2.56, 0.12, 0.05), '#6b6e72', 0.02, car);
+  k.cut(rect(-0.85, 1.2, 1.7, 0.12), '#6b6e72', 0.01, car);
+  for (let i = 0; i < 8; i++) k.cut(rect(-0.78 + i * 0.2, 1.23, 0.12, 0.06), '#e8b860', 0.05, car);
+  for (const ex of [-1.18, 1.0]) k.cut(rect(ex, 0.98, 0.18, 0.1), '#2b2a33', 0.06, car);
+  k.cut(rect(-1.2, 0.12, 2.4, 0.14), '#2b2a33', 0.05, car);
+  const wheels = [-0.95, -0.7, 0.7, 0.95].map((wx) => {
+    const w = k.cut(disc(0, 0, 0.08), '#1d1d22', 0.07, car);
+    w.position.set(wx, 0.1, 0.07);
     return w;
   });
-  const pole = k.cut(rect(-0.015, 0, 0.03, 1.25), '#3A3540', 0.01, car);
-  pole.position.set(-0.4, 1.2, 0.01);
-  pole.rotation.z = 0.5;
+  // Pantograph: a Z of two arms and a collector bar along the wire.
+  const arm1 = k.cut(rect(-0.015, 0, 0.03, 0.36), '#2b2a33', 0.03, car);
+  arm1.position.set(-0.05, 1.32, 0.03);
+  arm1.rotation.z = -0.7;
+  const arm2 = k.cut(rect(-0.015, 0, 0.03, 0.36), '#2b2a33', 0.03, car);
+  arm2.position.set(0.2, 1.58, 0.03);
+  arm2.rotation.z = 0.7;
+  k.cut(rect(-0.2, 1.86, 0.4, 0.035), '#2b2a33', 0.03, car);
   car.position.set(x, 0, z);
   const wire = new THREE.Mesh(new THREE.BoxGeometry(40, 0.014, 0.014),
       new THREE.MeshBasicMaterial({color: '#2b2a33'}));
-  wire.position.set(x - 3, 2.3, z);
+  wire.position.set(x - 3, 1.91, z);
   k.scene.add(wire);
   k.idle((t) => {
     const s = Math.sin(t * 0.18);
     car.position.x = x + s * 3;
-    for (const w of wheels) w.rotation.z = -s * 20;
+    for (const w of wheels) w.rotation.z = -s * 30;
   });
 }
 
-/** Brass Walk of Fame stars set along the curb through the Loop. */
+/** Brass Walk of Fame stars, each with its bronze plaque, along the curb. */
 function walkOfFame(k, x0) {
   for (let m = 0; m < 950; m += 60) {
-    const s = k.cut(star(0.11), '#C9A14A', 0.68);
+    const s = k.cut(star(0.11), '#b9a85a', 0.68);
     s.position.set(x0 + m * k.U, -0.28, s.position.z);
+    const plaque = k.cut(rect(-0.09, -0.05, 0.18, 0.1), '#5a5040', 0.68);
+    plaque.position.set(x0 + m * k.U + 0.25, -0.3, plaque.position.z);
   }
 }
 
-/** Art Hill with the Saint Louis Art Museum and the statue of Saint Louis. */
+/**
+ * Art Hill: a long lawn slope up to the Art Museum (Corinthian portico,
+ * pediment with a thermal window, blind wings), with the statue of Saint
+ * Louis on a pale plinth in front.
+ */
 function artHill(k, x) {
   const z = k.Z.mid;
-  const stone = '#E3D8C3';
-  const shade = '#BFB29A';
-  const center = rect(x - 1.3, 1.4, 2.6, 2.0);
-  grid(center, x - 1.15, 1.9, 2.3, 1.2, 7, 1, 0.09, 1.05);
-  k.glow(x - 1.15, 1.9, 2.3, 1.2, z - 0.2, 0.2);
-  k.cut(center, stone, z - 0.2);
-  k.cut(rect(x - 0.85, 3.4, 1.7, 0.5), stone, z - 0.22);
-  k.cut(rect(x - 1.4, 3.32, 2.8, 0.1), shade, z - 0.16);
-  for (const side of [-1, 1]) {
-    const wx = side < 0 ? x - 3.1 : x + 1.3;
-    const wing = rect(wx, 1.4, 1.8, 1.3);
-    grid(wing, wx + 0.15, 1.7, 1.5, 0.7, 3, 1, 0.16, 0.5, 'arch');
-    k.cut(wing, stone, z - 0.24);
-    k.cut(rect(wx - 0.05, 2.66, 1.9, 0.08), shade, z - 0.2);
-  }
+  const stone = '#cfcabd';
+  const shade = '#b3ad9f';
+  const base = 1.4;
+  const portico = rect(x - 1.3, base, 2.6, 1.6);
+  grid(portico, x - 1.0, base + 0.15, 2.0, 1.2, 7, 1, 0.12, 1.2);
+  k.glow(x - 1.0, base + 0.15, 2.0, 1.2, z - 0.2, 0.15);
+  k.cut(portico, stone, z - 0.2);
+  k.cut(rect(x - 1.35, base + 1.55, 2.7, 0.14), shade, z - 0.16);
+  const attic = rect(x - 1.25, base + 1.69, 2.5, 0.6);
+  const thermal = new THREE.Path();
+  thermal.moveTo(x + 0.5, base + 1.72);
+  thermal.absarc(x, base + 1.72, 0.5, 0, Math.PI, false);
+  thermal.lineTo(x + 0.5, base + 1.72);
+  attic.holes.push(thermal);
+  k.glow(x - 0.5, base + 1.72, 1.0, 0.5, z - 0.22, 0.15);
+  k.cut(attic, stone, z - 0.22);
+  for (const mx of [-0.25, 0, 0.25]) k.cut(rect(x + mx - 0.015, base + 1.72, 0.03, 0.48), shade, z - 0.17);
+  k.cut(poly([[x - 1.4, base + 2.29], [x + 1.4, base + 2.29], [x, base + 2.69]]), stone, z - 0.2);
   for (let i = 0; i < 6; i++) {
-    const sx = x - 1.15 + (i / 5) * 2.3;
-    k.cut(poly([[sx - 0.04, 3.9], [sx + 0.04, 3.9], [sx + 0.03, 4.12], [sx, 4.16], [sx - 0.03, 4.12]]), shade, z - 0.2);
+    const sx = x - 1.0 + (i / 5) * 2.0;
+    k.cut(poly([[sx - 0.04, base + 1.69], [sx + 0.04, base + 1.69], [sx + 0.03, base + 1.9], [sx, base + 1.95],
+      [sx - 0.03, base + 1.9]]), shade, z - 0.14);
+  }
+  for (const side of [-1, 1]) {
+    const wx = side < 0 ? x - 3.3 : x + 1.3;
+    const wing = rect(wx, base, 2.0, 1.2);
+    grid(wing, wx + 0.15, base + 0.9, 1.7, 0.18, 8, 1, 0.1, 0.1);
+    k.cut(wing, stone, z - 0.24);
+    const endX = side < 0 ? wx - 0.1 : wx + 1.55;
+    const end = rect(endX, base, 0.55, 1.35);
+    end.holes.push(arch(endX + 0.275, base + 0.3, 0.22, 0.6));
+    k.cut(end, stone, z - 0.22);
+    k.cut(poly([[endX - 0.05, base + 1.35], [endX + 0.6, base + 1.35], [endX + 0.45, base + 1.5],
+      [endX + 0.1, base + 1.5]]), '#c8b68c', z - 0.25);
   }
   const hill = new THREE.Shape();
-  hill.moveTo(x - 7, 0);
-  hill.bezierCurveTo(x - 4.5, 0.15, x - 3.4, 1.7, x - 1.6, 1.78);
-  hill.lineTo(x + 1.6, 1.78);
-  hill.bezierCurveTo(x + 3.4, 1.7, x + 4.5, 0.15, x + 7, 0);
-  hill.lineTo(x - 7, 0);
+  hill.moveTo(x - 8, 0);
+  hill.bezierCurveTo(x - 6, 0.25, x - 3.5, 1.15, x - 2.4, base + 0.05);
+  hill.lineTo(x + 2.4, base + 0.05);
+  hill.bezierCurveTo(x + 3.5, 1.15, x + 6, 0.25, x + 8, 0);
+  hill.lineTo(x - 8, 0);
   k.cut(hill, '#8DAA5E', z + 0.02);
 
-  // Saint Louis on horseback, sword raised, on a granite plinth.
+  // Saint Louis on horseback: a foreleg raised, the sword held upright.
   const sz = z + 0.16;
-  k.cut(rect(x - 0.26, 1.55, 0.52, 0.8), '#8E8378', sz);
-  const bronze = '#4F5A48';
-  const by = 2.35;
-  k.cut(disc(x, by + 0.42, 0.42, 0.17), bronze, sz + 0.03);
-  for (const lx of [-0.3, -0.18, 0.18, 0.3]) k.cut(rect(x + lx - 0.035, by, 0.07, 0.42), bronze, sz + 0.03);
+  const by = base + 0.85;
+  k.cut(rect(x - 0.3, base - 0.15, 0.6, 1.0), '#c9c3b5', sz);
+  k.cut(rect(x - 0.36, by - 0.06, 0.72, 0.08), '#bdb6a6', sz + 0.03);
+  const bronze = '#4b3d32';
+  k.cut(disc(x, by + 0.42, 0.42, 0.17), bronze, sz + 0.05);
+  k.cut(poly([[x - 0.38, by + 0.4], [x + 0.3, by + 0.4], [x + 0.26, by + 0.18], [x - 0.34, by + 0.18]]), '#5a4a3c', sz + 0.07);
+  for (const lx of [-0.3, -0.18, 0.18]) k.cut(rect(x + lx - 0.035, by, 0.07, 0.42), bronze, sz + 0.05);
+  k.cut(poly([[x + 0.27, by + 0.3], [x + 0.34, by + 0.3], [x + 0.46, by + 0.16], [x + 0.42, by + 0.12]]), bronze, sz + 0.05);
   k.cut(poly([[x + 0.25, by + 0.5], [x + 0.42, by + 0.88], [x + 0.6, by + 0.85], [x + 0.52, by + 0.72],
-    [x + 0.4, by + 0.45]]), bronze, sz + 0.03);
-  k.cut(poly([[x - 0.4, by + 0.48], [x - 0.6, by + 0.15], [x - 0.5, by + 0.14], [x - 0.34, by + 0.4]]), bronze, sz + 0.03);
-  k.cut(rect(x - 0.07, by + 0.52, 0.15, 0.4), bronze, sz + 0.05);
-  k.cut(disc(x + 0.01, by + 1.0, 0.08), bronze, sz + 0.05);
-  const sword = k.cut(rect(-0.02, 0, 0.04, 0.62), bronze, sz + 0.06);
-  sword.position.set(x + 0.08, by + 0.82, sword.position.z);
-  sword.rotation.z = -0.35;
+    [x + 0.4, by + 0.45]]), bronze, sz + 0.05);
+  k.cut(poly([[x - 0.02, by + 0.95], [x - 0.5, by + 0.62], [x - 0.42, by + 0.5], [x + 0.02, by + 0.62]]), '#5a4a3c', sz + 0.06);
+  k.cut(rect(x - 0.07, by + 0.52, 0.15, 0.42), bronze, sz + 0.08);
+  k.cut(disc(x + 0.01, by + 1.0, 0.08), bronze, sz + 0.08);
+  k.cut(poly([[x - 0.06, by + 1.06], [x + 0.08, by + 1.06], [x + 0.06, by + 1.14], [x + 0.01, by + 1.1],
+    [x - 0.04, by + 1.14]]), '#8a7448', sz + 0.09);
+  k.cut(poly([[x + 0.06, by + 0.88], [x + 0.12, by + 0.9], [x + 0.16, by + 1.18], [x + 0.11, by + 1.2]]), bronze, sz + 0.08);
+  k.cut(rect(x + 0.12, by + 1.18, 0.035, 0.55), bronze, sz + 0.09);
+  k.cut(rect(x + 0.05, by + 1.3, 0.18, 0.035), bronze, sz + 0.09);
 }
 
-/** The Grand Basin: a strip of water with bobbing fountain plumes. */
+/**
+ * The Grand Basin: a flat pool with a stone coping, and three fountain
+ * groups of one tall jet ringed by short ones.
+ */
 function grandBasin(k, x) {
-  const z = -1.5;
-  const water = new THREE.Shape();
-  water.moveTo(x - 3.6, -0.3);
-  water.lineTo(x + 3.6, -0.3);
-  water.lineTo(x + 3.6, 0.2);
-  for (let wx = x + 3.6; wx > x - 3.6; wx -= 0.4) water.quadraticCurveTo(wx - 0.2, 0.28, wx - 0.4, 0.2);
-  water.lineTo(x - 3.6, -0.3);
-  k.cut(water, '#6FA6B5', z);
-  const plume = new THREE.Shape();
-  plume.moveTo(-0.1, 0);
-  plume.quadraticCurveTo(-0.12, 0.45, 0, 0.8);
-  plume.quadraticCurveTo(0.12, 0.45, 0.1, 0);
-  plume.lineTo(-0.1, 0);
-  const jets = [-2.4, -1.2, 0, 1.2, 2.4].map((dx) => {
-    const m = k.cut(plume, '#EAF4F4', z + 0.05);
-    m.position.set(x + dx, 0.15, m.position.z);
-    return m;
+  const z = -1.35;
+  k.cut(rect(x - 3.6, -0.3, 7.2, 0.68), '#7f97a3', z);
+  k.cut(rect(x - 3.7, 0.38, 7.4, 0.08), '#d6cfc0', z + 0.04);
+  const jet = (h) => {
+    const s = new THREE.Shape();
+    s.moveTo(-0.05, 0);
+    s.quadraticCurveTo(-0.07, h * 0.55, 0, h);
+    s.quadraticCurveTo(0.07, h * 0.55, 0.05, 0);
+    s.lineTo(-0.05, 0);
+    return s;
+  };
+  const jets = [];
+  [[-2.2, 1.0], [0, 1.25], [2.2, 0.95]].forEach(([dx, tall]) => {
+    jets.push(k.cut(jet(tall), '#eaf4f4', z - 0.03));
+    jets[jets.length - 1].position.set(x + dx, 0.38, jets[jets.length - 1].position.z);
+    for (const sx of [-0.45, -0.25, 0.25, 0.45]) {
+      const m = k.cut(jet(0.4), '#eaf4f4', z - 0.02);
+      m.position.set(x + dx + sx, 0.38, m.position.z);
+      jets.push(m);
+    }
   });
   k.idle((t) => {
     jets.forEach((j, i) => {
-      j.scale.y = 0.75 + 0.3 * Math.sin(t * 2.6 + i * 1.3);
+      j.scale.y = 0.85 + 0.18 * Math.sin(t * 2.6 + i * 1.3);
     });
   });
 }
 
-/** The World's Fair Pavilion: twin towers with red tile caps and an arcade. */
+/**
+ * The World's Fair Pavilion: two towers with open lookout stages under low
+ * hipped tile roofs, joined by a seven-arch arcade.
+ */
 function pavilion(k, x) {
   const z = k.Z.far + 0.05;
-  const stucco = '#EADCC2';
-  const tile = '#B5523B';
-  const arcade = rect(x - 1.05, 0, 2.1, 1.3);
-  grid(arcade, x - 0.95, 0.05, 1.9, 1.0, 3, 1, 0.42, 0.95, 'arch');
+  const stucco = '#e4dfd2';
+  const tile = '#a84a32';
+  const arcade = rect(x - 2.0, 0, 4.0, 1.3);
+  grid(arcade, x - 1.95, 0.05, 3.9, 1.0, 7, 1, 0.38, 0.95, 'arch');
   k.cut(arcade, stucco, z);
-  k.cut(rect(x - 1.12, 1.3, 2.24, 0.18), tile, z + 0.03);
-  for (const tx of [x - 1.05, x + 1.05]) {
-    k.cut(rect(tx - 0.3, 0, 0.6, 2.7), stucco, z + 0.02);
-    k.cut(poly([[tx - 0.38, 2.7], [tx + 0.38, 2.7], [tx, 3.25]]), tile, z + 0.04);
+  k.cut(poly([[x - 2.15, 1.3], [x + 2.15, 1.3], [x + 1.9, 1.6], [x - 1.9, 1.6]]), tile, z + 0.03);
+  for (let b = 0; b < 9; b++) k.cut(rect(x - 2.0 + b * 0.5, 1.22, 0.05, 0.08), '#7a2e2e', z + 0.05);
+  for (const tx of [x - 2.3, x + 2.3]) {
+    const tower = rect(tx - 0.3, 0, 0.6, 2.6);
+    tower.holes.push(arch(tx, 2.05, 0.3, 0.4));
+    tower.holes.push(rectHole(tx - 0.07, 0.4, 0.14, 1.1));
+    k.cut(tower, stucco, z + 0.02);
+    k.cut(disc(tx, 1.75, 0.07), '#c8c0b0', z + 0.05);
+    k.cut(poly([[tx - 0.45, 2.6], [tx + 0.45, 2.6], [tx + 0.2, 2.82], [tx - 0.2, 2.82]]), tile, z + 0.04);
+    k.cut(poly([[tx - 0.03, 2.82], [tx + 0.03, 2.82], [tx, 2.95]]), tile, z + 0.04);
   }
 }
 
-/** The Jewel Box: an Art Deco greenhouse of stepped glass tiers. */
+/**
+ * The Jewel Box: a tall glass nave with narrow stepped shoulders and thin
+ * green mullions on a stone plinth, with a cream Art Deco entrance block.
+ */
 function jewelBox(k, x) {
   const z = k.Z.near + 0.05;
-  const tiers = [[1.8, 0.9], [1.35, 1.25], [0.95, 1.6], [0.6, 1.95], [0.3, 2.25]];
-  const outline = [[x - 1.8, 0], [x - 1.8, 0.9]];
+  const tiers = [[1.6, 1.9], [1.45, 2.3], [1.3, 2.75], [0.95, 3.2]];
+  const outline = [[x - 1.6, 0.25]];
   tiers.forEach(([hw, h], i) => {
     if (i) outline.push([x - hw, tiers[i - 1][1]]);
     outline.push([x - hw, h]);
@@ -494,177 +738,268 @@ function jewelBox(k, x) {
     outline.push([x + hw, h]);
     if (i < arr.length - 1) outline.push([x + hw, arr[i + 1][1]]);
   });
-  outline.push([x + 1.8, 0]);
+  outline.push([x + 1.6, 0.25]);
   const glass = poly(outline);
-  // Cut panes everywhere the tier above leaves room, so the frame is mullions.
   const heightAt = (px) => {
-    const d = Math.abs(px - x);
     let h = 0;
-    for (const [hw, th] of tiers) if (d <= hw) h = th;
+    for (const [hw, th] of tiers) if (Math.abs(px - x) <= hw) h = th;
     return h;
   };
-  for (let px = x - 1.7; px < x + 1.7 - 0.1; px += 0.2) {
-    const top = Math.min(heightAt(px + 0.02), heightAt(px + 0.14));
-    for (let py = 0.12; py + 0.16 < top - 0.08; py += 0.22) {
-      glass.holes.push(rectHole(px + 0.02, py, 0.12, 0.16));
+  // Tall panes; the paper left between them becomes the mullions.
+  for (let px = x - 1.52; px + 0.14 < x + 1.52; px += 0.19) {
+    const top = Math.min(heightAt(px + 0.01), heightAt(px + 0.13)) - 0.08;
+    for (let py = 0.33; py + 0.2 < top; py += 0.73) {
+      glass.holes.push(rectHole(px, py, 0.14, Math.min(0.65, top - py)));
     }
   }
-  for (const [hw, h] of tiers) k.glow(x - hw + 0.05, 0.05, hw * 2 - 0.1, h - 0.1, z, 0.65);
-  const mesh = k.cut(glass, '#BFE0DA', z);
-  mesh.face.emissive.set('#5c8a80');
-  mesh.face.emissiveIntensity = 0.25;
-}
-
-/** Union Station's clock tower with its red tile pyramid roof. */
-function unionStation(k, x) {
-  const z = k.Z.mid + 0.05;
-  const stone = '#D8CBB2';
-  const tile = '#B5523B';
-  for (const side of [-1, 1]) {
-    const hx = side < 0 ? x - 3.4 : x + 0.45;
-    const hall = rect(hx, 0, 2.95, 1.7);
-    grid(hall, hx + 0.15, 0.25, 2.65, 1.1, 6, 1, 0.22, 0.85, 'arch');
-    k.glow(hx + 0.1, 0.2, 2.75, 1.2, z);
-    k.cut(hall, stone, z - 0.02);
-    k.cut(poly([[hx - 0.05, 1.7], [hx + 3.0, 1.7], [hx + 2.7, 2.15], [hx + 0.25, 2.15]]), tile, z - 0.05);
+  for (const [hw, h] of tiers) k.glow(x - hw + 0.05, 0.3, hw * 2 - 0.1, h - 0.35, z, 0.75);
+  k.cut(glass, '#7fb8a0', z);
+  k.cut(rect(x - 1.7, 0, 3.4, 0.25), '#b8ad98', z + 0.04);
+  const entry = rect(x - 0.7, 0, 1.4, 1.3);
+  entry.holes.push(rectHole(x - 0.22, 0.05, 0.44, 0.75));
+  k.cut(entry, '#e5c8a3', z + 0.08);
+  for (const fx of [-0.5, -0.36, 0.36, 0.5]) k.cut(rect(x + fx - 0.025, 0.1, 0.05, 1.0), '#cdb08a', z + 0.12);
+  for (const mx of [-0.43, 0.43]) {
+    const oct = [];
+    for (let i = 0; i < 8; i++) oct.push([x + mx + Math.cos((i * Math.PI) / 4 + Math.PI / 8) * 0.1,
+      1.17 + Math.sin((i * Math.PI) / 4 + Math.PI / 8) * 0.1]);
+    k.cut(poly(oct), '#cdb08a', z + 0.12);
   }
-  const tower = rect(x - 0.45, 0, 0.9, 4.7);
-  grid(tower, x - 0.3, 0.6, 0.6, 2.4, 1, 3, 0.18, 0.5, 'arch');
-  k.glow(x - 0.3, 0.6, 0.6, 2.4, z);
-  k.cut(tower, stone, z);
-  k.cut(poly([[x - 0.56, 4.7], [x + 0.56, 4.7], [x, 5.9]]), tile, z + 0.02);
-  for (const tx of [x - 0.45, x + 0.45]) k.cut(rect(tx - 0.08, 3.9, 0.16, 1.05), stone, z + 0.04);
-  k.cut(disc(x, 4.1, 0.24), '#F3EBDD', z + 0.06);
-}
-
-/** One Metropolitan Square: the tallest tower, with a stepped pyramid crown. */
-function metSquare(k, x) {
-  const z = k.Z.far + 0.05;
-  const tower = rect(x - 1.1, 0, 2.2, 8.2);
-  grid(tower, x - 0.95, 0.4, 1.9, 7.4, 6, 16, 0.12, 0.22);
-  k.glow(x - 1.0, 0.35, 2.0, 7.6, z);
-  k.cut(tower, '#C8BBA8', z);
-  k.cut(poly([[x - 1.1, 8.2], [x - 0.85, 8.2], [x - 0.85, 8.7], [x - 0.6, 8.7], [x - 0.6, 9.2],
-    [x - 0.35, 9.2], [x - 0.35, 9.7], [x, 10.5], [x + 0.35, 9.7], [x + 0.35, 9.2], [x + 0.6, 9.2],
-    [x + 0.6, 8.7], [x + 0.85, 8.7], [x + 0.85, 8.2], [x + 1.1, 8.2]]), '#7FA690', z + 0.02);
-}
-
-/** A tall courthouse tower capped with a small dome. */
-function eagleton(k, x) {
-  const z = k.Z.far + 0.08;
-  const tower = rect(x - 1.0, 0, 2.0, 7.4);
-  grid(tower, x - 0.85, 0.4, 1.7, 6.6, 5, 14, 0.14, 0.24);
-  k.glow(x - 0.9, 0.35, 1.8, 6.8, z);
-  k.cut(tower, '#56657A', z);
-  k.cut(rect(x - 0.7, 7.4, 1.4, 0.35), '#56657A', z);
-  k.cut(dome(x, 7.75, 0.6, 0.7), '#7FA690', z + 0.02);
-}
-
-/** Busch Stadium: a brick arcade bowl with light towers. */
-function stadium(k, x) {
-  const z = k.Z.mid + 0.05;
-  const bowl = new THREE.Shape();
-  bowl.moveTo(x - 5, 0);
-  bowl.lineTo(x - 5, 1.4);
-  bowl.quadraticCurveTo(x, 2.5, x + 5, 1.4);
-  bowl.lineTo(x + 5, 0);
-  bowl.lineTo(x - 5, 0);
-  grid(bowl, x - 4.7, 0.15, 9.4, 0.9, 14, 1, 0.4, 0.8, 'arch');
-  k.glow(x - 4.8, 0.1, 9.6, 1.0, z, 0.7);
-  k.cut(bowl, '#9A4A3A', z);
-  k.cut(poly([[x - 5, 1.4], [x - 5, 1.55], [x, 2.65], [x + 5, 1.55], [x + 5, 1.4], [x, 2.5]]), '#D9CDB8', z + 0.04);
-  for (const lx of [-4.2, -1.6, 1.6, 4.2]) {
-    k.cut(rect(x + lx - 0.05, 1.2, 0.1, 3.4), '#3A3540', z - 0.05);
-    k.cut(rect(x + lx - 0.32, 4.55, 0.64, 0.3), '#3A3540', z - 0.04);
-    for (let i = 0; i < 4; i++) k.bulb(x + lx - 0.22 + i * 0.15, 4.7, z, '#fff4d0');
-  }
-}
-
-/** The Old Courthouse: Greek Revival wings, a columned drum and a green dome. */
-function oldCourthouse(k, x) {
-  const z = k.Z.mid + 0.05;
-  const walls = '#E6DCC8';
-  const body = rect(x - 1.9, 0, 3.8, 1.7);
-  grid(body, x - 1.75, 0.3, 3.5, 1.1, 8, 2, 0.13, 0.32);
-  k.glow(x - 1.8, 0.25, 3.6, 1.3, z);
-  k.cut(body, walls, z);
-  const portico = rect(x - 0.8, 0, 1.6, 1.62);
-  grid(portico, x - 0.72, 0.1, 1.44, 1.3, 5, 1, 0.16, 1.3);
-  k.cut(portico, walls, z + 0.05);
-  k.cut(poly([[x - 0.9, 1.62], [x + 0.9, 1.62], [x, 2.05]]), walls, z + 0.06);
-  const drum = rect(x - 0.62, 1.7, 1.24, 0.7);
-  grid(drum, x - 0.55, 1.78, 1.1, 0.52, 6, 1, 0.08, 0.48);
-  k.glow(x - 0.55, 1.78, 1.1, 0.52, z - 0.02);
-  k.cut(drum, walls, z - 0.01);
-  k.cut(dome(x, 2.4, 0.72, 0.95), '#6E9E8A', z);
-  for (const rx of [-0.36, 0, 0.36]) {
-    k.cut(rect(x + rx - 0.02, 2.42, 0.04, 0.95 * Math.sqrt(1 - (rx / 0.72) ** 2) - 0.04), '#557f6e', z + 0.04);
-  }
-  k.cut(rect(x - 0.12, 3.33, 0.24, 0.32), walls, z);
-  k.cut(dome(x, 3.65, 0.14, 0.16), '#6E9E8A', z + 0.01);
 }
 
 /**
- * The Gateway Arch: a weighted catenary as wide as it is tall, its legs
- * tapering about 3:1, with a bright strip down the lit side.
+ * Union Station: the clock tower at the west end with belfry, tile pyramid
+ * and spire; a round turret; and a long headhouse under a steep tile roof.
+ */
+function unionStation(k, x) {
+  const z = k.Z.mid + 0.05;
+  const stone = '#b7b0a4';
+  const tile = '#b25a3c';
+  const hall = rect(x + 0.35, 0, 4.5, 1.7);
+  grid(hall, x + 0.5, 0.08, 4.2, 0.7, 7, 1, 0.3, 0.6, 'arch');
+  grid(hall, x + 0.5, 0.95, 4.2, 0.6, 7, 1, 0.22, 0.4);
+  k.glow(x + 0.45, 0.08, 4.3, 1.5, z - 0.03);
+  k.cut(hall, stone, z - 0.03);
+  k.cut(poly([[x + 0.3, 1.7], [x + 4.9, 1.7], [x + 4.4, 2.9], [x + 0.8, 2.9]]), tile, z - 0.06);
+  for (const dx of [1.9, 3.4]) {
+    k.cut(poly([[dx + x - 0.25, 2.1], [dx + x + 0.25, 2.1], [dx + x + 0.25, 2.35], [dx + x + 0.15, 2.35],
+      [dx + x + 0.15, 2.5], [dx + x - 0.15, 2.5], [dx + x - 0.15, 2.35], [dx + x - 0.25, 2.35]]), stone, z - 0.03);
+  }
+  const turret = rect(x + 0.45, 0, 0.8, 2.3);
+  grid(turret, x + 0.5, 0.5, 0.7, 1.4, 1, 2, 0.2, 0.45, 'arch');
+  k.cut(turret, stone, z);
+  k.cut(poly([[x + 0.4, 2.3], [x + 1.3, 2.3], [x + 0.85, 3.4]]), tile, z);
+  const tower = rect(x - 0.35, 0, 0.7, 4.8);
+  tower.holes.push(arch(x - 0.13, 4.25, 0.16, 0.42), arch(x + 0.13, 4.25, 0.16, 0.42));
+  grid(tower, x - 0.25, 0.5, 0.5, 2.6, 1, 3, 0.16, 0.5, 'arch');
+  k.glow(x - 0.25, 0.5, 0.5, 4.2, z + 0.02);
+  k.cut(tower, stone, z + 0.02);
+  k.cut(disc(x, 3.4, 0.2), '#f3ebdd', z + 0.06);
+  clockHands(k, x, 3.4, 0.2, z + 0.1, '#2a2a2a');
+  for (const px of [x - 0.35, x + 0.35]) k.cut(poly([[px - 0.06, 4.8], [px + 0.06, 4.8], [px, 5.05]]), stone, z + 0.04);
+  k.cut(poly([[x - 0.42, 4.8], [x + 0.42, 4.8], [x, 5.72]]), tile, z + 0.03);
+  k.cut(rect(x - 0.015, 5.7, 0.03, 0.3), '#c9a14a', z + 0.03);
+}
+
+/**
+ * One Metropolitan Square: pinkish-tan granite with two setbacks, dark
+ * glass at the corners, and a short copper hipped crown with corner peaks.
+ */
+function metSquare(k, x) {
+  const z = k.Z.far + 0.05;
+  const granite = '#a48e7c';
+  const sections = [[1.0, 0, 2.0], [0.88, 2.0, 2.0], [0.76, 4.0, 1.7]];
+  for (const [hw, y0, h] of sections) {
+    const s = rect(x - hw, y0, hw * 2, h);
+    grid(s, x - hw + 0.18, y0 + 0.15, hw * 2 - 0.36, h - 0.3, 5, 5, 0.12, 0.2);
+    k.glow(x - hw + 0.15, y0 + 0.1, hw * 2 - 0.3, h - 0.2, z);
+    k.cut(s, granite, z);
+    for (const ex of [x - hw, x + hw - 0.1]) k.cut(rect(ex, y0, 0.1, h), '#3a4048', z + 0.04);
+  }
+  for (const ex of [x - 0.71, x + 0.71]) k.cut(poly([[ex - 0.05, 5.55], [ex + 0.05, 5.55], [ex, 5.7]]), '#3a4048', z + 0.05);
+  k.cut(poly([[x - 0.82, 5.7], [x + 0.82, 5.7], [x + 0.6, 6.2], [x - 0.6, 6.2]]), '#8cc4b0', z + 0.02);
+  for (const px of [x - 0.68, x + 0.68]) k.cut(poly([[px - 0.12, 6.0], [px + 0.12, 6.0], [px, 6.35]]), '#8cc4b0', z + 0.03);
+}
+
+/**
+ * The Eagleton Courthouse: a pale cream tower with a dark glass spine, a
+ * colonnaded top story and drum, under a shallow gray dome.
+ */
+function eagleton(k, x) {
+  const z = k.Z.far + 0.08;
+  const cream = '#e8e0d2';
+  const tower = rect(x - 1.0, 0, 2.0, 4.8);
+  grid(tower, x - 0.9, 0.3, 0.6, 3.8, 3, 10, 0.1, 0.2);
+  grid(tower, x + 0.3, 0.3, 0.6, 3.8, 3, 10, 0.1, 0.2);
+  grid(tower, x - 0.9, 4.35, 1.8, 0.38, 12, 1, 0.07, 0.34);
+  k.glow(x - 0.9, 0.3, 1.8, 4.45, z);
+  k.cut(tower, cream, z);
+  k.cut(rect(x - 0.15, 0.3, 0.3, 4.0), '#3a4048', z + 0.04);
+  const drum = rect(x - 0.55, 4.8, 1.1, 0.7);
+  grid(drum, x - 0.5, 4.88, 1.0, 0.54, 8, 1, 0.06, 0.5);
+  k.glow(x - 0.5, 4.88, 1.0, 0.54, z - 0.01);
+  k.cut(drum, cream, z - 0.01);
+  k.cut(dome(x, 5.5, 0.58, 0.28), '#8e9aa6', z);
+}
+
+/**
+ * Busch Stadium's street front: flat-topped brick piers with arched
+ * windows, dark steel between them, a steel-arch gate, and lattice light
+ * masts behind.
+ */
+function stadium(k, x) {
+  const z = k.Z.mid + 0.05;
+  const steel = '#2b302e';
+  const infill = rect(x - 4.5, 0, 9.0, 1.8);
+  k.cut(infill, steel, z - 0.04);
+  for (const dy of [0.7, 1.35]) k.cut(rect(x - 4.5, dy, 9.0, 0.05), '#4a514e', z - 0.01);
+  for (let i = 0; i < 5; i++) {
+    const px = x - 4.5 + i * 2.025;
+    const pier = rect(px, 0, 0.9, 2.4);
+    pier.holes.push(arch(px + 0.45, 0.35, 0.4, 1.3));
+    k.glow(px + 0.25, 0.35, 0.4, 1.3, z, 0.6);
+    k.cut(pier, '#9A4A3A', z);
+    k.cut(rect(px - 0.04, 2.36, 0.98, 0.08), '#d9cdb8', z + 0.04);
+  }
+  const ax0 = x - 4.5 + 2 * 2.025 + 0.9;
+  const ax1 = ax0 + 1.125;
+  k.cut(band((s) => [ax0 + (ax1 - ax0) * s, 1.0 + 0.6 * Math.sin(Math.PI * s)], () => 0.08, 30), '#4a514e', z + 0.02);
+  for (const lx of [-3.3, 3.3]) {
+    const mx = x + lx;
+    k.cut(rect(mx - 0.18, 1.6, 0.04, 2.8), steel, z - 0.08);
+    k.cut(rect(mx + 0.14, 1.6, 0.04, 2.8), steel, z - 0.08);
+    for (let j = 0; j < 7; j++) {
+      const brace = k.cut(rect(-0.015, 0, 0.03, 0.5), steel, z - 0.08);
+      brace.position.set(mx - 0.16, 1.6 + j * 0.4, brace.position.z);
+      brace.rotation.z = j % 2 ? 0.62 : -0.62;
+      if (j % 2) brace.position.x = mx + 0.16;
+    }
+    k.cut(rect(mx - 0.32, 4.4, 0.64, 0.4), steel, z - 0.07);
+    for (let i = 0; i < 4; i++) k.bulb(mx - 0.22 + i * 0.15, 4.6, z - 0.03, '#fff4d0');
+  }
+}
+
+/**
+ * The Old Courthouse: white walls, a pedimented portico and end wings, and
+ * a tall dome assembly: two drums, a ribbed copper dome, a lantern and a
+ * gold finial.
+ */
+function oldCourthouse(k, x) {
+  const z = k.Z.mid + 0.05;
+  const white = '#efede6';
+  const body = rect(x - 1.9, 0, 3.8, 1.2);
+  grid(body, x - 1.75, 0.2, 3.5, 0.8, 9, 2, 0.12, 0.25);
+  k.glow(x - 1.75, 0.2, 3.5, 0.8, z);
+  k.cut(body, white, z);
+  for (const wx of [x - 1.95, x + 1.05]) {
+    k.cut(rect(wx, 0, 0.9, 1.3), white, z + 0.03);
+    k.cut(poly([[wx - 0.04, 1.3], [wx + 0.94, 1.3], [wx + 0.45, 1.55]]), white, z + 0.03);
+  }
+  const portico = rect(x - 0.8, 0, 1.6, 1.25);
+  grid(portico, x - 0.72, 0.08, 1.44, 1.0, 5, 1, 0.16, 1.0);
+  k.cut(portico, white, z + 0.06);
+  k.cut(poly([[x - 0.9, 1.25], [x + 0.9, 1.25], [x, 1.6]]), white, z + 0.06);
+  k.cut(rect(x - 1.9, 1.2, 3.8, 0.06), '#5a5760', z - 0.02);
+  k.cut(rect(x - 0.75, 1.2, 1.5, 0.9), white, z - 0.02);
+  const upper = rect(x - 0.7, 2.1, 1.4, 1.3);
+  grid(upper, x - 0.62, 2.2, 1.24, 1.0, 7, 1, 0.08, 0.85, 'arch');
+  k.glow(x - 0.62, 2.2, 1.24, 1.0, z - 0.03);
+  k.cut(upper, white, z - 0.03);
+  for (let o = 0; o < 6; o++) k.cut(disc(x - 0.5 + o * 0.2, 3.47, 0.045), '#5a5760', z);
+  k.cut(dome(x, 3.55, 0.75, 0.85), '#6fb5a3', z - 0.03);
+  for (let r = 0; r < 7; r++) {
+    const rx = -0.6 + r * 0.2;
+    const hgt = 0.85 * Math.sqrt(Math.max(0, 1 - (rx / 0.75) ** 2)) - 0.05;
+    k.cut(rect(x + rx - 0.015, 3.57, 0.03, hgt), '#4f8f7e', z + 0.01);
+  }
+  const lantern = rect(x - 0.18, 4.35, 0.36, 0.8);
+  lantern.holes.push(arch(x - 0.07, 4.5, 0.08, 0.4), arch(x + 0.07, 4.5, 0.08, 0.4));
+  k.cut(lantern, white, z - 0.03);
+  k.cut(dome(x, 5.15, 0.2, 0.14), '#6fb5a3', z - 0.03);
+  k.cut(disc(x, 5.36, 0.08), '#d9b44a', z - 0.02);
+}
+
+/**
+ * The Gateway Arch: a weighted catenary as wide as it is tall (shape
+ * constant C = 3.0), legs tapering about 3:1, with a bright strip on the
+ * lit side.
  */
 function gatewayArch(k, x) {
-  const z = -4.35;
-  const half = 3.1;
-  const height = 6.2;
+  const z = -4.4;
+  const half = 2.7;
+  const height = 5.4;
   const curve = (s) => {
     const u = -1 + 2 * s;
-    return [x + u * half, height * (1 - (Math.cosh(1.6 * u) - 1) / (Math.cosh(1.6) - 1))];
+    return [x + u * half, height * (1 - (Math.cosh(3.0 * u) - 1) / (Math.cosh(3.0) - 1))];
   };
-  const taper = (s) => 0.24 + 0.48 * Math.abs(1 - 2 * s) ** 1.6;
-  const steel = k.cut(band(curve, taper, 96), '#D9DDE0', z);
+  const taper = (s) => 0.2 + 0.42 * Math.abs(1 - 2 * s) ** 1.6;
+  const steel = k.cut(band(curve, taper, 128), '#D9DDE0', z);
   steel.face.emissive.set('#7f8896');
   steel.face.emissiveIntensity = 0.35;
-  const shine = k.cut(band(curve, (s) => taper(s) * 0.22, 96), '#F7F8F8', z + 0.06);
+  const shine = k.cut(band(curve, (s) => taper(s) * 0.22, 128), '#F7F8F8', z + 0.06);
   shine.face.emissive.set('#c9d0d8');
   shine.face.emissiveIntensity = 0.4;
 }
 
-/** The Eads Bridge: three steel arches on stone piers over the Mississippi. */
+/**
+ * The Eads Bridge: three braced steel arches (double chords with lattice)
+ * on granite piers, a road deck with the rail deck below, and a stone
+ * abutment with arched openings on the St. Louis side.
+ */
 function eadsBridge(k, x) {
   const z = k.Z.near;
+  const steel = '#2f3236';
   const span = 5.6;
-  k.cut(rect(x - 0.2, 0.25, span * 3 + 0.6, 0.22), '#4A4F55', z + 0.04);
-  for (let i = 0; i <= 3; i++) k.cut(rect(x + i * span - 0.3, -1.4, 0.6, 1.66), '#9C8F7E', z + 0.02);
+  const spring = -0.5;
+  const deck = spring + 1.06;
+  k.cut(rect(x - 0.2, deck, span * 3 + 0.6, 0.18), steel, z + 0.04);
+  k.cut(rect(x - 0.2, deck - 0.32, span * 3 + 0.6, 0.06), steel, z + 0.03);
+  const abut = rect(x - 1.8, -1.4, 1.8, 2.15);
+  abut.holes.push(arch(x - 1.35, -0.3, 0.4, 0.75), arch(x - 0.65, -0.3, 0.4, 0.75));
+  k.cut(abut, '#9c8f7e', z + 0.02);
+  for (let i = 1; i <= 3; i++) k.cut(rect(x + i * span - 0.34, -1.4, 0.67, deck + 1.4), '#9c8f7e', z + 0.02);
   for (let i = 0; i < 3; i++) {
-    const a = x + i * span + 0.3;
-    const b = x + (i + 1) * span - 0.3;
-    const rib = (s) => [a + (b - a) * s, -0.5 + 0.7 * Math.sin(Math.PI * s)];
-    k.cut(band(rib, () => 0.13, 40), '#4A4F55', z + 0.03);
-    for (let j = 1; j < 8; j++) {
-      const [px, py] = rib(j / 8);
-      k.cut(rect(px - 0.02, py, 0.04, 0.27 - py), '#4A4F55', z + 0.01);
+    const a = x + i * span + 0.05;
+    const b = x + (i + 1) * span - 0.34;
+    const upper = (s) => [a + (b - a) * s, spring + 0.73 * Math.sin(Math.PI * s)];
+    const lower = (s) => [a + (b - a) * s, spring - 0.12 + 0.73 * Math.sin(Math.PI * s)];
+    k.cut(band(upper, () => 0.05, 48), steel, z + 0.03);
+    k.cut(band(lower, () => 0.05, 48), steel, z + 0.03);
+    for (let j = 0; j < 12; j++) {
+      const [lx, ly] = lower(j / 12);
+      const [ux, uy] = upper((j + 1) / 12);
+      const brace = k.cut(rect(-0.012, 0, 0.024, Math.hypot(ux - lx, uy - ly)), steel, z + 0.02);
+      brace.position.set(lx, ly, brace.position.z);
+      brace.rotation.z = -Math.atan2(ux - lx, uy - ly);
+      const [px, py] = upper((j + 0.5) / 12);
+      k.cut(rect(px - 0.015, py, 0.03, deck - py), steel, z + 0.01);
     }
   }
 }
 
 /**
  * Landmarks in walk order. `at` is metres along the walk; `reserve` keeps
- * generic silhouettes out of [from, to] metres on the named layers.
+ * generic silhouettes out of [from, to] metres on the named layers so the
+ * landmark stays in view.
  */
 export const LANDMARKS = [
-  {at: 48, reserve: {mid: [0, 100]}, build: clockTower},
-  {at: 1160, reserve: {near: [1100, 1220]}, build: bearsDen},
-  {at: 1675, reserve: {mid: [1605, 1745], near: [1640, 1710]}, build: brookingsHall},
-  {at: 2060, reserve: {far: [2010, 2110], mid: [2000, 2120], near: [2015, 2105]}, build: grahamChapel},
+  {at: 48, reserve: {}, build: postClock},
+  {at: 1160, reserve: {near: [1120, 1210]}, build: zetcherHouse},
+  {at: 1675, reserve: {mid: [1600, 1750], near: [1630, 1720]}, build: brookingsHall},
+  {at: 2060, reserve: {far: [2030, 2090], mid: [2020, 2100], near: [2025, 2095]}, build: grahamChapel},
   {at: 2500, reserve: {}, build: walkOfFame},
-  {at: 2750, reserve: {near: [2715, 2785]}, build: tivoli},
-  {at: 3000, reserve: {mid: [2965, 3035]}, build: moonrise},
+  {at: 2750, reserve: {near: [2725, 2775]}, build: tivoli},
+  {at: 3000, reserve: {mid: [2970, 3025], near: [2975, 3025]}, build: moonrise},
   {at: 3250, reserve: {}, build: trolley},
-  {at: 3700, reserve: {mid: [3600, 3800], near: [3610, 3790]}, build: artHill},
-  {at: 3880, reserve: {hedge: [3820, 3940]}, build: grandBasin},
-  {at: 3980, reserve: {far: [3940, 4020]}, build: pavilion},
-  {at: 4150, reserve: {near: [4100, 4200]}, build: jewelBox},
-  {at: 4650, reserve: {mid: [4600, 4700]}, build: unionStation},
-  {at: 5100, reserve: {far: [5060, 5140]}, build: metSquare},
-  {at: 5300, reserve: {far: [5260, 5340]}, build: eagleton},
-  {at: 5560, reserve: {mid: [5480, 5640]}, build: stadium},
-  {at: 5950, reserve: {mid: [5895, 6005], near: [5915, 5985]}, build: oldCourthouse},
-  {at: 6800, reserve: {mid: [6560, 7040], near: [6620, 6980]}, build: gatewayArch},
+  {at: 3700, reserve: {mid: [3580, 3820], near: [3600, 3800]}, build: artHill},
+  {at: 3880, reserve: {hedge: [3820, 3940], near: [3830, 3930]}, build: grandBasin},
+  {at: 3980, reserve: {far: [3940, 4020], mid: [3950, 4010]}, build: pavilion},
+  {at: 4150, reserve: {near: [4120, 4180]}, build: jewelBox},
+  {at: 4650, reserve: {mid: [4640, 4725], near: [4640, 4725]}, build: unionStation},
+  {at: 5100, reserve: {far: [5080, 5120], mid: [5075, 5125], near: [5080, 5120]}, build: metSquare},
+  {at: 5300, reserve: {far: [5280, 5320], mid: [5275, 5325], near: [5280, 5320]}, build: eagleton},
+  {at: 5560, reserve: {mid: [5490, 5630], near: [5500, 5620]}, build: stadium},
+  {at: 5950, reserve: {mid: [5915, 5985], near: [5915, 5985]}, build: oldCourthouse},
+  {at: 6800, reserve: {mid: [6580, 7020], near: [6640, 6960]}, build: gatewayArch},
   {at: 7070, reserve: {}, build: eadsBridge},
 ];

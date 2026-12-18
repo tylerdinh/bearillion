@@ -54,7 +54,7 @@ export const BANDS = [
  */
 export const ZONES = [
   {from: 0, name: 'South 40', palette: {
-    sky: '#f4ead6', far: '#6E3A30', mid: '#9A4A3A', near: '#93a97a', hedge: '#6f8a5c',
+    sky: '#f4ead6', far: '#8a4a30', mid: '#b5602e', near: '#93a97a', hedge: '#6f8a5c',
     ground: '#d9c39b', fore: '#7d9260', light: '#fff3de', lightPower: 2.7, hemi: 1.0,
     orb: '#fff7e4', orbY: 0.9, stars: 0, fireflies: 0, glow: 0, lamps: 0, fog: 0.03,
     trees: 0.5, city: 0.8, towers: 0.85, gothic: 0, hills: 0.2,
