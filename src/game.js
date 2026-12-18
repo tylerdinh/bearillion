@@ -3,7 +3,7 @@
  * progress.
  */
 
-import {isMuted, setMuted, sfx} from './audio.js';
+import {isMuted, setMuted, sfx, unlock} from './audio.js';
 import {
   ANSWER_MS, BANDS, HOT_MS, MAX_ANSWER_LENGTH, MAX_DEPTH,
   METRES_PER_POINT, MISS, PREVIEW_MS, TIERS, TIER_BY_ID, ZONES,
@@ -753,6 +753,7 @@ function wire() {
   });
   el.muteBtn.addEventListener('click', () => {
     setMuted(!isMuted());
+    if (!isMuted()) unlock();
     store.data.muted = isMuted();
     store.save();
     updateMuteIcon();
@@ -775,6 +776,10 @@ function wire() {
     }
   });
   trackKeyboard();
+  // Browsers only allow sound after a gesture; start audio on the first one.
+  for (const type of ['pointerdown', 'keydown']) {
+    document.addEventListener(type, unlock, {once: true, capture: true});
+  }
 }
 
 async function main() {

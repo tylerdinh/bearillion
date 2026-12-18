@@ -31,6 +31,14 @@ function audio() {
 }
 
 /**
+ * Creates or resumes the audio context. Call from a user gesture so the
+ * browser allows sound for the rest of the visit.
+ */
+export function unlock() {
+  audio();
+}
+
+/**
  * @param {number} freq
  * @param {number} start Seconds from now.
  * @param {number} dur
