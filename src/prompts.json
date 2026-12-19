@@ -3206,7 +3206,9 @@
     "https://source.washu.edu/2024/03/jennifer-coolidge-to-give-washus-163rd-commencement-address/",
     "https://source.washu.edu/2023/04/sterling-k-brown-to-give-washus-162nd-commencement-address/",
     "https://commencement.washu.edu/app/uploads/2020/06/COMM-11712-May-Commencement-program-2022.pdf",
-    "https://source.washu.edu/2021/05/kareem-abdul-jabbars-address-to-the-class-of-2021/"
+    "https://source.washu.edu/2021/05/kareem-abdul-jabbars-address-to-the-class-of-2021/",
+    "https://stlouiswalkoffame.org/andy-cohen/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
    ],
    "answers": [
     {
@@ -3410,6 +3412,8 @@
     "https://www.abc15.com/entertainment/events/arizonas-laveen-contestant-competes-on-american-idol-hear-her-story",
     "https://www.studlife.com/scene/2025/04/04/behind-the-screens-washus-student-influencers-share-their-stories",
     "https://www.studlife.com/sports/sports-feature/2023/08/13/former-washu-football-player-signs-with-the-seahawks",
+    "https://stlouiswalkoffame.org/tennessee-williams/",
+    "https://stlouiswalkoffame.org/robert-guillaume/",
     "https://source.washu.edu/2003/12/picturing-our-past-11/",
     "https://millercenter.org/node/796",
     "https://source.washu.edu/2006/09/danforth-foundation-has-funded-countless-education-opportunities/",
@@ -4253,7 +4257,8 @@
     "https://www.fitzsrootbeer.com/",
     "https://www.stlpr.org/economy-business/2026-07-01/st-louis-restaurants-opened-closed-june-2026",
     "https://www.studlife.com/scene/stepping-out/2013/08/22/stepping-out-corner-17",
-    "https://explorestlouis.com/top-five-st-louis-signature-foods"
+    "https://explorestlouis.com/top-five-st-louis-signature-foods",
+    "https://www.thepageant.com/"
    ],
    "answers": [
     {
@@ -4673,7 +4678,9 @@
     },
     {
      "name": "The Pageant",
-     "aliases": [],
+     "aliases": [
+      "Pageant"
+     ],
      "tier": "sophomore"
     },
     {
@@ -5598,7 +5605,9 @@
     "https://www.guspretzels.com/",
     "https://en.wikipedia.org/wiki/Dierbergs_Markets",
     "https://www.fitzsrootbeer.com/",
-    "https://visittheloop.com/eat-drink"
+    "https://visittheloop.com/eat-drink",
+    "https://www.teddrewes.com/",
+    "https://crowncandykitchen.net/"
    ],
    "answers": [
     {
@@ -5674,7 +5683,9 @@
     {
      "name": "Ted Drewes",
      "aliases": [
-      "Ted Drewes Frozen Custard"
+      "Ted Drewes Frozen Custard",
+      "Ted Drewe's",
+      "Ted Drew's"
      ],
      "tier": "sophomore"
     },
@@ -5763,7 +5774,9 @@
     "https://www.metrostlouis.org/metrolink/",
     "https://www.metrostlouis.org/sports/",
     "https://en.wikipedia.org/wiki/Skinker_station",
-    "https://en.wikipedia.org/wiki/List_of_MetroLink_stations"
+    "https://en.wikipedia.org/wiki/List_of_MetroLink_stations",
+    "https://visittheloop.com/explore",
+    "https://www.stlouisunionstation.com/"
    ],
    "answers": [
     {
@@ -5800,7 +5813,9 @@
     },
     {
      "name": "Delmar Loop",
-     "aliases": [],
+     "aliases": [
+      "The Loop"
+     ],
      "tier": "junior"
     },
     {
@@ -5823,7 +5838,9 @@
     },
     {
      "name": "Union Station",
-     "aliases": [],
+     "aliases": [
+      "St. Louis Union Station"
+     ],
      "tier": "junior"
     },
     {
@@ -8851,6 +8868,1723 @@
     },
     {
      "name": "Phi Beta Sigma",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "stlpeople",
+   "prompt": "Name a famous person from St. Louis.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/",
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://www.nbcwashington.com/news/sports/nbcsports/childhood-friends-bradley-beal-and-jayson-tatum-amazed-to-be-olympic-teammates/2722944/",
+    "https://www.stlpr.org/show/st-louis-on-the-air/2023-11-01/north-st-louis-native-sexyy-red-heats-up-her-hometown-with-hood-hottest-princess-tour",
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
+    "https://www.songhall.org/profiles/sol%C3%A1na-imani-rowe-p-k-a-sza",
+    "https://www.stlmag.com/St-Louis-Hometown-Stories-Jack-Dorsey-Co-Founder-Twitter-and-Square/",
+    "https://source.washu.edu/2023/04/sterling-k-brown-to-give-washus-162nd-commencement-address/",
+    "https://www.baseball-reference.com/players/s/scherma01.shtml",
+    "https://www.baseball-reference.com/players/f/freesda01.shtml",
+    "https://en.wikipedia.org/wiki/Chingy",
+    "https://www.mlb.com/news/joe-buck-wins-ford-c-frick-award",
+    "https://teamusa.usahockey.com/news_article/show/1331503",
+    "https://www.baseball-reference.com/players/h/howarry01.shtml",
+    "https://www.baseball-reference.com/players/g/garagjo01.shtml",
+    "https://stlouiswalkoffame.org/andy-cohen/",
+    "https://stlouiswalkoffame.org/tennessee-williams/",
+    "https://stlouiswalkoffame.org/robert-guillaume/",
+    "https://stlouiswalkoffame.org/nelly/",
+    "https://stlouiswalkoffame.org/chuck-berry/",
+    "https://stlouiswalkoffame.org/jon-hamm/",
+    "https://stlouiswalkoffame.org/maya-angelou/",
+    "https://stlouiswalkoffame.org/t-s-eliot/",
+    "https://stlouiswalkoffame.org/miles-davis/",
+    "https://stlouiswalkoffame.org/tina-turner/",
+    "https://stlouiswalkoffame.org/kevin-kline/",
+    "https://stlouiswalkoffame.org/john-goodman/",
+    "https://stlouiswalkoffame.org/josephine-baker/",
+    "https://stlouiswalkoffame.org/yogi-berra/",
+    "https://stlouiswalkoffame.org/cedric-the-entertainer/",
+    "https://stlouiswalkoffame.org/vincent-price/",
+    "https://stlouiswalkoffame.org/redd-foxx/",
+    "https://stlouiswalkoffame.org/dick-gregory/",
+    "https://stlouiswalkoffame.org/william-burroughs/",
+    "https://stlouiswalkoffame.org/kate-chopin/",
+    "https://stlouiswalkoffame.org/jonathan-franzen/",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://stlouiswalkoffame.org/jackie-joyner-kersee/",
+    "https://stlouiswalkoffame.org/scott-bakula/",
+    "https://stlouiswalkoffame.org/joe-garagiola/",
+    "https://stlouiswalkoffame.org/jimmy-connors/",
+    "https://stlouiswalkoffame.org/michael-mcdonald/",
+    "https://stlouiswalkoffame.org/harry-caray/",
+    "https://stlouiswalkoffame.org/maxine-waters/",
+    "https://stlouiswalkoffame.org/michael-leon-spinks/",
+    "https://stlouiswalkoffame.org/donny-hathaway/",
+    "https://stlouiswalkoffame.org/doris-roberts/",
+    "https://stlouiswalkoffame.org/jenifer-lewis/",
+    "https://stlouiswalkoffame.org/betty-grable/",
+    "https://stlouiswalkoffame.org/elston-howard/",
+    "https://stlouiswalkoffame.org/sara-teasdale/",
+    "https://stlouiswalkoffame.org/marianne-moore/",
+    "https://stlouiswalkoffame.org/kay-thompson/",
+    "https://stlouiswalkoffame.org/sally-benson/",
+    "https://stlouiswalkoffame.org/martha-gellhorn/",
+    "https://stlouiswalkoffame.org/mary-engelbreit/",
+    "https://stlouiswalkoffame.org/fontella-bass/",
+    "https://stlouiswalkoffame.org/clark-terry/",
+    "https://stlouiswalkoffame.org/grace-bumbry/",
+    "https://stlouiswalkoffame.org/t-bone-burnett/",
+    "https://stlouiswalkoffame.org/david-sanborn/",
+    "https://stlouiswalkoffame.org/shelley-winters/",
+    "https://stlouiswalkoffame.org/marsha-mason/",
+    "https://stlouiswalkoffame.org/agnes-moorehead/",
+    "https://stlouiswalkoffame.org/archie-moore/",
+    "https://stlouiswalkoffame.org/william-holden/",
+    "https://stlouiswalkoffame.org/buddy-ebsen/"
+   ],
+   "answers": [
+    {
+     "name": "Andy Cohen",
+     "aliases": [
+      "Cohen"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Sterling K. Brown",
+     "aliases": [
+      "Sterling Brown",
+      "Brown"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Tennessee Williams",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Robert Guillaume",
+     "aliases": [
+      "Guillaume"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nelly",
+     "aliases": [
+      "Cornell Haynes"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Chuck Berry",
+     "aliases": [
+      "Berry"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Jon Hamm",
+     "aliases": [
+      "Hamm"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Maya Angelou",
+     "aliases": [
+      "Angelou",
+      "Marguerite Johnson"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "T.S. Eliot",
+     "aliases": [
+      "TS Eliot",
+      "Eliot",
+      "Thomas Stearns Eliot"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Ellie Kemper",
+     "aliases": [
+      "Kemper"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Jayson Tatum",
+     "aliases": [
+      "Tatum"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Sexyy Red",
+     "aliases": [
+      "Sexy Red",
+      "Sexxy Red"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Miles Davis",
+     "aliases": [
+      "Miles"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Tina Turner",
+     "aliases": [
+      "Anna Mae Bullock"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jenna Fischer",
+     "aliases": [
+      "Fischer"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Kevin Kline",
+     "aliases": [
+      "Kline"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "John Goodman",
+     "aliases": [
+      "Goodman"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Josephine Baker",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Yogi Berra",
+     "aliases": [
+      "Yogi",
+      "Berra"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Bradley Beal",
+     "aliases": [
+      "Beal",
+      "Brad Beal"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "SZA",
+     "aliases": [
+      "Solana Rowe"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Metro Boomin",
+     "aliases": [
+      "Metro"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jack Dorsey",
+     "aliases": [
+      "Dorsey"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Cedric the Entertainer",
+     "aliases": [
+      "Cedric",
+      "Cedric Kyles"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Vincent Price",
+     "aliases": [
+      "Price"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Redd Foxx",
+     "aliases": [
+      "Foxx"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Dick Gregory",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "William S. Burroughs",
+     "aliases": [
+      "William Burroughs",
+      "Burroughs"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kate Chopin",
+     "aliases": [
+      "Chopin"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jonathan Franzen",
+     "aliases": [
+      "Franzen"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Max Scherzer",
+     "aliases": [
+      "Scherzer",
+      "Mad Max"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "David Freese",
+     "aliases": [
+      "Freese"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jackie Joyner-Kersee",
+     "aliases": [
+      "Jackie Joyner Kersee",
+      "JJK",
+      "Joyner-Kersee"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Smino",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Chingy",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Evan Peters",
+     "aliases": [
+      "Peters"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Taylor Momsen",
+     "aliases": [
+      "Momsen"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Karlie Kloss",
+     "aliases": [
+      "Kloss"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Joe Buck",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Matthew Tkachuk",
+     "aliases": [
+      "Matt Tkachuk"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Brady Tkachuk",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Scott Bakula",
+     "aliases": [
+      "Bakula"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ryan Howard",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joe Garagiola",
+     "aliases": [
+      "Garagiola"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jimmy Connors",
+     "aliases": [
+      "Connors"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phyllis Smith",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael McDonald",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Harry Caray",
+     "aliases": [
+      "Caray"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Maxine Waters",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Leon Spinks",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael Spinks",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Donny Hathaway",
+     "aliases": [
+      "Hathaway"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Doris Roberts",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jenifer Lewis",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Betty Grable",
+     "aliases": [
+      "Grable"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Elston Howard",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sara Teasdale",
+     "aliases": [
+      "Teasdale"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Marianne Moore",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kay Thompson",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sally Benson",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Martha Gellhorn",
+     "aliases": [
+      "Gellhorn"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mary Engelbreit",
+     "aliases": [
+      "Engelbreit"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fontella Bass",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Clark Terry",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Grace Bumbry",
+     "aliases": [
+      "Bumbry"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "T Bone Burnett",
+     "aliases": [
+      "T-Bone Burnett"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "David Sanborn",
+     "aliases": [
+      "Sanborn"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shelley Winters",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Marsha Mason",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Agnes Moorehead",
+     "aliases": [
+      "Moorehead"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Archie Moore",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Norbert Leo Butz",
+     "aliases": [
+      "Norbert Butz"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "William Holden",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Buddy Ebsen",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "cardinals",
+   "prompt": "Name a St. Louis Cardinals player, past or present.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/players/f/freesda01.shtml",
+    "https://stlouiswalkoffame.org/joe-garagiola/",
+    "https://www.baseball-reference.com/players/g/garagjo01.shtml",
+    "https://www.baseball-reference.com/players/m/molinya01.shtml",
+    "https://www.baseball-reference.com/players/p/pujolal01.shtml",
+    "https://www.baseball-reference.com/players/m/musiast01.shtml",
+    "https://www.baseball-reference.com/players/s/smithoz01.shtml",
+    "https://www.baseball-reference.com/players/w/wainwad01.shtml",
+    "https://www.baseball-reference.com/players/g/gibsobo01.shtml",
+    "https://www.baseball-reference.com/players/m/mcgwima01.shtml",
+    "https://www.baseball-reference.com/players/a/arenano01.shtml",
+    "https://www.baseball-reference.com/players/g/goldspa01.shtml",
+    "https://www.baseball-reference.com/players/n/nootbla01.shtml",
+    "https://www.baseball-reference.com/players/b/brocklo01.shtml",
+    "https://www.baseball-reference.com/players/d/deandi01.shtml",
+    "https://www.baseball-reference.com/players/w/winnma01.shtml",
+    "https://www.baseball-reference.com/players/w/walkejo02.shtml",
+    "https://www.baseball-reference.com/players/c/carpema01.shtml",
+    "https://www.baseball-reference.com/players/e/edmonji01.shtml",
+    "https://www.baseball-reference.com/players/c/contrwi01.shtml",
+    "https://www.baseball-reference.com/players/g/grayso01.shtml",
+    "https://www.baseball-reference.com/players/f/flaheja01.shtml",
+    "https://www.baseball-reference.com/players/e/edmanto01.shtml",
+    "https://www.baseball-reference.com/players/d/donovbr01.shtml",
+    "https://www.baseball-reference.com/players/c/carpech01.shtml",
+    "https://www.baseball-reference.com/players/h/hornsro01.shtml",
+    "https://www.baseball-reference.com/players/s/schoere01.shtml",
+    "https://www.baseball-reference.com/players/m/mcgeewi01.shtml",
+    "https://www.baseball-reference.com/players/h/hernake01.shtml",
+    "https://www.baseball-reference.com/players/f/floodcu01.shtml",
+    "https://www.baseball-reference.com/players/t/torrejo01.shtml",
+    "https://www.baseball-reference.com/players/r/rolensc01.shtml",
+    "https://www.baseball-reference.com/players/h/hollima01.shtml",
+    "https://www.baseball-reference.com/players/b/beltrca01.shtml",
+    "https://www.baseball-reference.com/players/w/wachami01.shtml",
+    "https://www.baseball-reference.com/players/w/wongko01.shtml",
+    "https://www.baseball-reference.com/players/d/dejonpa01.shtml",
+    "https://www.baseball-reference.com/players/o/oneilty01.shtml",
+    "https://www.baseball-reference.com/players/b/baderha01.shtml",
+    "https://www.baseball-reference.com/players/m/mikolmi01.shtml",
+    "https://www.baseball-reference.com/players/h/helslry01.shtml",
+    "https://www.baseball-reference.com/players/g/gormano01.shtml",
+    "https://www.baseball-reference.com/players/h/herreiv01.shtml",
+    "https://www.baseball-reference.com/players/b/burleal01.shtml",
+    "https://www.baseball-reference.com/players/w/wethejj01.shtml",
+    "https://www.baseball-reference.com/players/s/scottvi01.shtml",
+    "https://www.baseball-reference.com/players/s/slaugen01.shtml",
+    "https://www.baseball-reference.com/players/b/boyerke01.shtml",
+    "https://www.baseball-reference.com/players/s/simmote01.shtml",
+    "https://www.baseball-reference.com/players/s/suttebr01.shtml",
+    "https://www.baseball-reference.com/players/s/smithle02.shtml",
+    "https://www.baseball-reference.com/players/c/carltst01.shtml",
+    "https://www.baseball-reference.com/players/c/cepedor01.shtml",
+    "https://www.baseball-reference.com/players/m/mccarti01.shtml",
+    "https://www.baseball-reference.com/players/c/colemvi01.shtml",
+    "https://www.baseball-reference.com/players/c/clarkja01.shtml",
+    "https://www.baseball-reference.com/players/b/berkmla01.shtml",
+    "https://www.baseball-reference.com/players/r/renteed01.shtml",
+    "https://www.baseball-reference.com/players/e/eckstda01.shtml",
+    "https://www.baseball-reference.com/players/m/mathemi01.shtml",
+    "https://www.baseball-reference.com/players/k/kileda01.shtml",
+    "https://www.baseball-reference.com/players/l/lankfra01.shtml",
+    "https://www.baseball-reference.com/players/l/lynnla01.shtml",
+    "https://www.baseball-reference.com/players/c/craigal01.shtml",
+    "https://www.baseball-reference.com/players/m/martica04.shtml",
+    "https://www.baseball-reference.com/players/r/rosentr01.shtml",
+    "https://www.baseball-reference.com/players/a/ankieri01.shtml",
+    "https://www.baseball-reference.com/players/s/schumsk01.shtml",
+    "https://www.baseball-reference.com/players/j/jayjo02.shtml",
+    "https://www.baseball-reference.com/players/c/carlsdy01.shtml",
+    "https://www.baseball-reference.com/players/o/obrieri01.shtml",
+    "https://www.baseball-reference.com/players/m/medwijo01.shtml",
+    "https://www.baseball-reference.com/players/m/mizejo01.shtml",
+    "https://www.baseball-reference.com/players/f/friscfr01.shtml",
+    "https://www.baseball-reference.com/players/m/martipe01.shtml",
+    "https://www.baseball-reference.com/players/b/bottoji01.shtml",
+    "https://www.baseball-reference.com/players/m/marioma01.shtml",
+    "https://www.baseball-reference.com/players/c/coopemo01.shtml",
+    "https://www.baseball-reference.com/players/w/whitebi03.shtml",
+    "https://www.baseball-reference.com/players/h/herrto01.shtml",
+    "https://www.baseball-reference.com/players/p/pendlte01.shtml",
+    "https://www.baseball-reference.com/players/w/worreto01.shtml",
+    "https://www.baseball-reference.com/players/m/morrima01.shtml",
+    "https://www.baseball-reference.com/players/i/isrinja01.shtml"
+   ],
+   "answers": [
+    {
+     "name": "David Freese",
+     "aliases": [
+      "Freese"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Joe Garagiola",
+     "aliases": [
+      "Garagiola"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Yadier Molina",
+     "aliases": [
+      "Yadi",
+      "Molina",
+      "Yadier"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Albert Pujols",
+     "aliases": [
+      "Pujols",
+      "The Machine",
+      "Prince Albert"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Stan Musial",
+     "aliases": [
+      "Stan the Man",
+      "Musial"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Ozzie Smith",
+     "aliases": [
+      "Ozzie",
+      "The Wizard",
+      "Wizard of Oz"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Adam Wainwright",
+     "aliases": [
+      "Waino",
+      "Wainwright"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Bob Gibson",
+     "aliases": [
+      "Gibby",
+      "Hoot",
+      "Gibson"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Mark McGwire",
+     "aliases": [
+      "Big Mac",
+      "McGwire"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Nolan Arenado",
+     "aliases": [
+      "Arenado",
+      "Nado"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Paul Goldschmidt",
+     "aliases": [
+      "Goldschmidt",
+      "Goldy"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Lars Nootbaar",
+     "aliases": [
+      "Nootbaar",
+      "Noot"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Lou Brock",
+     "aliases": [
+      "Brock"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Dizzy Dean",
+     "aliases": [
+      "Dizzy",
+      "Dean"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Masyn Winn",
+     "aliases": [
+      "Winn"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jordan Walker",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Matt Carpenter",
+     "aliases": [
+      "Carp"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jim Edmonds",
+     "aliases": [
+      "Edmonds",
+      "Jimmy Ballgame"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Willson Contreras",
+     "aliases": [
+      "Contreras",
+      "Willy"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Sonny Gray",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Jack Flaherty",
+     "aliases": [
+      "Flaherty"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Tommy Edman",
+     "aliases": [
+      "Edman"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Brendan Donovan",
+     "aliases": [
+      "Donovan"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Chris Carpenter",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Rogers Hornsby",
+     "aliases": [
+      "Hornsby",
+      "Rajah"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Red Schoendienst",
+     "aliases": [
+      "Schoendienst"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Willie McGee",
+     "aliases": [
+      "McGee"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Keith Hernandez",
+     "aliases": [
+      "Hernandez",
+      "Mex"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Curt Flood",
+     "aliases": [
+      "Flood"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Joe Torre",
+     "aliases": [
+      "Torre"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Scott Rolen",
+     "aliases": [
+      "Rolen"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Matt Holliday",
+     "aliases": [
+      "Holliday"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Carlos Beltrán",
+     "aliases": [
+      "Carlos Beltran",
+      "Beltran"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Michael Wacha",
+     "aliases": [
+      "Wacha"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Kolten Wong",
+     "aliases": [
+      "Wong"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Paul DeJong",
+     "aliases": [
+      "DeJong"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jason Heyward",
+     "aliases": [
+      "Heyward"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Tyler O'Neill",
+     "aliases": [
+      "O'Neill"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Harrison Bader",
+     "aliases": [
+      "Bader"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Miles Mikolas",
+     "aliases": [
+      "Mikolas"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Ryan Helsley",
+     "aliases": [
+      "Helsley"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Nolan Gorman",
+     "aliases": [
+      "Gorman"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Iván Herrera",
+     "aliases": [
+      "Ivan Herrera",
+      "Herrera"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Alec Burleson",
+     "aliases": [
+      "Burleson"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "JJ Wetherholt",
+     "aliases": [
+      "Wetherholt",
+      "J.J. Wetherholt"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Victor Scott II",
+     "aliases": [
+      "Victor Scott"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Enos Slaughter",
+     "aliases": [
+      "Country Slaughter",
+      "Slaughter"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ken Boyer",
+     "aliases": [
+      "Boyer"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ted Simmons",
+     "aliases": [
+      "Simba",
+      "Simmons"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bruce Sutter",
+     "aliases": [
+      "Sutter"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lee Smith",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Steve Carlton",
+     "aliases": [
+      "Lefty",
+      "Carlton"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Orlando Cepeda",
+     "aliases": [
+      "Cepeda",
+      "Cha Cha",
+      "Baby Bull"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tim McCarver",
+     "aliases": [
+      "McCarver"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Vince Coleman",
+     "aliases": [
+      "Vincent Van Go"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jack Clark",
+     "aliases": [
+      "Jack the Ripper"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lance Berkman",
+     "aliases": [
+      "Berkman",
+      "Big Puma"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Edgar Rentería",
+     "aliases": [
+      "Edgar Renteria",
+      "Renteria"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "David Eckstein",
+     "aliases": [
+      "Eckstein"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mike Matheny",
+     "aliases": [
+      "Matheny"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Darryl Kile",
+     "aliases": [
+      "Kile"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ray Lankford",
+     "aliases": [
+      "Lankford"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lance Lynn",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Allen Craig",
+     "aliases": [
+      "The Wrench"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Carlos Martínez",
+     "aliases": [
+      "Carlos Martinez",
+      "Tsunami"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Trevor Rosenthal",
+     "aliases": [
+      "Rosenthal"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rick Ankiel",
+     "aliases": [
+      "Ankiel"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Skip Schumaker",
+     "aliases": [
+      "Schumaker"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jon Jay",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dylan Carlson",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Cy Young",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "John Smoltz",
+     "aliases": [
+      "Smoltz"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dennis Eckersley",
+     "aliases": [
+      "Eckersley",
+      "Eck"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Riley O'Brien",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Matthew Liberatore",
+     "aliases": [
+      "Liberatore"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Andre Pallante",
+     "aliases": [
+      "Pallante"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Joe Medwick",
+     "aliases": [
+      "Ducky Medwick",
+      "Medwick"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Johnny Mize",
+     "aliases": [
+      "Big Cat",
+      "Mize"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Frankie Frisch",
+     "aliases": [
+      "Fordham Flash",
+      "Frisch"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pepper Martin",
+     "aliases": [
+      "Wild Horse of the Osage"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jim Bottomley",
+     "aliases": [
+      "Sunny Jim",
+      "Bottomley"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Marty Marion",
+     "aliases": [
+      "Mr. Shortstop"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mort Cooper",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bill White",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tom Herr",
+     "aliases": [
+      "Herr"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Terry Pendleton",
+     "aliases": [
+      "Pendleton"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Todd Worrell",
+     "aliases": [
+      "Worrell"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Matt Morris",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jason Isringhausen",
+     "aliases": [
+      "Izzy",
+      "Isringhausen"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Larry Walker",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Grover Cleveland Alexander",
+     "aliases": [
+      "Pete Alexander",
+      "Grover Alexander"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jesse Haines",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael McGreevy",
+     "aliases": [
+      "McGreevy"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pedro Pagés",
+     "aliases": [
+      "Pedro Pages"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Thomas Saggese",
+     "aliases": [
+      "Saggese"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nathan Church",
+     "aliases": [],
+     "tier": "supersenior"
+    }
+   ]
+  },
+  {
+   "id": "stlspots",
+   "prompt": "Name a St. Louis attraction outside Forest Park.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.gatewayarch.com/",
+    "https://www.nps.gov/jeff/index.htm",
+    "https://citymuseum.org/",
+    "https://www.mlb.com/cardinals/ballpark",
+    "https://www.missouribotanicalgarden.org/",
+    "https://www.teddrewes.com/",
+    "https://www.stlouisunionstation.com/",
+    "https://www.grantsfarm.com/",
+    "https://www.budweisertours.com/",
+    "https://www.towergrovepark.org/",
+    "https://visittheloop.com/explore",
+    "https://www.stlouisaquarium.com/",
+    "https://www.thestlouiswheel.com/",
+    "https://www.fabulousfox.com/",
+    "https://cathedralstl.org/",
+    "https://www.magichouse.org/",
+    "https://midamericaadventure.enchantedparks.com/",
+    "https://www.stlpr.org/news-briefs/2026-12-16/former-six-flags-rebrand-rides",
+    "https://www.stlballparkvillage.com/",
+    "https://stlouis-mo.gov/government/departments/parks/news/soulard-market-closed-on-sat-jan-24.cfm",
+    "https://www.enterprisecenter.com/",
+    "https://www.energizerpark.com/",
+    "https://www.mlssoccer.com/news/st-louis-city-sc-stadium-renamed-energizer-park",
+    "https://www.cityfoundrystl.com/",
+    "https://cahokiamounds.org/",
+    "https://laumeiersculpturepark.org/",
+    "https://crowncandykitchen.net/",
+    "https://missouribotanicalgarden.org/visit/family-of-attractions/butterfly-house",
+    "https://www.thepageant.com/",
+    "https://citygardenstl.org/",
+    "https://worldchesshof.org/",
+    "https://slso.org/",
+    "https://www.saintlouisgalleria.com/",
+    "https://tnmot.org/",
+    "https://camstl.org/",
+    "https://pulitzerarts.org/",
+    "https://www.worldbirdsanctuary.org/",
+    "https://www.endangeredwolfcenter.org/",
+    "https://www.lempmansion.com/",
+    "https://mostateparks.com/park/castlewood-state-park",
+    "https://www.schlafly.com/",
+    "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site",
+    "https://www.nps.gov/ulsg/index.htm",
+    "https://campbellhousemuseum.org/",
+    "https://www.bellefontainecemetery.org/"
+   ],
+   "answers": [
+    {
+     "name": "The Pageant",
+     "aliases": [
+      "Pageant"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Ted Drewes",
+     "aliases": [
+      "Ted Drewes Frozen Custard",
+      "Ted Drewe's",
+      "Ted Drew's"
+     ],
+     "tier": "bearillion"
+    },
+    {
+     "name": "Crown Candy Kitchen",
+     "aliases": [
+      "Crown Candy"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Delmar Loop",
+     "aliases": [
+      "The Loop"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Union Station",
+     "aliases": [
+      "St. Louis Union Station"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Gateway Arch",
+     "aliases": [
+      "The Arch",
+      "Arch",
+      "Gateway Arch National Park"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "City Museum",
+     "aliases": [],
+     "tier": "freshman"
+    },
+    {
+     "name": "Busch Stadium",
+     "aliases": [
+      "Busch",
+      "Cardinals stadium"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Missouri Botanical Garden",
+     "aliases": [
+      "MoBot",
+      "Botanical Garden",
+      "Botanical Gardens",
+      "Climatron",
+      "Japanese Garden"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Grant's Farm",
+     "aliases": [
+      "Grants Farm"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Anheuser-Busch Brewery",
+     "aliases": [
+      "Anheuser-Busch",
+      "Budweiser Brewery",
+      "AB Brewery",
+      "Budweiser brewery tour",
+      "Clydesdales"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Tower Grove Park",
+     "aliases": [],
+     "tier": "sophomore"
+    },
+    {
+     "name": "St. Louis Aquarium",
+     "aliases": [
+      "Aquarium",
+      "Union Station Aquarium"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The St. Louis Wheel",
+     "aliases": [
+      "The Wheel",
+      "St. Louis Wheel",
+      "Union Station Ferris wheel"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Fabulous Fox",
+     "aliases": [
+      "Fox Theatre",
+      "Fox Theater",
+      "The Fox",
+      "Fabulous Fox Theatre"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Cathedral Basilica",
+     "aliases": [
+      "Cathedral Basilica of St. Louis",
+      "New Cathedral"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Magic House",
+     "aliases": [
+      "Magic House"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Mid America Adventure",
+     "aliases": [
+      "Six Flags",
+      "Six Flags St. Louis",
+      "Six Flags Over Mid-America"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Ballpark Village",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Soulard Farmers Market",
+     "aliases": [
+      "Soulard Market"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Enterprise Center",
+     "aliases": [
+      "Blues arena"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Energizer Park",
+     "aliases": [
+      "CityPark",
+      "CITY SC stadium"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "City Foundry STL",
+     "aliases": [
+      "City Foundry"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Cahokia Mounds",
+     "aliases": [
+      "Cahokia"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Laumeier Sculpture Park",
+     "aliases": [
+      "Laumeier"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Butterfly House",
+     "aliases": [
+      "Sophia M. Sachs Butterfly House"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Citygarden",
+     "aliases": [
+      "City Garden"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "World Chess Hall of Fame",
+     "aliases": [
+      "Chess Hall of Fame"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Old Courthouse",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Powell Hall",
+     "aliases": [
+      "St. Louis Symphony",
+      "SLSO"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Saint Louis Galleria",
+     "aliases": [
+      "The Galleria",
+      "Galleria"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Museum of Transportation",
+     "aliases": [
+      "National Museum of Transportation",
+      "Transportation Museum"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Contemporary Art Museum",
+     "aliases": [
+      "CAM",
+      "Contemporary Art Museum St. Louis"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pulitzer Arts Foundation",
+     "aliases": [
+      "The Pulitzer",
+      "Pulitzer"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "World Bird Sanctuary",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Endangered Wolf Center",
+     "aliases": [
+      "Wolf Center"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lemp Mansion",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Castlewood State Park",
+     "aliases": [
+      "Castlewood"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Schlafly Tap Room",
+     "aliases": [
+      "Schlafly"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kiener Plaza",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gateway Arch Riverboats",
+     "aliases": [
+      "Riverboats",
+      "Tom Sawyer riverboat"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Scott Joplin House",
+     "aliases": [
+      "Scott Joplin House State Historic Site"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ulysses S. Grant National Historic Site",
+     "aliases": [
+      "White Haven",
+      "Grant National Historic Site"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Campbell House Museum",
+     "aliases": [
+      "Campbell House"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bellefontaine Cemetery",
      "aliases": [],
      "tier": "supersenior"
     }

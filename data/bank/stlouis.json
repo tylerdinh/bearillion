@@ -557,10 +557,17 @@
   },
   {
    "name": "The Pageant",
-   "aliases": [],
+   "aliases": [
+    "Pageant"
+   ],
    "questions": {
-    "loop": "sophomore"
-   }
+    "loop": "sophomore",
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://www.thepageant.com/",
+    "https://visittheloop.com/explore"
+   ]
   },
   {
    "name": "Delmar Hall",
@@ -1790,11 +1797,17 @@
   {
    "name": "Ted Drewes",
    "aliases": [
-    "Ted Drewes Frozen Custard"
+    "Ted Drewes Frozen Custard",
+    "Ted Drewe's",
+    "Ted Drew's"
    ],
    "questions": {
-    "brands": "sophomore"
-   }
+    "brands": "sophomore",
+    "stlspots": "bearillion"
+   },
+   "sources": [
+    "https://www.teddrewes.com/"
+   ]
   },
   {
    "name": "Lion's Choice",
@@ -1872,8 +1885,12 @@
     "Crown Candy"
    ],
    "questions": {
-    "brands": "senior"
-   }
+    "brands": "senior",
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://crowncandykitchen.net/"
+   ]
   },
   {
    "name": "Gus' Pretzels",
@@ -1921,10 +1938,16 @@
   },
   {
    "name": "Delmar Loop",
-   "aliases": [],
+   "aliases": [
+    "The Loop"
+   ],
    "questions": {
-    "metrolink": "junior"
-   }
+    "metrolink": "junior",
+    "stlspots": "sophomore"
+   },
+   "sources": [
+    "https://visittheloop.com/explore"
+   ]
   },
   {
    "name": "Forsyth",
@@ -1952,10 +1975,16 @@
   },
   {
    "name": "Union Station",
-   "aliases": [],
+   "aliases": [
+    "St. Louis Union Station"
+   ],
    "questions": {
-    "metrolink": "junior"
-   }
+    "metrolink": "junior",
+    "stlspots": "sophomore"
+   },
+   "sources": [
+    "https://www.stlouisunionstation.com/"
+   ]
   },
   {
    "name": "Civic Center",
@@ -2168,6 +2197,2575 @@
    "questions": {
     "metrolink": "supersenior"
    }
+  },
+  {
+   "name": "Nelly",
+   "aliases": [
+    "Cornell Haynes"
+   ],
+   "questions": {
+    "stlpeople": "freshman"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/nelly/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Chuck Berry",
+   "aliases": [
+    "Berry"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/chuck-berry/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Jon Hamm",
+   "aliases": [
+    "Hamm"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/jon-hamm/",
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+   ]
+  },
+  {
+   "name": "Maya Angelou",
+   "aliases": [
+    "Angelou",
+    "Marguerite Johnson"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/maya-angelou/"
+   ]
+  },
+  {
+   "name": "T.S. Eliot",
+   "aliases": [
+    "TS Eliot",
+    "Eliot",
+    "Thomas Stearns Eliot"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/t-s-eliot/"
+   ]
+  },
+  {
+   "name": "Ellie Kemper",
+   "aliases": [
+    "Kemper"
+   ],
+   "questions": {
+    "stlpeople": "bearillion"
+   },
+   "sources": [
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Jayson Tatum",
+   "aliases": [
+    "Tatum"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://www.nbcwashington.com/news/sports/nbcsports/childhood-friends-bradley-beal-and-jayson-tatum-amazed-to-be-olympic-teammates/2722944/"
+   ]
+  },
+  {
+   "name": "Sexyy Red",
+   "aliases": [
+    "Sexy Red",
+    "Sexxy Red"
+   ],
+   "questions": {
+    "stlpeople": "sophomore"
+   },
+   "sources": [
+    "https://www.stlpr.org/show/st-louis-on-the-air/2023-11-01/north-st-louis-native-sexyy-red-heats-up-her-hometown-with-hood-hottest-princess-tour"
+   ]
+  },
+  {
+   "name": "Miles Davis",
+   "aliases": [
+    "Miles"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/miles-davis/",
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+   ]
+  },
+  {
+   "name": "Tina Turner",
+   "aliases": [
+    "Anna Mae Bullock"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/tina-turner/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Jenna Fischer",
+   "aliases": [
+    "Fischer"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Kevin Kline",
+   "aliases": [
+    "Kline"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/kevin-kline/"
+   ]
+  },
+  {
+   "name": "John Goodman",
+   "aliases": [
+    "Goodman"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/john-goodman/",
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+   ]
+  },
+  {
+   "name": "Josephine Baker",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/josephine-baker/"
+   ]
+  },
+  {
+   "name": "Yogi Berra",
+   "aliases": [
+    "Yogi",
+    "Berra"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/yogi-berra/"
+   ]
+  },
+  {
+   "name": "Bradley Beal",
+   "aliases": [
+    "Beal",
+    "Brad Beal"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://www.nbcwashington.com/news/sports/nbcsports/childhood-friends-bradley-beal-and-jayson-tatum-amazed-to-be-olympic-teammates/2722944/"
+   ]
+  },
+  {
+   "name": "SZA",
+   "aliases": [
+    "Solana Rowe"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://www.songhall.org/profiles/sol%C3%A1na-imani-rowe-p-k-a-sza"
+   ]
+  },
+  {
+   "name": "Metro Boomin",
+   "aliases": [
+    "Metro"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+   ]
+  },
+  {
+   "name": "Jack Dorsey",
+   "aliases": [
+    "Dorsey"
+   ],
+   "questions": {
+    "stlpeople": "junior"
+   },
+   "sources": [
+    "https://www.stlmag.com/St-Louis-Hometown-Stories-Jack-Dorsey-Co-Founder-Twitter-and-Square/"
+   ]
+  },
+  {
+   "name": "Cedric the Entertainer",
+   "aliases": [
+    "Cedric",
+    "Cedric Kyles"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/cedric-the-entertainer/"
+   ]
+  },
+  {
+   "name": "Vincent Price",
+   "aliases": [
+    "Price"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/vincent-price/"
+   ]
+  },
+  {
+   "name": "Redd Foxx",
+   "aliases": [
+    "Foxx"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/redd-foxx/"
+   ]
+  },
+  {
+   "name": "Dick Gregory",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/dick-gregory/"
+   ]
+  },
+  {
+   "name": "William S. Burroughs",
+   "aliases": [
+    "William Burroughs",
+    "Burroughs"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/william-burroughs/"
+   ]
+  },
+  {
+   "name": "Kate Chopin",
+   "aliases": [
+    "Chopin"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/kate-chopin/"
+   ]
+  },
+  {
+   "name": "Jonathan Franzen",
+   "aliases": [
+    "Franzen"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/jonathan-franzen/",
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+   ]
+  },
+  {
+   "name": "Max Scherzer",
+   "aliases": [
+    "Scherzer",
+    "Mad Max"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/scherma01.shtml"
+   ]
+  },
+  {
+   "name": "David Freese",
+   "aliases": [
+    "Freese"
+   ],
+   "questions": {
+    "stlpeople": "senior",
+    "cardinals": "bearillion"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/f/freesda01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jackie Joyner-Kersee",
+   "aliases": [
+    "Jackie Joyner Kersee",
+    "JJK",
+    "Joyner-Kersee"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/jackie-joyner-kersee/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Smino",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+   ]
+  },
+  {
+   "name": "Chingy",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
+    "https://en.wikipedia.org/wiki/Chingy"
+   ]
+  },
+  {
+   "name": "Evan Peters",
+   "aliases": [
+    "Peters"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+   ]
+  },
+  {
+   "name": "Taylor Momsen",
+   "aliases": [
+    "Momsen"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+   ]
+  },
+  {
+   "name": "Karlie Kloss",
+   "aliases": [
+    "Kloss"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Joe Buck",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://www.mlb.com/news/joe-buck-wins-ford-c-frick-award"
+   ]
+  },
+  {
+   "name": "Matthew Tkachuk",
+   "aliases": [
+    "Matt Tkachuk"
+   ],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://teamusa.usahockey.com/news_article/show/1331503"
+   ]
+  },
+  {
+   "name": "Brady Tkachuk",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "senior"
+   },
+   "sources": [
+    "https://teamusa.usahockey.com/news_article/show/1331503"
+   ]
+  },
+  {
+   "name": "Scott Bakula",
+   "aliases": [
+    "Bakula"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/scott-bakula/"
+   ]
+  },
+  {
+   "name": "Ryan Howard",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/howarry01.shtml"
+   ]
+  },
+  {
+   "name": "Joe Garagiola",
+   "aliases": [
+    "Garagiola"
+   ],
+   "questions": {
+    "stlpeople": "supersenior",
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/joe-garagiola/",
+    "https://www.baseball-reference.com/players/g/garagjo01.shtml"
+   ]
+  },
+  {
+   "name": "Jimmy Connors",
+   "aliases": [
+    "Connors"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/jimmy-connors/"
+   ]
+  },
+  {
+   "name": "Phyllis Smith",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "Michael McDonald",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/michael-mcdonald/"
+   ]
+  },
+  {
+   "name": "Harry Caray",
+   "aliases": [
+    "Caray"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/harry-caray/"
+   ]
+  },
+  {
+   "name": "Maxine Waters",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/maxine-waters/"
+   ]
+  },
+  {
+   "name": "Leon Spinks",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/michael-leon-spinks/"
+   ]
+  },
+  {
+   "name": "Michael Spinks",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/michael-leon-spinks/"
+   ]
+  },
+  {
+   "name": "Donny Hathaway",
+   "aliases": [
+    "Hathaway"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/donny-hathaway/"
+   ]
+  },
+  {
+   "name": "Doris Roberts",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/doris-roberts/"
+   ]
+  },
+  {
+   "name": "Jenifer Lewis",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/jenifer-lewis/"
+   ]
+  },
+  {
+   "name": "Betty Grable",
+   "aliases": [
+    "Grable"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/betty-grable/"
+   ]
+  },
+  {
+   "name": "Elston Howard",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/elston-howard/"
+   ]
+  },
+  {
+   "name": "Sara Teasdale",
+   "aliases": [
+    "Teasdale"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/sara-teasdale/"
+   ]
+  },
+  {
+   "name": "Marianne Moore",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/marianne-moore/"
+   ]
+  },
+  {
+   "name": "Kay Thompson",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/kay-thompson/"
+   ]
+  },
+  {
+   "name": "Sally Benson",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/sally-benson/"
+   ]
+  },
+  {
+   "name": "Martha Gellhorn",
+   "aliases": [
+    "Gellhorn"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/martha-gellhorn/"
+   ]
+  },
+  {
+   "name": "Mary Engelbreit",
+   "aliases": [
+    "Engelbreit"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/mary-engelbreit/"
+   ]
+  },
+  {
+   "name": "Fontella Bass",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/fontella-bass/"
+   ]
+  },
+  {
+   "name": "Clark Terry",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/clark-terry/"
+   ]
+  },
+  {
+   "name": "Grace Bumbry",
+   "aliases": [
+    "Bumbry"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/grace-bumbry/"
+   ]
+  },
+  {
+   "name": "T Bone Burnett",
+   "aliases": [
+    "T-Bone Burnett"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/t-bone-burnett/"
+   ]
+  },
+  {
+   "name": "David Sanborn",
+   "aliases": [
+    "Sanborn"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/david-sanborn/"
+   ]
+  },
+  {
+   "name": "Shelley Winters",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/shelley-winters/"
+   ]
+  },
+  {
+   "name": "Marsha Mason",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/marsha-mason/"
+   ]
+  },
+  {
+   "name": "Agnes Moorehead",
+   "aliases": [
+    "Moorehead"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/agnes-moorehead/"
+   ]
+  },
+  {
+   "name": "Archie Moore",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/archie-moore/"
+   ]
+  },
+  {
+   "name": "Norbert Leo Butz",
+   "aliases": [
+    "Norbert Butz"
+   ],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+   ]
+  },
+  {
+   "name": "William Holden",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/william-holden/"
+   ]
+  },
+  {
+   "name": "Buddy Ebsen",
+   "aliases": [],
+   "questions": {
+    "stlpeople": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/buddy-ebsen/"
+   ]
+  },
+  {
+   "name": "Yadier Molina",
+   "aliases": [
+    "Yadi",
+    "Molina",
+    "Yadier"
+   ],
+   "questions": {
+    "cardinals": "freshman"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/molinya01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Albert Pujols",
+   "aliases": [
+    "Pujols",
+    "The Machine",
+    "Prince Albert"
+   ],
+   "questions": {
+    "cardinals": "freshman"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/p/pujolal01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Stan Musial",
+   "aliases": [
+    "Stan the Man",
+    "Musial"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/musiast01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Ozzie Smith",
+   "aliases": [
+    "Ozzie",
+    "The Wizard",
+    "Wizard of Oz"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/smithoz01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Adam Wainwright",
+   "aliases": [
+    "Waino",
+    "Wainwright"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/wainwad01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Bob Gibson",
+   "aliases": [
+    "Gibby",
+    "Hoot",
+    "Gibson"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/g/gibsobo01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Mark McGwire",
+   "aliases": [
+    "Big Mac",
+    "McGwire"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mcgwima01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Nolan Arenado",
+   "aliases": [
+    "Arenado",
+    "Nado"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/a/arenano01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Paul Goldschmidt",
+   "aliases": [
+    "Goldschmidt",
+    "Goldy"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/g/goldspa01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Lars Nootbaar",
+   "aliases": [
+    "Nootbaar",
+    "Noot"
+   ],
+   "questions": {
+    "cardinals": "sophomore"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/n/nootbla01.shtml",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Lou Brock",
+   "aliases": [
+    "Brock"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/brocklo01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Dizzy Dean",
+   "aliases": [
+    "Dizzy",
+    "Dean"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/d/deandi01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Masyn Winn",
+   "aliases": [
+    "Winn"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/winnma01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Jordan Walker",
+   "aliases": [],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/walkejo02.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Matt Carpenter",
+   "aliases": [
+    "Carp"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/carpema01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jim Edmonds",
+   "aliases": [
+    "Edmonds",
+    "Jimmy Ballgame"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/e/edmonji01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Willson Contreras",
+   "aliases": [
+    "Contreras",
+    "Willy"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/contrwi01.shtml"
+   ]
+  },
+  {
+   "name": "Sonny Gray",
+   "aliases": [],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/g/grayso01.shtml"
+   ]
+  },
+  {
+   "name": "Jack Flaherty",
+   "aliases": [
+    "Flaherty"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/f/flaheja01.shtml"
+   ]
+  },
+  {
+   "name": "Tommy Edman",
+   "aliases": [
+    "Edman"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/e/edmanto01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Brendan Donovan",
+   "aliases": [
+    "Donovan"
+   ],
+   "questions": {
+    "cardinals": "junior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/d/donovbr01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Chris Carpenter",
+   "aliases": [],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/carpech01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Rogers Hornsby",
+   "aliases": [
+    "Hornsby",
+    "Rajah"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/hornsro01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Red Schoendienst",
+   "aliases": [
+    "Schoendienst"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/schoere01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Willie McGee",
+   "aliases": [
+    "McGee"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mcgeewi01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Keith Hernandez",
+   "aliases": [
+    "Hernandez",
+    "Mex"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/hernake01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Curt Flood",
+   "aliases": [
+    "Flood"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/f/floodcu01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Joe Torre",
+   "aliases": [
+    "Torre"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/t/torrejo01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Scott Rolen",
+   "aliases": [
+    "Rolen"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/r/rolensc01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Matt Holliday",
+   "aliases": [
+    "Holliday"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/hollima01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Carlos Beltrán",
+   "aliases": [
+    "Carlos Beltran",
+    "Beltran"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/beltrca01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Michael Wacha",
+   "aliases": [
+    "Wacha"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/wachami01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Kolten Wong",
+   "aliases": [
+    "Wong"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/wongko01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Paul DeJong",
+   "aliases": [
+    "DeJong"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/d/dejonpa01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jason Heyward",
+   "aliases": [
+    "Heyward"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Tyler O'Neill",
+   "aliases": [
+    "O'Neill"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/o/oneilty01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Harrison Bader",
+   "aliases": [
+    "Bader"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/baderha01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Miles Mikolas",
+   "aliases": [
+    "Mikolas"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mikolmi01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Ryan Helsley",
+   "aliases": [
+    "Helsley"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/helslry01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Nolan Gorman",
+   "aliases": [
+    "Gorman"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/g/gormano01.shtml",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Iván Herrera",
+   "aliases": [
+    "Ivan Herrera",
+    "Herrera"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/herreiv01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Alec Burleson",
+   "aliases": [
+    "Burleson"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/burleal01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "JJ Wetherholt",
+   "aliases": [
+    "Wetherholt",
+    "J.J. Wetherholt"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/wethejj01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man"
+   ]
+  },
+  {
+   "name": "Victor Scott II",
+   "aliases": [
+    "Victor Scott"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/scottvi01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man"
+   ]
+  },
+  {
+   "name": "Enos Slaughter",
+   "aliases": [
+    "Country Slaughter",
+    "Slaughter"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/slaugen01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Ken Boyer",
+   "aliases": [
+    "Boyer"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/boyerke01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Ted Simmons",
+   "aliases": [
+    "Simba",
+    "Simmons"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/simmote01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Bruce Sutter",
+   "aliases": [
+    "Sutter"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/suttebr01.shtml",
+    "https://www.mlb.com/cardinals/history/retired-numbers",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Lee Smith",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/smithle02.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Steve Carlton",
+   "aliases": [
+    "Lefty",
+    "Carlton"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/carltst01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Orlando Cepeda",
+   "aliases": [
+    "Cepeda",
+    "Cha Cha",
+    "Baby Bull"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/cepedor01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Tim McCarver",
+   "aliases": [
+    "McCarver"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mccarti01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Vince Coleman",
+   "aliases": [
+    "Vincent Van Go"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/colemvi01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jack Clark",
+   "aliases": [
+    "Jack the Ripper"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/clarkja01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Lance Berkman",
+   "aliases": [
+    "Berkman",
+    "Big Puma"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/berkmla01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Edgar Rentería",
+   "aliases": [
+    "Edgar Renteria",
+    "Renteria"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/r/renteed01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "David Eckstein",
+   "aliases": [
+    "Eckstein"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/e/eckstda01.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Mike Matheny",
+   "aliases": [
+    "Matheny"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mathemi01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Darryl Kile",
+   "aliases": [
+    "Kile"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/k/kileda01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Ray Lankford",
+   "aliases": [
+    "Lankford"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/l/lankfra01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Lance Lynn",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/l/lynnla01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Allen Craig",
+   "aliases": [
+    "The Wrench"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/craigal01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Carlos Martínez",
+   "aliases": [
+    "Carlos Martinez",
+    "Tsunami"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/martica04.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Trevor Rosenthal",
+   "aliases": [
+    "Rosenthal"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/r/rosentr01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Rick Ankiel",
+   "aliases": [
+    "Ankiel"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/a/ankieri01.shtml"
+   ]
+  },
+  {
+   "name": "Skip Schumaker",
+   "aliases": [
+    "Schumaker"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/s/schumsk01.shtml"
+   ]
+  },
+  {
+   "name": "Jon Jay",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/j/jayjo02.shtml"
+   ]
+  },
+  {
+   "name": "Dylan Carlson",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/carlsdy01.shtml"
+   ]
+  },
+  {
+   "name": "Cy Young",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "John Smoltz",
+   "aliases": [
+    "Smoltz"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Dennis Eckersley",
+   "aliases": [
+    "Eckersley",
+    "Eck"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Riley O'Brien",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/o/obrieri01.shtml",
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Matthew Liberatore",
+   "aliases": [
+    "Liberatore"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Andre Pallante",
+   "aliases": [
+    "Pallante"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Joe Medwick",
+   "aliases": [
+    "Ducky Medwick",
+    "Medwick"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/medwijo01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Johnny Mize",
+   "aliases": [
+    "Big Cat",
+    "Mize"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/mizejo01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Frankie Frisch",
+   "aliases": [
+    "Fordham Flash",
+    "Frisch"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/f/friscfr01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Pepper Martin",
+   "aliases": [
+    "Wild Horse of the Osage"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/martipe01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jim Bottomley",
+   "aliases": [
+    "Sunny Jim",
+    "Bottomley"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/b/bottoji01.shtml",
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Marty Marion",
+   "aliases": [
+    "Mr. Shortstop"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/marioma01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Mort Cooper",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/c/coopemo01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Bill White",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/whitebi03.shtml",
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Tom Herr",
+   "aliases": [
+    "Herr"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/h/herrto01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Terry Pendleton",
+   "aliases": [
+    "Pendleton"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/p/pendlte01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Todd Worrell",
+   "aliases": [
+    "Worrell"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/w/worreto01.shtml",
+    "https://www.mlb.com/cardinals/history/awards"
+   ]
+  },
+  {
+   "name": "Matt Morris",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/m/morrima01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Jason Isringhausen",
+   "aliases": [
+    "Izzy",
+    "Isringhausen"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/players/i/isrinja01.shtml",
+    "https://www.mlb.com/cardinals/history/all-stars"
+   ]
+  },
+  {
+   "name": "Larry Walker",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Grover Cleveland Alexander",
+   "aliases": [
+    "Pete Alexander",
+    "Grover Alexander"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Jesse Haines",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/history/hall-of-famers"
+   ]
+  },
+  {
+   "name": "Michael McGreevy",
+   "aliases": [
+    "McGreevy"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Pedro Pagés",
+   "aliases": [
+    "Pedro Pages"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Thomas Saggese",
+   "aliases": [
+    "Saggese"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Nathan Church",
+   "aliases": [],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/roster/40-man",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Gateway Arch",
+   "aliases": [
+    "The Arch",
+    "Arch",
+    "Gateway Arch National Park"
+   ],
+   "questions": {
+    "stlspots": "freshman"
+   },
+   "sources": [
+    "https://www.gatewayarch.com/",
+    "https://www.nps.gov/jeff/index.htm"
+   ]
+  },
+  {
+   "name": "City Museum",
+   "aliases": [],
+   "questions": {
+    "stlspots": "freshman"
+   },
+   "sources": [
+    "https://citymuseum.org/"
+   ]
+  },
+  {
+   "name": "Busch Stadium",
+   "aliases": [
+    "Busch",
+    "Cardinals stadium"
+   ],
+   "questions": {
+    "stlspots": "freshman"
+   },
+   "sources": [
+    "https://www.mlb.com/cardinals/ballpark"
+   ]
+  },
+  {
+   "name": "Missouri Botanical Garden",
+   "aliases": [
+    "MoBot",
+    "Botanical Garden",
+    "Botanical Gardens",
+    "Climatron",
+    "Japanese Garden"
+   ],
+   "questions": {
+    "stlspots": "freshman"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/"
+   ]
+  },
+  {
+   "name": "Grant's Farm",
+   "aliases": [
+    "Grants Farm"
+   ],
+   "questions": {
+    "stlspots": "sophomore"
+   },
+   "sources": [
+    "https://www.grantsfarm.com/"
+   ]
+  },
+  {
+   "name": "Anheuser-Busch Brewery",
+   "aliases": [
+    "Anheuser-Busch",
+    "Budweiser Brewery",
+    "AB Brewery",
+    "Budweiser brewery tour",
+    "Clydesdales"
+   ],
+   "questions": {
+    "stlspots": "sophomore"
+   },
+   "sources": [
+    "https://www.budweisertours.com/"
+   ]
+  },
+  {
+   "name": "Tower Grove Park",
+   "aliases": [],
+   "questions": {
+    "stlspots": "sophomore"
+   },
+   "sources": [
+    "https://www.towergrovepark.org/"
+   ]
+  },
+  {
+   "name": "St. Louis Aquarium",
+   "aliases": [
+    "Aquarium",
+    "Union Station Aquarium"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.stlouisaquarium.com/"
+   ]
+  },
+  {
+   "name": "The St. Louis Wheel",
+   "aliases": [
+    "The Wheel",
+    "St. Louis Wheel",
+    "Union Station Ferris wheel"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.thestlouiswheel.com/"
+   ]
+  },
+  {
+   "name": "The Fabulous Fox",
+   "aliases": [
+    "Fox Theatre",
+    "Fox Theater",
+    "The Fox",
+    "Fabulous Fox Theatre"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.fabulousfox.com/"
+   ]
+  },
+  {
+   "name": "Cathedral Basilica",
+   "aliases": [
+    "Cathedral Basilica of St. Louis",
+    "New Cathedral"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://cathedralstl.org/"
+   ]
+  },
+  {
+   "name": "The Magic House",
+   "aliases": [
+    "Magic House"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.magichouse.org/"
+   ]
+  },
+  {
+   "name": "Mid America Adventure",
+   "aliases": [
+    "Six Flags",
+    "Six Flags St. Louis",
+    "Six Flags Over Mid-America"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/",
+    "https://www.stlpr.org/news-briefs/2026-12-16/former-six-flags-rebrand-rides"
+   ]
+  },
+  {
+   "name": "Ballpark Village",
+   "aliases": [],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.stlballparkvillage.com/"
+   ]
+  },
+  {
+   "name": "Soulard Farmers Market",
+   "aliases": [
+    "Soulard Market"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://stlouis-mo.gov/government/departments/parks/news/soulard-market-closed-on-sat-jan-24.cfm"
+   ]
+  },
+  {
+   "name": "Enterprise Center",
+   "aliases": [
+    "Blues arena"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.enterprisecenter.com/"
+   ]
+  },
+  {
+   "name": "Energizer Park",
+   "aliases": [
+    "CityPark",
+    "CITY SC stadium"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.energizerpark.com/",
+    "https://www.mlssoccer.com/news/st-louis-city-sc-stadium-renamed-energizer-park"
+   ]
+  },
+  {
+   "name": "City Foundry STL",
+   "aliases": [
+    "City Foundry"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://www.cityfoundrystl.com/"
+   ]
+  },
+  {
+   "name": "Cahokia Mounds",
+   "aliases": [
+    "Cahokia"
+   ],
+   "questions": {
+    "stlspots": "junior"
+   },
+   "sources": [
+    "https://cahokiamounds.org/"
+   ]
+  },
+  {
+   "name": "Laumeier Sculpture Park",
+   "aliases": [
+    "Laumeier"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://laumeiersculpturepark.org/"
+   ]
+  },
+  {
+   "name": "Butterfly House",
+   "aliases": [
+    "Sophia M. Sachs Butterfly House"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://missouribotanicalgarden.org/visit/family-of-attractions/butterfly-house"
+   ]
+  },
+  {
+   "name": "Citygarden",
+   "aliases": [
+    "City Garden"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://citygardenstl.org/"
+   ]
+  },
+  {
+   "name": "World Chess Hall of Fame",
+   "aliases": [
+    "Chess Hall of Fame"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://worldchesshof.org/"
+   ]
+  },
+  {
+   "name": "Old Courthouse",
+   "aliases": [],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://www.nps.gov/jeff/index.htm",
+    "https://www.gatewayarch.com/"
+   ]
+  },
+  {
+   "name": "Powell Hall",
+   "aliases": [
+    "St. Louis Symphony",
+    "SLSO"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://slso.org/"
+   ]
+  },
+  {
+   "name": "Saint Louis Galleria",
+   "aliases": [
+    "The Galleria",
+    "Galleria"
+   ],
+   "questions": {
+    "stlspots": "senior"
+   },
+   "sources": [
+    "https://www.saintlouisgalleria.com/"
+   ]
+  },
+  {
+   "name": "Museum of Transportation",
+   "aliases": [
+    "National Museum of Transportation",
+    "Transportation Museum"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://tnmot.org/"
+   ]
+  },
+  {
+   "name": "Contemporary Art Museum",
+   "aliases": [
+    "CAM",
+    "Contemporary Art Museum St. Louis"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://camstl.org/"
+   ]
+  },
+  {
+   "name": "Pulitzer Arts Foundation",
+   "aliases": [
+    "The Pulitzer",
+    "Pulitzer"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://pulitzerarts.org/"
+   ]
+  },
+  {
+   "name": "World Bird Sanctuary",
+   "aliases": [],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.worldbirdsanctuary.org/"
+   ]
+  },
+  {
+   "name": "Endangered Wolf Center",
+   "aliases": [
+    "Wolf Center"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.endangeredwolfcenter.org/"
+   ]
+  },
+  {
+   "name": "Lemp Mansion",
+   "aliases": [],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.lempmansion.com/"
+   ]
+  },
+  {
+   "name": "Castlewood State Park",
+   "aliases": [
+    "Castlewood"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/park/castlewood-state-park"
+   ]
+  },
+  {
+   "name": "Schlafly Tap Room",
+   "aliases": [
+    "Schlafly"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.schlafly.com/"
+   ]
+  },
+  {
+   "name": "Kiener Plaza",
+   "aliases": [],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.nps.gov/jeff/index.htm"
+   ]
+  },
+  {
+   "name": "Gateway Arch Riverboats",
+   "aliases": [
+    "Riverboats",
+    "Tom Sawyer riverboat"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.gatewayarch.com/"
+   ]
+  },
+  {
+   "name": "Scott Joplin House",
+   "aliases": [
+    "Scott Joplin House State Historic Site"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site"
+   ]
+  },
+  {
+   "name": "Ulysses S. Grant National Historic Site",
+   "aliases": [
+    "White Haven",
+    "Grant National Historic Site"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.nps.gov/ulsg/index.htm"
+   ]
+  },
+  {
+   "name": "Campbell House Museum",
+   "aliases": [
+    "Campbell House"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://campbellhousemuseum.org/"
+   ]
+  },
+  {
+   "name": "Bellefontaine Cemetery",
+   "aliases": [],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://www.bellefontainecemetery.org/"
+   ]
   }
  ]
 }
