@@ -3381,7 +3381,9 @@
     "https://source.washu.edu/2016/09/true-grit/",
     "https://www.profootballhof.com/players/jimmy-conzelman/",
     "https://andrewdmartin.washu.edu/biography/",
-    "https://endowment.wustl.edu/people/andrew-d-martin-phd-98-ex-officio/"
+    "https://endowment.wustl.edu/people/andrew-d-martin-phd-98-ex-officio/",
+    "https://washubears.com/sports/baseball/roster/anthony-gross/6124",
+    "https://www.instagram.com/anthonygross_/"
    ],
    "answers": [
     {
@@ -3819,6 +3821,13 @@
       "Chancellor Andrew Martin"
      ],
      "tier": "freshman"
+    },
+    {
+     "name": "Anthony Gross",
+     "aliases": [
+      "Gross"
+     ],
+     "tier": "senior"
     }
    ]
   },
