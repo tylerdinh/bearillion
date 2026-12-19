@@ -4,13 +4,14 @@ on:
   push:
     branches: [main]
   schedule:
-    # Daily, just after midnight in St. Louis (06:05 UTC is 00:05 CST and
-    # 01:05 CDT). The game picks the day's prompts in the browser, so this
-    # republish keeps the site fresh and picks up prompt edits on main.
-    - cron: '5 6 * * *'
-    # Every 20 minutes while people play, about 9am to 1am Central (UTC,
-    # covering both CST and CDT), to refresh the score curves.
-    - cron: '*/20 0-6,14-23 * * *'
+    # Just after midnight in St. Louis, when the new day's questions unlock.
+    - cron: '5 0 * * *'
+      timezone: 'America/Chicago'
+    # Every 20 minutes from 9am to 1am in St. Louis, to refresh the score
+    # curves. Off the top of the hour, when GitHub delays or drops
+    # scheduled runs under load.
+    - cron: '7,27,47 9-23,0 * * *'
+      timezone: 'America/Chicago'
   workflow_dispatch:
 
 permissions:
