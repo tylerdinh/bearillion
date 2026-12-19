@@ -8,6 +8,9 @@ on:
     # 01:05 CDT). The game picks the day's prompts in the browser, so this
     # republish keeps the site fresh and picks up prompt edits on main.
     - cron: '5 6 * * *'
+    # Every 20 minutes while people play, about 9am to 1am Central (UTC,
+    # covering both CST and CDT), to refresh the score curves.
+    - cron: '*/20 0-6,14-23 * * *'
   workflow_dispatch:
 
 permissions:
@@ -38,6 +41,11 @@ jobs:
           cp -R src _site/src
           node scripts/stamp.js _site "${GITHUB_SHA::12}"
           date -u +%Y-%m-%dT%H:%M:%SZ > _site/published.txt
+      - name: Score distributions
+        env:
+          GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
+        # Without the secret, or if GoatCounter is down, the curves just wait.
+        run: node scripts/scores.js > _site/src/scores.json || echo '{"days":{}}' > _site/src/scores.json
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

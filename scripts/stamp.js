@@ -28,7 +28,7 @@ for (const name of readdirSync(join(dir, 'src'))) {
   const file = join(dir, 'src', name);
   const js = readFileSync(file, 'utf8')
       .replace(/(from\s+')(\.\/[\w.-]+\.js)'/g, `$1$2${v}'`)
-      .replace(/fetch\('(src\/[\w.-]+\.json)'\)/g, `fetch('$1${v}')`);
+      .replace(/fetch\('(src\/[\w.-]+\.json)'/g, `fetch('$1${v}'`);
   writeFileSync(file, js);
 }
 console.log(`Stamped ${dir} with ${v}`);

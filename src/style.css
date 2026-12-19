@@ -575,6 +575,12 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .route-seg i { display: block; height: 100%; background: var(--ink-faint); }
 .route-seg.mine i { background: var(--gold); }
 .route-note { margin: 7px 0 0; font-size: 13px; color: var(--ink-soft); text-align: center; }
+.dist { margin-top: 12px; animation: fade-in var(--dur-ui) var(--ease-out); }
+.dist svg { display: block; width: 100%; height: 40px; }
+.dist-curve { fill: var(--gold-wash); stroke: var(--gold); stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.dist-you { stroke: var(--ink); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.dist-axis { display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: 8px; margin: 4px 0 0; font-size: 11px; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+.dist-note { font-size: 13px; color: var(--ink-soft); text-align: center; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; text-align: center; margin-top: 16px; }
 .stats b { display: block; font-size: 19px; font-variant-numeric: tabular-nums; }
 .stats span { font-size: 12px; color: var(--ink-faint); }

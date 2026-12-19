@@ -9,8 +9,8 @@
 import {readFileSync} from 'node:fs';
 
 import {Matcher} from '../src/match.js';
+import {allHits} from './goatcounter.js';
 
-const SITE = process.env.GOATCOUNTER_SITE || 'bearillion';
 const TOKEN = process.env.GOATCOUNTER_TOKEN;
 const days = Number(process.argv[2] || 30);
 if (!TOKEN) {
@@ -18,35 +18,12 @@ if (!TOKEN) {
   process.exit(1);
 }
 
-/**
- * Fetches every path's count for the window, following the "more" flag.
- * @return {!Promise<!Array<{path: string, path_id: number, count: number}>>}
- */
-async function allHits() {
-  const end = new Date();
-  end.setUTCMinutes(0, 0, 0);
-  const start = new Date(end.getTime() - days * 86400000);
-  const hits = [];
-  for (;;) {
-    const url = new URL(`https://${SITE}.goatcounter.com/api/v0/stats/hits`);
-    url.searchParams.set('start', start.toISOString());
-    url.searchParams.set('end', end.toISOString());
-    url.searchParams.set('limit', '100');
-    for (const h of hits) url.searchParams.append('exclude_paths', String(h.path_id));
-    const res = await fetch(url, {headers: {
-      'Authorization': `Bearer ${TOKEN}`, 'Content-Type': 'application/json'}});
-    if (!res.ok) throw new Error(`GoatCounter ${res.status}: ${await res.text()}`);
-    const body = await res.json();
-    hits.push(...body.hits);
-    if (!body.more || !body.hits.length) return hits;
-    // The API allows four requests a second.
-    await new Promise((r) => setTimeout(r, 300));
-  }
-}
-
 const {prompts} = JSON.parse(readFileSync('src/prompts.json', 'utf8'));
 const byId = new Map(prompts.map((p) => [p.id, {prompt: p, matcher: new Matcher(p.answers), misses: []}]));
-for (const hit of await allHits()) {
+const end = new Date();
+end.setUTCMinutes(0, 0, 0);
+end.setUTCHours(end.getUTCHours() + 1);
+for (const hit of await allHits(TOKEN, new Date(end.getTime() - days * 86400000), end)) {
   const [kind, id, ...rest] = hit.path.split('/');
   const entry = byId.get(id);
   if (kind !== 'miss' || !entry) continue;

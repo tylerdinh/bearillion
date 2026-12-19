@@ -16,6 +16,8 @@ import {Forest} from './forest.js';
 import {Matcher, normalize} from './match.js';
 
 const STORE_KEY = 'bearillion:v4';
+/** A perfect day: 100 points on each of the seven questions. */
+const MAX_POINTS = 700;
 const $ = (id) => document.getElementById(id);
 
 const el = {
@@ -439,6 +441,8 @@ function saveRun() {
   };
   if (state.mode === 'daily' && !store.data.days[state.dayNumber]) {
     store.data.days[state.dayNumber] = entry;
+    // Feeds the day's score curve (scripts/scores.js); sent once per day.
+    track(`score/${state.dayNumber}/${state.score}`, 'Daily score');
   } else if (state.mode === 'archive' && !store.data.archive[state.dayNumber]) {
     store.data.archive[state.dayNumber] = entry;
   }
@@ -530,10 +534,11 @@ function showResults() {
     </div>
     <div class="ticket-body">
       <div class="log">${rounds}</div>
-      <div class="route">
+      <div class="route" id="route">
         <div class="route-bar">${route}</div>
         <p class="route-note">${routeNote}</p>
       </div>
+      <div class="dist" id="dist" hidden></div>
       ${state.mode === 'daily' ? `<div class="stats">
         <div><b>${streak()}</b><span>Streak</span></div>
         <div><b>${book.played}</b><span>Played</span></div>
@@ -553,6 +558,53 @@ function showResults() {
   el.results.hidden = false;
   el.results.scrollTop = 0;
   startCountdown();
+  if (state.mode !== 'free') showDistribution(state.dayNumber, state.score);
+}
+
+/**
+ * Swaps the route bar for a curve of everyone's scores that day, with a
+ * marker at this score, once at least three people have played.
+ * @param {number} day
+ * @param {number} score In points.
+ */
+async function showDistribution(day, score) {
+  let counts;
+  try {
+    const res = await fetch('src/scores.json', {cache: 'no-cache'});
+    counts = (await res.json()).days[day];
+  } catch (e) {
+    return;
+  }
+  const scores = Object.entries(counts || {}).flatMap(([pts, n]) => Array(n).fill(Number(pts)));
+  const box = $('dist');
+  if (scores.length < 3 || !box || state.dayNumber !== day) return;
+
+  // A smoothed curve (Gaussian kernel density) over the 0–700 point range.
+  const n = scores.length;
+  const mean = scores.reduce((a, b) => a + b, 0) / n;
+  const sd = Math.sqrt(scores.reduce((a, b) => a + (b - mean) ** 2, 0) / n);
+  const h = Math.max(35, 1.06 * sd * n ** -0.2);
+  const W = 300;
+  const H = 40;
+  const samples = Array.from({length: 121}, (_, i) => {
+    const x = (i / 120) * MAX_POINTS;
+    return [x, scores.reduce((a, s) => a + Math.exp(-0.5 * ((x - s) / h) ** 2), 0)];
+  });
+  const top = Math.max(...samples.map(([, y]) => y));
+  const px = (x) => ((x / MAX_POINTS) * W).toFixed(1);
+  const py = (y) => (H - 1 - (y / top) * (H - 6)).toFixed(1);
+  const line = samples.map(([x, y]) => `${px(x)},${py(y)}`).join(' L');
+  const below = scores.filter((s) => s < score).length + scores.filter((s) => s === score).length / 2;
+  const pct = Math.round((below / n) * 100);
+  const when = day === today() ? 'today' : `on #${day}`;
+  box.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
+      <path class="dist-curve" d="M0,${H - 1} L${line} L${W},${H - 1} Z"></path>
+      <line class="dist-you" x1="${px(score)}" x2="${px(score)}" y1="2" y2="${H - 1}"></line>
+    </svg>
+    <p class="dist-axis"><span>0 m</span><span class="dist-note">Farther than ${pct}% of ${n} players ${when}</span><span>${metres(MAX_POINTS)}</span></p>`;
+  $('route').hidden = true;
+  box.hidden = false;
 }
 
 /**
