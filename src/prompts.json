@@ -3383,7 +3383,18 @@
     "https://andrewdmartin.washu.edu/biography/",
     "https://endowment.wustl.edu/people/andrew-d-martin-phd-98-ex-officio/",
     "https://washubears.com/sports/baseball/roster/anthony-gross/6124",
-    "https://www.instagram.com/anthonygross_/"
+    "https://www.instagram.com/anthonygross_/",
+    "https://www.studlife.com/scene/2021/03/17/yes-wu-junior-jordan-nagai-played-russell-in-disney-pixars-up-and-no-he-doesnt-mind-talking-about-it",
+    "https://source.washu.edu/?p=482320",
+    "https://source.washu.edu/?p=698837",
+    "https://artsci.washu.edu/node/27157",
+    "https://source.washu.edu/2021/11/lembke-launches-a-movement-to-help-teens-overwhelmed-by-social-media/",
+    "https://source.washu.edu/2022/03/senior-zach-wurtenberger-to-appear-on-survivor/",
+    "https://tvline.com/2022/03/10/survivor-season-42-episode-1-zach-wurtenberger-eliminated-interview",
+    "https://students.washu.edu/?p=5772",
+    "https://www.abc15.com/entertainment/events/arizonas-laveen-contestant-competes-on-american-idol-hear-her-story",
+    "https://www.studlife.com/scene/2025/04/04/behind-the-screens-washus-student-influencers-share-their-stories",
+    "https://www.studlife.com/sports/sports-feature/2023/08/13/former-washu-football-player-signs-with-the-seahawks"
    ],
    "answers": [
     {
@@ -3827,7 +3838,65 @@
      "aliases": [
       "Gross"
      ],
+     "tier": "junior"
+    },
+    {
+     "name": "Jordan Nagai",
+     "aliases": [
+      "Nagai"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "V. E. Schwab",
+     "aliases": [
+      "VE Schwab",
+      "Victoria Schwab",
+      "Schwab"
+     ],
      "tier": "senior"
+    },
+    {
+     "name": "Emma Lembke",
+     "aliases": [
+      "Lembke"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Zach Wurtenberger",
+     "aliases": [
+      "Wurtenberger"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kitti Taye",
+     "aliases": [
+      "Kidist Taye",
+      "Taye"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Caroline Byron",
+     "aliases": [
+      "Byron"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Andrew Whitaker",
+     "aliases": [
+      "Whit Whitaker",
+      "Whitaker"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sarah Adam",
+     "aliases": [],
+     "tier": "supersenior"
     }
    ]
   },
