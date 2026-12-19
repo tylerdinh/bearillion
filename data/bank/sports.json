@@ -3,46 +3,89 @@
   {
    "name": "Basketball",
    "aliases": [
-    "hoops"
+    "hoops",
+    "club basketball"
    ],
    "questions": {
-    "sports": "freshman"
-   }
+    "sports": "freshman",
+    "allsports": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Soccer",
-   "aliases": [],
+   "aliases": [
+    "club soccer"
+   ],
    "questions": {
-    "sports": "freshman"
-   }
+    "sports": "freshman",
+    "allsports": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Football",
    "aliases": [],
    "questions": {
-    "sports": "freshman"
-   }
+    "sports": "freshman",
+    "allsports": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/"
+   ]
   },
   {
    "name": "Volleyball",
-   "aliases": [],
+   "aliases": [
+    "club volleyball"
+   ],
    "questions": {
-    "sports": "sophomore"
-   }
+    "sports": "sophomore",
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Tennis",
-   "aliases": [],
+   "aliases": [
+    "club tennis"
+   ],
    "questions": {
-    "sports": "sophomore"
-   }
+    "sports": "sophomore",
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Baseball",
-   "aliases": [],
+   "aliases": [
+    "club baseball"
+   ],
    "questions": {
-    "sports": "junior"
-   }
+    "sports": "junior",
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Swimming & Diving",
@@ -50,11 +93,18 @@
     "swimming",
     "swim",
     "diving",
-    "swim and dive"
+    "swim and dive",
+    "club swim"
    ],
    "questions": {
-    "sports": "junior"
-   }
+    "sports": "junior",
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Track & Field",
@@ -65,15 +115,27 @@
     "outdoor track"
    ],
    "questions": {
-    "sports": "junior"
-   }
+    "sports": "junior",
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/"
+   ]
   },
   {
    "name": "Softball",
-   "aliases": [],
+   "aliases": [
+    "club softball"
+   ],
    "questions": {
-    "sports": "senior"
-   }
+    "sports": "senior",
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Cross Country",
@@ -82,17 +144,28 @@
     "crosscountry"
    ],
    "questions": {
-    "sports": "supersenior"
-   }
+    "sports": "supersenior",
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/"
+   ]
   },
   {
    "name": "Golf",
    "aliases": [
-    "women's golf"
+    "women's golf",
+    "club golf"
    ],
    "questions": {
-    "sports": "bearillion"
-   }
+    "sports": "bearillion",
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "University of Chicago",
@@ -173,6 +246,434 @@
    "questions": {
     "uaa": "bearillion"
    }
+  },
+  {
+   "name": "Ultimate Frisbee",
+   "aliases": [
+    "ultimate",
+    "frisbee",
+    "contra",
+    "wuwu",
+    "club ultimate"
+   ],
+   "questions": {
+    "allsports": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports",
+    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx"
+   ]
+  },
+  {
+   "name": "Rowing",
+   "aliases": [
+    "crew"
+   ],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Rock Climbing",
+   "aliases": [
+    "climbing",
+    "bouldering"
+   ],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Ice Hockey",
+   "aliases": [
+    "hockey"
+   ],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Lacrosse",
+   "aliases": [
+    "lax"
+   ],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Pickleball",
+   "aliases": [],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Running",
+   "aliases": [
+    "running club"
+   ],
+   "questions": {
+    "allsports": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Squash",
+   "aliases": [
+    "club squash"
+   ],
+   "questions": {
+    "allsports": "bearillion"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals"
+   ]
+  },
+  {
+   "name": "Rugby",
+   "aliases": [
+    "club rugby"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Water Polo",
+   "aliases": [
+    "polo"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Fencing",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Equestrian",
+   "aliases": [
+    "horseback riding",
+    "riding",
+    "horse riding"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Sailing",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Esports",
+   "aliases": [
+    "e-sports",
+    "gaming",
+    "video games"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Field Hockey",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Gymnastics",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx"
+   ]
+  },
+  {
+   "name": "Figure Skating",
+   "aliases": [
+    "skating",
+    "ice skating"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports"
+   ]
+  },
+  {
+   "name": "Table Tennis",
+   "aliases": [
+    "ping pong",
+    "pingpong"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx"
+   ]
+  },
+  {
+   "name": "Badminton",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Archery",
+   "aliases": [],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Skiing",
+   "aliases": [
+    "ski",
+    "ski club"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Roundnet",
+   "aliases": [
+    "spikeball"
+   ],
+   "questions": {
+    "allsports": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Brazilian Jiu-Jitsu",
+   "aliases": [
+    "jiu jitsu",
+    "jiujitsu",
+    "bjj"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Taekwondo",
+   "aliases": [
+    "tae kwon do",
+    "tkd"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Powerlifting",
+   "aliases": [
+    "weightlifting",
+    "lifting"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Triathlon",
+   "aliases": [
+    "tri"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Wrestling",
+   "aliases": [
+    "club wrestling"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Cricket",
+   "aliases": [],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Bowling",
+   "aliases": [],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Curling",
+   "aliases": [],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Kendo",
+   "aliases": [],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Karate",
+   "aliases": [
+    "kenpo",
+    "kenpo karate"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Belegarth",
+   "aliases": [
+    "medieval combat"
+   ],
+   "questions": {
+    "allsports": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
   }
  ]
 }

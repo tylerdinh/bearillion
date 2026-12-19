@@ -1061,11 +1061,18 @@
    "name": "DUC",
    "aliases": [
     "DUC Dining",
-    "Danforth University Center"
+    "Danforth University Center",
+    "duck"
    ],
    "questions": {
-    "dining": "freshman"
-   }
+    "dining": "freshman",
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
   },
   {
    "name": "Village House Dining",
@@ -1647,15 +1654,23 @@
     "Hitzeman Hurd Myers"
    ],
    "questions": {
-    "communities": "junior"
-   }
+    "communities": "junior",
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/hitzeman-hall/"
+   ]
   },
   {
    "name": "JKL",
    "aliases": [],
    "questions": {
-    "communities": "junior"
-   }
+    "communities": "junior",
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/dauten-hall/"
+   ]
   },
   {
    "name": "Thomas Eliot",
@@ -1686,8 +1701,13 @@
     "Walk In Lay Down"
    ],
    "questions": {
-    "traditions": "freshman"
-   }
+    "traditions": "freshman",
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
   },
   {
    "name": "Thurtene Carnival",
@@ -1715,15 +1735,23 @@
     "Lunar New Year"
    ],
    "questions": {
-    "traditions": "sophomore"
-   }
+    "traditions": "sophomore",
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Black Anthology",
    "aliases": [],
    "questions": {
-    "traditions": "sophomore"
-   }
+    "traditions": "sophomore",
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
   },
   {
    "name": "Carnaval",
@@ -2010,7 +2038,8 @@
    ],
    "questions": {
     "acappella": "bearillion",
-    "performing": "sophomore"
+    "performing": "sophomore",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2022,7 +2051,8 @@
    ],
    "questions": {
     "acappella": "sophomore",
-    "performing": "sophomore"
+    "performing": "sophomore",
+    "studentorgs": "junior"
    }
   },
   {
@@ -2032,7 +2062,8 @@
    ],
    "questions": {
     "acappella": "sophomore",
-    "performing": "sophomore"
+    "performing": "sophomore",
+    "studentorgs": "junior"
    }
   },
   {
@@ -2042,7 +2073,8 @@
    ],
    "questions": {
     "acappella": "sophomore",
-    "performing": "sophomore"
+    "performing": "sophomore",
+    "studentorgs": "junior"
    }
   },
   {
@@ -2052,7 +2084,8 @@
    ],
    "questions": {
     "acappella": "junior",
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2064,7 +2097,8 @@
    ],
    "questions": {
     "acappella": "junior",
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2074,7 +2108,8 @@
    ],
    "questions": {
     "acappella": "junior",
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2084,7 +2119,8 @@
    ],
    "questions": {
     "acappella": "junior",
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2096,7 +2132,8 @@
    ],
    "questions": {
     "acappella": "junior",
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2107,7 +2144,8 @@
    ],
    "questions": {
     "acappella": "senior",
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2117,7 +2155,8 @@
    ],
    "questions": {
     "acappella": "senior",
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2127,7 +2166,8 @@
    ],
    "questions": {
     "acappella": "senior",
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2137,14 +2177,16 @@
    ],
    "questions": {
     "acappella": "senior",
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
    "name": "Thyrsus",
    "aliases": [],
    "questions": {
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2154,7 +2196,8 @@
     "Cast n Crew"
    ],
    "questions": {
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2164,7 +2207,8 @@
     "All Student Theater"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2173,7 +2217,8 @@
     "KOC"
    ],
    "questions": {
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2182,14 +2227,16 @@
     "KARL"
    ],
    "questions": {
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
    "name": "SPISH",
    "aliases": [],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2199,7 +2246,8 @@
     "Mamas Pot Roast"
    ],
    "questions": {
-    "performing": "bearillion"
+    "performing": "bearillion",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2209,7 +2257,8 @@
     "Hip Hop Union"
    ],
    "questions": {
-    "performing": "junior"
+    "performing": "junior",
+    "studentorgs": "senior"
    }
   },
   {
@@ -2218,7 +2267,8 @@
     "Dance Collective"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2227,7 +2277,8 @@
     "Sauce"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2236,7 +2287,8 @@
     "Fuego"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2245,7 +2297,8 @@
     "Cypher"
    ],
    "questions": {
-    "performing": "supersenior"
+    "performing": "supersenior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2254,7 +2307,8 @@
     "Raas"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2263,7 +2317,8 @@
     "Garba"
    ],
    "questions": {
-    "performing": "supersenior"
+    "performing": "supersenior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2272,7 +2327,8 @@
     "Bhangra"
    ],
    "questions": {
-    "performing": "senior"
+    "performing": "senior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2281,7 +2337,8 @@
     "Classi"
    ],
    "questions": {
-    "performing": "supersenior"
+    "performing": "supersenior",
+    "studentorgs": "supersenior"
    }
   },
   {
@@ -2290,8 +2347,1821 @@
     "WU Slam"
    ],
    "questions": {
-    "performing": "supersenior"
+    "performing": "supersenior",
+    "studentorgs": "supersenior"
    }
+  },
+  {
+   "name": "BD",
+   "aliases": [
+    "Bear's Den",
+    "Bears Den"
+   ],
+   "questions": {
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "WUSTL",
+   "aliases": [
+    "Washington University in St. Louis",
+    "WashU",
+    "Wash U"
+   ],
+   "questions": {
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "South 40",
+   "aliases": [
+    "the 40",
+    "S40"
+   ],
+   "questions": {
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "SU",
+   "aliases": [
+    "Student Union"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "StudLife",
+   "aliases": [
+    "Student Life",
+    "Stud Life"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "Swamp",
+   "aliases": [
+    "the Swamp"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "Paws",
+   "aliases": [
+    "Paws & Go",
+    "Paws and Go"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "RA",
+   "aliases": [
+    "Resident Advisor",
+    "Residential Advisor"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "UmZee",
+   "aliases": [
+    "Umrath & Zetcher",
+    "Umrath and Zetcher"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://reslife.washu.edu/umrath-house/"
+   ]
+  },
+  {
+   "name": "Pudd",
+   "aliases": [
+    "Park Mudd",
+    "Park & Mudd"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://reslife.washu.edu/park-house/"
+   ]
+  },
+  {
+   "name": "WGE",
+   "aliases": [
+    "William Greenleaf Eliot",
+    "wig-ee",
+    "wigee"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://reslife.washu.edu/danforth-house/"
+   ]
+  },
+  {
+   "name": "LNYF",
+   "aliases": [
+    "Lunar New Year Festival"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "Tisch",
+   "aliases": [
+    "Tisch Commons"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "Berg",
+   "aliases": [
+    "Cafe Bergson",
+    "Bergson"
+   ],
+   "questions": {
+    "acronyms": "bearillion"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "Sumers",
+   "aliases": [
+    "Sumers Recreation Center",
+    "AC",
+    "Athletic Center",
+    "Rec Center"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "CS40",
+   "aliases": [
+    "Congress of the South 40"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "SPB",
+   "aliases": [
+    "Social Programming Board"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/news/2026/04/23/su-fy27-budget-increases-overall-student-group-funding-cuts-major-programming"
+   ]
+  },
+  {
+   "name": "WUPD",
+   "aliases": [
+    "Washington University Police Department",
+    "WashU Police"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/news/2026/09/30/wupd-escorts-trespassing-individual-off-danforth-campus"
+   ]
+  },
+  {
+   "name": "PLTL",
+   "aliases": [
+    "Peer-Led Team Learning",
+    "Peer Led Team Learning"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "WUSA",
+   "aliases": [
+    "WashU Student Associate",
+    "Washington University Student Associate"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "LK",
+   "aliases": [
+    "Liggett & Koenig",
+    "Liggett Koenig"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/koenig-house/"
+   ]
+  },
+  {
+   "name": "LeeBeau",
+   "aliases": [
+    "Lee & Beaumont",
+    "Lee Beaumont"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/lee-hall/"
+   ]
+  },
+  {
+   "name": "DarNem",
+   "aliases": [
+    "Dardick & Nemerov",
+    "Dardick Nemerov"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/dardick-house/"
+   ]
+  },
+  {
+   "name": "ResLife",
+   "aliases": [
+    "Residential Life"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/"
+   ]
+  },
+  {
+   "name": "ArtSci",
+   "aliases": [
+    "Arts & Sciences",
+    "Arts and Sciences"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/news/2026/11/19/133725"
+   ]
+  },
+  {
+   "name": "Habif",
+   "aliases": [
+    "Habif Health and Wellness Center",
+    "SHC",
+    "Student Health Center"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://studenthealthcenter.washu.edu/",
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "UAA",
+   "aliases": [
+    "University Athletic Association",
+    "nerdy nine"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "EST",
+   "aliases": [
+    "Emergency Support Team"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "CCPS",
+   "aliases": [
+    "Center for Counseling & Psychological Services",
+    "Center for Counseling and Psychological Services"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "CDI",
+   "aliases": [
+    "Center for Diversity & Inclusion",
+    "Center for Diversity and Inclusion"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "RSVP",
+   "aliases": [
+    "Relationship & Sexual Violence Prevention Center",
+    "RSVP Center"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "SARAH",
+   "aliases": [
+    "Sexual Assault & Rape Anonymous Helpline",
+    "Sexual Assault and Rape Anonymous Helpline"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "FYP",
+   "aliases": [
+    "First-Year Programs",
+    "First Year Programs"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "RPM",
+   "aliases": [
+    "Residential Peer Mentoring"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "RCD",
+   "aliases": [
+    "Residential Community Director",
+    "Residential College Director"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "WUGO",
+   "aliases": [
+    "Washington University Group Organizer",
+    "Presence"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+   ]
+  },
+  {
+   "name": "FOF",
+   "aliases": [
+    "Francis Olympic Field",
+    "Francis Field"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "IM",
+   "aliases": [
+    "Intramural Sports",
+    "intramurals",
+    "IMs"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "PNP",
+   "aliases": [
+    "Philosophy-Neuroscience-Psychology",
+    "Philosophy Neuroscience Psychology"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://pnp.washu.edu/"
+   ]
+  },
+  {
+   "name": "CCE",
+   "aliases": [
+    "Center for Career Engagement"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "The 560",
+   "aliases": [
+    "560",
+    "560 Music Center",
+    "560 Music Building"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://www.studlife.com/scene/2018/02/18/your-favorite-obscure-and-ridiculous-acronym-for-something-at-wash-u"
+   ]
+  },
+  {
+   "name": "WBW",
+   "aliases": [
+    "Well-being Wednesdays",
+    "Wellbeing Wednesdays"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "FH",
+   "aliases": [
+    "Field House"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "TFC",
+   "aliases": [
+    "Taylor Family Center"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "OISE",
+   "aliases": [
+    "Office for International Student Engagement"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "ORSEL",
+   "aliases": [
+    "Office for Religious, Spiritual & Ethical Life"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "LIVE",
+   "aliases": [
+    "Leaders in Interpersonal Violence Education"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "SBM",
+   "aliases": [
+    "Stand By Me"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "OSCCS",
+   "aliases": [
+    "Office of Student Conduct & Community Standards"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "Student Union",
+   "aliases": [
+    "SU"
+   ],
+   "questions": {
+    "studentorgs": "freshman"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "Student Life",
+   "aliases": [
+    "StudLife",
+    "Stud Life"
+   ],
+   "questions": {
+    "studentorgs": "freshman"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://source.washu.edu/2026/09/above-the-fold/"
+   ]
+  },
+  {
+   "name": "KWUR",
+   "aliases": [
+    "KWUR 90.3",
+    "KWUR 90.3 FM"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://source.washu.edu/2026/03/whats-the-frequency-kwur/"
+   ]
+  },
+  {
+   "name": "Social Programming Board",
+   "aliases": [
+    "SPB"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/news/2026/04/23/su-fy27-budget-increases-overall-student-group-funding-cuts-major-programming"
+   ]
+  },
+  {
+   "name": "ThurtenE",
+   "aliases": [
+    "Thurtene",
+    "ThurtenE Junior Honorary",
+    "Thurtene Honorary"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Congress of the South 40",
+   "aliases": [
+    "CS40"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "Campus Y",
+   "aliases": [
+    "the Y"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Ashoka",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Association of Latin American Students",
+   "aliases": [
+    "ALAS"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Association of Black Students",
+   "aliases": [
+    "ABS",
+    "Black Student Union",
+    "BSU"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Hillel",
+   "aliases": [
+    "WashU Hillel",
+    "Hillel Leadership Council",
+    "HLC"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Chabad",
+   "aliases": [
+    "Chabad Board",
+    "Chabad House"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Emergency Support Team",
+   "aliases": [
+    "EST"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+   ]
+  },
+  {
+   "name": "Uncle Joe's",
+   "aliases": [
+    "Uncle Joe's Peer Counseling",
+    "Uncle Joes"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Burning Kumquat",
+   "aliases": [
+    "BK",
+    "the Kumquat"
+   ],
+   "questions": {
+    "studentorgs": "bearillion"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/news/2026/04/30/new-housing-project-to-close-the-current-burning-kumquat-garden"
+   ]
+  },
+  {
+   "name": "Ursa's Nite Life",
+   "aliases": [
+    "Ursa's Night Life",
+    "Ursas Nite Life"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Chinese Student Association",
+   "aliases": [
+    "CSA"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Korean Students Association",
+   "aliases": [
+    "KSA",
+    "Korean Student Association"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Vietnamese Student Association",
+   "aliases": [
+    "VSA"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "African Students Association",
+   "aliases": [
+    "ASA",
+    "African Student Association"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Asian American Association",
+   "aliases": [
+    "AAA"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+   ]
+  },
+  {
+   "name": "WashU Carnaval",
+   "aliases": [
+    "Carnaval"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Muslim Student Association",
+   "aliases": [
+    "MSA"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Pre-Med Society",
+   "aliases": [
+    "Premed Society"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Outing Club",
+   "aliases": [
+    "WUOC"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Asian Multicultural Collective",
+   "aliases": [
+    "Asian Multicultural Council",
+    "Asian Multicultural Organization",
+    "AMC"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+   ]
+  },
+  {
+   "name": "Caribbean American Student Association",
+   "aliases": [
+    "CASA"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Philippine United Student Organization",
+   "aliases": [
+    "PUSO"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Jewish Student Association",
+   "aliases": [
+    "JSA"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Catholic Student Union",
+   "aliases": [
+    "CSU"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Pride Alliance",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "QuestBridge Scholars Network",
+   "aliases": [
+    "QuestBridge"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "International Relations Council",
+   "aliases": [
+    "IRC",
+    "WUIRC",
+    "Model UN",
+    "MUN"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Debate Team",
+   "aliases": [
+    "WashU Debate",
+    "Debate"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Mock Trial",
+   "aliases": [
+    "WU Mock Trial"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Society of Women Engineers",
+   "aliases": [
+    "SWE"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Engineers Without Borders",
+   "aliases": [
+    "EWB"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Habitat for Humanity",
+   "aliases": [
+    "Habitat"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Phi Omega",
+   "aliases": [
+    "APO"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Kesem",
+   "aliases": [
+    "Camp Kesem"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Ski Club",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Active Minds",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Armour Magazine",
+   "aliases": [
+    "Armour"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "WU Political Review",
+   "aliases": [
+    "WUPR",
+    "Political Review"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "WUTV",
+   "aliases": [
+    "WashU TV"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "College Democrats",
+   "aliases": [
+    "College Dems"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Kappa Psi",
+   "aliases": [
+    "AKPsi"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Interfraternity Council",
+   "aliases": [
+    "IFC"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Women's Panhellenic Association",
+   "aliases": [
+    "Panhel",
+    "Panhellenic"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Epsilon Pi",
+   "aliases": [
+    "AEPi"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Lock & Chain",
+   "aliases": [
+    "Lock and Chain"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Minority Association of Premedical Students",
+   "aliases": [
+    "MAPS"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Japanese Student Organization",
+   "aliases": [
+    "JSO"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Middle Eastern and North African Association",
+   "aliases": [
+    "MENA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Taiwanese Students Organization",
+   "aliases": [
+    "TSO"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Hindu Students' Association",
+   "aliases": [
+    "HSA",
+    "Hindu Students Association"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Asian Christian Fellowship",
+   "aliases": [
+    "ACF"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Reformed University Fellowship",
+   "aliases": [
+    "RUF"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Quiz Bowl",
+   "aliases": [
+    "WashU Quiz Bowl"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "WashU Racing",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "WURocketry",
+   "aliases": [
+    "Rocketry",
+    "WU Rocketry"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Design-Build-Fly",
+   "aliases": [
+    "DBF",
+    "WU Design-Build-Fly"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Hack WashU",
+   "aliases": [
+    "HackWashU"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Robotics Club",
+   "aliases": [
+    "WashU Robotics"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Chess Club",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Poker Club",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Pottery Paws",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "CARD/BOARD",
+   "aliases": [
+    "Cardboard",
+    "Board game club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Natural 20",
+   "aliases": [
+    "Nat 20"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "TAMID",
+   "aliases": [
+    "TAMID Group"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Delta Sigma Pi",
+   "aliases": [
+    "DSP",
+    "DSig"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Circle K",
+   "aliases": [
+    "Circle K International"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Relay For Life",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Best Buddies",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Partners in East St. Louis",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Books and Basketball",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "WU Children's Project",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Sigma Chi",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Beta Theta Pi",
+   "aliases": [
+    "Beta"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Sigma Nu",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Sigma Phi Epsilon",
+   "aliases": [
+    "SigEp",
+    "Sig Ep"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Tau Kappa Epsilon",
+   "aliases": [
+    "TKE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Theta Xi",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Zeta Beta Tau",
+   "aliases": [
+    "ZBT"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Sigma Alpha Epsilon",
+   "aliases": [
+    "SAE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Chi Omega",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Kappa Kappa Gamma",
+   "aliases": [
+    "KKG"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Kappa Delta",
+   "aliases": [
+    "KD"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Phi",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Gamma Phi Beta",
+   "aliases": [
+    "Gamma Phi"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Epsilon Phi",
+   "aliases": [
+    "AEPhi"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Psi Lambda",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Kappa Alpha",
+   "aliases": [
+    "AKA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Alpha Phi Alpha",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Delta Sigma Theta",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Zeta Phi Beta",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Phi Beta Sigma",
+   "aliases": [],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/"
+   ]
   }
  ]
 }

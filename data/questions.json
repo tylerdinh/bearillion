@@ -581,6 +581,50 @@
     "https://www.studlife.com/scene/2026/11/12/classic-dances-new-twists-diwali-2026",
     "https://acac.wustl.edu/groups/"
    ]
+  },
+  {
+   "id": "allsports",
+   "prompt": "Name a sport played at WashU, varsity or club.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://washubears.com/",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/category/sports/club-sports-sports",
+    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx",
+    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals"
+   ]
+  },
+  {
+   "id": "acronyms",
+   "prompt": "Name a WashU acronym or nickname students use.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://reslife.washu.edu/umrath-house/",
+    "https://reslife.washu.edu/park-house/",
+    "https://reslife.washu.edu/danforth-house/",
+    "https://reslife.washu.edu/koenig-house/",
+    "https://reslife.washu.edu/lee-hall/",
+    "https://reslife.washu.edu/dardick-house/",
+    "https://reslife.washu.edu/hitzeman-hall/",
+    "https://reslife.washu.edu/dauten-hall/",
+    "https://studenthealthcenter.washu.edu/",
+    "https://pnp.washu.edu/"
+   ]
+  },
+  {
+   "id": "studentorgs",
+   "prompt": "Name a WashU student organization.",
+   "checked": "2026-12-18",
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+   ]
   }
  ]
 }
