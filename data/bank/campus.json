@@ -1,0 +1,2297 @@
+{
+ "entries": [
+  {
+   "name": "Brookings Quadrangle",
+   "aliases": [
+    "brookings quad",
+    "the quad",
+    "quad"
+   ],
+   "questions": {
+    "outdoor": "freshman"
+   }
+  },
+  {
+   "name": "Mudd Field",
+   "aliases": [
+    "mudd"
+   ],
+   "questions": {
+    "outdoor": "freshman"
+   }
+  },
+  {
+   "name": "The Swamp",
+   "aliases": [
+    "swamp"
+   ],
+   "questions": {
+    "outdoor": "sophomore"
+   }
+  },
+  {
+   "name": "The Underpass",
+   "aliases": [
+    "underpass"
+   ],
+   "questions": {
+    "outdoor": "junior"
+   }
+  },
+  {
+   "name": "Bowles Plaza",
+   "aliases": [
+    "bowles"
+   ],
+   "questions": {
+    "outdoor": "junior"
+   }
+  },
+  {
+   "name": "Tisch Park",
+   "aliases": [
+    "ann and andrew tisch park",
+    "Tisch",
+    "East End",
+    "Fountain Plaza",
+    "Central Green"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   }
+  },
+  {
+   "name": "Beaumont Pavilion",
+   "aliases": [
+    "beaumont"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   }
+  },
+  {
+   "name": "Florence Steinberg Weil Sculpture Garden",
+   "aliases": [
+    "sculpture garden"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Olympian Way",
+   "aliases": [],
+   "questions": {
+    "outdoor": "bearillion"
+   }
+  },
+  {
+   "name": "Jill's Courtyard",
+   "aliases": [
+    "McMillan Courtyard",
+    "McMillan Hall courtyard"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   }
+  },
+  {
+   "name": "WashU Arboretum",
+   "aliases": [
+    "the arboretum",
+    "arboretum"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Edison Family Courtyard",
+   "aliases": [
+    "Edison courtyard"
+   ],
+   "questions": {
+    "outdoor": "junior"
+   }
+  },
+  {
+   "name": "Huston Smith Meditation Garden",
+   "aliases": [
+    "meditation garden"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Francis Olympic Field",
+   "aliases": [
+    "Francis Field"
+   ],
+   "questions": {
+    "outdoor": "sophomore",
+    "buildings": "sophomore"
+   }
+  },
+  {
+   "name": "Bushyhead Track",
+   "aliases": [
+    "James Butler Bushyhead Track"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Women's Building Lawn",
+   "aliases": [],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Nussbaum Plaza",
+   "aliases": [],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Elizabeth Danforth Butterfly Garden",
+   "aliases": [
+    "butterfly garden",
+    "Ibby Danforth Butterfly Garden"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Welcome Court",
+   "aliases": [
+    "Sumers Welcome Court"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Rudolph Courtyard",
+   "aliases": [],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Bird, Rain and Buder Gathering Gardens",
+   "aliases": [
+    "Buder garden"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "The Spine",
+   "aliases": [
+    "Spine"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   }
+  },
+  {
+   "name": "Bear's Den courtyard",
+   "aliases": [
+    "BD courtyard"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   }
+  },
+  {
+   "name": "Clocktower",
+   "aliases": [
+    "South 40 clocktower",
+    "clock tower"
+   ],
+   "questions": {
+    "outdoor": "junior"
+   }
+  },
+  {
+   "name": "Ackert Walkway",
+   "aliases": [],
+   "questions": {
+    "outdoor": "supersenior"
+   }
+  },
+  {
+   "name": "Brookings Hall",
+   "aliases": [
+    "Brookings"
+   ],
+   "questions": {
+    "buildings": "freshman"
+   }
+  },
+  {
+   "name": "Danforth University Center",
+   "aliases": [
+    "the DUC",
+    "DUC"
+   ],
+   "questions": {
+    "buildings": "freshman"
+   }
+  },
+  {
+   "name": "Olin Library",
+   "aliases": [
+    "Olin",
+    "Olin Lib"
+   ],
+   "questions": {
+    "buildings": "freshman"
+   }
+  },
+  {
+   "name": "Graham Chapel",
+   "aliases": [],
+   "questions": {
+    "buildings": "bearillion"
+   }
+  },
+  {
+   "name": "Mallinckrodt Center",
+   "aliases": [
+    "Mallinckrodt",
+    "Mallinckrodt Student Center"
+   ],
+   "questions": {
+    "buildings": "sophomore"
+   }
+  },
+  {
+   "name": "Sumers Recreation Center",
+   "aliases": [
+    "Sumers",
+    "the Rec",
+    "Sumers Rec",
+    "Gary M. Sumers Recreation Center"
+   ],
+   "questions": {
+    "buildings": "sophomore"
+   }
+  },
+  {
+   "name": "Zetcher House",
+   "aliases": [
+    "Zetcher",
+    "South 40 House",
+    "Bear's Den",
+    "BD"
+   ],
+   "questions": {
+    "buildings": "sophomore"
+   }
+  },
+  {
+   "name": "Seigle Hall",
+   "aliases": [
+    "Seigle"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Simon Hall",
+   "aliases": [
+    "Simon"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Knight Hall",
+   "aliases": [
+    "Knight"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Bauer Hall",
+   "aliases": [
+    "Bauer"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "McKelvey Hall",
+   "aliases": [
+    "McKelvey"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Jubel Hall",
+   "aliases": [
+    "Jubel"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Weil Hall",
+   "aliases": [
+    "Weil"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Hillman Hall",
+   "aliases": [
+    "Hillman"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Eads Hall",
+   "aliases": [
+    "Eads"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Cupples Hall",
+   "aliases": [
+    "Cupples",
+    "Cupples I",
+    "Cupples II",
+    "Cupples 1",
+    "Cupples 2",
+    "Cupples I Hall",
+    "Cupples II Hall"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Wrighton Hall",
+   "aliases": [
+    "Wrighton",
+    "Lab Sciences",
+    "Laboratory Sciences Building"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Kemper Art Museum",
+   "aliases": [
+    "Kemper",
+    "Mildred Lane Kemper",
+    "Mildred Lane Kemper Art Museum"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Holmes Lounge",
+   "aliases": [
+    "Holmes"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "Athletic Complex",
+   "aliases": [
+    "the AC",
+    "Francis Gym"
+   ],
+   "questions": {
+    "buildings": "junior"
+   }
+  },
+  {
+   "name": "January Hall",
+   "aliases": [
+    "January"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Rebstock Hall",
+   "aliases": [
+    "Rebstock"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Louderman Hall",
+   "aliases": [
+    "Louderman"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "McDonnell Hall",
+   "aliases": [
+    "McDonnell"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Somers Family Hall",
+   "aliases": [
+    "psych building"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Lopata Hall",
+   "aliases": [
+    "Lopata"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Jolley Hall",
+   "aliases": [
+    "Jolley"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Urbauer Hall",
+   "aliases": [
+    "Urbauer"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Whitaker Hall",
+   "aliases": [
+    "Whitaker"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Green Hall",
+   "aliases": [
+    "Preston M. Green Hall"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Brown Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Busch Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Ridgley Hall",
+   "aliases": [
+    "Ridgley"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Bixby Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Givens Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Steinberg Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Walker Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Sumers Welcome Center",
+   "aliases": [
+    "Welcome Center"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Schnuck Pavilion",
+   "aliases": [
+    "Schnuck"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Anheuser-Busch Hall",
+   "aliases": [
+    "AB Hall",
+    "the law school"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Edison Theatre",
+   "aliases": [
+    "Edison"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Risa Commons",
+   "aliases": [
+    "Risa Zwerling Wrighton Commons",
+    "College Hall"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Village House",
+   "aliases": [
+    "the Village"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Village East",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Millbrook Apartments",
+   "aliases": [
+    "Millbrook",
+    "Millbrook 1",
+    "Millbrook One",
+    "Millbrook Apartment 1",
+    "Millbrook 2",
+    "Millbrook Two",
+    "Millbrook Apartment 2",
+    "Millbrook 3",
+    "Millbrook Three",
+    "Millbrook Apartment 3",
+    "Millbrook 4",
+    "Millbrook Four",
+    "Millbrook Apartment 4"
+   ],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Lopata House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Hamsini House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "University Drive Apartments",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Beaumont House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Danforth House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Dardick House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Dauten House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Eliot House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Gregg House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Hitzeman House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Hurd House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Koenig House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Lee House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Lien House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Liggett House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Mudd House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Myers House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Nemerov House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Park House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Rutledge House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Shanedling House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Shepley House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Umrath House",
+   "aliases": [
+    "Umrath"
+   ],
+   "questions": {
+    "buildings": "senior",
+    "halls": "sophomore"
+   }
+  },
+  {
+   "name": "Wheeler House",
+   "aliases": [],
+   "questions": {
+    "buildings": "senior"
+   }
+  },
+  {
+   "name": "Duncker Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Umrath Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Women's Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Tao Tennis Center",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "East End Garage",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Life Sciences Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Rudolph Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Compton Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Crow Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Wilson Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Bryan Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Sever Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Goldfarb Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "McMillan Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Music Classroom Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Gaylord Music Library",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Alumni House",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Stix House",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Harbison House",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Whittemore House",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Academy Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Millbrook Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Bayer Laboratory",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Busch Laboratory",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "McMillen Laboratory",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Radiochemistry Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Cyclotron Building",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Power Plant",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Beaumont Pavilion",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Blewett Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Tietjens Hall",
+   "aliases": [],
+   "questions": {
+    "buildings": "supersenior"
+   }
+  },
+  {
+   "name": "Bear's Den",
+   "aliases": [
+    "BD",
+    "Bears Den",
+    "The Bear's Den"
+   ],
+   "questions": {
+    "dining": "freshman"
+   }
+  },
+  {
+   "name": "DUC",
+   "aliases": [
+    "DUC Dining",
+    "Danforth University Center"
+   ],
+   "questions": {
+    "dining": "freshman"
+   }
+  },
+  {
+   "name": "Village House Dining",
+   "aliases": [
+    "The Village",
+    "Village House",
+    "Village Cafe"
+   ],
+   "questions": {
+    "dining": "sophomore"
+   }
+  },
+  {
+   "name": "Ibby's Bistro",
+   "aliases": [
+    "Ibby's"
+   ],
+   "questions": {
+    "dining": "sophomore"
+   }
+  },
+  {
+   "name": "Qdoba",
+   "aliases": [],
+   "questions": {
+    "dining": "sophomore"
+   }
+  },
+  {
+   "name": "Cherry Tree Café",
+   "aliases": [
+    "Cherry Tree",
+    "Cherry Tree Cafe",
+    "Kaldi's"
+   ],
+   "questions": {
+    "dining": "sophomore"
+   }
+  },
+  {
+   "name": "Paws & Go",
+   "aliases": [
+    "Paws",
+    "Paws and Go"
+   ],
+   "questions": {
+    "dining": "sophomore"
+   }
+  },
+  {
+   "name": "Fattened Caf",
+   "aliases": [
+    "The Fattened Caf",
+    "Fattened Cafe",
+    "Bytes Cafe",
+    "Bytes",
+    "The Fattened Caf at Bytes Cafe"
+   ],
+   "questions": {
+    "dining": "bearillion"
+   }
+  },
+  {
+   "name": "Whispers Cafe",
+   "aliases": [
+    "Corner 17 at Whispers",
+    "Corner 17 at Whispers Cafe",
+    "Whispers",
+    "Corner 17"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Stanley's Sushi & Tea",
+   "aliases": [
+    "Stanley's",
+    "Stanleys",
+    "Stanley's Sushi"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Beast Craft BBQ",
+   "aliases": [
+    "Beast",
+    "Beast BBQ"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Subway",
+   "aliases": [],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Crushed Red",
+   "aliases": [],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Kalamata",
+   "aliases": [],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Café Bergson",
+   "aliases": [
+    "Cafe Bergson",
+    "Bergson"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Bear Bodega",
+   "aliases": [
+    "Bodega"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "Kaldi's at Bauer Brew",
+   "aliases": [
+    "Bauer Brew",
+    "Bauer Cafe"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "LaJoy's at Law Café",
+   "aliases": [
+    "Law Cafe",
+    "Law School Cafe",
+    "LaJoy's"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Parkside Café",
+   "aliases": [
+    "Parkside",
+    "Parkside Cafe"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Collins Farms at Parkside Café",
+   "aliases": [
+    "Collins Farms",
+    "Collins Farm"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Etta's Micro-Mart",
+   "aliases": [
+    "Etta's",
+    "Ettas",
+    "Etta's Micro Mart"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Millbrook Market",
+   "aliases": [
+    "Millbrook"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Coffee Connection",
+   "aliases": [
+    "Village Coffee Connection"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "S40 food trucks",
+   "aliases": [
+    "South 40 food trucks",
+    "food trucks",
+    "food truck"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Coffeestamp at Grounds for Change",
+   "aliases": [
+    "Grounds for Change",
+    "Coffeestamp",
+    "Hillman Cafe"
+   ],
+   "questions": {
+    "dining": "supersenior"
+   }
+  },
+  {
+   "name": "West Campus Café",
+   "aliases": [
+    "West Campus Cafe"
+   ],
+   "questions": {
+    "dining": "supersenior"
+   }
+  },
+  {
+   "name": "Bistro Grille",
+   "aliases": [
+    "Bistro Grill"
+   ],
+   "questions": {
+    "dining": "junior"
+   }
+  },
+  {
+   "name": "L'Chaim",
+   "aliases": [
+    "L'Chaim kosher"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Spice Market",
+   "aliases": [],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Neapolitan Pizza",
+   "aliases": [
+    "Neapolitan"
+   ],
+   "questions": {
+    "dining": "senior"
+   }
+  },
+  {
+   "name": "Semolina's Pasta",
+   "aliases": [
+    "Semolina's"
+   ],
+   "questions": {
+    "dining": "supersenior"
+   }
+  },
+  {
+   "name": "Seasons Salad Bar",
+   "aliases": [
+    "Seasons"
+   ],
+   "questions": {
+    "dining": "supersenior"
+   }
+  },
+  {
+   "name": "Picadeli",
+   "aliases": [],
+   "questions": {
+    "dining": "supersenior"
+   }
+  },
+  {
+   "name": "Zetcher House",
+   "aliases": [
+    "Zetcher"
+   ],
+   "questions": {
+    "halls": "bearillion"
+   }
+  },
+  {
+   "name": "Gregg House",
+   "aliases": [
+    "Gregg",
+    "Kate M. Gregg House"
+   ],
+   "questions": {
+    "halls": "sophomore"
+   }
+  },
+  {
+   "name": "Lien House",
+   "aliases": [
+    "Lien"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Dardick House",
+   "aliases": [
+    "Dardick"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Nemerov House",
+   "aliases": [
+    "Nemerov",
+    "Howard Nemerov House"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Koenig House",
+   "aliases": [
+    "Koenig"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Liggett House",
+   "aliases": [
+    "Liggett",
+    "John E. Liggett House"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Park House",
+   "aliases": [
+    "Park"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Mudd House",
+   "aliases": [
+    "Mudd"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Danforth House",
+   "aliases": [
+    "Danforth"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Shepley House",
+   "aliases": [
+    "Shepley",
+    "Ethan A.H. Shepley House"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Wheeler House",
+   "aliases": [
+    "Wheeler",
+    "Burton M. Wheeler House"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Thomas Eliot A House",
+   "aliases": [
+    "Eliot A",
+    "Thomas Eliot A",
+    "Thomas Eliot",
+    "Eliot House",
+    "Eliot"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Thomas Eliot B House",
+   "aliases": [
+    "Eliot B",
+    "Thomas Eliot B"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Lee Hall",
+   "aliases": [
+    "Lee"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Beaumont Hall",
+   "aliases": [
+    "Beaumont",
+    "Louis D. Beaumont Hall"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Hitzeman Hall",
+   "aliases": [
+    "Hitzeman"
+   ],
+   "questions": {
+    "halls": "junior"
+   }
+  },
+  {
+   "name": "Hurd Hall",
+   "aliases": [
+    "Hurd"
+   ],
+   "questions": {
+    "halls": "senior"
+   }
+  },
+  {
+   "name": "Myers Hall",
+   "aliases": [
+    "Myers"
+   ],
+   "questions": {
+    "halls": "senior"
+   }
+  },
+  {
+   "name": "Dauten Hall",
+   "aliases": [
+    "Dauten"
+   ],
+   "questions": {
+    "halls": "senior"
+   }
+  },
+  {
+   "name": "Rutledge Hall",
+   "aliases": [
+    "Rutledge"
+   ],
+   "questions": {
+    "halls": "senior"
+   }
+  },
+  {
+   "name": "Shanedling Hall",
+   "aliases": [
+    "Shanedling"
+   ],
+   "questions": {
+    "halls": "senior"
+   }
+  },
+  {
+   "name": "Umrath & Zetcher",
+   "aliases": [
+    "UmZee",
+    "Umrath Zetcher",
+    "Umrath and Zetcher"
+   ],
+   "questions": {
+    "communities": "sophomore"
+   }
+  },
+  {
+   "name": "Robert S. Brookings",
+   "aliases": [
+    "Brookings",
+    "Robert Brookings",
+    "Robert S. Brookings Residential College",
+    "Brookings Residential College"
+   ],
+   "questions": {
+    "communities": "sophomore"
+   }
+  },
+  {
+   "name": "Park & Mudd",
+   "aliases": [
+    "Pudd",
+    "Park Mudd",
+    "Park and Mudd"
+   ],
+   "questions": {
+    "communities": "sophomore"
+   }
+  },
+  {
+   "name": "Liggett & Koenig",
+   "aliases": [
+    "LK",
+    "Liggett Koenig",
+    "Liggett/Koenig",
+    "Liggett and Koenig"
+   ],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "Lee & Beaumont",
+   "aliases": [
+    "LeeBeau",
+    "Lee Beau",
+    "Lee Beaumont",
+    "Lee and Beaumont"
+   ],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "Dardick & Nemerov",
+   "aliases": [
+    "DarNem",
+    "Wayman Crow",
+    "Dardick Nemerov",
+    "Dardick and Nemerov"
+   ],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "HIG",
+   "aliases": [
+    "Hitzeman, Hurd & Myers",
+    "Hitzeman Hurd Myers"
+   ],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "JKL",
+   "aliases": [],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "Thomas Eliot",
+   "aliases": [
+    "Eliot",
+    "Thomas H. Eliot"
+   ],
+   "questions": {
+    "communities": "junior"
+   }
+  },
+  {
+   "name": "William Greenleaf Eliot",
+   "aliases": [
+    "WGE",
+    "Wigee",
+    "Wig-ee",
+    "Greenleaf Eliot",
+    "William Greenleaf"
+   ],
+   "questions": {
+    "communities": "bearillion"
+   }
+  },
+  {
+   "name": "WILD",
+   "aliases": [
+    "Walk In Lay Down"
+   ],
+   "questions": {
+    "traditions": "freshman"
+   }
+  },
+  {
+   "name": "Thurtene Carnival",
+   "aliases": [
+    "Thurtene",
+    "ThurtenE"
+   ],
+   "questions": {
+    "traditions": "freshman"
+   }
+  },
+  {
+   "name": "Diwali",
+   "aliases": [
+    "Ashoka Diwali"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   }
+  },
+  {
+   "name": "Lunar New Year Festival",
+   "aliases": [
+    "LNYF",
+    "Lunar New Year"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   }
+  },
+  {
+   "name": "Black Anthology",
+   "aliases": [],
+   "questions": {
+    "traditions": "sophomore"
+   }
+  },
+  {
+   "name": "Carnaval",
+   "aliases": [
+    "ALAS Carnaval"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   }
+  },
+  {
+   "name": "Bear Day",
+   "aliases": [
+    "Bear Days"
+   ],
+   "questions": {
+    "traditions": "junior"
+   }
+  },
+  {
+   "name": "Night Market",
+   "aliases": [
+    "AAA Night Market"
+   ],
+   "questions": {
+    "traditions": "junior"
+   }
+  },
+  {
+   "name": "Dr. G's Fun House",
+   "aliases": [
+    "Fun House",
+    "Dr. G's",
+    "Funhouse",
+    "Dr. G's Funhouse"
+   ],
+   "questions": {
+    "traditions": "bearillion"
+   }
+  },
+  {
+   "name": "Jammin' Toast",
+   "aliases": [
+    "Jamming Toast"
+   ],
+   "questions": {
+    "traditions": "senior"
+   }
+  },
+  {
+   "name": "DUC n' Donuts",
+   "aliases": [
+    "DUC and Donuts",
+    "DUC n Donuts"
+   ],
+   "questions": {
+    "traditions": "senior"
+   }
+  },
+  {
+   "name": "KWUR Week",
+   "aliases": [],
+   "questions": {
+    "traditions": "senior"
+   }
+  },
+  {
+   "name": "Well-being Wednesdays",
+   "aliases": [
+    "Wellbeing Wednesdays",
+    "Well-being Wednesday"
+   ],
+   "questions": {
+    "traditions": "senior"
+   }
+  },
+  {
+   "name": "Day of Shame",
+   "aliases": [],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "Taste of Asia",
+   "aliases": [],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "JuggleFest",
+   "aliases": [
+    "Juggle Fest"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "KTalks",
+   "aliases": [
+    "K Talks"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "Mr. Stereotype",
+   "aliases": [
+    "Mister Stereotype"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "Green Eggs and Jam",
+   "aliases": [],
+   "questions": {
+    "traditions": "supersenior"
+   }
+  },
+  {
+   "name": "The Kid LAROI",
+   "aliases": [
+    "Kid LAROI",
+    "LAROI"
+   ],
+   "questions": {
+    "wild": "freshman"
+   }
+  },
+  {
+   "name": "Flo Rida",
+   "aliases": [],
+   "questions": {
+    "wild": "freshman"
+   }
+  },
+  {
+   "name": "Joey Bada$$",
+   "aliases": [
+    "Joey Badass",
+    "Joey Bada"
+   ],
+   "questions": {
+    "wild": "sophomore"
+   }
+  },
+  {
+   "name": "Natasha Bedingfield",
+   "aliases": [
+    "Bedingfield"
+   ],
+   "questions": {
+    "wild": "sophomore"
+   }
+  },
+  {
+   "name": "Flo Milli",
+   "aliases": [],
+   "questions": {
+    "wild": "junior"
+   }
+  },
+  {
+   "name": "EarthGang",
+   "aliases": [
+    "Earth Gang"
+   ],
+   "questions": {
+    "wild": "junior"
+   }
+  },
+  {
+   "name": "Bryce Vine",
+   "aliases": [],
+   "questions": {
+    "wild": "junior"
+   }
+  },
+  {
+   "name": "Zedd",
+   "aliases": [],
+   "questions": {
+    "wild": "senior"
+   }
+  },
+  {
+   "name": "Saint Motel",
+   "aliases": [
+    "St. Motel"
+   ],
+   "questions": {
+    "wild": "senior"
+   }
+  },
+  {
+   "name": "Carly Rae Jepsen",
+   "aliases": [
+    "Carly Rae",
+    "CRJ"
+   ],
+   "questions": {
+    "wild": "bearillion"
+   }
+  },
+  {
+   "name": "A$AP Ferg",
+   "aliases": [
+    "ASAP Ferg"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Young the Giant",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Lil Dicky",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Jason Derulo",
+   "aliases": [
+    "Derulo"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Roy Woods",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "All-American Rejects",
+   "aliases": [
+    "The All-American Rejects",
+    "All American Rejects"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Kygo",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Mac Miller",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Icona Pop",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Pikers",
+   "aliases": [
+    "Pikers"
+   ],
+   "questions": {
+    "acappella": "bearillion",
+    "performing": "sophomore"
+   }
+  },
+  {
+   "name": "Mosaic Whispers",
+   "aliases": [
+    "Whispers",
+    "The Whispers",
+    "Mosaic"
+   ],
+   "questions": {
+    "acappella": "sophomore",
+    "performing": "sophomore"
+   }
+  },
+  {
+   "name": "The Amateurs",
+   "aliases": [
+    "Amateurs"
+   ],
+   "questions": {
+    "acappella": "sophomore",
+    "performing": "sophomore"
+   }
+  },
+  {
+   "name": "The Aristocats",
+   "aliases": [
+    "Aristocats"
+   ],
+   "questions": {
+    "acappella": "sophomore",
+    "performing": "sophomore"
+   }
+  },
+  {
+   "name": "After Dark",
+   "aliases": [
+    "The After Dark"
+   ],
+   "questions": {
+    "acappella": "junior",
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "The Ghost Lights",
+   "aliases": [
+    "Ghost Lights",
+    "Ghostlights",
+    "The Ghostlights"
+   ],
+   "questions": {
+    "acappella": "junior",
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "The Stereotypes",
+   "aliases": [
+    "Stereotypes"
+   ],
+   "questions": {
+    "acappella": "junior",
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "The Sensasians",
+   "aliases": [
+    "Sensasians"
+   ],
+   "questions": {
+    "acappella": "junior",
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "The Evergreens",
+   "aliases": [
+    "Evergreens",
+    "Greenleafs",
+    "The Greenleafs"
+   ],
+   "questions": {
+    "acappella": "junior",
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "More Fools Than Wise",
+   "aliases": [
+    "Fools",
+    "MFTW"
+   ],
+   "questions": {
+    "acappella": "senior",
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Staam",
+   "aliases": [
+    "The Staam"
+   ],
+   "questions": {
+    "acappella": "senior",
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Sur Taal Laya",
+   "aliases": [
+    "STL"
+   ],
+   "questions": {
+    "acappella": "senior",
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Reverb",
+   "aliases": [
+    "The Reverb"
+   ],
+   "questions": {
+    "acappella": "senior",
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Thyrsus",
+   "aliases": [],
+   "questions": {
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "Cast n' Crew",
+   "aliases": [
+    "Cast and Crew",
+    "Cast n Crew"
+   ],
+   "questions": {
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "All Student Theatre",
+   "aliases": [
+    "AST",
+    "All Student Theater"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Kids on Campus",
+   "aliases": [
+    "KOC"
+   ],
+   "questions": {
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "K.A.R.L.",
+   "aliases": [
+    "KARL"
+   ],
+   "questions": {
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "SPISH",
+   "aliases": [],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "Mama's Pot Roast",
+   "aliases": [
+    "Pot Roast",
+    "Mamas Pot Roast"
+   ],
+   "questions": {
+    "performing": "bearillion"
+   }
+  },
+  {
+   "name": "WashU Hip Hop Union",
+   "aliases": [
+    "WUHHU",
+    "Hip Hop Union"
+   ],
+   "questions": {
+    "performing": "junior"
+   }
+  },
+  {
+   "name": "WashU Dance Collective",
+   "aliases": [
+    "Dance Collective"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "WU Sauce",
+   "aliases": [
+    "Sauce"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "WU Fuego",
+   "aliases": [
+    "Fuego"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "WU Cypher",
+   "aliases": [
+    "Cypher"
+   ],
+   "questions": {
+    "performing": "supersenior"
+   }
+  },
+  {
+   "name": "WashU Raas",
+   "aliases": [
+    "Raas"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "WashU Garba",
+   "aliases": [
+    "Garba"
+   ],
+   "questions": {
+    "performing": "supersenior"
+   }
+  },
+  {
+   "name": "WashU Bhangra",
+   "aliases": [
+    "Bhangra"
+   ],
+   "questions": {
+    "performing": "senior"
+   }
+  },
+  {
+   "name": "WashU Classi",
+   "aliases": [
+    "Classi"
+   ],
+   "questions": {
+    "performing": "supersenior"
+   }
+  },
+  {
+   "name": "WUSlam",
+   "aliases": [
+    "WU Slam"
+   ],
+   "questions": {
+    "performing": "supersenior"
+   }
+  }
+ ]
+}

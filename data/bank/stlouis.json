@@ -1,0 +1,2173 @@
+{
+ "entries": [
+  {
+   "name": "Blueberry Hill",
+   "aliases": [
+    "Blueberry Hill Restaurant & Music Club"
+   ],
+   "questions": {
+    "loop": "freshman"
+   }
+  },
+  {
+   "name": "Fitz's",
+   "aliases": [
+    "Fitz's Root Beer",
+    "Fitz's American Grill & Bottling Works"
+   ],
+   "questions": {
+    "loop": "sophomore"
+   }
+  },
+  {
+   "name": "Corner 17",
+   "aliases": [
+    "Corner Seventeen"
+   ],
+   "questions": {
+    "loop": "bearillion"
+   }
+  },
+  {
+   "name": "Salt + Smoke",
+   "aliases": [
+    "Salt and Smoke"
+   ],
+   "questions": {
+    "loop": "junior"
+   }
+  },
+  {
+   "name": "Seoul Taco",
+   "aliases": [],
+   "questions": {
+    "loop": "sophomore"
+   }
+  },
+  {
+   "name": "Insomnia Cookies",
+   "aliases": [
+    "Insomnia"
+   ],
+   "questions": {
+    "loop": "sophomore"
+   }
+  },
+  {
+   "name": "Ben & Jerry's",
+   "aliases": [],
+   "questions": {
+    "loop": "junior"
+   }
+  },
+  {
+   "name": "Ranoush",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Nudo House",
+   "aliases": [
+    "Nudo"
+   ],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Sakatanoya Revolving Sushi",
+   "aliases": [
+    "Sakatanoya",
+    "the conveyor-belt sushi place"
+   ],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Kishimoto Mendo",
+   "aliases": [
+    "Kishimoto"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Katsuya",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Sumo",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "G-san kitchen",
+   "aliases": [
+    "G-san"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "K-Bop",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Dumplings Plus",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Zhanglala Beef Noodle",
+   "aliases": [
+    "Zhanglala"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Movoc Hot Pot",
+   "aliases": [
+    "Movoc"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Umami Seasons Hotpot",
+   "aliases": [
+    "Umami Seasons"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Si Kao Life Chinese BBQ",
+   "aliases": [
+    "Si Kao Life"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Vegas Wok",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Yan Wu House Chop Suey",
+   "aliases": [
+    "Yan Wu"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Noodle Story",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Fork & Stix",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Thai Country Cafe",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Thai Gai Yang Cafe",
+   "aliases": [
+    "Thai Gai Yang"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Gokul Indian Restaurant",
+   "aliases": [
+    "Gokul"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Turmeric",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Gol Bowl",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Milano Kabob",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Gyro House",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Africana",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Amigo Sole",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "El Maguey Mexican Restaurant",
+   "aliases": [
+    "El Maguey"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Paris Banh Mi",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Soul 2 Soul",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Vails Brothers Shrimp Chicken & Fish",
+   "aliases": [
+    "Vails Brothers"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Eclipse Restaurant",
+   "aliases": [
+    "Eclipse"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "UpLate",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Brew Bites",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Kingside Express",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Euphoria Kitchen & Kocktails",
+   "aliases": [
+    "Euphoria"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Nobu's",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Papa Johns",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "TOUS les JOURS",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Bridge Bread Bakery",
+   "aliases": [
+    "Bridge Bread"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Blueprint Coffee",
+   "aliases": [
+    "Blueprint"
+   ],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Meshuggah Café",
+   "aliases": [
+    "Meshuggah"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "MOTW Coffee",
+   "aliases": [
+    "MOTW"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "OME Café",
+   "aliases": [
+    "OME"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "CHA i ENJOY",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Sips",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Rooftop Twilight Room",
+   "aliases": [
+    "Twilight Room",
+    "the Moonrise rooftop"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Passport Cocktail and Wine Bar",
+   "aliases": [
+    "Passport"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Moonrise Hotel",
+   "aliases": [
+    "Moonrise"
+   ],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Palomino Lounge",
+   "aliases": [
+    "Palomino"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Jekyll & Hyde",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "W Karaoke Lounge",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Vintage Vinyl",
+   "aliases": [],
+   "questions": {
+    "loop": "junior"
+   }
+  },
+  {
+   "name": "Wizard's Wagon",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Subterranean Books",
+   "aliases": [
+    "Subterranean"
+   ],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Avalon Exchange",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "found. vintage",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "The Silver Lady",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Baked T's",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Sunshine Daydream",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "United Provisions",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Pitaya",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Savvi Formalwear",
+   "aliases": [
+    "Savvi"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "CVS",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "The Pageant",
+   "aliases": [],
+   "questions": {
+    "loop": "sophomore"
+   }
+  },
+  {
+   "name": "Delmar Hall",
+   "aliases": [],
+   "questions": {
+    "loop": "senior"
+   }
+  },
+  {
+   "name": "Tivoli Theatre",
+   "aliases": [
+    "the Tivoli",
+    "Tivoli Theater"
+   ],
+   "questions": {
+    "loop": "junior"
+   }
+  },
+  {
+   "name": "Pin-Up Bowl",
+   "aliases": [],
+   "questions": {
+    "loop": "junior"
+   }
+  },
+  {
+   "name": "Claws Out",
+   "aliases": [],
+   "questions": {
+    "loop": "supersenior"
+   }
+  },
+  {
+   "name": "Toasted ravioli",
+   "aliases": [
+    "T-ravs",
+    "T-rav",
+    "toasted ravs",
+    "fried ravioli"
+   ],
+   "questions": {
+    "stlfood": "freshman"
+   }
+  },
+  {
+   "name": "Gooey butter cake",
+   "aliases": [
+    "gooey butter",
+    "gooey cake"
+   ],
+   "questions": {
+    "stlfood": "freshman"
+   }
+  },
+  {
+   "name": "St. Louis-style pizza",
+   "aliases": [
+    "Imo's pizza",
+    "St. Louis pizza",
+    "square-cut pizza",
+    "thin crust with Provel"
+   ],
+   "questions": {
+    "stlfood": "freshman"
+   }
+  },
+  {
+   "name": "Provel",
+   "aliases": [
+    "Provel cheese"
+   ],
+   "questions": {
+    "stlfood": "bearillion"
+   }
+  },
+  {
+   "name": "Frozen custard concrete",
+   "aliases": [
+    "concrete",
+    "Ted Drewes concrete",
+    "frozen custard",
+    "Ted Drewes"
+   ],
+   "questions": {
+    "stlfood": "sophomore"
+   }
+  },
+  {
+   "name": "St. Louis-style ribs",
+   "aliases": [
+    "St. Louis ribs",
+    "St. Louis cut ribs"
+   ],
+   "questions": {
+    "stlfood": "sophomore"
+   }
+  },
+  {
+   "name": "St. Paul sandwich",
+   "aliases": [
+    "St. Paul"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   }
+  },
+  {
+   "name": "Slinger",
+   "aliases": [],
+   "questions": {
+    "stlfood": "junior"
+   }
+  },
+  {
+   "name": "Pork steak",
+   "aliases": [
+    "BBQ pork steak",
+    "pork steaks"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   }
+  },
+  {
+   "name": "Gerber sandwich",
+   "aliases": [
+    "Gerber"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Red Hot Riplets",
+   "aliases": [],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Mayfair dressing",
+   "aliases": [
+    "Mayfair salad dressing"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "St. Louis-style Italian salad",
+   "aliases": [
+    "house salad with Provel"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Gus' Pretzels",
+   "aliases": [
+    "Gus' pretzel",
+    "pretzel sticks"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Baked mostaccioli",
+   "aliases": [
+    "mostaccioli",
+    "mostaccioli casserole"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Bionic apples",
+   "aliases": [
+    "bionic apple"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Lion's Choice roast beef",
+   "aliases": [
+    "Lion's Choice"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   }
+  },
+  {
+   "name": "Fitz's root beer float",
+   "aliases": [
+    "Fitz's root beer"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   }
+  },
+  {
+   "name": "Straub's chicken salad",
+   "aliases": [],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Lenten fish fry",
+   "aliases": [
+    "fish fry"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Bagels sliced like bread",
+   "aliases": [
+    "Bread Co. bagel"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Chop suey",
+   "aliases": [],
+   "questions": {
+    "stlfood": "supersenior"
+   }
+  },
+  {
+   "name": "Saint Louis Zoo",
+   "aliases": [
+    "St. Louis Zoo",
+    "the zoo"
+   ],
+   "questions": {
+    "forestpark": "freshman"
+   }
+  },
+  {
+   "name": "Saint Louis Art Museum",
+   "aliases": [
+    "SLAM",
+    "St. Louis Art Museum",
+    "the art museum"
+   ],
+   "questions": {
+    "forestpark": "freshman"
+   }
+  },
+  {
+   "name": "Saint Louis Science Center",
+   "aliases": [
+    "St. Louis Science Center",
+    "Science Center"
+   ],
+   "questions": {
+    "forestpark": "sophomore"
+   }
+  },
+  {
+   "name": "James S. McDonnell Planetarium",
+   "aliases": [
+    "the Planetarium",
+    "McDonnell Planetarium"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   }
+  },
+  {
+   "name": "Missouri History Museum",
+   "aliases": [
+    "History Museum",
+    "MoHist"
+   ],
+   "questions": {
+    "forestpark": "sophomore"
+   }
+  },
+  {
+   "name": "The Muny",
+   "aliases": [
+    "Muny"
+   ],
+   "questions": {
+    "forestpark": "sophomore"
+   }
+  },
+  {
+   "name": "Art Hill",
+   "aliases": [],
+   "questions": {
+    "forestpark": "bearillion"
+   }
+  },
+  {
+   "name": "Grand Basin",
+   "aliases": [
+    "Emerson Grand Basin"
+   ],
+   "questions": {
+    "forestpark": "junior"
+   }
+  },
+  {
+   "name": "Apotheosis of St. Louis",
+   "aliases": [
+    "the Saint Louis statue",
+    "King Louis IX statue",
+    "the statue on Art Hill"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "The Jewel Box",
+   "aliases": [
+    "Jewel Box"
+   ],
+   "questions": {
+    "forestpark": "junior"
+   }
+  },
+  {
+   "name": "Steinberg Skating Rink",
+   "aliases": [
+    "Steinberg",
+    "Steinberg Rink",
+    "the ice rink"
+   ],
+   "questions": {
+    "forestpark": "junior"
+   }
+  },
+  {
+   "name": "The Glade",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "The Boathouse",
+   "aliases": [
+    "Boathouse",
+    "Boathouse Restaurant",
+    "Post-Dispatch Lake paddle boats"
+   ],
+   "questions": {
+    "forestpark": "junior"
+   }
+  },
+  {
+   "name": "World's Fair Pavilion",
+   "aliases": [],
+   "questions": {
+    "forestpark": "senior"
+   }
+  },
+  {
+   "name": "Shakespeare Festival St. Louis",
+   "aliases": [
+    "Shakespeare in the Park",
+    "Shakespeare Festival"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   }
+  },
+  {
+   "name": "Dennis & Judith Jones Visitor and Education Center",
+   "aliases": [
+    "Visitor Center",
+    "Forest Perk Café"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "The Cascades",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Pagoda Circle",
+   "aliases": [
+    "Nathan Frank Bandstand",
+    "the Bandstand",
+    "Pagoda Lake"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Kennedy Forest",
+   "aliases": [
+    "John F. Kennedy Memorial Forest"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Anne O'C. Albrecht Nature Playscape",
+   "aliases": [
+    "Nature Playscape"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Cabanne House",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Dwight Davis Tennis Center",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Probstein Golf Course",
+   "aliases": [
+    "Norman K. Probstein Golf Course"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "The Highlands Golf & Tennis Center",
+   "aliases": [
+    "The Highlands"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Post-Dispatch Lake",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Jefferson Lake",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Thomas Jefferson Statue",
+   "aliases": [],
+   "questions": {
+    "forestpark": "supersenior"
+   }
+  },
+  {
+   "name": "Central West End",
+   "aliases": [
+    "CWE"
+   ],
+   "questions": {
+    "neighborhoods": "freshman",
+    "metrolink": "sophomore"
+   }
+  },
+  {
+   "name": "The Hill",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "freshman"
+   }
+  },
+  {
+   "name": "Soulard",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "sophomore"
+   }
+  },
+  {
+   "name": "Downtown",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "sophomore"
+   }
+  },
+  {
+   "name": "Tower Grove South",
+   "aliases": [
+    "Tower Grove",
+    "TGS"
+   ],
+   "questions": {
+    "neighborhoods": "sophomore"
+   }
+  },
+  {
+   "name": "Tower Grove East",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Lafayette Square",
+   "aliases": [
+    "Laf Square"
+   ],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Benton Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Shaw",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Skinker DeBaliviere",
+   "aliases": [
+    "DeBaliviere"
+   ],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "DeBaliviere Place",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Forest Park Southeast",
+   "aliases": [
+    "FPSE"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Botanical Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Midtown",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Fox Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "St. Louis Hills",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Carondelet",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Dutchtown",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Bevo Mill",
+   "aliases": [
+    "Bevo"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Compton Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "The Ville",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Old North St. Louis",
+   "aliases": [
+    "Old North"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Clayton-Tamm",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Hi Pointe",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "The Gate District",
+   "aliases": [
+    "Gate District"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Covenant Blu Grand Center",
+   "aliases": [
+    "Grand Center"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Downtown West",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Jeff-Vander-Lou",
+   "aliases": [
+    "JVL"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Clifton Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Franz Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Wydown Skinker",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Cheltenham",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Kings Oak",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Southwest Garden",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Holly Hills",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Princeton Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Lindenwood Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Marine Villa",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "McKinley Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Gravois Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Benton Park West",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Mount Pleasant",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Patch",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Boulevard Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Southampton",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "LaSalle Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Peabody Darst Webbe",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Columbus Square",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Carr Square",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Near North Riverfront",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "North Riverfront",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "St. Louis Place",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Fairground",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "College Hill",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Hyde Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Fountain Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Lewis Place",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Visitation Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "West End",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Academy",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "The Greater Ville",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Vandeventer",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Kingsway East",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Kingsway West",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Wells Goodfellow",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Hamilton Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Mark Twain",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Mark Twain I-70 Industrial",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Walnut Park East",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Walnut Park West",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "North Pointe",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Baden",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Riverview",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "O'Fallon",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "North Hampton",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Ellendale",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Penrose",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Kosciusko",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Tiffany",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "The Grove",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "sophomore"
+   }
+  },
+  {
+   "name": "Cherokee Street",
+   "aliases": [
+    "Cherokee"
+   ],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Dogtown",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "bearillion"
+   }
+  },
+  {
+   "name": "Delmar Loop",
+   "aliases": [
+    "the Loop"
+   ],
+   "questions": {
+    "neighborhoods": "freshman"
+   }
+  },
+  {
+   "name": "Washington Avenue",
+   "aliases": [
+    "Wash Ave"
+   ],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "South City",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "North City",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Clayton",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "sophomore",
+    "metrolink": "junior"
+   }
+  },
+  {
+   "name": "DeMun",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "University City",
+   "aliases": [
+    "U City"
+   ],
+   "questions": {
+    "neighborhoods": "sophomore"
+   }
+  },
+  {
+   "name": "Maplewood",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Anheuser-Busch",
+   "aliases": [
+    "AB",
+    "A-B",
+    "Budweiser",
+    "Bud",
+    "Bud Light"
+   ],
+   "questions": {
+    "brands": "freshman"
+   }
+  },
+  {
+   "name": "Build-A-Bear Workshop",
+   "aliases": [
+    "Build-A-Bear",
+    "BABW"
+   ],
+   "questions": {
+    "brands": "bearillion"
+   }
+  },
+  {
+   "name": "Panera Bread",
+   "aliases": [
+    "Panera",
+    "St. Louis Bread Co.",
+    "Bread Co.",
+    "Saint Louis Bread Company"
+   ],
+   "questions": {
+    "brands": "freshman"
+   }
+  },
+  {
+   "name": "Imo's Pizza",
+   "aliases": [
+    "Imo's"
+   ],
+   "questions": {
+    "brands": "sophomore"
+   }
+  },
+  {
+   "name": "Enterprise",
+   "aliases": [
+    "Enterprise Rent-A-Car",
+    "Enterprise Mobility",
+    "Enterprise Holdings"
+   ],
+   "questions": {
+    "brands": "sophomore"
+   }
+  },
+  {
+   "name": "Purina",
+   "aliases": [
+    "Ralston Purina",
+    "Nestlé Purina"
+   ],
+   "questions": {
+    "brands": "junior"
+   }
+  },
+  {
+   "name": "Edward Jones",
+   "aliases": [],
+   "questions": {
+    "brands": "junior"
+   }
+  },
+  {
+   "name": "Schnucks",
+   "aliases": [
+    "Schnuck Markets"
+   ],
+   "questions": {
+    "brands": "sophomore"
+   }
+  },
+  {
+   "name": "Dierbergs",
+   "aliases": [],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "Ted Drewes",
+   "aliases": [
+    "Ted Drewes Frozen Custard"
+   ],
+   "questions": {
+    "brands": "sophomore"
+   }
+  },
+  {
+   "name": "Lion's Choice",
+   "aliases": [
+    "Lion's"
+   ],
+   "questions": {
+    "brands": "junior"
+   }
+  },
+  {
+   "name": "Kaldi's Coffee",
+   "aliases": [
+    "Kaldi's"
+   ],
+   "questions": {
+    "brands": "junior"
+   }
+  },
+  {
+   "name": "Emerson",
+   "aliases": [
+    "Emerson Electric"
+   ],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "World Wide Technology",
+   "aliases": [
+    "WWT"
+   ],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "7 Up",
+   "aliases": [
+    "7UP",
+    "Seven Up"
+   ],
+   "questions": {
+    "brands": "supersenior"
+   }
+  },
+  {
+   "name": "Varsity Tutors",
+   "aliases": [],
+   "questions": {
+    "brands": "supersenior"
+   }
+  },
+  {
+   "name": "Schlafly",
+   "aliases": [
+    "Schlafly Beer",
+    "Saint Louis Brewery"
+   ],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "Express Scripts",
+   "aliases": [],
+   "questions": {
+    "brands": "supersenior"
+   }
+  },
+  {
+   "name": "Crown Candy Kitchen",
+   "aliases": [
+    "Crown Candy"
+   ],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "Gus' Pretzels",
+   "aliases": [
+    "Gus'"
+   ],
+   "questions": {
+    "brands": "supersenior"
+   }
+  },
+  {
+   "name": "Fitz's",
+   "aliases": [
+    "Fitz's Root Beer"
+   ],
+   "questions": {
+    "brands": "senior"
+   }
+  },
+  {
+   "name": "Skinker",
+   "aliases": [],
+   "questions": {
+    "metrolink": "bearillion"
+   }
+  },
+  {
+   "name": "University City-Big Bend",
+   "aliases": [
+    "Big Bend"
+   ],
+   "questions": {
+    "metrolink": "sophomore"
+   }
+  },
+  {
+   "name": "Forest Park-DeBaliviere",
+   "aliases": [
+    "Forest Park",
+    "DeBaliviere"
+   ],
+   "questions": {
+    "metrolink": "sophomore"
+   }
+  },
+  {
+   "name": "Delmar Loop",
+   "aliases": [],
+   "questions": {
+    "metrolink": "junior"
+   }
+  },
+  {
+   "name": "Forsyth",
+   "aliases": [],
+   "questions": {
+    "metrolink": "senior"
+   }
+  },
+  {
+   "name": "Cortex",
+   "aliases": [],
+   "questions": {
+    "metrolink": "senior"
+   }
+  },
+  {
+   "name": "Grand",
+   "aliases": [
+    "Grand MetroLink Station",
+    "Grand MetroLink Station and Scott Avenue Transit Plaza"
+   ],
+   "questions": {
+    "metrolink": "senior"
+   }
+  },
+  {
+   "name": "Union Station",
+   "aliases": [],
+   "questions": {
+    "metrolink": "junior"
+   }
+  },
+  {
+   "name": "Civic Center",
+   "aliases": [],
+   "questions": {
+    "metrolink": "senior"
+   }
+  },
+  {
+   "name": "Stadium",
+   "aliases": [],
+   "questions": {
+    "metrolink": "junior"
+   }
+  },
+  {
+   "name": "8th & Pine",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Convention Center",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Laclede's Landing",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Lambert Terminal 1",
+   "aliases": [
+    "Lambert",
+    "Airport"
+   ],
+   "questions": {
+    "metrolink": "junior"
+   }
+  },
+  {
+   "name": "5th & Missouri",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Belleville",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "College",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "East Riverfront",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Emerson Park",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Fairview Heights",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "JJK Center",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Lambert Terminal 2",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Memorial Hospital",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "MidAmerica Airport",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "North Hanley",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Richmond Heights",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Rock Road",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Shiloh-Scott",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Swansea",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "UMSL North",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "UMSL South",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Wellston",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Brentwood I-64",
+   "aliases": [
+    "Brentwood"
+   ],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Maplewood-Manchester",
+   "aliases": [
+    "Maplewood"
+   ],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Shrewsbury-Lansdowne I-44",
+   "aliases": [
+    "Shrewsbury"
+   ],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Sunnen",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  },
+  {
+   "name": "Washington Park",
+   "aliases": [],
+   "questions": {
+    "metrolink": "supersenior"
+   }
+  }
+ ]
+}

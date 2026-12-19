@@ -1,0 +1,2194 @@
+{
+ "entries": [
+  {
+   "name": "Megan Daschbach",
+   "aliases": [
+    "Daschbach",
+    "Daschbach Eckhardt",
+    "Megan Daschbach Eckhardt"
+   ],
+   "questions": {
+    "professors": "freshman"
+   }
+  },
+  {
+   "name": "Richard Loomis",
+   "aliases": [
+    "Loomis"
+   ],
+   "questions": {
+    "professors": "sophomore"
+   }
+  },
+  {
+   "name": "Timothy Wencewicz",
+   "aliases": [
+    "Wencewicz"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Rong Chen",
+   "aliases": [
+    "Chen"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Maria de la Cruz",
+   "aliases": [
+    "de la Cruz",
+    "delacruz"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Jia Luo",
+   "aliases": [
+    "Luo"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "John Heemstra",
+   "aliases": [
+    "Heemstra"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Jennifer Heemstra",
+   "aliases": [],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Matthew Kummer",
+   "aliases": [
+    "Kummer"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Kevin Moeller",
+   "aliases": [
+    "Moeller"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Bryce Sadtler",
+   "aliases": [
+    "Sadtler"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Mark S. Wrighton",
+   "aliases": [
+    "Wrighton",
+    "Mark Wrighton",
+    "Chancellor Wrighton"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Karl Schaefer",
+   "aliases": [
+    "Schaefer",
+    "Karl Schaefer"
+   ],
+   "questions": {
+    "professors": "bearillion"
+   }
+  },
+  {
+   "name": "Silas Johnson",
+   "aliases": [
+    "Johnson"
+   ],
+   "questions": {
+    "professors": "sophomore"
+   }
+  },
+  {
+   "name": "Blake Thornton",
+   "aliases": [
+    "Thornton"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Abigail Jager",
+   "aliases": [
+    "Jager"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Xiang Tang",
+   "aliases": [
+    "Tang"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Brett Wick",
+   "aliases": [
+    "Wick"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Rachel Roberts",
+   "aliases": [
+    "Roberts"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Ari Stern",
+   "aliases": [
+    "Stern"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "John E. McCarthy",
+   "aliases": [
+    "McCarthy",
+    "John McCarthy"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Gregory Knese",
+   "aliases": [
+    "Knese"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Augusto Medeiros da Rosa",
+   "aliases": [
+    "Medeiros",
+    "da Rosa",
+    "Gus Medeiros",
+    "Gus Medeiros da Rosa",
+    "Augusto Medeiros"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Kathryn Hynes",
+   "aliases": [
+    "Hynes",
+    "Mairin Hynes",
+    "Kathryn Mairin Hynes"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Manel Errando",
+   "aliases": [
+    "Errando"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Reza Khanbabaie",
+   "aliases": [
+    "Khanbabaie"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Erik Henriksen",
+   "aliases": [
+    "Henriksen"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Wilhelm Cruz",
+   "aliases": [
+    "Cruz"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Barbara Kunkel",
+   "aliases": [
+    "Kunkel"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Elise Walck-Shannon",
+   "aliases": [
+    "Walck-Shannon",
+    "Walck Shannon"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Kathy Hafer",
+   "aliases": [
+    "Hafer"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Craig Smith",
+   "aliases": [],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Anthony Smith",
+   "aliases": [],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Eleanor Pardini",
+   "aliases": [
+    "Pardini"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Jonathan Losos",
+   "aliases": [
+    "Losos"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Stan Braude",
+   "aliases": [
+    "Braude"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Heather Barton",
+   "aliases": [
+    "Barton"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Corey Westfall",
+   "aliases": [
+    "Westfall"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Joan Strassmann",
+   "aliases": [
+    "Strassmann"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "David Queller",
+   "aliases": [
+    "Queller"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Himadri Pakrasi",
+   "aliases": [
+    "Pakrasi"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Tim Bono",
+   "aliases": [
+    "Bono"
+   ],
+   "questions": {
+    "professors": "sophomore"
+   }
+  },
+  {
+   "name": "Emily Cohen-Shikora",
+   "aliases": [
+    "Cohen-Shikora",
+    "Cohen Shikora",
+    "Cohenshikora"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "John Nestojko",
+   "aliases": [
+    "Nestojko"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Brian Bergstrom",
+   "aliases": [
+    "Bergstrom"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Mitchell Sommers",
+   "aliases": [
+    "Sommers"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Zachariah Reagh",
+   "aliases": [
+    "Reagh"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jeffrey M. Zacks",
+   "aliases": [
+    "Zacks",
+    "Jeffrey Zacks"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Seanna Leath",
+   "aliases": [
+    "Leath"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Leonard Green",
+   "aliases": [
+    "Green"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Andrew C. Butler",
+   "aliases": [
+    "Butler",
+    "Andrew Butler"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Lori Markson",
+   "aliases": [
+    "Markson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Kristin Van Engen",
+   "aliases": [],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Renee Thompson",
+   "aliases": [
+    "Thompson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Joshua Jackson",
+   "aliases": [
+    "Jackson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Henry Roediger",
+   "aliases": [
+    "Roediger",
+    "Roddy Roediger"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Doug Shook",
+   "aliases": [
+    "Shook"
+   ],
+   "questions": {
+    "professors": "sophomore"
+   }
+  },
+  {
+   "name": "Dennis Cosgrove",
+   "aliases": [
+    "Cosgrove"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Todd Sproull",
+   "aliases": [
+    "Sproull"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Ian Bogost",
+   "aliases": [
+    "Bogost"
+   ],
+   "questions": {
+    "professors": "junior"
+   }
+  },
+  {
+   "name": "Marion Neumann",
+   "aliases": [
+    "Neumann"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Bill Siever",
+   "aliases": [
+    "Siever"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Jonathan Shidal",
+   "aliases": [
+    "Shidal"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Sara Nurollahian",
+   "aliases": [
+    "Nurollahian"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "David Ferry",
+   "aliases": [
+    "Ferry"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Kate Holdener",
+   "aliases": [
+    "Holdener"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Steve Cole",
+   "aliases": [
+    "Cole"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "William Yeoh",
+   "aliases": [
+    "Yeoh"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jeff Krampf",
+   "aliases": [
+    "Krampf"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Louis Woodhams",
+   "aliases": [
+    "Woodhams"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jessica Wagenseil",
+   "aliases": [
+    "Wagenseil"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Joseph Klaesner",
+   "aliases": [
+    "Klaesner"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Dennis Barbour",
+   "aliases": [
+    "Barbour"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Janie Brennan",
+   "aliases": [
+    "Brennan"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Ray Ehrhard",
+   "aliases": [
+    "Ehrhard"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Kristen Wyckoff",
+   "aliases": [
+    "Wyckoff"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Vijay Ramani",
+   "aliases": [
+    "Ramani"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Sandra Matteucci",
+   "aliases": [
+    "Matteucci"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Aaron Bobick",
+   "aliases": [
+    "Bobick"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Colin Bassett",
+   "aliases": [
+    "Bassett"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Kasey Grady",
+   "aliases": [
+    "Grady"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Matthew Shipe",
+   "aliases": [
+    "Shipe"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Gerald Early",
+   "aliases": [
+    "Early"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Erin Finneran",
+   "aliases": [
+    "Finneran"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Heather McPherson",
+   "aliases": [
+    "McPherson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Gabi Kirilloff",
+   "aliases": [
+    "Kirilloff"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Phillip Maciak",
+   "aliases": [
+    "Maciak"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "William J. Maxwell",
+   "aliases": [
+    "Maxwell",
+    "William Maxwell"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Bethany Daniels",
+   "aliases": [
+    "Daniels"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Abram Van Engen",
+   "aliases": [
+    "Van Engen"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Joe Loewenstein",
+   "aliases": [
+    "Loewenstein"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Julia A. Walker",
+   "aliases": [
+    "Walker",
+    "Julia Walker"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Danielle Dutton",
+   "aliases": [
+    "Dutton"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Martin Riker",
+   "aliases": [
+    "Riker"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Vincent Sherry",
+   "aliases": [
+    "Sherry"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jami Ake",
+   "aliases": [
+    "Ake"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "William Bubelis",
+   "aliases": [
+    "Bubelis"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Lance Jenott",
+   "aliases": [
+    "Jenott"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Nathaniel B. Jones",
+   "aliases": [
+    "Jones",
+    "Nathaniel Jones"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Sowande' Mustakeem",
+   "aliases": [
+    "Mustakeem"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Peter Kastor",
+   "aliases": [
+    "Kastor"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Christine Johnson",
+   "aliases": [],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Dave Walsh",
+   "aliases": [
+    "Walsh"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Andrew Martin",
+   "aliases": [
+    "Martin",
+    "Chancellor Martin",
+    "Andrew D. Martin"
+   ],
+   "questions": {
+    "professors": "freshman"
+   }
+  },
+  {
+   "name": "Anne Baril",
+   "aliases": [
+    "Baril"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Kit Wellman",
+   "aliases": [
+    "Wellman"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jason Gardner",
+   "aliases": [
+    "Gardner"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Carly Wayne",
+   "aliases": [
+    "Wayne"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Guillermo Rosas",
+   "aliases": [
+    "Rosas"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Zachary Bowersox",
+   "aliases": [
+    "Bowersox"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Frank Lovett",
+   "aliases": [
+    "Lovett"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Betsy Sinclair",
+   "aliases": [
+    "Sinclair"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jacob Montgomery",
+   "aliases": [
+    "Montgomery"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jake Rosenfeld",
+   "aliases": [
+    "Rosenfeld"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Adia Harvey Wingfield",
+   "aliases": [
+    "Wingfield",
+    "Adia Wingfield",
+    "Harvey Wingfield"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Yannick Coenders",
+   "aliases": [
+    "Coenders"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "David Strait",
+   "aliases": [
+    "Strait"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Tristram R. Kidder",
+   "aliases": [
+    "Kidder",
+    "Tristram Kidder",
+    "TR Kidder"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Shanti Parikh",
+   "aliases": [
+    "Parikh"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Thomas Cody Prang",
+   "aliases": [
+    "Prang",
+    "Cody Prang",
+    "Thomas Prang"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Bret Gustafson",
+   "aliases": [
+    "Gustafson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Michael E. Wysession",
+   "aliases": [
+    "Wysession",
+    "Michael Wysession"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Jennifer R. Smith",
+   "aliases": [
+    "Smith",
+    "Jennifer Smith",
+    "Jen Smith"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Maria Canon",
+   "aliases": [
+    "Canon"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Emilie McHugh Rivers",
+   "aliases": [
+    "Rivers",
+    "Emilie Rivers",
+    "McHugh Rivers"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Grace Junhui Yan Johnson",
+   "aliases": [
+    "Grace Johnson",
+    "Grace Yan Johnson"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Lisa Gilbert",
+   "aliases": [
+    "Gilbert"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Michelle Purdy",
+   "aliases": [
+    "Purdy"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Amanda Carey",
+   "aliases": [
+    "Carey"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Mijeong Kim",
+   "aliases": [
+    "Kim"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Lynne Tatlock",
+   "aliases": [
+    "Tatlock"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Rebecca Messbarger",
+   "aliases": [
+    "Messbarger"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Paolo Scartoni",
+   "aliases": [
+    "Scartoni"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Katherine Kerschen",
+   "aliases": [
+    "Kerschen"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Nicole Svobodny",
+   "aliases": [
+    "Svobodny"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Tabea Alexa Linhard",
+   "aliases": [
+    "Linhard",
+    "Tabea Linhard"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Liberty Vittert",
+   "aliases": [
+    "Vittert"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Jon Bogard",
+   "aliases": [
+    "Bogard"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Doug Villhard",
+   "aliases": [
+    "Villhard"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Andrew Gray",
+   "aliases": [
+    "Gray"
+   ],
+   "questions": {
+    "professors": "senior"
+   }
+  },
+  {
+   "name": "Elanor F. Williams",
+   "aliases": [
+    "Williams",
+    "Elanor Williams"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Michael Wall",
+   "aliases": [
+    "Wall"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jian Cai",
+   "aliases": [
+    "Cai"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Brett Green",
+   "aliases": [],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Todd Gormley",
+   "aliases": [
+    "Gormley"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Meghan Kirkwood",
+   "aliases": [
+    "Kirkwood"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Jamie Adams",
+   "aliases": [
+    "Adams"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Heidi Aronson Kolk",
+   "aliases": [
+    "Kolk",
+    "Heidi Kolk"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Kelley Van Dyck Murphy",
+   "aliases": [
+    "Murphy",
+    "Kelley Murphy",
+    "Van Dyck Murphy"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Michelle L. Hauk",
+   "aliases": [
+    "Hauk",
+    "Michelle Hauk"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Petra Kempf",
+   "aliases": [
+    "Kempf"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Shreyas R. Krishnan",
+   "aliases": [
+    "Krishnan",
+    "Shreyas Krishnan"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Josh Azzarella",
+   "aliases": [
+    "Azzarella"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   }
+  },
+  {
+   "name": "Andy Cohen",
+   "aliases": [
+    "Cohen"
+   ],
+   "questions": {
+    "commencement": "freshman"
+   }
+  },
+  {
+   "name": "Simone Biles",
+   "aliases": [
+    "Biles",
+    "Simone"
+   ],
+   "questions": {
+    "commencement": "freshman"
+   }
+  },
+  {
+   "name": "Jennifer Coolidge",
+   "aliases": [
+    "Coolidge"
+   ],
+   "questions": {
+    "commencement": "bearillion"
+   }
+  },
+  {
+   "name": "Sterling K. Brown",
+   "aliases": [
+    "Sterling Brown",
+    "Brown"
+   ],
+   "questions": {
+    "commencement": "junior"
+   }
+  },
+  {
+   "name": "Mae Jemison",
+   "aliases": [
+    "Mae C. Jemison",
+    "Dr. Mae Jemison",
+    "Jemison"
+   ],
+   "questions": {
+    "commencement": "senior"
+   }
+  },
+  {
+   "name": "Kareem Abdul-Jabbar",
+   "aliases": [
+    "Kareem",
+    "Abdul-Jabbar"
+   ],
+   "questions": {
+    "commencement": "junior"
+   }
+  },
+  {
+   "name": "Julie Gerberding",
+   "aliases": [
+    "Dr. Gerberding",
+    "Gerberding"
+   ],
+   "questions": {
+    "commencement": "supersenior"
+   }
+  },
+  {
+   "name": "Michael R. Bloomberg",
+   "aliases": [
+    "Michael Bloomberg",
+    "Mike Bloomberg",
+    "Bloomberg"
+   ],
+   "questions": {
+    "commencement": "senior"
+   }
+  },
+  {
+   "name": "Anne-Marie Slaughter",
+   "aliases": [
+    "Slaughter"
+   ],
+   "questions": {
+    "commencement": "supersenior"
+   }
+  },
+  {
+   "name": "Anna Quindlen",
+   "aliases": [
+    "Quindlen"
+   ],
+   "questions": {
+    "commencement": "supersenior"
+   }
+  },
+  {
+   "name": "John R. Lewis",
+   "aliases": [
+    "John Lewis",
+    "Rep. John Lewis",
+    "Lewis"
+   ],
+   "questions": {
+    "commencement": "senior"
+   }
+  },
+  {
+   "name": "Ken Burns",
+   "aliases": [
+    "Burns"
+   ],
+   "questions": {
+    "commencement": "supersenior"
+   }
+  },
+  {
+   "name": "Tony La Russa",
+   "aliases": [
+    "La Russa",
+    "LaRussa",
+    "Tony LaRussa"
+   ],
+   "questions": {
+    "commencement": "senior"
+   }
+  },
+  {
+   "name": "Jim McKelvey",
+   "aliases": [
+    "McKelvey"
+   ],
+   "questions": {
+    "alumni": "sophomore"
+   }
+  },
+  {
+   "name": "Harold Ramis",
+   "aliases": [
+    "Ramis"
+   ],
+   "questions": {
+    "alumni": "sophomore"
+   }
+  },
+  {
+   "name": "Caleb Durbin",
+   "aliases": [
+    "Durbin"
+   ],
+   "questions": {
+    "alumni": "bearillion"
+   }
+  },
+  {
+   "name": "Tennessee Williams",
+   "aliases": [],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Peter Sarsgaard",
+   "aliases": [
+    "Sarsgaard"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Jeff Tremaine",
+   "aliases": [
+    "Tremaine"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Rochelle Walensky",
+   "aliases": [
+    "Walensky"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Morgan DeBaun",
+   "aliases": [
+    "DeBaun"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "David Rogier",
+   "aliases": [
+    "Rogier"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Avram Glazer",
+   "aliases": [
+    "Avie Glazer",
+    "Glazer"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Andrew McCabe",
+   "aliases": [
+    "McCabe"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Quinton Lucas",
+   "aliases": [],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Kendall Gretsch",
+   "aliases": [
+    "Gretsch"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Christian Menefee",
+   "aliases": [
+    "Menefee"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Ryan Loutos",
+   "aliases": [
+    "Loutos"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Mike Peters",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "W. E. Moerner",
+   "aliases": [
+    "William Moerner",
+    "WE Moerner",
+    "Moerner"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Julie Uhrman",
+   "aliases": [
+    "Uhrman"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Dave Garroway",
+   "aliases": [
+    "Garroway"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Phyllis Schlafly",
+   "aliases": [
+    "Schlafly"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Sam Fox",
+   "aliases": [
+    "Fox"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Luke Saunders",
+   "aliases": [
+    "Saunders"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Michael Salzhauer",
+   "aliases": [
+    "Dr. Miami"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Condé Nast",
+   "aliases": [
+    "Conde Nast"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Jack C. Taylor",
+   "aliases": [],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Charles Eames",
+   "aliases": [
+    "Eames"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Bob Behnken",
+   "aliases": [
+    "Robert Behnken",
+    "Behnken"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Steve Fossett",
+   "aliases": [
+    "Fossett"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "William H. Webster",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Leana Wen",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Jonathan Kanter",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Chuck Cohn",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Gyo Obata",
+   "aliases": [
+    "Obata"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Ben H. Winters",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Sean Douglas",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Megan Trinrud",
+   "aliases": [
+    "Trinrud"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Kristin Bauer van Straten",
+   "aliases": [
+    "Kristin Bauer"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Steven Sater",
+   "aliases": [
+    "Sater"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Anita Diamant",
+   "aliases": [
+    "Diamant"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Robert Guillaume",
+   "aliases": [
+    "Guillaume"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Mary Wickes",
+   "aliases": [
+    "Wickes"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Dwight F. Davis",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Irma Rombauer",
+   "aliases": [
+    "Rombauer"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Jim Talent",
+   "aliases": [
+    "Talent"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "George Zimmer",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Arnold Donald",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Jon Feltheimer",
+   "aliases": [
+    "Feltheimer"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "J. C. R. Licklider",
+   "aliases": [
+    "Licklider"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Dal Maxvill",
+   "aliases": [
+    "Maxvill"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "A. E. Hotchner",
+   "aliases": [
+    "Hotchner"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Fannie Hurst",
+   "aliases": [
+    "Hurst"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Clark Clifford",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Michael Shamberg",
+   "aliases": [
+    "Shamberg"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Caryn Mandabach",
+   "aliases": [
+    "Mandabach"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Julian W. Hill",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Daniel Nathans",
+   "aliases": [
+    "Nathans"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Edwin G. Krebs",
+   "aliases": [
+    "Edwin Krebs (not bare \"Krebs\")"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Earl Sutherland",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Thomas F. Frist Jr.",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Michael Isikoff",
+   "aliases": [
+    "Isikoff"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Hank Klibanoff",
+   "aliases": [
+    "Klibanoff"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Henry Hampton",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Garth Risk Hallberg",
+   "aliases": [
+    "Hallberg"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Shelby Jordan",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Amelia Boone",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Jimmy Conzelman",
+   "aliases": [
+    "Conzelman"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Andrew Martin",
+   "aliases": [
+    "Chancellor Martin",
+    "Andrew D. Martin",
+    "Martin",
+    "Chancellor Andrew Martin"
+   ],
+   "questions": {
+    "alumni": "freshman"
+   }
+  },
+  {
+   "name": "Anthony Gross",
+   "aliases": [
+    "Gross"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "Jordan Nagai",
+   "aliases": [
+    "Nagai"
+   ],
+   "questions": {
+    "alumni": "junior"
+   }
+  },
+  {
+   "name": "V. E. Schwab",
+   "aliases": [
+    "VE Schwab",
+    "Victoria Schwab",
+    "Schwab"
+   ],
+   "questions": {
+    "alumni": "senior"
+   }
+  },
+  {
+   "name": "Emma Lembke",
+   "aliases": [
+    "Lembke"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Zach Wurtenberger",
+   "aliases": [
+    "Wurtenberger"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Kitti Taye",
+   "aliases": [
+    "Kidist Taye",
+    "Taye"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Caroline Byron",
+   "aliases": [
+    "Byron"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Andrew Whitaker",
+   "aliases": [
+    "Whit Whitaker",
+    "Whitaker"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  },
+  {
+   "name": "Sarah Adam",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   }
+  }
+ ]
+}

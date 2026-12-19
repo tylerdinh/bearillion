@@ -26,17 +26,29 @@ Run any step by hand:
 
 ## Files
 
-- `src/prompts.json` is the question bank. Every question has:
-  - `id`: stable; never reuse one.
-  - `prompt`: "Name a …", ending in a period.
-  - `checked`: the date its answers were last verified, as YYYY-MM-DD.
-  - `sources`: the pages the answers were verified against.
-  - `answers`: each `{name, aliases, tier}`.
-  - `retired: true`, optionally, to stop scheduling a question.
-- `src/schedule.json` maps each date to its seven question ids. Past days,
-  today and tomorrow are locked. `npm run schedule` re-plans later days, putting
-  never-used questions first, then the longest unused.
-- Never delete a question that has been scheduled: retire it, so the Past
+- **`data/bank/*.json` is the answer bank.** Every answer appears once, as an
+  entry tagged with each question it answers and its tier there:
+
+  ```json
+  {"name": "Andrew Martin", "aliases": ["Chancellor Martin", "Martin"],
+   "questions": {"alumni": "freshman"}, "sources": ["https://..."]}
+  ```
+
+  Files are split by topic (`people`, `campus`, `academics`, `sports`,
+  `stlouis`). To reuse an answer in another question, add that question's id
+  to its `questions` rather than copying it.
+- **`data/questions.json` holds the questions.** Each has an `id`, the
+  `prompt` (ending in a period), a `checked` date (the date its answers were
+  last verified, YYYY-MM-DD) and its `sources`. It can also take
+  `retired: true` to stop scheduling it. A new question is a new entry here
+  plus the tags on its answers.
+- **`src/prompts.json` is generated.** `npm run build` writes it from the
+  bank, and `npm run check` and every deploy run the build first. Never edit
+  it by hand.
+- **`src/schedule.json` maps each date to its seven question ids.** Past days,
+  today and tomorrow are locked. `npm run schedule` re-plans the later days,
+  putting never-used questions first, then the longest unused.
+- **Never delete a question that has been scheduled.** Retire it, so the Past
   list still plays. Never edit a locked day by hand.
 
 ## What makes a good question
@@ -88,7 +100,9 @@ bad gem.
    and update `checked`.
 3. Add 3–7 new questions on current campus or St. Louis topics, following the
    rules above. Include `sources` and `checked` on each.
-4. Run `npm run schedule`, `npm run check` and `npm test`. Fix any failures.
+4. Make every change in `data/bank/` and `data/questions.json`, never in
+   `src/prompts.json`. Run `npm run check` (which builds), `npm run schedule`
+   and `npm test`. Fix any failures.
 5. Open a pull request. In its description, list every added or removed
    answer with its source, and the gem for each new question with a one-line
    reason.

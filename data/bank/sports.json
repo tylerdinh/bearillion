@@ -1,0 +1,178 @@
+{
+ "entries": [
+  {
+   "name": "Basketball",
+   "aliases": [
+    "hoops"
+   ],
+   "questions": {
+    "sports": "freshman"
+   }
+  },
+  {
+   "name": "Soccer",
+   "aliases": [],
+   "questions": {
+    "sports": "freshman"
+   }
+  },
+  {
+   "name": "Football",
+   "aliases": [],
+   "questions": {
+    "sports": "freshman"
+   }
+  },
+  {
+   "name": "Volleyball",
+   "aliases": [],
+   "questions": {
+    "sports": "sophomore"
+   }
+  },
+  {
+   "name": "Tennis",
+   "aliases": [],
+   "questions": {
+    "sports": "sophomore"
+   }
+  },
+  {
+   "name": "Baseball",
+   "aliases": [],
+   "questions": {
+    "sports": "junior"
+   }
+  },
+  {
+   "name": "Swimming & Diving",
+   "aliases": [
+    "swimming",
+    "swim",
+    "diving",
+    "swim and dive"
+   ],
+   "questions": {
+    "sports": "junior"
+   }
+  },
+  {
+   "name": "Track & Field",
+   "aliases": [
+    "track",
+    "track and field",
+    "indoor track",
+    "outdoor track"
+   ],
+   "questions": {
+    "sports": "junior"
+   }
+  },
+  {
+   "name": "Softball",
+   "aliases": [],
+   "questions": {
+    "sports": "senior"
+   }
+  },
+  {
+   "name": "Cross Country",
+   "aliases": [
+    "xc",
+    "crosscountry"
+   ],
+   "questions": {
+    "sports": "supersenior"
+   }
+  },
+  {
+   "name": "Golf",
+   "aliases": [
+    "women's golf"
+   ],
+   "questions": {
+    "sports": "bearillion"
+   }
+  },
+  {
+   "name": "University of Chicago",
+   "aliases": [
+    "uchicago",
+    "chicago",
+    "u chicago"
+   ],
+   "questions": {
+    "uaa": "freshman"
+   }
+  },
+  {
+   "name": "New York University",
+   "aliases": [
+    "nyu"
+   ],
+   "questions": {
+    "uaa": "freshman"
+   }
+  },
+  {
+   "name": "Emory University",
+   "aliases": [
+    "emory"
+   ],
+   "questions": {
+    "uaa": "sophomore"
+   }
+  },
+  {
+   "name": "Carnegie Mellon University",
+   "aliases": [
+    "carnegie mellon",
+    "cmu"
+   ],
+   "questions": {
+    "uaa": "junior"
+   }
+  },
+  {
+   "name": "Case Western Reserve University",
+   "aliases": [
+    "case western",
+    "cwru",
+    "case"
+   ],
+   "questions": {
+    "uaa": "junior"
+   }
+  },
+  {
+   "name": "University of Rochester",
+   "aliases": [
+    "rochester",
+    "u of r"
+   ],
+   "questions": {
+    "uaa": "senior"
+   }
+  },
+  {
+   "name": "Brandeis University",
+   "aliases": [
+    "brandeis"
+   ],
+   "questions": {
+    "uaa": "senior"
+   }
+  },
+  {
+   "name": "Johns Hopkins University",
+   "aliases": [
+    "johns hopkins",
+    "jhu",
+    "hopkins"
+   ],
+   "questions": {
+    "uaa": "bearillion"
+   }
+  }
+ ]
+}

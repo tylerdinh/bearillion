@@ -613,6 +613,11 @@
    ],
    "answers": [
     {
+     "name": "Data Science",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
      "name": "Computer Science",
      "aliases": [
       "cs",
@@ -662,11 +667,6 @@
       "compe",
       "comp e"
      ],
-     "tier": "junior"
-    },
-    {
-     "name": "Data Science",
-     "aliases": [],
      "tier": "junior"
     },
     {
@@ -2555,6 +2555,13 @@
    ],
    "answers": [
     {
+     "name": "Francis Olympic Field",
+     "aliases": [
+      "Francis Field"
+     ],
+     "tier": "sophomore"
+    },
+    {
      "name": "Brookings Hall",
      "aliases": [
       "Brookings"
@@ -2607,13 +2614,6 @@
       "South 40 House",
       "Bear's Den",
       "BD"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Francis Olympic Field",
-     "aliases": [
-      "Francis Field"
      ],
      "tier": "sophomore"
     },
@@ -5427,6 +5427,18 @@
    ],
    "answers": [
     {
+     "name": "Central West End",
+     "aliases": [
+      "CWE"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Clayton",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
      "name": "Skinker",
      "aliases": [],
      "tier": "bearillion"
@@ -5455,18 +5467,6 @@
      "name": "Forsyth",
      "aliases": [],
      "tier": "senior"
-    },
-    {
-     "name": "Clayton",
-     "aliases": [],
-     "tier": "junior"
-    },
-    {
-     "name": "Central West End",
-     "aliases": [
-      "CWE"
-     ],
-     "tier": "sophomore"
     },
     {
      "name": "Cortex",
@@ -6616,6 +6616,104 @@
    ],
    "answers": [
     {
+     "name": "The Pikers",
+     "aliases": [
+      "Pikers"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Mosaic Whispers",
+     "aliases": [
+      "Whispers",
+      "The Whispers",
+      "Mosaic"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Amateurs",
+     "aliases": [
+      "Amateurs"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "The Aristocats",
+     "aliases": [
+      "Aristocats"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "After Dark",
+     "aliases": [
+      "The After Dark"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Ghost Lights",
+     "aliases": [
+      "Ghost Lights",
+      "Ghostlights",
+      "The Ghostlights"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Stereotypes",
+     "aliases": [
+      "Stereotypes"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Sensasians",
+     "aliases": [
+      "Sensasians"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "The Evergreens",
+     "aliases": [
+      "Evergreens",
+      "Greenleafs",
+      "The Greenleafs"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "More Fools Than Wise",
+     "aliases": [
+      "Fools",
+      "MFTW"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Staam",
+     "aliases": [
+      "The Staam"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sur Taal Laya",
+     "aliases": [
+      "STL"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Reverb",
+     "aliases": [
+      "The Reverb"
+     ],
+     "tier": "senior"
+    },
+    {
      "name": "Thyrsus",
      "aliases": [],
      "tier": "junior"
@@ -6733,183 +6831,8 @@
       "WU Slam"
      ],
      "tier": "supersenior"
-    },
-    {
-     "name": "The Pikers",
-     "aliases": [
-      "Pikers"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Mosaic Whispers",
-     "aliases": [
-      "Whispers",
-      "The Whispers",
-      "Mosaic"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "The Amateurs",
-     "aliases": [
-      "Amateurs"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "The Aristocats",
-     "aliases": [
-      "Aristocats"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "After Dark",
-     "aliases": [
-      "The After Dark"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "The Ghost Lights",
-     "aliases": [
-      "Ghost Lights",
-      "Ghostlights",
-      "The Ghostlights"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "The Stereotypes",
-     "aliases": [
-      "Stereotypes"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "The Sensasians",
-     "aliases": [
-      "Sensasians"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "The Evergreens",
-     "aliases": [
-      "Evergreens",
-      "Greenleafs",
-      "The Greenleafs"
-     ],
-     "tier": "junior"
-    },
-    {
-     "name": "More Fools Than Wise",
-     "aliases": [
-      "Fools",
-      "MFTW"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Staam",
-     "aliases": [
-      "The Staam"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Sur Taal Laya",
-     "aliases": [
-      "STL"
-     ],
-     "tier": "senior"
-    },
-    {
-     "name": "Reverb",
-     "aliases": [
-      "The Reverb"
-     ],
-     "tier": "senior"
     }
    ]
-  }
- ],
- "landmarks": [
-  {
-   "depth": 150,
-   "text": "Legend says stepping on the Brookings seal can keep you from graduating.",
-   "source": "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
-  },
-  {
-   "depth": 260,
-   "text": "The Danforth Campus was called the Hilltop Campus until 2006.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus"
-  },
-  {
-   "depth": 500,
-   "text": "Forest Park opened June 24, 1876, before a crowd of about 50,000.",
-   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
-  },
-  {
-   "depth": 900,
-   "text": "The Saint Louis Art Museum's home was the Fair's Palace of Fine Arts.",
-   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
-  },
-  {
-   "depth": 1200,
-   "text": "At 1,326 acres, Forest Park is roughly 500 acres bigger than Central Park.",
-   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
-  },
-  {
-   "depth": 1500,
-   "text": "Brookings Hall was the 1904 World's Fair's Administration Building.",
-   "source": "https://en.wikipedia.org/wiki/Brookings_Hall"
-  },
-  {
-   "depth": 1750,
-   "text": "The River des Peres still runs under Forest Park, buried in big pipes.",
-   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
-  },
-  {
-   "depth": 2000,
-   "text": "The zoo's walk-through 1904 Flight Cage was built for the World's Fair.",
-   "source": "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
-  },
-  {
-   "depth": 2350,
-   "text": "Forest Park is the link between WashU's Danforth and Medical campuses.",
-   "source": "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
-  },
-  {
-   "depth": 2900,
-   "text": "The 1904 Games were the first Olympics held in the Western Hemisphere.",
-   "source": "https://source.washu.edu/2004/06/first-western-hemisphere-olympics-left-lasting-impressions-in-st-louis/"
-  },
-  {
-   "depth": 3500,
-   "text": "Francis Olympic Field is the only U.S. Olympic venue with \"Olympic\" in its name.",
-   "source": "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
-  },
-  {
-   "depth": 4100,
-   "text": "In 1925, students voted 320-106 to drop \"Pikers\" and become the Bears.",
-   "source": "https://libguides.wustl.edu/wustl-faq/bear"
-  },
-  {
-   "depth": 4800,
-   "text": "Arthur Compton's Nobel-winning 1922 work was done in Eads Hall's basement.",
-   "source": "https://en.wikipedia.org/wiki/Danforth_Campus"
-  },
-  {
-   "depth": 5500,
-   "text": "WashU's charter passed Feb. 22, 1853: George Washington's birthday.",
-   "source": "https://libguides.wustl.edu/wustl-faq/washington"
-  },
-  {
-   "depth": 6400,
-   "text": "After 101 years without a name, the WashU bear became Forest in 2026.",
-   "source": "https://source.washu.edu/2026/08/washus-mascot-finally-has-a-name-meet-forest/"
   }
  ]
 }

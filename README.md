@@ -34,7 +34,8 @@ It's a static site with no build step. The scene is a paper-cut diorama drawn wi
 ```sh
 npm start          # serves on http://localhost:8000
 npm test           # matching, day numbering and schedule tests
-npm run check      # validate the question bank and schedule
+npm run build      # generate src/prompts.json from the answer bank
+npm run check      # build, then validate the questions and schedule
 npm run schedule   # plan the next 30 days of questions
 npm run misses     # list answers players typed that were rejected
 ```
@@ -43,15 +44,13 @@ npm run misses     # list answers players typed that were rejected
 
 The full process, and the editorial rules for what makes a good question, are in [docs/question-pipeline.md](docs/question-pipeline.md). In short:
 
-1. **The bank.** `src/prompts.json` holds every question. Each has an `id`, the `prompt` (ending in a period), a `checked` date, its `sources` and its `answers`:
+1. **The answer bank.** `data/bank/*.json` holds every answer once, tagged with the questions it answers and its tier in each, and `data/questions.json` holds the questions. `npm run build` generates `src/prompts.json`, the file the game loads; checks and deploys build it first, so never edit it by hand. An entry looks like:
 
    ```json
-   {"id": "dining", "prompt": "Name a place to eat on WashU's campus.",
-    "checked": "2026-12-18", "sources": ["https://..."],
-    "answers": [{"name": "Fattened Caf", "aliases": ["Bytes Cafe"], "tier": "bearillion"}]}
+   {"name": "Fattened Caf", "aliases": ["Bytes Cafe"], "questions": {"dining": "bearillion"}, "sources": ["https://..."]}
    ```
 
-   Matching ignores case, punctuation, accents and filler words like "the", "hall" and "professor". Add aliases for nicknames and abbreviations. Any real answer that isn't listed gets rejected, so longer lists are better. To stop using a question, set `"retired": true` rather than deleting it, so Past days still play.
+   Matching ignores case, punctuation, accents and filler words like "the", "hall" and "professor". It also expands short forms like "cs" and "econ", ignores word order, and forgives typos. Add aliases for nicknames and abbreviations. Any real answer that isn't listed gets rejected, so longer lists are better. To stop using a question, set `"retired": true` on it rather than deleting it, so Past days still play.
 2. **The schedule.** `src/schedule.json` fixes the seven questions for each date. Past days, today and tomorrow never change. `npm run schedule` re-plans the days after that, putting new questions first and then the ones unused longest. Days past the end of the schedule fall back to a rotation computed from the day number.
 3. **Missed answers.** When the game rejects an answer, it sends an anonymous GoatCounter event, `miss/<question id>/<answer>`, once per round. `npm run misses` (needs `GOATCOUNTER_TOKEN`) lists the most-typed rejected answers per question, so gaps can be researched and added.
 4. **The weekly refresh.** `.github/workflows/refresh.yml` runs every Monday. Claude follows the pipeline guide: it adds missed answers it can verify, re-checks stale questions, adds new current ones and extends the schedule. It then opens a pull request. Nothing reaches players until the pull request is merged.
@@ -86,8 +85,9 @@ The page loads [GoatCounter](https://www.goatcounter.com) for cookieless, anonym
 - `src/config.js`: tiers, timing, the route's zones and their paper palettes, rank bands
 - `src/match.js`: answer matching and typo suggestions
 - `src/daily.js`: day numbering and the fallback rotation
-- `src/prompts.json`, `src/schedule.json`: the question bank and the daily schedule
-- `scripts/`: schedule planning (`plan.js`, `schedule.js`), validation (`check.js`) and the missed-answers report (`misses.js`)
+- `data/bank/`, `data/questions.json`: the answer bank and the questions
+- `src/prompts.json`, `src/schedule.json`: the generated questions the game loads, and the daily schedule
+- `scripts/`: building from the bank (`build.js`), schedule planning (`plan.js`, `schedule.js`), validation (`check.js`), deploy stamping (`stamp.js`), GoatCounter reports (`misses.js`, `scores.js`)
 - `docs/question-pipeline.md`: how questions are written, verified and refreshed
 - `docs/research/`: sources for the questions, notes on the Krillion format the mechanics are modeled on, and reference notes for each landmark
 

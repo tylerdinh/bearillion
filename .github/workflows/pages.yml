@@ -32,7 +32,7 @@ jobs:
           node-version: 24
       - name: Test
         run: npm test
-      - name: Check questions and schedule
+      - name: Build questions from the answer bank, then check them
         run: npm run check
       - name: Assemble site
         run: |

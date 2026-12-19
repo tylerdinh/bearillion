@@ -1,0 +1,1075 @@
+{
+ "entries": [
+  {
+   "name": "College of Arts & Sciences",
+   "aliases": [
+    "arts and sciences",
+    "arts & sciences",
+    "artsci",
+    "cas"
+   ],
+   "questions": {
+    "schools": "freshman"
+   }
+  },
+  {
+   "name": "Olin Business School",
+   "aliases": [
+    "olin",
+    "business school",
+    "olin business"
+   ],
+   "questions": {
+    "schools": "freshman"
+   }
+  },
+  {
+   "name": "McKelvey School of Engineering",
+   "aliases": [
+    "mckelvey",
+    "engineering",
+    "school of engineering",
+    "mckelvey engineering",
+    "seas"
+   ],
+   "questions": {
+    "schools": "freshman"
+   }
+  },
+  {
+   "name": "School of Medicine",
+   "aliases": [
+    "medical school",
+    "med school",
+    "washu medicine",
+    "medicine"
+   ],
+   "questions": {
+    "schools": "sophomore"
+   }
+  },
+  {
+   "name": "School of Law",
+   "aliases": [
+    "law school",
+    "washu law",
+    "law"
+   ],
+   "questions": {
+    "schools": "junior"
+   }
+  },
+  {
+   "name": "Sam Fox School of Design & Visual Arts",
+   "aliases": [
+    "sam fox",
+    "sam fox school",
+    "art school",
+    "architecture school"
+   ],
+   "questions": {
+    "schools": "junior"
+   }
+  },
+  {
+   "name": "Brown School",
+   "aliases": [
+    "george warren brown school",
+    "brown",
+    "school of social work",
+    "social work"
+   ],
+   "questions": {
+    "schools": "senior"
+   }
+  },
+  {
+   "name": "School of Continuing & Professional Studies",
+   "aliases": [
+    "caps",
+    "continuing and professional studies",
+    "university college"
+   ],
+   "questions": {
+    "schools": "supersenior"
+   }
+  },
+  {
+   "name": "Bursky School of Public Health",
+   "aliases": [
+    "school of public health",
+    "public health",
+    "bursky"
+   ],
+   "questions": {
+    "schools": "bearillion"
+   }
+  },
+  {
+   "name": "Biology",
+   "aliases": [
+    "bio"
+   ],
+   "questions": {
+    "majors": "freshman"
+   }
+  },
+  {
+   "name": "Economics",
+   "aliases": [
+    "econ"
+   ],
+   "questions": {
+    "majors": "freshman"
+   }
+  },
+  {
+   "name": "Psychological & Brain Sciences",
+   "aliases": [
+    "psychology",
+    "psych",
+    "pbs"
+   ],
+   "questions": {
+    "majors": "freshman"
+   }
+  },
+  {
+   "name": "Philosophy-Neuroscience-Psychology",
+   "aliases": [
+    "pnp",
+    "philosophy neuroscience psychology"
+   ],
+   "questions": {
+    "majors": "sophomore"
+   }
+  },
+  {
+   "name": "English Literature",
+   "aliases": [
+    "english"
+   ],
+   "questions": {
+    "majors": "sophomore"
+   }
+  },
+  {
+   "name": "Political Science",
+   "aliases": [
+    "poli sci",
+    "polisci"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Chemistry",
+   "aliases": [
+    "chem"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Mathematics",
+   "aliases": [
+    "math"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "History",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Physics",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Anthropology",
+   "aliases": [
+    "anthro"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Biochemistry",
+   "aliases": [
+    "biochem"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Data Science",
+   "aliases": [],
+   "questions": {
+    "majors": "junior",
+    "engmajors": "junior"
+   }
+  },
+  {
+   "name": "Statistics",
+   "aliases": [
+    "stats"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Sociology",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Philosophy",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Spanish",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "French",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Film and Media Studies",
+   "aliases": [
+    "film",
+    "film studies"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Global Studies",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Linguistics",
+   "aliases": [],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Public Health & Society",
+   "aliases": [
+    "public health"
+   ],
+   "questions": {
+    "majors": "junior"
+   }
+  },
+  {
+   "name": "Environmental Analysis",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Environmental Biology",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Environmental Policy",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Environmental Science",
+   "aliases": [
+    "enviro sci"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Applied Mathematics",
+   "aliases": [
+    "applied math"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Astrophysics",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Earth Science",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Drama",
+   "aliases": [
+    "theater",
+    "theatre"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Dance",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Music",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Art History and Archaeology",
+   "aliases": [
+    "art history"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Classics",
+   "aliases": [],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Educational Studies",
+   "aliases": [
+    "education"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Women, Gender, and Sexuality Studies",
+   "aliases": [
+    "wgss",
+    "gender studies"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "African & African American Studies",
+   "aliases": [
+    "african american studies",
+    "afas"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "American Culture Studies",
+   "aliases": [
+    "amcs"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Economics and Computer Science",
+   "aliases": [
+    "econ and cs"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Mathematics and Computer Science",
+   "aliases": [
+    "math and cs"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Mathematics and Economics",
+   "aliases": [
+    "math and econ"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "Religious Studies",
+   "aliases": [
+    "religion"
+   ],
+   "questions": {
+    "majors": "senior"
+   }
+  },
+  {
+   "name": "East Asian Languages and Cultures",
+   "aliases": [
+    "ealc"
+   ],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Germanic Languages and Literatures",
+   "aliases": [
+    "german"
+   ],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Romance Languages and Literatures",
+   "aliases": [
+    "romance languages"
+   ],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Comparative Literature and Thought",
+   "aliases": [
+    "comp lit",
+    "comparative literature"
+   ],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Jewish, Islamic, and Middle Eastern Studies",
+   "aliases": [
+    "jimes"
+   ],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Latin American Studies",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Mathematical Sciences",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Ancient Studies",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Arabic",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Hebrew",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Italian",
+   "aliases": [],
+   "questions": {
+    "majors": "supersenior"
+   }
+  },
+  {
+   "name": "Planetary Science",
+   "aliases": [],
+   "questions": {
+    "majors": "bearillion"
+   }
+  },
+  {
+   "name": "Computer Science",
+   "aliases": [
+    "cs",
+    "compsci",
+    "comp sci"
+   ],
+   "questions": {
+    "engmajors": "freshman"
+   }
+  },
+  {
+   "name": "Biomedical Engineering",
+   "aliases": [
+    "bme",
+    "biomed",
+    "biomedical"
+   ],
+   "questions": {
+    "engmajors": "freshman"
+   }
+  },
+  {
+   "name": "Mechanical Engineering",
+   "aliases": [
+    "meche",
+    "mechanical",
+    "mech e"
+   ],
+   "questions": {
+    "engmajors": "sophomore"
+   }
+  },
+  {
+   "name": "Electrical Engineering",
+   "aliases": [
+    "ee",
+    "electrical"
+   ],
+   "questions": {
+    "engmajors": "junior"
+   }
+  },
+  {
+   "name": "Chemical Engineering",
+   "aliases": [
+    "cheme",
+    "chemical",
+    "chem e"
+   ],
+   "questions": {
+    "engmajors": "junior"
+   }
+  },
+  {
+   "name": "Computer Engineering",
+   "aliases": [
+    "compe",
+    "comp e"
+   ],
+   "questions": {
+    "engmajors": "junior"
+   }
+  },
+  {
+   "name": "Computer Science + Mathematics",
+   "aliases": [
+    "cs math",
+    "cs and math",
+    "computer science and mathematics",
+    "cs + math"
+   ],
+   "questions": {
+    "engmajors": "senior"
+   }
+  },
+  {
+   "name": "Computer Science + Economics",
+   "aliases": [
+    "cs econ",
+    "cs and econ",
+    "computer science and economics",
+    "cs + econ"
+   ],
+   "questions": {
+    "engmajors": "senior"
+   }
+  },
+  {
+   "name": "Business and Computer Science",
+   "aliases": [
+    "business and cs",
+    "bcs",
+    "BUCS",
+    "Business + CS"
+   ],
+   "questions": {
+    "engmajors": "senior"
+   }
+  },
+  {
+   "name": "Environmental Engineering",
+   "aliases": [
+    "enviro engineering"
+   ],
+   "questions": {
+    "engmajors": "supersenior"
+   }
+  },
+  {
+   "name": "Systems Science & Engineering",
+   "aliases": [
+    "systems engineering",
+    "systems science",
+    "sse"
+   ],
+   "questions": {
+    "engmajors": "supersenior"
+   }
+  },
+  {
+   "name": "Applied Science",
+   "aliases": [],
+   "questions": {
+    "engmajors": "bearillion"
+   }
+  },
+  {
+   "name": "Finance",
+   "aliases": [],
+   "questions": {
+    "olinmajors": "freshman"
+   }
+  },
+  {
+   "name": "Accounting",
+   "aliases": [],
+   "questions": {
+    "olinmajors": "freshman"
+   }
+  },
+  {
+   "name": "Marketing",
+   "aliases": [],
+   "questions": {
+    "olinmajors": "sophomore"
+   }
+  },
+  {
+   "name": "Economics and Strategy",
+   "aliases": [
+    "econ and strategy",
+    "economics & strategy"
+   ],
+   "questions": {
+    "olinmajors": "junior"
+   }
+  },
+  {
+   "name": "Entrepreneurship",
+   "aliases": [],
+   "questions": {
+    "olinmajors": "junior"
+   }
+  },
+  {
+   "name": "Organization and Strategic Management",
+   "aliases": [
+    "osm",
+    "strategic management"
+   ],
+   "questions": {
+    "olinmajors": "senior"
+   }
+  },
+  {
+   "name": "Health Care Management",
+   "aliases": [
+    "healthcare management"
+   ],
+   "questions": {
+    "olinmajors": "senior"
+   }
+  },
+  {
+   "name": "Supply Chain, Operations, and Technology",
+   "aliases": [
+    "supply chain",
+    "scot",
+    "operations"
+   ],
+   "questions": {
+    "olinmajors": "supersenior"
+   }
+  },
+  {
+   "name": "Financial Engineering",
+   "aliases": [],
+   "questions": {
+    "olinmajors": "bearillion"
+   }
+  },
+  {
+   "name": "Business and Computer Science",
+   "aliases": [
+    "BUCS",
+    "Business + CS",
+    "business and cs"
+   ],
+   "questions": {
+    "olinmajors": "junior"
+   }
+  },
+  {
+   "name": "Organic Chemistry",
+   "aliases": [
+    "orgo",
+    "o-chem",
+    "ochem",
+    "organic chem",
+    "Chem 261",
+    "Chem 262",
+    "CHEM 2561",
+    "CHEM 2562",
+    "CHEM 2501",
+    "CHEM 2502"
+   ],
+   "questions": {
+    "courses": "freshman"
+   }
+  },
+  {
+   "name": "General Chemistry",
+   "aliases": [
+    "gen chem",
+    "Chem 111",
+    "Chem 111A",
+    "Chem 112",
+    "Chem 112A",
+    "CHEM 1701",
+    "CHEM 1702"
+   ],
+   "questions": {
+    "courses": "freshman"
+   }
+  },
+  {
+   "name": "Principles of General Chemistry",
+   "aliases": [
+    "Chem 105",
+    "Chem 106",
+    "CHEM 1601",
+    "CHEM 1602"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Calculus III",
+   "aliases": [
+    "Calc 3",
+    "Calc III",
+    "Calculus 3",
+    "Math 233",
+    "MATH 2130"
+   ],
+   "questions": {
+    "courses": "bearillion"
+   }
+  },
+  {
+   "name": "Calculus I / II",
+   "aliases": [
+    "Calculus I",
+    "Calculus II",
+    "Calc 1",
+    "Calc 2",
+    "Calc I",
+    "Calc II",
+    "Math 131",
+    "Math 132",
+    "MATH 1510",
+    "MATH 1520"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Physics I / II",
+   "aliases": [
+    "intro physics",
+    "Physics I",
+    "Physics II",
+    "Physics 191",
+    "Physics 192"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Physics 197 / 198",
+   "aliases": [
+    "Physics 197",
+    "Physics 198",
+    "Focused Physics",
+    "PHYSICS 1760",
+    "PHYSICS 1762",
+    "PHYSICS 1980"
+   ],
+   "questions": {
+    "courses": "junior"
+   }
+  },
+  {
+   "name": "Introduction to Computer Science",
+   "aliases": [
+    "Intro to CS",
+    "Intro to Computer Science",
+    "CSE 131",
+    "CSE 1301"
+   ],
+   "questions": {
+    "courses": "freshman"
+   }
+  },
+  {
+   "name": "Data Structures and Algorithms",
+   "aliases": [
+    "DSA",
+    "Data Structures",
+    "CSE 247",
+    "CSE 2407"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Introduction to Computer Engineering",
+   "aliases": [
+    "CSE 1302"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Logic and Discrete Mathematics",
+   "aliases": [
+    "discrete",
+    "discrete math",
+    "CSE 2400"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Rapid Prototype Development and Creative Programming",
+   "aliases": [
+    "Rapid Prototype",
+    "CSE 3300"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Analysis of Algorithms",
+   "aliases": [
+    "algos",
+    "CSE 3407"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Principles of Biology I / II",
+   "aliases": [
+    "intro bio",
+    "Bio 2960",
+    "Bio 2970",
+    "BIOL 2960",
+    "BIOL 2970"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Introduction to Psychology",
+   "aliases": [
+    "intro psych",
+    "Psych 100B",
+    "PSYCH 1000"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Introduction to Microeconomics",
+   "aliases": [
+    "intro micro",
+    "Econ 1011",
+    "ECON 1501"
+   ],
+   "questions": {
+    "courses": "sophomore"
+   }
+  },
+  {
+   "name": "Introduction to Macroeconomics",
+   "aliases": [
+    "intro macro",
+    "Econ 1021",
+    "ECON 1502"
+   ],
+   "questions": {
+    "courses": "junior"
+   }
+  },
+  {
+   "name": "College Writing",
+   "aliases": [
+    "first-year writing",
+    "CWP"
+   ],
+   "questions": {
+    "courses": "freshman"
+   }
+  },
+  {
+   "name": "Individual in a Managerial Environment",
+   "aliases": [
+    "IME",
+    "MGT 100",
+    "MGT 1000"
+   ],
+   "questions": {
+    "courses": "junior"
+   }
+  },
+  {
+   "name": "Dynamics",
+   "aliases": [
+    "MEMS 2520"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Statics and Mechanics of Materials",
+   "aliases": [
+    "statics",
+    "MEMS 2510"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Physical Chemistry",
+   "aliases": [
+    "p-chem",
+    "pchem",
+    "CHEM 4010",
+    "CHEM 4020"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Principles of Financial Accounting",
+   "aliases": [
+    "financial accounting",
+    "ACCT 2610"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Elementary Probability and Statistics",
+   "aliases": [
+    "intro stats",
+    "SDS 2020"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Present Moral Problems",
+   "aliases": [
+    "PMP",
+    "PHIL 1060"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Phage Hunters",
+   "aliases": [
+    "Ampersand: Phage Hunters",
+    "BIOL 1910"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  }
+ ]
+}
