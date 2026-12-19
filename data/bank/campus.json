@@ -1600,7 +1600,9 @@
    "aliases": [
     "UmZee",
     "Umrath Zetcher",
-    "Umrath and Zetcher"
+    "Umrath and Zetcher",
+    "Umrath",
+    "Zetcher"
    ],
    "questions": {
     "communities": "sophomore"
@@ -1623,7 +1625,8 @@
    "aliases": [
     "Pudd",
     "Park Mudd",
-    "Park and Mudd"
+    "Park and Mudd",
+    "Park"
    ],
    "questions": {
     "communities": "sophomore"
@@ -1635,7 +1638,9 @@
     "LK",
     "Liggett Koenig",
     "Liggett/Koenig",
-    "Liggett and Koenig"
+    "Liggett and Koenig",
+    "Liggett",
+    "Koenig"
    ],
    "questions": {
     "communities": "junior"
@@ -1647,7 +1652,10 @@
     "LeeBeau",
     "Lee Beau",
     "Lee Beaumont",
-    "Lee and Beaumont"
+    "Lee and Beaumont",
+    "Lee",
+    "Beaumont",
+    "Beau"
    ],
    "questions": {
     "communities": "junior"
@@ -1659,7 +1667,9 @@
     "DarNem",
     "Wayman Crow",
     "Dardick Nemerov",
-    "Dardick and Nemerov"
+    "Dardick and Nemerov",
+    "Dardick",
+    "Nemerov"
    ],
    "questions": {
     "communities": "junior"
@@ -1669,7 +1679,10 @@
    "name": "HIG",
    "aliases": [
     "Hitzeman, Hurd & Myers",
-    "Hitzeman Hurd Myers"
+    "Hitzeman Hurd Myers",
+    "Hitzeman",
+    "Hurd",
+    "Myers"
    ],
    "questions": {
     "communities": "junior",
@@ -1681,7 +1694,9 @@
   },
   {
    "name": "JKL",
-   "aliases": [],
+   "aliases": [
+    "JKLLB"
+   ],
    "questions": {
     "communities": "junior",
     "acronyms": "junior"
@@ -2087,7 +2102,8 @@
   {
    "name": "The Aristocats",
    "aliases": [
-    "Aristocats"
+    "Aristocats",
+    "ACats"
    ],
    "questions": {
     "acappella": "sophomore",
@@ -2122,7 +2138,8 @@
   {
    "name": "The Stereotypes",
    "aliases": [
-    "Stereotypes"
+    "Stereotypes",
+    "Stypes"
    ],
    "questions": {
     "acappella": "junior",
@@ -4229,6 +4246,506 @@
     "https://source.washu.edu/2011/02/stanleys-opens-for-business/",
     "https://olin.washu.edu/about/why-olin/st-louis-and-beyond/danforth-campus/"
    ]
+  },
+  {
+   "name": "Childish Gambino",
+   "aliases": [
+    "Donald Glover",
+    "Gambino"
+   ],
+   "questions": {
+    "wild": "junior"
+   }
+  },
+  {
+   "name": "OutKast",
+   "aliases": [
+    "Andre 3000",
+    "André 3000"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Roots",
+   "aliases": [
+    "Roots"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Black Eyed Peas",
+   "aliases": [
+    "The Black Eyed Peas"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "They Might Be Giants",
+   "aliases": [
+    "TMBG"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Chance the Rapper",
+   "aliases": [
+    "Chance"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Karmin",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Mike Posner",
+   "aliases": [
+    "Posner"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Unending Praise",
+   "aliases": [],
+   "questions": {
+    "acappella": "supersenior"
+   }
+  },
+  {
+   "name": "Loud Luxury",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Atmosphere",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Wolfgang Gartner",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Fitz and the Tantrums",
+   "aliases": [
+    "Fitz"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Edward Sharpe and the Magnetic Zeros",
+   "aliases": [
+    "Edward Sharpe"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Wale",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Cold War Kids",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Method Man & Redman",
+   "aliases": [
+    "Method Man",
+    "Redman",
+    "Method Man and Redman"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Black Keys",
+   "aliases": [
+    "Black Keys"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Talib Kweli",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "George Clinton and the P-Funk All-Stars",
+   "aliases": [
+    "George Clinton",
+    "P-Funk",
+    "Parliament Funkadelic"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Lupe Fiasco",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "OK Go",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Guster",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Ben Folds",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Lil Jon & the East Side Boyz",
+   "aliases": [
+    "Lil Jon",
+    "Lil' Jon",
+    "Lil Jon and the Eastside Boyz"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Robert Randolph and the Family Band",
+   "aliases": [
+    "Robert Randolph"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Ozomatli",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Live",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Busta Rhymes",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Better Than Ezra",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Jurassic 5",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Crazy Town",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "G. Love & Special Sauce",
+   "aliases": [
+    "G Love",
+    "G. Love"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "King Floyd",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Stir",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "De La Soul",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Samples",
+   "aliases": [
+    "Samples"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Souls of Mischief",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Porno for Pyros",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Guided by Voices",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Pharcyde",
+   "aliases": [
+    "Pharcyde"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Morphine",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Lords of the Underground",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Widespread Panic",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Spin Doctors",
+   "aliases": [
+    "The Spin Doctors"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "A Tribe Called Quest",
+   "aliases": [
+    "Tribe Called Quest",
+    "ATCQ"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Warren Zevon",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Henry Lee Summer",
+   "aliases": [
+    "Henry Lee Sumner"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The BoDeans",
+   "aliases": [
+    "BoDeans"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Romantics",
+   "aliases": [
+    "Romantics"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Risk",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Otis Day and the Knights",
+   "aliases": [
+    "Otis Day"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Steve Earle & the Dukes",
+   "aliases": [
+    "Steve Earle"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Jason & the Scorchers",
+   "aliases": [
+    "Jason and the Scorchers"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Busboys",
+   "aliases": [
+    "Busboys"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Pure Prairie League",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Dickey Betts",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Gregg Allman",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "R.E.M.",
+   "aliases": [
+    "REM"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "The Pretenders",
+   "aliases": [
+    "Pretenders"
+   ],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "U2",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
+  },
+  {
+   "name": "Asleep at the Wheel",
+   "aliases": [],
+   "questions": {
+    "wild": "supersenior"
+   }
   }
  ]
 }

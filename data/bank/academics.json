@@ -626,7 +626,9 @@
     "meche",
     "mechanical",
     "mech e",
-    "MEMS"
+    "MEMS",
+    "Mech Engineering",
+    "Mech"
    ],
    "questions": {
     "engmajors": "sophomore"
@@ -647,7 +649,8 @@
    "aliases": [
     "cheme",
     "chemical",
-    "chem e"
+    "chem e",
+    "Chem Engineering"
    ],
    "questions": {
     "engmajors": "junior"
@@ -713,7 +716,8 @@
    "aliases": [
     "systems engineering",
     "systems science",
-    "sse"
+    "sse",
+    "Systems"
    ],
    "questions": {
     "engmajors": "supersenior"
@@ -828,7 +832,13 @@
     "CHEM 2561",
     "CHEM 2562",
     "CHEM 2501",
-    "CHEM 2502"
+    "CHEM 2502",
+    "Organic",
+    "Orgo 1",
+    "Orgo 2",
+    "Orgo I",
+    "Orgo II",
+    "Orgo Chem"
    ],
    "questions": {
     "courses": "freshman"
@@ -843,7 +853,9 @@
     "Chem 112",
     "Chem 112A",
     "CHEM 1701",
-    "CHEM 1702"
+    "CHEM 1702",
+    "Chem",
+    "Chemistry"
    ],
    "questions": {
     "courses": "freshman"
@@ -899,7 +911,8 @@
     "Physics I",
     "Physics II",
     "Physics 191",
-    "Physics 192"
+    "Physics 192",
+    "Physics"
    ],
    "questions": {
     "courses": "sophomore"
@@ -977,7 +990,10 @@
    "name": "Analysis of Algorithms",
    "aliases": [
     "algos",
-    "CSE 3407"
+    "CSE 3407",
+    "Algorithms",
+    "CSE 347",
+    "347"
    ],
    "questions": {
     "courses": "senior"
@@ -1012,7 +1028,10 @@
    "aliases": [
     "intro micro",
     "Econ 1011",
-    "ECON 1501"
+    "ECON 1501",
+    "Micro",
+    "Microeconomics",
+    "Micro Econ"
    ],
    "questions": {
     "courses": "sophomore"
@@ -1023,7 +1042,10 @@
    "aliases": [
     "intro macro",
     "Econ 1021",
-    "ECON 1502"
+    "ECON 1502",
+    "Macro",
+    "Macroeconomics",
+    "Macro Econ"
    ],
    "questions": {
     "courses": "junior"
@@ -1044,7 +1066,11 @@
    "aliases": [
     "IME",
     "MGT 100",
-    "MGT 1000"
+    "MGT 1000",
+    "Management 100",
+    "Management 1000",
+    "Mgmt 100",
+    "Mgmt 1000"
    ],
    "questions": {
     "courses": "junior"
@@ -1127,10 +1153,12 @@
     "Psychological & Brain Sciences: Cognitive Neuroscience",
     "PB&S: Cognitive Neuroscience",
     "cog neuro",
-    "cogneuro"
+    "cogneuro",
+    "PSYCH 3604"
    ],
    "questions": {
-    "majors": "senior"
+    "majors": "senior",
+    "courses": "supersenior"
    },
    "sources": [
     "https://bulletin.wustl.edu/undergrad/artsci/majors/cognitiveneuroscience-ba/",
@@ -1197,6 +1225,277 @@
     "https://bulletin.wustl.edu/undergrad/business/requirements/",
     "https://olin.washu.edu/about/news-and-media/news/2023/01/posters-on-display-highlight-students-use-of-rigorous-statistical-analysis-learned-in-class.php"
    ]
+  },
+  {
+   "name": "General Chemistry Laboratory",
+   "aliases": [
+    "Gen Chem Lab",
+    "Chem Lab",
+    "Chemistry Lab",
+    "CHEM 151",
+    "CHEM 152",
+    "CHEM 1751",
+    "CHEM 1752"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Introduction to Econometrics",
+   "aliases": [
+    "Econometrics",
+    "ECON 413",
+    "ECON 413W",
+    "ECON 3150",
+    "ECON 4150"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "General Biochemistry",
+   "aliases": [
+    "Biochem",
+    "Biochemistry",
+    "BIOL 451",
+    "BIOL 4510",
+    "CHEM 481",
+    "CHEM 482",
+    "CHEM 4810",
+    "CHEM 4820"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Olin Microeconomics",
+   "aliases": [
+    "MEC 290",
+    "MEC 2900",
+    "MEC2900",
+    "MEC290"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Organic Chemistry III",
+   "aliases": [
+    "Orgo 3",
+    "Orgo III",
+    "CHEM 451",
+    "CHEM 4510"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Matrix Algebra",
+   "aliases": [
+    "MATH 309",
+    "MATH 3300"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Linear Algebra",
+   "aliases": [
+    "MATH 429",
+    "MATH 4301"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Introduction to Quantum Physics",
+   "aliases": [
+    "Quantum Physics",
+    "Quantum",
+    "PHYSICS 217",
+    "PHYSICS 2170"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Quantum Mechanics",
+   "aliases": [
+    "PHYSICS 471",
+    "PHYSICS 4071"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Signals and Systems",
+   "aliases": [
+    "Systems and Signals",
+    "ESE 351",
+    "ESE 3510"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Introduction to Electrical and Electronic Circuits",
+   "aliases": [
+    "Circuits",
+    "ESE 230",
+    "ESE 2300"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Transport Phenomena",
+   "aliases": [
+    "Transport",
+    "EECE 301",
+    "EECE 3000",
+    "EECE 307",
+    "EECE 3510"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Introduction to Systems Software",
+   "aliases": [
+    "Systems Software",
+    "CSE 361",
+    "CSE 361S",
+    "CSE 3601"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Introduction to Machine Learning",
+   "aliases": [
+    "Machine Learning",
+    "Intro to ML",
+    "CSE 417T",
+    "CSE 4107"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Object-Oriented Software Development Laboratory",
+   "aliases": [
+    "Object Oriented Programming",
+    "OOP",
+    "CSE 332",
+    "CSE 332S",
+    "CSE 3302"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Quantitative Physiology",
+   "aliases": [
+    "Quant Phys",
+    "BME 301",
+    "BME 301A",
+    "BME 301B",
+    "BME 3010",
+    "BME 3015"
+   ],
+   "questions": {
+    "courses": "senior"
+   }
+  },
+  {
+   "name": "Cell Biology",
+   "aliases": [
+    "Cell Bio",
+    "BIOL 334",
+    "BIOL 3340"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Microbiology",
+   "aliases": [
+    "Microbio",
+    "BIOL 349",
+    "BIOL 3490"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Immunology",
+   "aliases": [
+    "BIOL 424",
+    "BIOL 4240"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Human Genetics",
+   "aliases": [
+    "Genetics",
+    "BIOL 324",
+    "BIOL 3240"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Investments",
+   "aliases": [
+    "FIN 441",
+    "FIN 4410"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "Business Strategy",
+   "aliases": [
+    "Strat",
+    "Strategy",
+    "MGT 380",
+    "MGT 3800"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
+  },
+  {
+   "name": "The Roots of Ferguson",
+   "aliases": [
+    "Roots of Ferguson",
+    "SOC 2010"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   }
   }
  ]
 }

@@ -655,7 +655,8 @@
       "Psychological & Brain Sciences: Cognitive Neuroscience",
       "PB&S: Cognitive Neuroscience",
       "cog neuro",
-      "cogneuro"
+      "cogneuro",
+      "PSYCH 3604"
      ],
      "tier": "senior"
     }
@@ -699,7 +700,9 @@
       "meche",
       "mechanical",
       "mech e",
-      "MEMS"
+      "MEMS",
+      "Mech Engineering",
+      "Mech"
      ],
      "tier": "sophomore"
     },
@@ -716,7 +719,8 @@
      "aliases": [
       "cheme",
       "chemical",
-      "chem e"
+      "chem e",
+      "Chem Engineering"
      ],
      "tier": "junior"
     },
@@ -770,7 +774,8 @@
      "aliases": [
       "systems engineering",
       "systems science",
-      "sse"
+      "sse",
+      "Systems"
      ],
      "tier": "supersenior"
     },
@@ -2403,6 +2408,13 @@
     "https://economics.washu.edu/majors-and-minors-economics",
     "https://artsci.wustl.edu/praxis-program",
     "https://courses.wustl.edu/CourseInfo.aspx?sch=B&dept=B53&crs=100",
+    "https://bulletin.wustl.edu/undergrad/business/",
+    "https://bulletin.wustl.edu/undergrad/engineering/electrical-and-systems/",
+    "https://bulletin.wustl.edu/undergrad/engineering/energy-environmental-chemical/",
+    "https://bulletin.wustl.edu/undergrad/engineering/biomedical/",
+    "https://bulletin.wustl.edu/search/?P=Roots%20of%20Ferguson",
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/cognitiveneuroscience-ba/",
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
     "https://bulletin.wustl.edu/undergrad/artsci/education/",
     "https://olin.washu.edu/about/news-and-media/news/2023/01/posters-on-display-highlight-students-use-of-rigorous-statistical-analysis-learned-in-class.php"
    ],
@@ -2419,7 +2431,13 @@
       "CHEM 2561",
       "CHEM 2562",
       "CHEM 2501",
-      "CHEM 2502"
+      "CHEM 2502",
+      "Organic",
+      "Orgo 1",
+      "Orgo 2",
+      "Orgo I",
+      "Orgo II",
+      "Orgo Chem"
      ],
      "tier": "freshman"
     },
@@ -2432,7 +2450,9 @@
       "Chem 112",
       "Chem 112A",
       "CHEM 1701",
-      "CHEM 1702"
+      "CHEM 1702",
+      "Chem",
+      "Chemistry"
      ],
      "tier": "freshman"
     },
@@ -2480,7 +2500,8 @@
       "Physics I",
       "Physics II",
       "Physics 191",
-      "Physics 192"
+      "Physics 192",
+      "Physics"
      ],
      "tier": "sophomore"
     },
@@ -2544,7 +2565,10 @@
      "name": "Analysis of Algorithms",
      "aliases": [
       "algos",
-      "CSE 3407"
+      "CSE 3407",
+      "Algorithms",
+      "CSE 347",
+      "347"
      ],
      "tier": "senior"
     },
@@ -2573,7 +2597,10 @@
      "aliases": [
       "intro micro",
       "Econ 1011",
-      "ECON 1501"
+      "ECON 1501",
+      "Micro",
+      "Microeconomics",
+      "Micro Econ"
      ],
      "tier": "sophomore"
     },
@@ -2582,7 +2609,10 @@
      "aliases": [
       "intro macro",
       "Econ 1021",
-      "ECON 1502"
+      "ECON 1502",
+      "Macro",
+      "Macroeconomics",
+      "Macro Econ"
      ],
      "tier": "junior"
     },
@@ -2599,7 +2629,11 @@
      "aliases": [
       "IME",
       "MGT 100",
-      "MGT 1000"
+      "MGT 1000",
+      "Management 100",
+      "Management 1000",
+      "Mgmt 100",
+      "Mgmt 1000"
      ],
      "tier": "junior"
     },
@@ -2661,6 +2695,17 @@
      "tier": "supersenior"
     },
     {
+     "name": "Cognitive Neuroscience",
+     "aliases": [
+      "Psychological & Brain Sciences: Cognitive Neuroscience",
+      "PB&S: Cognitive Neuroscience",
+      "cog neuro",
+      "cogneuro",
+      "PSYCH 3604"
+     ],
+     "tier": "supersenior"
+    },
+    {
      "name": "Real Analysis",
      "aliases": [
       "Intro to Real Analysis",
@@ -2699,6 +2744,231 @@
       "DAT 121"
      ],
      "tier": "senior"
+    },
+    {
+     "name": "General Chemistry Laboratory",
+     "aliases": [
+      "Gen Chem Lab",
+      "Chem Lab",
+      "Chemistry Lab",
+      "CHEM 151",
+      "CHEM 152",
+      "CHEM 1751",
+      "CHEM 1752"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Introduction to Econometrics",
+     "aliases": [
+      "Econometrics",
+      "ECON 413",
+      "ECON 413W",
+      "ECON 3150",
+      "ECON 4150"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "General Biochemistry",
+     "aliases": [
+      "Biochem",
+      "Biochemistry",
+      "BIOL 451",
+      "BIOL 4510",
+      "CHEM 481",
+      "CHEM 482",
+      "CHEM 4810",
+      "CHEM 4820"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Olin Microeconomics",
+     "aliases": [
+      "MEC 290",
+      "MEC 2900",
+      "MEC2900",
+      "MEC290"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Organic Chemistry III",
+     "aliases": [
+      "Orgo 3",
+      "Orgo III",
+      "CHEM 451",
+      "CHEM 4510"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Matrix Algebra",
+     "aliases": [
+      "MATH 309",
+      "MATH 3300"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Linear Algebra",
+     "aliases": [
+      "MATH 429",
+      "MATH 4301"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Introduction to Quantum Physics",
+     "aliases": [
+      "Quantum Physics",
+      "Quantum",
+      "PHYSICS 217",
+      "PHYSICS 2170"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Quantum Mechanics",
+     "aliases": [
+      "PHYSICS 471",
+      "PHYSICS 4071"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Signals and Systems",
+     "aliases": [
+      "Systems and Signals",
+      "ESE 351",
+      "ESE 3510"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Introduction to Electrical and Electronic Circuits",
+     "aliases": [
+      "Circuits",
+      "ESE 230",
+      "ESE 2300"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Transport Phenomena",
+     "aliases": [
+      "Transport",
+      "EECE 301",
+      "EECE 3000",
+      "EECE 307",
+      "EECE 3510"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Introduction to Systems Software",
+     "aliases": [
+      "Systems Software",
+      "CSE 361",
+      "CSE 361S",
+      "CSE 3601"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Introduction to Machine Learning",
+     "aliases": [
+      "Machine Learning",
+      "Intro to ML",
+      "CSE 417T",
+      "CSE 4107"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Object-Oriented Software Development Laboratory",
+     "aliases": [
+      "Object Oriented Programming",
+      "OOP",
+      "CSE 332",
+      "CSE 332S",
+      "CSE 3302"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Quantitative Physiology",
+     "aliases": [
+      "Quant Phys",
+      "BME 301",
+      "BME 301A",
+      "BME 301B",
+      "BME 3010",
+      "BME 3015"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Cell Biology",
+     "aliases": [
+      "Cell Bio",
+      "BIOL 334",
+      "BIOL 3340"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Microbiology",
+     "aliases": [
+      "Microbio",
+      "BIOL 349",
+      "BIOL 3490"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Immunology",
+     "aliases": [
+      "BIOL 424",
+      "BIOL 4240"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Human Genetics",
+     "aliases": [
+      "Genetics",
+      "BIOL 324",
+      "BIOL 3240"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Investments",
+     "aliases": [
+      "FIN 441",
+      "FIN 4410"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Business Strategy",
+     "aliases": [
+      "Strat",
+      "Strategy",
+      "MGT 380",
+      "MGT 3800"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Roots of Ferguson",
+     "aliases": [
+      "Roots of Ferguson",
+      "SOC 2010"
+     ],
+     "tier": "supersenior"
     }
    ]
   },
@@ -5279,7 +5549,8 @@
     "https://en.wikipedia.org/wiki/Clayton,_Missouri",
     "https://www.ucitymo.org/",
     "https://www.maplewoodmo.gov/",
-    "https://en.wikipedia.org/wiki/Neighborhoods_of_St._Louis"
+    "https://en.wikipedia.org/wiki/Neighborhoods_of_St._Louis",
+    "https://stlmuni.org/the-league/about-us/municipality-link-list/"
    ],
    "answers": [
     {
@@ -5337,7 +5608,8 @@
     {
      "name": "Skinker DeBaliviere",
      "aliases": [
-      "DeBaliviere"
+      "DeBaliviere",
+      "Skinker"
      ],
      "tier": "senior"
     },
@@ -5760,6 +6032,182 @@
      "name": "Maplewood",
      "aliases": [],
      "tier": "senior"
+    },
+    {
+     "name": "Richmond Heights",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Ladue",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Kirkwood",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Webster Groves",
+     "aliases": [
+      "Webster"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Creve Coeur",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Chesterfield",
+     "aliases": [],
+     "tier": "junior"
+    },
+    {
+     "name": "Brentwood",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Florissant",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Ferguson",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Olivette",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Town and Country",
+     "aliases": [
+      "Town & Country"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Ballwin",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Maryland Heights",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Fenton",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shrewsbury",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wildwood",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Berkeley",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kinloch",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pagedale",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Black Jack",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "St. Ann",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bridgeton",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bellefontaine Neighbors",
+     "aliases": [
+      "Bellefontaine"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rock Hill",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Glendale",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Des Peres",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Frontenac",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Huntleigh",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hazelwood",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sunset Hills",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Manchester",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Valley Park",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Normandy",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Overland",
+     "aliases": [],
+     "tier": "supersenior"
     }
    ]
   },
@@ -6656,6 +7104,8 @@
     "https://reslife.washu.edu/category/residence-halls/south-40/",
     "https://reslife.washu.edu/contact/our-people/residential-education-team/resident-community-directors/",
     "https://reslife.washu.edu/danforth-house/",
+    "https://reslife.washu.edu/rutledge-hall/",
+    "https://reslife.washu.edu/lee-hall/",
     "https://reslife.washu.edu/hitzeman-hall/",
     "https://reslife.washu.edu/dauten-hall/"
    ],
@@ -6665,7 +7115,9 @@
      "aliases": [
       "UmZee",
       "Umrath Zetcher",
-      "Umrath and Zetcher"
+      "Umrath and Zetcher",
+      "Umrath",
+      "Zetcher"
      ],
      "tier": "sophomore"
     },
@@ -6684,7 +7136,8 @@
      "aliases": [
       "Pudd",
       "Park Mudd",
-      "Park and Mudd"
+      "Park and Mudd",
+      "Park"
      ],
      "tier": "sophomore"
     },
@@ -6694,7 +7147,9 @@
       "LK",
       "Liggett Koenig",
       "Liggett/Koenig",
-      "Liggett and Koenig"
+      "Liggett and Koenig",
+      "Liggett",
+      "Koenig"
      ],
      "tier": "junior"
     },
@@ -6704,7 +7159,10 @@
       "LeeBeau",
       "Lee Beau",
       "Lee Beaumont",
-      "Lee and Beaumont"
+      "Lee and Beaumont",
+      "Lee",
+      "Beaumont",
+      "Beau"
      ],
      "tier": "junior"
     },
@@ -6714,7 +7172,9 @@
       "DarNem",
       "Wayman Crow",
       "Dardick Nemerov",
-      "Dardick and Nemerov"
+      "Dardick and Nemerov",
+      "Dardick",
+      "Nemerov"
      ],
      "tier": "junior"
     },
@@ -6722,13 +7182,18 @@
      "name": "HIG",
      "aliases": [
       "Hitzeman, Hurd & Myers",
-      "Hitzeman Hurd Myers"
+      "Hitzeman Hurd Myers",
+      "Hitzeman",
+      "Hurd",
+      "Myers"
      ],
      "tier": "junior"
     },
     {
      "name": "JKL",
-     "aliases": [],
+     "aliases": [
+      "JKLLB"
+     ],
      "tier": "junior"
     },
     {
@@ -6925,7 +7390,15 @@
     "https://www.studlife.com/cadenza/music/2015/03/30/more-white-nonsense-mac-miller-for-wild",
     "https://www.studlife.com/news/2025/09/30/unwritten-not-anymore-natasha-bedingfield-set-to-headline-nap",
     "https://www.studlife.com/news/2024/10/27/spb-announces-earthgang-and-bryce-vine-as-co-headliners-for-nap",
-    "https://www.studlife.com/news/2023/10/27/saint-motel-headlining-rebranded-fall-wild-held-off-campus-for-the-first-time"
+    "https://www.studlife.com/news/2023/10/27/saint-motel-headlining-rebranded-fall-wild-held-off-campus-for-the-first-time",
+    "https://source.washu.edu/2018/08/wild-streak-45-years-of-walking-in-laying-down/",
+    "https://source.washu.edu/2023/05/celebrating-50-years-of-wild-one-of-washus-largest-campus-traditions/",
+    "https://www.studlife.com/cadenza/w-i-l-d/2011/09/15/w-i-l-d-past-present-and-future",
+    "https://www.studlife.com/cadenza/w-i-l-d/2014/04/21/a-childish-gambino-music-primer",
+    "https://www.studlife.com/news/campus-events/2013/09/26/hip-hop-stars-karmin-chance-the-rapper-to-perform-at-wu",
+    "https://en.wikipedia.org/wiki/Walk_In_Lay_Down",
+    "https://stlouiswalkoffame.org/chuck-berry/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
    ],
    "answers": [
     {
@@ -7044,6 +7517,384 @@
      "name": "Icona Pop",
      "aliases": [],
      "tier": "supersenior"
+    },
+    {
+     "name": "Childish Gambino",
+     "aliases": [
+      "Donald Glover",
+      "Gambino"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "OutKast",
+     "aliases": [
+      "Andre 3000",
+      "André 3000"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Roots",
+     "aliases": [
+      "Roots"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Black Eyed Peas",
+     "aliases": [
+      "The Black Eyed Peas"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "They Might Be Giants",
+     "aliases": [
+      "TMBG"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chance the Rapper",
+     "aliases": [
+      "Chance"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Karmin",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mike Posner",
+     "aliases": [
+      "Posner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Loud Luxury",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Atmosphere",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wolfgang Gartner",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fitz and the Tantrums",
+     "aliases": [
+      "Fitz"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Edward Sharpe and the Magnetic Zeros",
+     "aliases": [
+      "Edward Sharpe"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Wale",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Cold War Kids",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Method Man & Redman",
+     "aliases": [
+      "Method Man",
+      "Redman",
+      "Method Man and Redman"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Black Keys",
+     "aliases": [
+      "Black Keys"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Talib Kweli",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "George Clinton and the P-Funk All-Stars",
+     "aliases": [
+      "George Clinton",
+      "P-Funk",
+      "Parliament Funkadelic"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lupe Fiasco",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "OK Go",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Guster",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ben Folds",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lil Jon & the East Side Boyz",
+     "aliases": [
+      "Lil Jon",
+      "Lil' Jon",
+      "Lil Jon and the Eastside Boyz"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Robert Randolph and the Family Band",
+     "aliases": [
+      "Robert Randolph"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ozomatli",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Live",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Busta Rhymes",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Better Than Ezra",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jurassic 5",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Crazy Town",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "G. Love & Special Sauce",
+     "aliases": [
+      "G Love",
+      "G. Love"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "King Floyd",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Stir",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "De La Soul",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Samples",
+     "aliases": [
+      "Samples"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Souls of Mischief",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Porno for Pyros",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Guided by Voices",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Pharcyde",
+     "aliases": [
+      "Pharcyde"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Morphine",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lords of the Underground",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Widespread Panic",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Spin Doctors",
+     "aliases": [
+      "The Spin Doctors"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "A Tribe Called Quest",
+     "aliases": [
+      "Tribe Called Quest",
+      "ATCQ"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Warren Zevon",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Henry Lee Summer",
+     "aliases": [
+      "Henry Lee Sumner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The BoDeans",
+     "aliases": [
+      "BoDeans"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Romantics",
+     "aliases": [
+      "Romantics"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Risk",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Otis Day and the Knights",
+     "aliases": [
+      "Otis Day"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Steve Earle & the Dukes",
+     "aliases": [
+      "Steve Earle"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jason & the Scorchers",
+     "aliases": [
+      "Jason and the Scorchers"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Busboys",
+     "aliases": [
+      "Busboys"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Pure Prairie League",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dickey Betts",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gregg Allman",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "R.E.M.",
+     "aliases": [
+      "REM"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Pretenders",
+     "aliases": [
+      "Pretenders"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "U2",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Asleep at the Wheel",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chuck Berry",
+     "aliases": [
+      "Berry"
+     ],
+     "tier": "supersenior"
     }
    ]
   },
@@ -7053,7 +7904,10 @@
    "checked": "2026-12-18",
    "sources": [
     "https://acac.wustl.edu/groups/",
-    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://www.studlife.com/special-issues/best-of/reader%e2%80%99s-choice/2010/12/13/best-a-capella-group",
+    "https://www.studlife.com/?p=105164",
+    "https://washubears.com/news/2026/2/25/general-harmonizing-passions-washu-scholar-champions-find-balance-in-sports-and-a-cappella.aspx"
    ],
    "answers": [
     {
@@ -7082,7 +7936,8 @@
     {
      "name": "The Aristocats",
      "aliases": [
-      "Aristocats"
+      "Aristocats",
+      "ACats"
      ],
      "tier": "sophomore"
     },
@@ -7105,7 +7960,8 @@
     {
      "name": "The Stereotypes",
      "aliases": [
-      "Stereotypes"
+      "Stereotypes",
+      "Stypes"
      ],
      "tier": "junior"
     },
@@ -7153,6 +8009,11 @@
       "The Reverb"
      ],
      "tier": "senior"
+    },
+    {
+     "name": "Unending Praise",
+     "aliases": [],
+     "tier": "supersenior"
     }
    ]
   },
@@ -7192,7 +8053,8 @@
     {
      "name": "The Aristocats",
      "aliases": [
-      "Aristocats"
+      "Aristocats",
+      "ACats"
      ],
      "tier": "sophomore"
     },
@@ -7215,7 +8077,8 @@
     {
      "name": "The Stereotypes",
      "aliases": [
-      "Stereotypes"
+      "Stereotypes",
+      "Stypes"
      ],
      "tier": "junior"
     },
@@ -7760,13 +8623,18 @@
      "name": "HIG",
      "aliases": [
       "Hitzeman, Hurd & Myers",
-      "Hitzeman Hurd Myers"
+      "Hitzeman Hurd Myers",
+      "Hitzeman",
+      "Hurd",
+      "Myers"
      ],
      "tier": "junior"
     },
     {
      "name": "JKL",
-     "aliases": [],
+     "aliases": [
+      "JKLLB"
+     ],
      "tier": "junior"
     },
     {
@@ -8214,7 +9082,8 @@
     {
      "name": "The Aristocats",
      "aliases": [
-      "Aristocats"
+      "Aristocats",
+      "ACats"
      ],
      "tier": "junior"
     },
@@ -8237,7 +9106,8 @@
     {
      "name": "The Stereotypes",
      "aliases": [
-      "Stereotypes"
+      "Stereotypes",
+      "Stypes"
      ],
      "tier": "senior"
     },

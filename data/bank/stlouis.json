@@ -1119,7 +1119,8 @@
   {
    "name": "Skinker DeBaliviere",
    "aliases": [
-    "DeBaliviere"
+    "DeBaliviere",
+    "Skinker"
    ],
    "questions": {
     "neighborhoods": "senior"
@@ -2114,7 +2115,8 @@
    "name": "Richmond Heights",
    "aliases": [],
    "questions": {
-    "metrolink": "supersenior"
+    "metrolink": "supersenior",
+    "neighborhoods": "senior"
    }
   },
   {
@@ -2219,7 +2221,8 @@
     "Berry"
    ],
    "questions": {
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "wild": "supersenior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/chuck-berry/",
@@ -4780,6 +4783,243 @@
    "sources": [
     "https://jazzstl.org/"
    ]
+  },
+  {
+   "name": "Ladue",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Kirkwood",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Webster Groves",
+   "aliases": [
+    "Webster"
+   ],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Creve Coeur",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Chesterfield",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "junior"
+   }
+  },
+  {
+   "name": "Brentwood",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Florissant",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Ferguson",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Olivette",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Town and Country",
+   "aliases": [
+    "Town & Country"
+   ],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Ballwin",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Maryland Heights",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "senior"
+   }
+  },
+  {
+   "name": "Fenton",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Shrewsbury",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Wildwood",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Berkeley",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Kinloch",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Pagedale",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Black Jack",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "St. Ann",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Bridgeton",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Bellefontaine Neighbors",
+   "aliases": [
+    "Bellefontaine"
+   ],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Rock Hill",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Glendale",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Des Peres",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Frontenac",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Huntleigh",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Hazelwood",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Sunset Hills",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Manchester",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Valley Park",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Normandy",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
+  },
+  {
+   "name": "Overland",
+   "aliases": [],
+   "questions": {
+    "neighborhoods": "supersenior"
+   }
   }
  ]
 }

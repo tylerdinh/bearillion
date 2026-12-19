@@ -60,7 +60,7 @@ Run any step by hand:
 - **Many valid answers.** At least 8, ideally 30 or more, so rare answers exist
   to find.
 - **Verifiable.** Every answer comes from a source you actually read: an
-  official WashU page, Student Life (studlife.com), a business's own site, or
+  official WashU page, Student Life (studlife.com), Wikipedia, a business's own site, or
   an official list. If you can't verify an answer, leave it out.
 - **Dining venues come from WashU Dining's own data.** The dining site
   (washudining.sodexomyway.com) shows only a short menu; the full list of
