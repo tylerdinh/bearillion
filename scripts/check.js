@@ -26,7 +26,7 @@ for (const p of prompts) {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.checked || '')) errors.push(`${p.id}: no checked date`);
   else if (p.checked < addDays(today, -STALE_DAYS)) warnings.push(`${p.id}: last checked ${p.checked}`);
   const gems = p.answers.filter((a) => a.tier === 'bearillion').length;
-  if (gems !== 1) errors.push(`${p.id}: ${gems} One in a Bearillion answers`);
+  if (gems !== 1) errors.push(`${p.id}: ${gems} Bearilliant answers`);
   const m = new Matcher(p.answers);
   for (const a of p.answers) {
     if (!TIER_BY_ID[a.tier] || a.tier === 'miss') errors.push(`${p.id}: ${a.name} has tier ${a.tier}`);

@@ -82,9 +82,9 @@ Rate how many undergrads would name each answer within 20 seconds:
 | Junior | 30 | Players who know campus well. |
 | Senior | 60 | A few. |
 | Super Senior | 85 | Deep cuts. |
-| One in a Bearillion | 100 | Exactly one per question, picked for fun (below). |
+| Bearilliant | 100 | Exactly one per question, picked for fun (below). |
 
-**One in a Bearillion is not the rarest answer.** It's the answer that is most
+**Bearilliant is not the rarest answer.** It's the answer that is most
 satisfying to land on: a beloved insider favourite that at least a few
 players will actually type. Example: for "Name a WashU professor.", the
 professor everyone loves. An answer so obscure that nobody types it makes a
