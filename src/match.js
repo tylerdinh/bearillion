@@ -6,7 +6,7 @@
 /** Generic words that players add or drop freely. */
 const FILLER = new Set(['the', 'a', 'an', 'of', 'hall', 'house', 'building',
   'center', 'centre', 'school', 'st', 'saint', 'wustl', 'washu', 'washington',
-  'university', 'and', 'professor', 'prof', 'dr', 'mens', 'womens']);
+  'university', 'and', 'professor', 'prof', 'dr', 'mens', 'womens', 'jr']);
 
 /**
  * Lowercases, strips accents and punctuation, and collapses whitespace.
@@ -42,7 +42,64 @@ function loose(text) {
   const joined = text.replace(/\bpoli sci\b/g, 'polisci').replace(/\bcomp sci\b/g, 'compsci');
   const words = joined.split(' ').flatMap((w) => (SHORT_FORMS.get(w) || w).split(' '));
   const kept = words.filter((w) => !FILLER.has(w));
-  return kept.length ? kept.join(' ') : words.join(' ');
+  return (kept.length ? kept : words).map(singular).join(' ');
+}
+
+/**
+ * Drops a plural "s", so "Languages and Cultures" matches "culture and
+ * language". Both sides get the same treatment, so odd stems are harmless.
+ * @param {string} word
+ * @return {string}
+ */
+function singular(word) {
+  return word.length > 4 && word.endsWith('s') && !word.endsWith('ss') ? word.slice(0, -1) : word;
+}
+
+/**
+ * How many typos one word may hold. Longer words allow more, but only when
+ * they start the same way, so "rutlage" finds Rutledge while "geology"
+ * does not become Biology.
+ * @param {string} a
+ * @param {string} b
+ * @return {number}
+ */
+function wordTolerance(a, b) {
+  const n = Math.min(a.length, b.length);
+  if (n <= 3 || Math.abs(a.length - b.length) > 2) return 0;
+  const sameStart = a[0] === b[0] || (a[0] === b[1] && a[1] === b[0]);
+  if (n <= 6) return sameStart ? 1 : 0;
+  if (n <= 9) return sameStart ? 2 : 1;
+  return sameStart ? 3 : 2;
+}
+
+/**
+ * Total typos when each guessed word is paired with a different answer
+ * word, or null if some word has no partner within its tolerance.
+ * @param {!Array<string>} guess
+ * @param {!Array<string>} answer Same length as `guess`.
+ * @return {?number}
+ */
+function wordsCost(guess, answer) {
+  const used = new Set();
+  let total = 0;
+  for (const w of [...guess].sort((x, y) => y.length - x.length)) {
+    let best = -1;
+    let bestDist = Infinity;
+    answer.forEach((c, j) => {
+      if (used.has(j)) return;
+      const d = w === c ? 0 : editDistance(w, c, wordTolerance(w, c));
+      if (d <= wordTolerance(w, c) || d === 0) {
+        if (d < bestDist) {
+          best = j;
+          bestDist = d;
+        }
+      }
+    });
+    if (best < 0) return null;
+    used.add(best);
+    total += bestDist;
+  }
+  return total;
 }
 
 /**
@@ -160,6 +217,10 @@ export class Matcher {
         this.compact.get(lk.replace(/ /g, '')) || this.compact.get(key.replace(/ /g, '')) ||
         this.bags.get(wordBag(lk));
     if (hit) return {kind: 'match', answer: hit};
+    const byWords = this.closeByWords(lk);
+    if (byWords) return {kind: 'match', answer: byWords};
+    const cut = this.byPrefix(lk);
+    if (cut) return cut;
 
     const max = tolerance(lk.length);
     if (max === 0) return {kind: 'reject'};
@@ -183,5 +244,55 @@ export class Matcher {
     // Accept a small slip outright when no other answer is nearly as close.
     if (confident(lk.length, bestDist) && runnerUp >= bestDist + 2) return {kind: 'match', answer: best};
     return {kind: 'suggest', answer: best};
+  }
+
+  /**
+   * The one answer whose words each sit within a small typo of the guess's
+   * words, in any order; null if none or if two answers are equally close.
+   * @param {string} lk Loose key of the guess.
+   * @return {?Object}
+   */
+  closeByWords(lk) {
+    const words = lk.split(' ');
+    let best = null;
+    let bestCost = Infinity;
+    let runnerUp = Infinity;
+    for (const [candidate, answer] of this.loose) {
+      const cw = candidate.split(' ');
+      if (cw.length !== words.length) continue;
+      const cost = wordsCost(words, cw);
+      if (cost === null) continue;
+      if (answer === best) {
+        bestCost = Math.min(bestCost, cost);
+      } else if (cost < bestCost) {
+        runnerUp = bestCost;
+        best = answer;
+        bestCost = cost;
+      } else {
+        runnerUp = Math.min(runnerUp, cost);
+      }
+    }
+    return best && runnerUp > bestCost ? best : null;
+  }
+
+  /**
+   * An answer the guess clearly starts, as when time runs out mid-word:
+   * accepted once most of it is typed, suggested from halfway.
+   * @param {string} lk Loose key of the guess.
+   * @return {?{kind: string, answer: !Object}}
+   */
+  byPrefix(lk) {
+    if (lk.length < 5) return null;
+    let found = null;
+    let cover = 0;
+    for (const [candidate, answer] of this.loose) {
+      if (candidate.length <= lk.length || !candidate.startsWith(lk)) continue;
+      if (found && found !== answer) return null;
+      found = answer;
+      cover = Math.max(cover, lk.length / candidate.length);
+    }
+    if (!found) return null;
+    if (cover >= 0.7) return {kind: 'match', answer: found};
+    return cover >= 0.5 ? {kind: 'suggest', answer: found} : null;
   }
 }

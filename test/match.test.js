@@ -19,10 +19,11 @@ test('matches names, aliases and filler-word variants; suggests near misses', ()
   assert.equal(m.check('Beaumont').kind, 'match');
   assert.equal(m.check('Liggett').answer.name, 'Liggett House');
 
-  // One swapped pair is a single slip, accepted outright; a bigger one only
-  // earns a "did you mean".
+  // Small slips in a word that starts right are accepted outright; ones that
+  // also change the first letter only earn a "did you mean".
   assert.equal(m.check('Beaumnot').kind, 'match');
-  const typo = m.check('Baeumnot');
+  assert.equal(m.check('Baeumnot').kind, 'match');
+  const typo = m.check('Veaumnot');
   assert.equal(typo.kind, 'suggest');
   assert.equal(typo.answer.name, 'Beaumont Hall');
 
