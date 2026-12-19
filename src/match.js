@@ -6,7 +6,7 @@
 /** Generic words that players add or drop freely. */
 const FILLER = new Set(['the', 'a', 'an', 'of', 'hall', 'house', 'building',
   'center', 'centre', 'school', 'st', 'saint', 'wustl', 'washu', 'washington',
-  'university', 'and', 'professor', 'prof', 'dr']);
+  'university', 'and', 'professor', 'prof', 'dr', 'mens', 'womens']);
 
 /**
  * Lowercases, strips accents and punctuation, and collapses whitespace.

@@ -794,7 +794,19 @@
     "https://en.wikipedia.org/wiki/Danforth_Campus",
     "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
     "https://en.wikipedia.org/wiki/Mildred_Lane_Kemper_Art_Museum",
-    "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/"
+    "https://source.washu.edu/2019/09/another-golden-moment-on-francis-field/",
+    "https://eventmanagement.washu.edu/mcmillan-courtyard/",
+    "https://source.washu.edu/2019/02/danforth-campus-recognized-by-arbnet-arboretum-accreditation-program/",
+    "https://source.washu.edu/2026/09/washu-arboretum-holds-free-tours-and-events/",
+    "https://eventmanagement.washu.edu/edison-family-courtyard/",
+    "https://orsel.washu.edu/2024/05/09/dr-huston-smith-meditation-garden/",
+    "https://source.washu.edu/2019/10/east-end-transformation-dedicated/",
+    "https://orsel.washu.edu/prayer-reflection-spaces/",
+    "https://eventmanagement.washu.edu/tisch-park/",
+    "https://eventmanagement.washu.edu/womens-building-lawn/",
+    "https://eventmanagement.washu.edu/nussbaum-plaza/",
+    "https://orsel.washu.edu/2024/05/09/elizabeth-gray-danforth-butterfly-garden/",
+    "https://orsel.washu.edu/2024/05/09/rudolph-courtyard/"
    ],
    "answers": [
     {
@@ -837,7 +849,11 @@
     {
      "name": "Tisch Park",
      "aliases": [
-      "ann and andrew tisch park"
+      "ann and andrew tisch park",
+      "Tisch",
+      "East End",
+      "Fountain Plaza",
+      "Central Green"
      ],
      "tier": "senior"
     },
@@ -859,6 +875,114 @@
      "name": "Olympian Way",
      "aliases": [],
      "tier": "bearillion"
+    },
+    {
+     "name": "Jill's Courtyard",
+     "aliases": [
+      "McMillan Courtyard",
+      "McMillan Hall courtyard"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "WashU Arboretum",
+     "aliases": [
+      "the arboretum",
+      "arboretum"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Edison Family Courtyard",
+     "aliases": [
+      "Edison courtyard"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Huston Smith Meditation Garden",
+     "aliases": [
+      "meditation garden"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Francis Olympic Field",
+     "aliases": [
+      "Francis Field"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "Bushyhead Track",
+     "aliases": [
+      "James Butler Bushyhead Track"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Women's Building Lawn",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Nussbaum Plaza",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Elizabeth Danforth Butterfly Garden",
+     "aliases": [
+      "butterfly garden",
+      "Ibby Danforth Butterfly Garden"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Welcome Court",
+     "aliases": [
+      "Sumers Welcome Court"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Rudolph Courtyard",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Bird, Rain and Buder Gathering Gardens",
+     "aliases": [
+      "Buder garden"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "The Spine",
+     "aliases": [
+      "Spine"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Bear's Den courtyard",
+     "aliases": [
+      "BD courtyard"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Clocktower",
+     "aliases": [
+      "South 40 clocktower",
+      "clock tower"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Ackert Walkway",
+     "aliases": [],
+     "tier": "supersenior"
     }
    ]
   },
@@ -2746,7 +2870,19 @@
     {
      "name": "Millbrook Apartments",
      "aliases": [
-      "Millbrook"
+      "Millbrook",
+      "Millbrook 1",
+      "Millbrook One",
+      "Millbrook Apartment 1",
+      "Millbrook 2",
+      "Millbrook Two",
+      "Millbrook Apartment 2",
+      "Millbrook 3",
+      "Millbrook Three",
+      "Millbrook Apartment 3",
+      "Millbrook 4",
+      "Millbrook Four",
+      "Millbrook Apartment 4"
      ],
      "tier": "senior"
     },
@@ -3178,7 +3314,57 @@
     "https://source.washu.edu/2012/03/pulitzer-prizewinning-cartoonist-alum-mike-peters-to-deliver-commencement-address/",
     "https://source.washu.edu/2014/10/washington-university-alum-shares-nobel-prize-in-chemistry/",
     "https://olin.washu.edu/about/news-and-media/news/2024/04/students-get-whirlwind-tour-of-sports-organizations.php",
-    "https://source.washu.edu/2016/06/quiz-st-louis-walk-fame/"
+    "https://source.washu.edu/2016/06/quiz-st-louis-walk-fame/",
+    "https://commencement-archive.wustl.edu/people/phyllis-schlafly/",
+    "https://source.washu.edu/2024/12/obituary-sam-fox-business-leader-and-philanthropist-95/",
+    "https://withyou.washu.edu/?p=1776",
+    "https://therealdrmiami.com/about/meet-dr-salzhauer",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/conde-nast",
+    "https://source.washu.edu/2016/07/obituary-jack-c-taylor-trustee-emeritus-94/",
+    "https://source.washu.edu/2008/09/birth-of-the-cool-showcases-1950s-california-art-design-and-culture-2/",
+    "https://source.washu.edu/2020/06/alum-astronaut-makes-history/",
+    "https://source.washu.edu/2008/04/remembering-steve-fossett/",
+    "https://source.washu.edu/2025/08/obituary-william-h-webster-emeritus-trustee-101/",
+    "https://www.studlife.com/news/2018/09/27/med-school-alum-wen-appointed-president-of-planned-parenthood",
+    "https://law.washu.edu/news/assistant-attorney-general-jonathan-kanter-jd-98-joins-dean-lindquist-for-fireside-chat-in-dc/",
+    "https://source.washu.edu/2011/06/varsity-tutors-key-to-academic-champions/",
+    "https://olin.washu.edu/about/news-and-media/news/2020/03/olin-alums-company-offers-free-classes-for-k-12-students-nationwide.php",
+    "https://samfoxschool.washu.edu/the-school/news/463-remembering-gyo-obata",
+    "https://source.washu.edu/2026/05/three-washu-students-named-gyo-obata-fellows/",
+    "https://pad.washu.edu/news/pad-podcast-episode-23-ben-winters",
+    "https://source.washu.edu/2015/03/wigglehitmaker-alum-sean-douglas-to-speak-at-music-industry-career-panel-march-27/",
+    "https://artsci.washu.edu/ampersand/conversation-megan-trinrud-creator-%E2%80%98school-spirits%E2%80%99",
+    "https://source.washu.edu/2017/10/good-to-be-bad/",
+    "https://source.washu.edu/2017/02/part-broadway-landscape/",
+    "https://source.washu.edu/2005/04/wustl-alumna-and-author-of-the-red-tent-to-speak/",
+    "https://source.washu.edu/2017/11/remembering-robert-guillaume/",
+    "https://source.washu.edu/2013/10/new-exhibit-showcases-the-career-of-alum-mary-wickes-famous-character-actress/",
+    "https://millercenter.org/node/875",
+    "https://source.washu.edu/2018/11/who-knew-washu-11-7-18/",
+    "https://source.washu.edu/2005/10/founders-day-nov-5-to-honor-friends-alumni-2/",
+    "https://skandalaris.wustl.edu/?p=26781",
+    "https://engineering.washu.edu/news/magazine/2014-fall/Arnold-Hazel-Donald-Always-giving-back.html",
+    "https://magazine-archives.wustl.edu/spring06/lionsgate.htm",
+    "http://magazine-archives.wustl.edu/Winter09/wit%20&%20wisdom.html",
+    "https://www.studlife.com/sports/athlete-profile/2013/11/07/for-former-cardinal-maxvill-decades-in-baseball-started-at-wash-u",
+    "https://source.washu.edu/?p=150669",
+    "https://libguides.wustl.edu/fannie-hurst",
+    "https://millercenter.org/node/978",
+    "http://magazine-archives.wustl.edu/Fall07/AllenRucker.htm",
+    "https://source.washu.edu/2002/01/founders-day-dinner-dole-to-speak-eminent-alums-to-be-honored/",
+    "https://engineering.washu.edu/offices-services/alumni/McKelvey-Engineering-Award-Years/1990.html",
+    "https://nobelprize.org/prizes/medicine/1978/nathans/biographical",
+    "https://www.nobelprize.org/prizes/medicine/1992/krebs/biographical/",
+    "https://beckerexhibits.wustl.edu/legacy-exhibits/wusm-hist/modern/index.htm",
+    "https://www.nobelprize.org/prizes/medicine/1971/sutherland/biographical/",
+    "https://commencement-archive.wustl.edu/people/thomas-f-frist-jr/",
+    "https://happenings.wustl.edu/event/chancellors-fireside-chat-with-valerie-jarrett-and-michael-isikoff-ab-74",
+    "https://source.washu.edu/2007/04/wustl-alumnus-receives-pulitzer-prize-for-history/",
+    "https://source.washu.edu/2016/01/washington-university-libraries-digitize-reassemble-interviews-eyes-prize/",
+    "https://source.washu.edu/bookshelf/the-second-coming/",
+    "https://source.washu.edu/2013/06/alum-shelby-jordan-among-seven-to-be-inducted-into-college-football-hall-of-fame/",
+    "https://source.washu.edu/2016/09/true-grit/",
+    "https://www.profootballhof.com/players/jimmy-conzelman/"
    ],
    "answers": [
     {
@@ -3308,6 +3494,302 @@
      "name": "Dave Garroway",
      "aliases": [
       "Garroway"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phyllis Schlafly",
+     "aliases": [
+      "Schlafly"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Sam Fox",
+     "aliases": [
+      "Fox"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Luke Saunders",
+     "aliases": [
+      "Saunders"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael Salzhauer",
+     "aliases": [
+      "Dr. Miami"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Condé Nast",
+     "aliases": [
+      "Conde Nast"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jack C. Taylor",
+     "aliases": [],
+     "tier": "senior"
+    },
+    {
+     "name": "Charles Eames",
+     "aliases": [
+      "Eames"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Bob Behnken",
+     "aliases": [
+      "Robert Behnken",
+      "Behnken"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Steve Fossett",
+     "aliases": [
+      "Fossett"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "William H. Webster",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Leana Wen",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jonathan Kanter",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chuck Cohn",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gyo Obata",
+     "aliases": [
+      "Obata"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Ben H. Winters",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sean Douglas",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Megan Trinrud",
+     "aliases": [
+      "Trinrud"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kristin Bauer van Straten",
+     "aliases": [
+      "Kristin Bauer"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Steven Sater",
+     "aliases": [
+      "Sater"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Anita Diamant",
+     "aliases": [
+      "Diamant"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Robert Guillaume",
+     "aliases": [
+      "Guillaume"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Mary Wickes",
+     "aliases": [
+      "Wickes"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dwight F. Davis",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Irma Rombauer",
+     "aliases": [
+      "Rombauer"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jim Talent",
+     "aliases": [
+      "Talent"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "George Zimmer",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Arnold Donald",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jon Feltheimer",
+     "aliases": [
+      "Feltheimer"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "J. C. R. Licklider",
+     "aliases": [
+      "Licklider"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Dal Maxvill",
+     "aliases": [
+      "Maxvill"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "A. E. Hotchner",
+     "aliases": [
+      "Hotchner"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Fannie Hurst",
+     "aliases": [
+      "Hurst"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Clark Clifford",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael Shamberg",
+     "aliases": [
+      "Shamberg"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Caryn Mandabach",
+     "aliases": [
+      "Mandabach"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Julian W. Hill",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Daniel Nathans",
+     "aliases": [
+      "Nathans"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Edwin G. Krebs",
+     "aliases": [
+      "Edwin Krebs (not bare \"Krebs\")"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Earl Sutherland",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Thomas F. Frist Jr.",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Michael Isikoff",
+     "aliases": [
+      "Isikoff"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hank Klibanoff",
+     "aliases": [
+      "Klibanoff"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Henry Hampton",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Garth Risk Hallberg",
+     "aliases": [
+      "Hallberg"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Shelby Jordan",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Amelia Boone",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jimmy Conzelman",
+     "aliases": [
+      "Conzelman"
      ],
      "tier": "supersenior"
     }
