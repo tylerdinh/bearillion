@@ -24,18 +24,40 @@ export function normalize(text) {
       .trim();
 }
 
+/** Short forms students type, expanded on both sides before comparing. */
+const SHORT_FORMS = new Map([
+  ['cs', 'computer science'], ['compsci', 'computer science'], ['math', 'mathematics'],
+  ['maths', 'mathematics'], ['econ', 'economics'], ['bio', 'biology'], ['chem', 'chemistry'],
+  ['psych', 'psychology'], ['polisci', 'political science'], ['stats', 'statistics'],
+  ['bme', 'biomedical engineering'],
+]);
+
 /**
- * A looser key that ignores filler words, so "the Lee Hall" matches "Lee".
+ * A looser key that ignores filler words and expands short forms, so
+ * "the Lee Hall" matches "Lee" and "comp sci" matches "Computer Science".
  * @param {string} text Already normalized.
  * @return {string}
  */
 function loose(text) {
-  const kept = text.split(' ').filter((w) => !FILLER.has(w));
-  return kept.length ? kept.join(' ') : text;
+  const joined = text.replace(/\bpoli sci\b/g, 'polisci').replace(/\bcomp sci\b/g, 'compsci');
+  const words = joined.split(' ').flatMap((w) => (SHORT_FORMS.get(w) || w).split(' '));
+  const kept = words.filter((w) => !FILLER.has(w));
+  return kept.length ? kept.join(' ') : words.join(' ');
 }
 
 /**
- * Levenshtein distance with an early exit once it exceeds `max`.
+ * The key's words in a fixed order, so "CS and Math" matches
+ * "Mathematics and Computer Science".
+ * @param {string} looseKey
+ * @return {string}
+ */
+function wordBag(looseKey) {
+  return looseKey.split(' ').sort().join(' ');
+}
+
+/**
+ * Edit distance where swapping two neighbouring letters counts as one typo
+ * (optimal string alignment), with an early exit once it exceeds `max`.
  * @param {string} a
  * @param {string} b
  * @param {number} max
@@ -43,6 +65,7 @@ function loose(text) {
  */
 export function editDistance(a, b, max) {
   if (Math.abs(a.length - b.length) > max) return max + 1;
+  let prev2 = null;
   let prev = Array.from({length: b.length + 1}, (_, j) => j);
   for (let i = 1; i <= a.length; i++) {
     const cur = [i];
@@ -50,16 +73,20 @@ export function editDistance(a, b, max) {
     for (let j = 1; j <= b.length; j++) {
       const cost = a[i - 1] === b[j - 1] ? 0 : 1;
       cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + cost);
+      if (prev2 && i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) {
+        cur[j] = Math.min(cur[j], prev2[j - 2] + 1);
+      }
       rowMin = Math.min(rowMin, cur[j]);
     }
     if (rowMin > max) return max + 1;
+    prev2 = prev;
     prev = cur;
   }
   return prev[b.length];
 }
 
 /**
- * How many typos to forgive for a key of this length.
+ * How many typos a "did you mean" may span for a key of this length.
  * @param {number} length
  * @return {number}
  */
@@ -67,6 +94,17 @@ function tolerance(length) {
   if (length <= 3) return 0;
   if (length <= 6) return 1;
   return 2;
+}
+
+/**
+ * Whether a typo is small enough to accept without asking: one slip in a
+ * word of five or more letters, or two in a long answer.
+ * @param {number} length
+ * @param {number} distance
+ * @return {boolean}
+ */
+function confident(length, distance) {
+  return (distance === 1 && length >= 5) || (distance === 2 && length >= 10);
 }
 
 /**
@@ -82,20 +120,29 @@ export class Matcher {
     this.exact = new Map();
     /** @type {!Map<string, !Object>} */
     this.loose = new Map();
-    // A loose key shared by two answers is ambiguous and must not match.
-    const clashes = new Set();
+    /** @type {!Map<string, !Object>} Loose keys without spaces. */
+    this.compact = new Map();
+    /** @type {!Map<string, !Object>} Loose keys with their words sorted. */
+    this.bags = new Map();
+    // A key shared by two answers is ambiguous and must not match.
+    const add = (map, clashes, k, answer) => {
+      const owner = map.get(k);
+      if (owner && owner !== answer) clashes.add(k);
+      else map.set(k, answer);
+    };
+    const clashes = [new Set(), new Set(), new Set()];
     for (const answer of answers) {
       for (const raw of [answer.name, ...(answer.aliases || [])]) {
         const key = normalize(raw);
         if (!key) continue;
         if (!this.exact.has(key)) this.exact.set(key, answer);
         const lk = loose(key);
-        const owner = this.loose.get(lk);
-        if (owner && owner !== answer) clashes.add(lk);
-        else this.loose.set(lk, answer);
+        add(this.loose, clashes[0], lk, answer);
+        add(this.compact, clashes[1], lk.replace(/ /g, ''), answer);
+        add(this.bags, clashes[2], wordBag(lk), answer);
       }
     }
-    for (const lk of clashes) this.loose.delete(lk);
+    [this.loose, this.compact, this.bags].forEach((map, i) => clashes[i].forEach((k) => map.delete(k)));
   }
 
   /**
@@ -107,26 +154,32 @@ export class Matcher {
   check(guess) {
     const key = normalize(guess);
     if (!key) return {kind: 'empty'};
-    const hit = this.exact.get(key) || this.loose.get(loose(key));
+    const lk = loose(key);
+    const hit = this.exact.get(key) || this.loose.get(lk) ||
+        this.compact.get(lk.replace(/ /g, '')) || this.bags.get(wordBag(lk));
     if (hit) return {kind: 'match', answer: hit};
 
-    const lk = loose(key);
     const max = tolerance(lk.length);
     if (max === 0) return {kind: 'reject'};
+    // Closest answer, and how close the nearest different answer comes.
     let best = null;
-    let bestDist = max + 1;
-    let tie = false;
+    let bestDist = Infinity;
+    let runnerUp = Infinity;
     for (const [candidate, answer] of this.loose) {
-      const d = editDistance(lk, candidate, max);
-      if (d < bestDist) {
+      const d = editDistance(lk, candidate, max + 2);
+      if (answer === best) {
+        bestDist = Math.min(bestDist, d);
+      } else if (d < bestDist) {
+        runnerUp = bestDist;
         best = answer;
         bestDist = d;
-        tie = false;
-      } else if (d === bestDist && answer !== best) {
-        tie = true;
+      } else {
+        runnerUp = Math.min(runnerUp, d);
       }
     }
-    if (best && !tie) return {kind: 'suggest', answer: best};
-    return {kind: 'reject'};
+    if (!best || bestDist > max || runnerUp === bestDist) return {kind: 'reject'};
+    // Accept a small slip outright when no other answer is nearly as close.
+    if (confident(lk.length, bestDist) && runnerUp >= bestDist + 2) return {kind: 'match', answer: best};
+    return {kind: 'suggest', answer: best};
   }
 }

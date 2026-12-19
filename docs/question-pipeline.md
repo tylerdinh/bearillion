@@ -61,7 +61,7 @@ Run any step by hand:
 
 ## Tiers
 
-Rate how many undergrads would name each answer within 25 seconds:
+Rate how many undergrads would name each answer within 20 seconds:
 
 | Tier | Points | Who names it |
 | --- | --- | --- |

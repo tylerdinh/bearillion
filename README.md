@@ -9,7 +9,7 @@ An unofficial student project. Not affiliated with or endorsed by Washington Uni
 ## How it plays
 
 - 7 questions a day, the same for everyone. New questions unlock at midnight Central time.
-- Each question shows for 3 seconds, then you have 25 seconds to answer. Wrong guesses cost only time. Near misses get a "did you mean" you can confirm with Enter.
+- You have 20 seconds to answer each question. Wrong guesses cost only time. Near misses get a "did you mean" you can confirm with Enter.
 - Every valid answer has a rarity tier, and the tier alone sets how far the bear goes:
 
   | Tier | Distance |

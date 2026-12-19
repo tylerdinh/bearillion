@@ -6,7 +6,7 @@
 import {isMuted, setMuted, sfx, unlock} from './audio.js';
 import {
   ANSWER_MS, BANDS, HOT_MS, MAX_ANSWER_LENGTH, MAX_DEPTH,
-  METRES_PER_POINT, MISS, PREVIEW_MS, TIERS, TIER_BY_ID, ZONES,
+  METRES_PER_POINT, MISS, TIERS, TIER_BY_ID, ZONES,
 } from './config.js';
 import {
   dateOfDay, dayNumberOf, localDate, msUntilNextDay, promptsForDay,
@@ -22,7 +22,6 @@ const el = {
   hud: $('hud'), hudDepth: $('hud-depth'),
   hudRound: $('hud-round'), segments: $('hud-segments'),
   card: $('prompt-card'), cardPrompt: $('card-prompt'),
-  preview: $('preview-pill'),
   dock: $('dock'), input: $('answer'), message: $('dock-message'), submit: $('submit-btn'),
   timerText: $('timer-text'), timerFill: $('timer-fill'), fuse: $('fuse-fill'),
   landing: $('landing'), landingTier: $('landing-tier'),
@@ -72,7 +71,6 @@ const state = {
   phase: 'idle',
   deadline: 0,
   timerRaf: 0,
-  previewTimer: 0,
   suggestion: null,
 };
 
@@ -227,7 +225,7 @@ function bumpDistance() {
  * @param {string} mode 'daily', 'free' or 'archive'.
  * @param {number} dayNumber
  */
-async function beginRun(mode, dayNumber) {
+function beginRun(mode, dayNumber) {
   const active = state.pack.prompts.filter((p) => !p.retired);
   Object.assign(state, {
     mode, dayNumber, round: 0, score: 0, depth: 0, log: [], phase: 'starting',
@@ -243,7 +241,8 @@ async function beginRun(mode, dayNumber) {
   el.hud.hidden = false;
   renderHud();
   sfx.begin();
-  await forest.setView('play', 1600);
+  // The first question appears while the camera glides down to the bear.
+  forest.setView('play', 1600);
   startRound(0);
 }
 
@@ -256,7 +255,6 @@ function closeOverlays() {
 /** @param {number} index */
 function startRound(index) {
   state.round = index;
-  state.phase = 'preview';
   state.suggestion = null;
   forest.clearLines();
   forest.mood = 'plain';
@@ -271,24 +269,11 @@ function startRound(index) {
   void el.card.offsetWidth;
   el.card.hidden = false;
   el.cardPrompt.textContent = noOrphan(state.prompts[index].prompt);
-  el.preview.hidden = false;
-
-  const started = performance.now();
-  const tickPreview = () => {
-    const left = Math.ceil((PREVIEW_MS - (performance.now() - started)) / 1000);
-    if (left <= 0) {
-      openAnswering();
-      return;
-    }
-    el.preview.textContent = String(left);
-    state.previewTimer = setTimeout(tickPreview, 100);
-  };
-  tickPreview();
+  openAnswering();
 }
 
 function openAnswering() {
   state.phase = 'answering';
-  el.preview.hidden = true;
   el.dock.hidden = false;
   el.dock.classList.remove('hot', 'leaving', 'accepted');
   el.submit.textContent = 'Go';
@@ -679,12 +664,11 @@ function renderArchive() {
 
 /** @return {boolean} Whether a walk is in progress. */
 function midRun() {
-  return ['starting', 'preview', 'answering', 'dropping', 'landed'].includes(state.phase);
+  return ['starting', 'answering', 'dropping', 'landed'].includes(state.phase);
 }
 
 /** Stops a walk in progress without saving it. */
 function abandonRun() {
-  clearTimeout(state.previewTimer);
   cancelAnimationFrame(state.timerRaf);
   state.phase = 'idle';
   el.card.hidden = true;

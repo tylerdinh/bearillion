@@ -19,7 +19,10 @@ test('matches names, aliases and filler-word variants; suggests near misses', ()
   assert.equal(m.check('Beaumont').kind, 'match');
   assert.equal(m.check('Liggett').answer.name, 'Liggett House');
 
-  const typo = m.check('Beaumnot');
+  // One swapped pair is a single slip, accepted outright; a bigger one only
+  // earns a "did you mean".
+  assert.equal(m.check('Beaumnot').kind, 'match');
+  const typo = m.check('Beamnot');
   assert.equal(typo.kind, 'suggest');
   assert.equal(typo.answer.name, 'Beaumont Hall');
 
@@ -27,6 +30,19 @@ test('matches names, aliases and filler-word variants; suggests near misses', ()
   assert.equal(m.check('lea').kind, 'reject');
   assert.equal(m.check('Brookings').kind, 'reject');
   assert.equal(m.check('   ').kind, 'empty');
+});
+
+test('short forms and word order match; short words are never autocorrected', () => {
+  const m = new Matcher([
+    {name: 'Mathematics and Computer Science', tier: 'senior'},
+    {name: 'Golf', tier: 'bearillion'},
+    {name: 'Cross Country', tier: 'supersenior'},
+  ]);
+  assert.equal(m.check('cs and math').answer.name, 'Mathematics and Computer Science');
+  assert.equal(m.check('Comp Sci + Math').kind, 'match');
+  assert.equal(m.check('crosscountry').answer.name, 'Cross Country');
+  // "wolf" is one letter from "golf" but too short to correct silently.
+  assert.equal(m.check('wolf').kind, 'suggest');
 });
 
 test('a loose key shared by two answers does not silently pick one', () => {

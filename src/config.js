@@ -4,8 +4,7 @@
  */
 
 export const ROUNDS_PER_DAY = 7;
-export const PREVIEW_MS = 3000;
-export const ANSWER_MS = 25000;
+export const ANSWER_MS = 20000;
 export const HOT_MS = 3000;
 export const METRES_PER_POINT = 10;
 export const MAX_ANSWER_LENGTH = 80;

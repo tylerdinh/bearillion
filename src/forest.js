@@ -1474,7 +1474,9 @@ export class Forest {
     this.backdrop.position.set(baseX, 3, -6.8);
     this.backdropMat.color.copy(p.sky);
     this.scene.fog.color.copy(p.sky);
-    this.scene.fog.density = p.fog;
+    // Fog thickens with distance from the camera, and narrow screens pull the
+    // camera back, so thin it to match or phones look washed out.
+    this.scene.fog.density = p.fog * 14.4 / (this.camDist * (this.pull || 1));
     this.hemi.color.copy(p.sky).lerp(this.white, 0.4);
     this.hemi.groundColor.copy(p.ground);
     const light = 1;
