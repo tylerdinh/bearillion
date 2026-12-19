@@ -608,7 +608,8 @@
    "prompt": "Name a BS major in WashU's McKelvey School of Engineering.",
    "checked": "2026-12-18",
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/engineering/majors/"
+    "https://bulletin.wustl.edu/undergrad/engineering/majors/",
+    "https://bulletin.wustl.edu/undergrad/engineering/majors/cse-business-computer-science-bs/"
    ],
    "answers": [
     {
@@ -692,7 +693,9 @@
      "name": "Business and Computer Science",
      "aliases": [
       "business and cs",
-      "bcs"
+      "bcs",
+      "BUCS",
+      "Business + CS"
      ],
      "tier": "senior"
     },
@@ -721,10 +724,13 @@
   },
   {
    "id": "olinmajors",
-   "prompt": "Name a BSBA major at WashU's Olin Business School.",
+   "prompt": "Name an undergraduate major at WashU's Olin Business School.",
    "checked": "2026-12-18",
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/business/majors/"
+    "https://bulletin.wustl.edu/undergrad/business/majors/",
+    "https://bulletin.wustl.edu/undergrad/engineering/majors/cse-business-computer-science-bs/",
+    "https://olin.washu.edu/programs/dual-degrees/index.php",
+    "https://admissions.washu.edu/academics/majors-programs/joint-degree-program-in-business-and-computer-science/"
    ],
    "answers": [
     {
@@ -783,6 +789,15 @@
      "name": "Financial Engineering",
      "aliases": [],
      "tier": "bearillion"
+    },
+    {
+     "name": "Business and Computer Science",
+     "aliases": [
+      "BUCS",
+      "Business + CS",
+      "business and cs"
+     ],
+     "tier": "junior"
     }
    ]
   },

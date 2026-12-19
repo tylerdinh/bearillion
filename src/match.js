@@ -29,7 +29,7 @@ const SHORT_FORMS = new Map([
   ['cs', 'computer science'], ['compsci', 'computer science'], ['math', 'mathematics'],
   ['maths', 'mathematics'], ['econ', 'economics'], ['bio', 'biology'], ['chem', 'chemistry'],
   ['psych', 'psychology'], ['polisci', 'political science'], ['stats', 'statistics'],
-  ['bme', 'biomedical engineering'],
+  ['bme', 'biomedical engineering'], ['sci', 'science'],
 ]);
 
 /**
@@ -92,7 +92,7 @@ export function editDistance(a, b, max) {
  */
 function tolerance(length) {
   if (length <= 3) return 0;
-  if (length <= 6) return 1;
+  if (length <= 7) return 1;
   return 2;
 }
 
@@ -120,7 +120,7 @@ export class Matcher {
     this.exact = new Map();
     /** @type {!Map<string, !Object>} */
     this.loose = new Map();
-    /** @type {!Map<string, !Object>} Loose keys without spaces. */
+    /** @type {!Map<string, !Object>} Keys without spaces, before and after loosening. */
     this.compact = new Map();
     /** @type {!Map<string, !Object>} Loose keys with their words sorted. */
     this.bags = new Map();
@@ -139,6 +139,7 @@ export class Matcher {
         const lk = loose(key);
         add(this.loose, clashes[0], lk, answer);
         add(this.compact, clashes[1], lk.replace(/ /g, ''), answer);
+        if (key.replace(/ /g, '') !== lk.replace(/ /g, '')) add(this.compact, clashes[1], key.replace(/ /g, ''), answer);
         add(this.bags, clashes[2], wordBag(lk), answer);
       }
     }
@@ -156,7 +157,8 @@ export class Matcher {
     if (!key) return {kind: 'empty'};
     const lk = loose(key);
     const hit = this.exact.get(key) || this.loose.get(lk) ||
-        this.compact.get(lk.replace(/ /g, '')) || this.bags.get(wordBag(lk));
+        this.compact.get(lk.replace(/ /g, '')) || this.compact.get(key.replace(/ /g, '')) ||
+        this.bags.get(wordBag(lk));
     if (hit) return {kind: 'match', answer: hit};
 
     const max = tolerance(lk.length);

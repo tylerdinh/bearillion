@@ -22,7 +22,7 @@ test('matches names, aliases and filler-word variants; suggests near misses', ()
   // One swapped pair is a single slip, accepted outright; a bigger one only
   // earns a "did you mean".
   assert.equal(m.check('Beaumnot').kind, 'match');
-  const typo = m.check('Beamnot');
+  const typo = m.check('Baeumnot');
   assert.equal(typo.kind, 'suggest');
   assert.equal(typo.answer.name, 'Beaumont Hall');
 
