@@ -1920,7 +1920,8 @@
   {
    "name": "University City-Big Bend",
    "aliases": [
-    "Big Bend"
+    "Big Bend",
+    "University City"
    ],
    "questions": {
     "metrolink": "sophomore"
@@ -1939,7 +1940,8 @@
   {
    "name": "Delmar Loop",
    "aliases": [
-    "The Loop"
+    "The Loop",
+    "Delmar"
    ],
    "questions": {
     "metrolink": "junior",
@@ -4765,6 +4767,18 @@
    },
    "sources": [
     "https://www.bellefontainecemetery.org/"
+   ]
+  },
+  {
+   "name": "Jazz St. Louis",
+   "aliases": [
+    "Jazz STL"
+   ],
+   "questions": {
+    "stlspots": "supersenior"
+   },
+   "sources": [
+    "https://jazzstl.org/"
    ]
   }
  ]

@@ -8,7 +8,9 @@
     "https://washubears.com/",
     "https://en.wikipedia.org/wiki/Washington_University_Bears",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://washubears.com/news/2026/5/28/womens-track-and-field-10-members-of-no-2-washu-womens-track-field-earn-ustfccca-all-america-honors.aspx",
+    "https://washubears.com/news/2026/3/28/mens-track-and-field-washu-mens-outdoor-track-field-hosted-washu-invite-with-several-top-finishes.aspx"
    ],
    "answers": [
     {
@@ -34,7 +36,8 @@
     {
      "name": "Volleyball",
      "aliases": [
-      "club volleyball"
+      "club volleyball",
+      "girls volleyball"
      ],
      "tier": "sophomore"
     },
@@ -59,7 +62,8 @@
       "swim",
       "diving",
       "swim and dive",
-      "club swim"
+      "club swim",
+      "dive"
      ],
      "tier": "junior"
     },
@@ -69,7 +73,11 @@
       "track",
       "track and field",
       "indoor track",
-      "outdoor track"
+      "outdoor track",
+      "relay",
+      "relays",
+      "pole vault",
+      "long jump"
      ],
      "tier": "junior"
     },
@@ -274,13 +282,18 @@
    "prompt": "Name a major in WashU's College of Arts & Sciences.",
    "checked": "2026-12-18",
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/cognitiveneuroscience-ba/"
    ],
    "answers": [
     {
      "name": "Biology",
      "aliases": [
-      "bio"
+      "bio",
+      "Microbiology",
+      "Computational Biology",
+      "Genomics and Computational Biology",
+      "Ecology and Evolution"
      ],
      "tier": "freshman"
     },
@@ -344,7 +357,9 @@
     },
     {
      "name": "Physics",
-     "aliases": [],
+     "aliases": [
+      "Biophysics"
+     ],
      "tier": "junior"
     },
     {
@@ -375,12 +390,16 @@
     },
     {
      "name": "Sociology",
-     "aliases": [],
+     "aliases": [
+      "Urban Studies"
+     ],
      "tier": "junior"
     },
     {
      "name": "Philosophy",
-     "aliases": [],
+     "aliases": [
+      "Philosophy of Science"
+     ],
      "tier": "junior"
     },
     {
@@ -472,13 +491,16 @@
     },
     {
      "name": "Music",
-     "aliases": [],
+     "aliases": [
+      "Music Composition"
+     ],
      "tier": "senior"
     },
     {
      "name": "Art History and Archaeology",
      "aliases": [
-      "art history"
+      "art history",
+      "Archaeology"
      ],
      "tier": "senior"
     },
@@ -498,7 +520,11 @@
      "name": "Women, Gender, and Sexuality Studies",
      "aliases": [
       "wgss",
-      "gender studies"
+      "gender studies",
+      "Women and Gender Studies",
+      "Women in Gender Studies",
+      "Women Studies",
+      "wigs"
      ],
      "tier": "senior"
     },
@@ -548,7 +574,11 @@
     {
      "name": "East Asian Languages and Cultures",
      "aliases": [
-      "ealc"
+      "ealc",
+      "East Asian Studies",
+      "Asian Studies",
+      "East Asian Culture",
+      "Korean Studies"
      ],
      "tier": "supersenior"
     },
@@ -577,7 +607,10 @@
     {
      "name": "Jewish, Islamic, and Middle Eastern Studies",
      "aliases": [
-      "jimes"
+      "jimes",
+      "Middle Eastern Studies",
+      "Jewish Studies",
+      "Islamic Studies"
      ],
      "tier": "supersenior"
     },
@@ -615,6 +648,16 @@
      "name": "Planetary Science",
      "aliases": [],
      "tier": "bearillion"
+    },
+    {
+     "name": "Cognitive Neuroscience",
+     "aliases": [
+      "Psychological & Brain Sciences: Cognitive Neuroscience",
+      "PB&S: Cognitive Neuroscience",
+      "cog neuro",
+      "cogneuro"
+     ],
+     "tier": "senior"
     }
    ]
   },
@@ -655,7 +698,8 @@
      "aliases": [
       "meche",
       "mechanical",
-      "mech e"
+      "mech e",
+      "MEMS"
      ],
      "tier": "sophomore"
     },
@@ -767,7 +811,8 @@
      "name": "Economics and Strategy",
      "aliases": [
       "econ and strategy",
-      "economics & strategy"
+      "economics & strategy",
+      "Economics"
      ],
      "tier": "junior"
     },
@@ -780,14 +825,16 @@
      "name": "Organization and Strategic Management",
      "aliases": [
       "osm",
-      "strategic management"
+      "strategic management",
+      "Organization and Strategy"
      ],
      "tier": "senior"
     },
     {
      "name": "Health Care Management",
      "aliases": [
-      "healthcare management"
+      "healthcare management",
+      "Health Management"
      ],
      "tier": "senior"
     },
@@ -796,7 +843,8 @@
      "aliases": [
       "supply chain",
       "scot",
-      "operations"
+      "operations",
+      "Supply Chain Management"
      ],
      "tier": "supersenior"
     },
@@ -836,7 +884,12 @@
     "https://eventmanagement.washu.edu/womens-building-lawn/",
     "https://eventmanagement.washu.edu/nussbaum-plaza/",
     "https://orsel.washu.edu/2024/05/09/elizabeth-gray-danforth-butterfly-garden/",
-    "https://orsel.washu.edu/2024/05/09/rudolph-courtyard/"
+    "https://orsel.washu.edu/2024/05/09/rudolph-courtyard/",
+    "https://source.washu.edu/2022/11/planting-for-the-future-2",
+    "https://tclf.org/washington-university-st-louis-danforth-campus",
+    "https://orsel.washu.edu/2024/05/09/hillman-hall-calares-garden-terrace/",
+    "https://source.washu.edu/2011/02/stanleys-opens-for-business/",
+    "https://olin.washu.edu/about/why-olin/st-louis-and-beyond/danforth-campus/"
    ],
    "answers": [
     {
@@ -844,7 +897,8 @@
      "aliases": [
       "brookings quad",
       "the quad",
-      "quad"
+      "quad",
+      "Quadrangle"
      ],
      "tier": "freshman"
     },
@@ -910,7 +964,9 @@
      "name": "Jill's Courtyard",
      "aliases": [
       "McMillan Courtyard",
-      "McMillan Hall courtyard"
+      "McMillan Hall courtyard",
+      "McMillan",
+      "McMillan garden"
      ],
      "tier": "senior"
     },
@@ -925,7 +981,8 @@
     {
      "name": "Edison Family Courtyard",
      "aliases": [
-      "Edison courtyard"
+      "Edison courtyard",
+      "DUC courtyard"
      ],
      "tier": "junior"
     },
@@ -964,7 +1021,8 @@
      "name": "Elizabeth Danforth Butterfly Garden",
      "aliases": [
       "butterfly garden",
-      "Ibby Danforth Butterfly Garden"
+      "Ibby Danforth Butterfly Garden",
+      "butterfly"
      ],
      "tier": "supersenior"
     },
@@ -977,7 +1035,9 @@
     },
     {
      "name": "Rudolph Courtyard",
-     "aliases": [],
+     "aliases": [
+      "Rudolph"
+     ],
      "tier": "supersenior"
     },
     {
@@ -1013,6 +1073,37 @@
      "name": "Ackert Walkway",
      "aliases": [],
      "tier": "supersenior"
+    },
+    {
+     "name": "Ginkgo Allée",
+     "aliases": [
+      "Ginkgo Allee",
+      "ginkgo trees",
+      "ginkgo",
+      "ginkgos",
+      "ginko",
+      "gingko"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Calares Garden Terrace",
+     "aliases": [
+      "Hillman terrace",
+      "Hillman Hall terrace",
+      "Hillman rooftop",
+      "Hillman green roof",
+      "Calares Terrace"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Lopata Courtyard",
+     "aliases": [
+      "Simon courtyard",
+      "Simon Hall courtyard"
+     ],
+     "tier": "senior"
     }
    ]
   },
@@ -1156,7 +1247,9 @@
     "https://artsci.washu.edu/faculty-staff/rebecca-messbarger",
     "https://artsci.washu.edu/faculty-staff/paolo-scartoni",
     "https://artsci.washu.edu/faculty-staff/nicole-svobodny",
-    "https://poetsandquantsforundergrads.com/news/2025-best-undergraduate-business-professors-jon-bogard-olin-business-school-at-washington-university-in-st-louis/"
+    "https://poetsandquantsforundergrads.com/news/2025-best-undergraduate-business-professors-jon-bogard-olin-business-school-at-washington-university-in-st-louis/",
+    "https://sites.google.com/view/ilyasmustapha/home",
+    "https://artsci.washu.edu/node/16478"
    ],
    "answers": [
     {
@@ -2260,6 +2353,20 @@
       "Azzarella"
      ],
      "tier": "supersenior"
+    },
+    {
+     "name": "Ilyas Mustapha",
+     "aliases": [
+      "Mustapha"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chris King",
+     "aliases": [
+      "Christopher King"
+     ],
+     "tier": "supersenior"
     }
    ]
   },
@@ -2295,7 +2402,9 @@
     "https://psychweb.wustl.edu/courses/wucrsl/L33/100B/SP2019",
     "https://economics.washu.edu/majors-and-minors-economics",
     "https://artsci.wustl.edu/praxis-program",
-    "https://courses.wustl.edu/CourseInfo.aspx?sch=B&dept=B53&crs=100"
+    "https://courses.wustl.edu/CourseInfo.aspx?sch=B&dept=B53&crs=100",
+    "https://bulletin.wustl.edu/undergrad/artsci/education/",
+    "https://olin.washu.edu/about/news-and-media/news/2023/01/posters-on-display-highlight-students-use-of-rigorous-statistical-analysis-learned-in-class.php"
    ],
    "answers": [
     {
@@ -2550,6 +2659,46 @@
       "BIOL 1910"
      ],
      "tier": "supersenior"
+    },
+    {
+     "name": "Real Analysis",
+     "aliases": [
+      "Intro to Real Analysis",
+      "Intro to Analysis",
+      "Real Analysis I",
+      "Real Analysis II",
+      "MATH 4101",
+      "MATH 4102"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Differential Equations",
+     "aliases": [
+      "diff eq",
+      "diffeq",
+      "MATH 2500"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "The American School",
+     "aliases": [
+      "EDUC 3010"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Managerial Statistics",
+     "aliases": [
+      "Managerial Statistics I",
+      "Managerial Statistics II",
+      "DAT 1200",
+      "DAT 1201",
+      "DAT 120",
+      "DAT 121"
+     ],
+     "tier": "senior"
     }
    ]
   },
@@ -2566,7 +2715,8 @@
     "https://source.washu.edu/?p=312289",
     "https://source.washu.edu/2019/10/east-end-transformation-dedicated/",
     "https://cse.washu.edu/about/",
-    "https://washudining.sodexomyway.com/en-us/stations/bears-den"
+    "https://washudining.sodexomyway.com/en-us/stations/bears-den",
+    "https://governmentrelations.wustl.edu/?p=32"
    ],
    "answers": [
     {
@@ -2579,7 +2729,8 @@
     {
      "name": "Brookings Hall",
      "aliases": [
-      "Brookings"
+      "Brookings",
+      "North Brookings"
      ],
      "tier": "freshman"
     },
@@ -2722,7 +2873,8 @@
      "aliases": [
       "Kemper",
       "Mildred Lane Kemper",
-      "Mildred Lane Kemper Art Museum"
+      "Mildred Lane Kemper Art Museum",
+      "Mildred Kemper"
      ],
      "tier": "junior"
     },
@@ -3050,7 +3202,9 @@
     },
     {
      "name": "Women's Building",
-     "aliases": [],
+     "aliases": [
+      "Women's"
+     ],
      "tier": "supersenior"
     },
     {
@@ -3115,7 +3269,9 @@
     },
     {
      "name": "Gaylord Music Library",
-     "aliases": [],
+     "aliases": [
+      "Gaylord"
+     ],
      "tier": "supersenior"
     },
     {
@@ -3150,7 +3306,9 @@
     },
     {
      "name": "Bayer Laboratory",
-     "aliases": [],
+     "aliases": [
+      "Bayer Labs"
+     ],
      "tier": "supersenior"
     },
     {
@@ -3460,7 +3618,11 @@
     "https://washubears.com/sports/2022/6/6/w-club-hall-of-fame-alpha.aspx",
     "https://artsci.washu.edu/node/28865",
     "https://chemengacademy.mst.edu/academymembers/cowan/",
-    "https://www.ochsner.org/about-ochsner/history/founding-fathers-of-ochsner"
+    "https://www.ochsner.org/about-ochsner/history/founding-fathers-of-ochsner",
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/marilyn-vos-savant",
+    "https://en.wikipedia.org/wiki/Marilyn_vos_Savant",
+    "https://olin.washu.edu/about/news-and-media/news/2024/07/alumnus-jerry-kent-legacy-entrepreneur-award.php",
+    "https://olin.washu.edu/about/news-and-media/news/2019/12/olin-alum-hits-it-big-with-global-skin-care-brand.php"
    ],
    "answers": [
     {
@@ -3832,7 +3994,7 @@
     {
      "name": "Edwin G. Krebs",
      "aliases": [
-      "Edwin Krebs (not bare \"Krebs\")"
+      "Edwin Krebs"
      ],
      "tier": "supersenior"
     },
@@ -3895,7 +4057,8 @@
       "Chancellor Martin",
       "Andrew D. Martin",
       "Martin",
-      "Chancellor Andrew Martin"
+      "Chancellor Andrew Martin",
+      "Andy Martin"
      ],
      "tier": "freshman"
     },
@@ -4240,6 +4403,27 @@
      "aliases": [
       "Ochsner"
      ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Marilyn vos Savant",
+     "aliases": [
+      "vos Savant",
+      "Savant",
+      "Marilyn Savant"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Jerry Kent",
+     "aliases": [
+      "Jerald Kent"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Christine Chang",
+     "aliases": [],
      "tier": "supersenior"
     }
    ]
@@ -5799,7 +5983,8 @@
     {
      "name": "University City-Big Bend",
      "aliases": [
-      "Big Bend"
+      "Big Bend",
+      "University City"
      ],
      "tier": "sophomore"
     },
@@ -5814,7 +5999,8 @@
     {
      "name": "Delmar Loop",
      "aliases": [
-      "The Loop"
+      "The Loop",
+      "Delmar"
      ],
      "tier": "junior"
     },
@@ -7144,7 +7330,8 @@
     {
      "name": "WU Sauce",
      "aliases": [
-      "Sauce"
+      "Sauce",
+      "WUSauce"
      ],
      "tier": "senior"
     },
@@ -7209,7 +7396,9 @@
     "https://wugo.wustl.edu/",
     "https://www.studlife.com/category/sports/club-sports-sports",
     "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx",
-    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals"
+    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals",
+    "https://washubears.com/news/2026/5/28/womens-track-and-field-10-members-of-no-2-washu-womens-track-field-earn-ustfccca-all-america-honors.aspx",
+    "https://washubears.com/news/2026/3/28/mens-track-and-field-washu-mens-outdoor-track-field-hosted-washu-invite-with-several-top-finishes.aspx"
    ],
    "answers": [
     {
@@ -7235,7 +7424,8 @@
     {
      "name": "Volleyball",
      "aliases": [
-      "club volleyball"
+      "club volleyball",
+      "girls volleyball"
      ],
      "tier": "sophomore"
     },
@@ -7260,7 +7450,8 @@
       "swim",
       "diving",
       "swim and dive",
-      "club swim"
+      "club swim",
+      "dive"
      ],
      "tier": "sophomore"
     },
@@ -7270,7 +7461,11 @@
       "track",
       "track and field",
       "indoor track",
-      "outdoor track"
+      "outdoor track",
+      "relay",
+      "relays",
+      "pole vault",
+      "long jump"
      ],
      "tier": "sophomore"
     },
@@ -8157,7 +8352,8 @@
     {
      "name": "WU Sauce",
      "aliases": [
-      "Sauce"
+      "Sauce",
+      "WUSauce"
      ],
      "tier": "supersenior"
     },
@@ -10256,7 +10452,8 @@
     "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site",
     "https://www.nps.gov/ulsg/index.htm",
     "https://campbellhousemuseum.org/",
-    "https://www.bellefontainecemetery.org/"
+    "https://www.bellefontainecemetery.org/",
+    "https://jazzstl.org/"
    ],
    "answers": [
     {
@@ -10285,7 +10482,8 @@
     {
      "name": "Delmar Loop",
      "aliases": [
-      "The Loop"
+      "The Loop",
+      "Delmar"
      ],
      "tier": "sophomore"
     },
@@ -10586,6 +10784,13 @@
     {
      "name": "Bellefontaine Cemetery",
      "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jazz St. Louis",
+     "aliases": [
+      "Jazz STL"
+     ],
      "tier": "supersenior"
     }
    ]

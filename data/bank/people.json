@@ -2035,7 +2035,7 @@
   {
    "name": "Edwin G. Krebs",
    "aliases": [
-    "Edwin Krebs (not bare \"Krebs\")"
+    "Edwin Krebs"
    ],
    "questions": {
     "alumni": "supersenior"
@@ -2118,7 +2118,8 @@
     "Chancellor Martin",
     "Andrew D. Martin",
     "Martin",
-    "Chancellor Andrew Martin"
+    "Chancellor Andrew Martin",
+    "Andy Martin"
    ],
    "questions": {
     "alumni": "freshman"
@@ -2719,6 +2720,67 @@
    "sources": [
     "https://libguides.wustl.edu/wustl-faq/daa",
     "https://www.ochsner.org/about-ochsner/history/founding-fathers-of-ochsner"
+   ]
+  },
+  {
+   "name": "Ilyas Mustapha",
+   "aliases": [
+    "Mustapha"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   },
+   "sources": [
+    "https://sites.google.com/view/ilyasmustapha/home"
+   ]
+  },
+  {
+   "name": "Chris King",
+   "aliases": [
+    "Christopher King"
+   ],
+   "questions": {
+    "professors": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/node/16478"
+   ]
+  },
+  {
+   "name": "Marilyn vos Savant",
+   "aliases": [
+    "vos Savant",
+    "Savant",
+    "Marilyn Savant"
+   ],
+   "questions": {
+    "alumni": "senior"
+   },
+   "sources": [
+    "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/marilyn-vos-savant",
+    "https://en.wikipedia.org/wiki/Marilyn_vos_Savant"
+   ]
+  },
+  {
+   "name": "Jerry Kent",
+   "aliases": [
+    "Jerald Kent"
+   ],
+   "questions": {
+    "alumni": "supersenior"
+   },
+   "sources": [
+    "https://olin.washu.edu/about/news-and-media/news/2024/07/alumnus-jerry-kent-legacy-entrepreneur-award.php"
+   ]
+  },
+  {
+   "name": "Christine Chang",
+   "aliases": [],
+   "questions": {
+    "alumni": "supersenior"
+   },
+   "sources": [
+    "https://olin.washu.edu/about/news-and-media/news/2019/12/olin-alum-hits-it-big-with-global-skin-care-brand.php"
    ]
   }
  ]

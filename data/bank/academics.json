@@ -108,11 +108,18 @@
   {
    "name": "Biology",
    "aliases": [
-    "bio"
+    "bio",
+    "Microbiology",
+    "Computational Biology",
+    "Genomics and Computational Biology",
+    "Ecology and Evolution"
    ],
    "questions": {
     "majors": "freshman"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Economics",
@@ -190,10 +197,15 @@
   },
   {
    "name": "Physics",
-   "aliases": [],
+   "aliases": [
+    "Biophysics"
+   ],
    "questions": {
     "majors": "junior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Anthropology",
@@ -232,17 +244,27 @@
   },
   {
    "name": "Sociology",
-   "aliases": [],
+   "aliases": [
+    "Urban Studies"
+   ],
    "questions": {
     "majors": "junior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Philosophy",
-   "aliases": [],
+   "aliases": [
+    "Philosophy of Science"
+   ],
    "questions": {
     "majors": "junior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Spanish",
@@ -363,15 +385,21 @@
   },
   {
    "name": "Music",
-   "aliases": [],
+   "aliases": [
+    "Music Composition"
+   ],
    "questions": {
     "majors": "senior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Art History and Archaeology",
    "aliases": [
-    "art history"
+    "art history",
+    "Archaeology"
    ],
    "questions": {
     "majors": "senior"
@@ -397,7 +425,11 @@
    "name": "Women, Gender, and Sexuality Studies",
    "aliases": [
     "wgss",
-    "gender studies"
+    "gender studies",
+    "Women and Gender Studies",
+    "Women in Gender Studies",
+    "Women Studies",
+    "wigs"
    ],
    "questions": {
     "majors": "senior"
@@ -461,11 +493,18 @@
   {
    "name": "East Asian Languages and Cultures",
    "aliases": [
-    "ealc"
+    "ealc",
+    "East Asian Studies",
+    "Asian Studies",
+    "East Asian Culture",
+    "Korean Studies"
    ],
    "questions": {
     "majors": "supersenior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Germanic Languages and Literatures",
@@ -498,11 +537,17 @@
   {
    "name": "Jewish, Islamic, and Middle Eastern Studies",
    "aliases": [
-    "jimes"
+    "jimes",
+    "Middle Eastern Studies",
+    "Jewish Studies",
+    "Islamic Studies"
    ],
    "questions": {
     "majors": "supersenior"
-   }
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
   },
   {
    "name": "Latin American Studies",
@@ -580,7 +625,8 @@
    "aliases": [
     "meche",
     "mechanical",
-    "mech e"
+    "mech e",
+    "MEMS"
    ],
    "questions": {
     "engmajors": "sophomore"
@@ -705,7 +751,8 @@
    "name": "Economics and Strategy",
    "aliases": [
     "econ and strategy",
-    "economics & strategy"
+    "economics & strategy",
+    "Economics"
    ],
    "questions": {
     "olinmajors": "junior"
@@ -722,7 +769,8 @@
    "name": "Organization and Strategic Management",
    "aliases": [
     "osm",
-    "strategic management"
+    "strategic management",
+    "Organization and Strategy"
    ],
    "questions": {
     "olinmajors": "senior"
@@ -731,7 +779,8 @@
   {
    "name": "Health Care Management",
    "aliases": [
-    "healthcare management"
+    "healthcare management",
+    "Health Management"
    ],
    "questions": {
     "olinmajors": "senior"
@@ -742,7 +791,8 @@
    "aliases": [
     "supply chain",
     "scot",
-    "operations"
+    "operations",
+    "Supply Chain Management"
    ],
    "questions": {
     "olinmajors": "supersenior"
@@ -1070,6 +1120,83 @@
    "questions": {
     "courses": "supersenior"
    }
+  },
+  {
+   "name": "Cognitive Neuroscience",
+   "aliases": [
+    "Psychological & Brain Sciences: Cognitive Neuroscience",
+    "PB&S: Cognitive Neuroscience",
+    "cog neuro",
+    "cogneuro"
+   ],
+   "questions": {
+    "majors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/cognitiveneuroscience-ba/",
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+   ]
+  },
+  {
+   "name": "Real Analysis",
+   "aliases": [
+    "Intro to Real Analysis",
+    "Intro to Analysis",
+    "Real Analysis I",
+    "Real Analysis II",
+    "MATH 4101",
+    "MATH 4102"
+   ],
+   "questions": {
+    "courses": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/mathematics/"
+   ]
+  },
+  {
+   "name": "Differential Equations",
+   "aliases": [
+    "diff eq",
+    "diffeq",
+    "MATH 2500"
+   ],
+   "questions": {
+    "courses": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/mathematics/"
+   ]
+  },
+  {
+   "name": "The American School",
+   "aliases": [
+    "EDUC 3010"
+   ],
+   "questions": {
+    "courses": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/education/"
+   ]
+  },
+  {
+   "name": "Managerial Statistics",
+   "aliases": [
+    "Managerial Statistics I",
+    "Managerial Statistics II",
+    "DAT 1200",
+    "DAT 1201",
+    "DAT 120",
+    "DAT 121"
+   ],
+   "questions": {
+    "courses": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/requirements/",
+    "https://olin.washu.edu/about/news-and-media/news/2023/01/posters-on-display-highlight-students-use-of-rigorous-statistical-analysis-learned-in-class.php"
+   ]
   }
  ]
 }

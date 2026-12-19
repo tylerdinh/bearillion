@@ -5,7 +5,8 @@
    "aliases": [
     "brookings quad",
     "the quad",
-    "quad"
+    "quad",
+    "Quadrangle"
    ],
    "questions": {
     "outdoor": "freshman"
@@ -89,7 +90,9 @@
    "name": "Jill's Courtyard",
    "aliases": [
     "McMillan Courtyard",
-    "McMillan Hall courtyard"
+    "McMillan Hall courtyard",
+    "McMillan",
+    "McMillan garden"
    ],
    "questions": {
     "outdoor": "senior"
@@ -108,7 +111,8 @@
   {
    "name": "Edison Family Courtyard",
    "aliases": [
-    "Edison courtyard"
+    "Edison courtyard",
+    "DUC courtyard"
    ],
    "questions": {
     "outdoor": "junior"
@@ -160,7 +164,8 @@
    "name": "Elizabeth Danforth Butterfly Garden",
    "aliases": [
     "butterfly garden",
-    "Ibby Danforth Butterfly Garden"
+    "Ibby Danforth Butterfly Garden",
+    "butterfly"
    ],
    "questions": {
     "outdoor": "supersenior"
@@ -177,7 +182,9 @@
   },
   {
    "name": "Rudolph Courtyard",
-   "aliases": [],
+   "aliases": [
+    "Rudolph"
+   ],
    "questions": {
     "outdoor": "supersenior"
    }
@@ -229,11 +236,15 @@
   {
    "name": "Brookings Hall",
    "aliases": [
-    "Brookings"
+    "Brookings",
+    "North Brookings"
    ],
    "questions": {
     "buildings": "freshman"
-   }
+   },
+   "sources": [
+    "https://governmentrelations.wustl.edu/?p=32"
+   ]
   },
   {
    "name": "Danforth University Center",
@@ -408,7 +419,8 @@
    "aliases": [
     "Kemper",
     "Mildred Lane Kemper",
-    "Mildred Lane Kemper Art Museum"
+    "Mildred Lane Kemper Art Museum",
+    "Mildred Kemper"
    ],
    "questions": {
     "buildings": "junior"
@@ -845,7 +857,9 @@
   },
   {
    "name": "Women's Building",
-   "aliases": [],
+   "aliases": [
+    "Women's"
+   ],
    "questions": {
     "buildings": "supersenior"
    }
@@ -936,7 +950,9 @@
   },
   {
    "name": "Gaylord Music Library",
-   "aliases": [],
+   "aliases": [
+    "Gaylord"
+   ],
    "questions": {
     "buildings": "supersenior"
    }
@@ -985,7 +1001,9 @@
   },
   {
    "name": "Bayer Laboratory",
-   "aliases": [],
+   "aliases": [
+    "Bayer Labs"
+   ],
    "questions": {
     "buildings": "supersenior"
    }
@@ -2274,7 +2292,8 @@
   {
    "name": "WU Sauce",
    "aliases": [
-    "Sauce"
+    "Sauce",
+    "WUSauce"
    ],
    "questions": {
     "performing": "senior",
@@ -4161,6 +4180,54 @@
    },
    "sources": [
     "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Ginkgo Allée",
+   "aliases": [
+    "Ginkgo Allee",
+    "ginkgo trees",
+    "ginkgo",
+    "ginkgos",
+    "ginko",
+    "gingko"
+   ],
+   "questions": {
+    "outdoor": "junior"
+   },
+   "sources": [
+    "https://source.washu.edu/2022/11/planting-for-the-future-2",
+    "https://tclf.org/washington-university-st-louis-danforth-campus"
+   ]
+  },
+  {
+   "name": "Calares Garden Terrace",
+   "aliases": [
+    "Hillman terrace",
+    "Hillman Hall terrace",
+    "Hillman rooftop",
+    "Hillman green roof",
+    "Calares Terrace"
+   ],
+   "questions": {
+    "outdoor": "supersenior"
+   },
+   "sources": [
+    "https://orsel.washu.edu/2024/05/09/hillman-hall-calares-garden-terrace/"
+   ]
+  },
+  {
+   "name": "Lopata Courtyard",
+   "aliases": [
+    "Simon courtyard",
+    "Simon Hall courtyard"
+   ],
+   "questions": {
+    "outdoor": "senior"
+   },
+   "sources": [
+    "https://source.washu.edu/2011/02/stanleys-opens-for-business/",
+    "https://olin.washu.edu/about/why-olin/st-louis-and-beyond/danforth-campus/"
    ]
   }
  ]

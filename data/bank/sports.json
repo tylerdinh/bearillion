@@ -45,7 +45,8 @@
   {
    "name": "Volleyball",
    "aliases": [
-    "club volleyball"
+    "club volleyball",
+    "girls volleyball"
    ],
    "questions": {
     "sports": "sophomore",
@@ -94,7 +95,8 @@
     "swim",
     "diving",
     "swim and dive",
-    "club swim"
+    "club swim",
+    "dive"
    ],
    "questions": {
     "sports": "junior",
@@ -112,14 +114,20 @@
     "track",
     "track and field",
     "indoor track",
-    "outdoor track"
+    "outdoor track",
+    "relay",
+    "relays",
+    "pole vault",
+    "long jump"
    ],
    "questions": {
     "sports": "junior",
     "allsports": "sophomore"
    },
    "sources": [
-    "https://washubears.com/"
+    "https://washubears.com/",
+    "https://washubears.com/news/2026/5/28/womens-track-and-field-10-members-of-no-2-washu-womens-track-field-earn-ustfccca-all-america-honors.aspx",
+    "https://washubears.com/news/2026/3/28/mens-track-and-field-washu-mens-outdoor-track-field-hosted-washu-invite-with-several-top-finishes.aspx"
    ]
   },
   {
