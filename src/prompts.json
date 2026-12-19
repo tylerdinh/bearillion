@@ -3379,7 +3379,9 @@
     "https://source.washu.edu/bookshelf/the-second-coming/",
     "https://source.washu.edu/2013/06/alum-shelby-jordan-among-seven-to-be-inducted-into-college-football-hall-of-fame/",
     "https://source.washu.edu/2016/09/true-grit/",
-    "https://www.profootballhof.com/players/jimmy-conzelman/"
+    "https://www.profootballhof.com/players/jimmy-conzelman/",
+    "https://andrewdmartin.washu.edu/biography/",
+    "https://endowment.wustl.edu/people/andrew-d-martin-phd-98-ex-officio/"
    ],
    "answers": [
     {
@@ -3807,6 +3809,16 @@
       "Conzelman"
      ],
      "tier": "supersenior"
+    },
+    {
+     "name": "Andrew Martin",
+     "aliases": [
+      "Chancellor Martin",
+      "Andrew D. Martin",
+      "Martin",
+      "Chancellor Andrew Martin"
+     ],
+     "tier": "senior"
     }
    ]
   },
