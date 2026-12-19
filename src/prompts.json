@@ -803,7 +803,7 @@
     {
      "name": "Financial Engineering",
      "aliases": [],
-     "tier": "bearillion"
+     "tier": "supersenior"
     },
     {
      "name": "Business and Computer Science",
@@ -812,7 +812,7 @@
       "Business + CS",
       "business and cs"
      ],
-     "tier": "junior"
+     "tier": "bearillion"
     }
    ]
   },
@@ -867,7 +867,7 @@
      "aliases": [
       "underpass"
      ],
-     "tier": "junior"
+     "tier": "bearillion"
     },
     {
      "name": "Bowles Plaza",
@@ -885,7 +885,7 @@
       "Fountain Plaza",
       "Central Green"
      ],
-     "tier": "senior"
+     "tier": "junior"
     },
     {
      "name": "Beaumont Pavilion",
@@ -904,7 +904,7 @@
     {
      "name": "Olympian Way",
      "aliases": [],
-     "tier": "bearillion"
+     "tier": "supersenior"
     },
     {
      "name": "Jill's Courtyard",
