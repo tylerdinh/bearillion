@@ -21,6 +21,8 @@ have been checked against sources.
 Run any step by hand:
 
 - `npm run misses -- 30`: unaccepted answers from the last 30 days.
+- `npm run misses -- --today`: unaccepted answers to today's questions, for a
+  same-day pass (the `review-misses` skill in `.claude/skills/` runs one).
 - `npm run schedule`: plan the next 30 days.
 - `npm run check`: validate the bank and schedule; deploys run this too.
 

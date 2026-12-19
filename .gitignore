@@ -5,3 +5,4 @@ screenshots/
 reports/
 brag-output/
 staging/
+.claude/*.lock

@@ -440,9 +440,13 @@ function saveRun() {
     answers: state.log.map((l) => l.answer),
   };
   if (state.mode === 'daily' && !store.data.days[state.dayNumber]) {
+    const returning = Object.keys(store.data.days).some((d) => Number(d) < state.dayNumber);
     store.data.days[state.dayNumber] = entry;
     // Feeds the day's score curve (scripts/scores.js); sent once per day.
     track(`score/${state.dayNumber}/${state.score}`, 'Daily score');
+    // Only whether this device has played an earlier day; no id, streak or
+    // history leaves it.
+    track(`player/${state.dayNumber}/${returning ? 'returning' : 'new'}`, 'Daily player');
   } else if (state.mode === 'archive' && !store.data.archive[state.dayNumber]) {
     store.data.archive[state.dayNumber] = entry;
   }

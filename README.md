@@ -72,9 +72,11 @@ The weekly refresh needs two repository secrets (Settings > Secrets and variable
 
 ## Visitor stats
 
-The page loads [GoatCounter](https://www.goatcounter.com) for cookieless, anonymous visitor counts, using the site code `bearillion` (in `index.html`). Visits from localhost aren't counted. Besides page views, it records two kinds of event:
+The page loads [GoatCounter](https://www.goatcounter.com) for cookieless, anonymous visitor counts, using the site code `bearillion` (in `index.html`). Visits from localhost aren't counted. Besides page views, it records these events, none of which carries an identifier:
 
 - `play-complete-daily`, `play-complete-free` or `play-complete-archive` when someone finishes a game.
+- `score/<day>/<points>` once per device per day, for the daily score curve.
+- `player/<day>/new` or `player/<day>/returning` alongside it: whether this device has finished an earlier daily game. Players who clear their browser storage or play in a private window count as new.
 - `miss/<question id>/<answer>` when an answer is rejected. The answer is normalized and cut to 40 characters.
 
 ## Layout
