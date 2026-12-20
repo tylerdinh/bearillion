@@ -31,3 +31,12 @@ Broad prompts can never be banked completely, so players who type real answers s
 - Kappa Sigma is accepted for `greek` although the chapter is suspended, since players will type it.
 - 12-21 was re-planned even though the scheduler normally locks tomorrow, so the narrowed questions start a day sooner. `nicknames` and `dining` were swapped between 12-21 and 12-22 so the two acronym questions don't share a day.
 - Rejected ideas and remaining doubts are in each agent's proposal: Nobel laureates and chancellors (history quizzes), pre-med requirements (no closed list), music venues and breweries (no authoritative list).
+
+## Quality fixes, same day
+
+A review against "What makes a good question" found four problems, fixed before any of these questions went live:
+
+- `acronymoffices` invited any "student-run group known by its acronym" but accepted only 33 answers, so CSA, KSA, MSA, SWE and the like scored zero. Every student org in the bank with an acronym alias now answers it (110 more, from the WUGO directory already cited on each entry). Orgs whose acronym was already a separate answer (SU, SPB, CS40, EST) were skipped to keep those keys unambiguous.
+- `nicknames` showed full names (Olin Business School, Brookings Quadrangle, Village House) as the accepted nickname. Olin, Brookings Quad and the Village are now their own entries.
+- `greek` had no Freshman or Sophomore answers; the 15 social chapters are now Sophomore. The gem moved from Alpha Delta Phi (the newest chapter, which nobody would reach for) to Alpha Phi Omega, the co-ed service fraternity insiders know.
+- `cultural`'s gem moved from YoWU (a 27-member yo-yo club) to Black Anthology.

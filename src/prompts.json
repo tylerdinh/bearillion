@@ -15518,7 +15518,7 @@
      "aliases": [
       "APO"
      ],
-     "tier": "junior"
+     "tier": "bearillion"
     },
     {
      "name": "Alpha Kappa Psi",
@@ -15532,7 +15532,7 @@
      "aliases": [
       "AEPi"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Delta Sigma Pi",
@@ -15547,21 +15547,21 @@
      "aliases": [
       "Sig Chi"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Beta Theta Pi",
      "aliases": [
       "Beta"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Sigma Nu",
      "aliases": [
       "Sig Nu"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Sigma Phi Epsilon",
@@ -15569,40 +15569,40 @@
       "SigEp",
       "Sig Ep"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Tau Kappa Epsilon",
      "aliases": [
       "TKE"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Theta Xi",
      "aliases": [],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Zeta Beta Tau",
      "aliases": [
       "ZBT"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Sigma Alpha Epsilon",
      "aliases": [
       "SAE"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Chi Omega",
      "aliases": [
       "Chi O"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Kappa Kappa Gamma",
@@ -15610,14 +15610,14 @@
       "KKG",
       "Kappa"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Kappa Delta",
      "aliases": [
       "KD"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Alpha Phi",
@@ -15625,21 +15625,21 @@
       "A Phi",
       "APhi"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Gamma Phi Beta",
      "aliases": [
       "Gamma Phi"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Alpha Epsilon Phi",
      "aliases": [
       "AEPhi"
      ],
-     "tier": "senior"
+     "tier": "sophomore"
     },
     {
      "name": "Alpha Psi Lambda",
@@ -15683,7 +15683,7 @@
       "A.D. Phi",
       "Alpha Delt"
      ],
-     "tier": "bearillion"
+     "tier": "supersenior"
     },
     {
      "name": "Kappa Alpha Psi",
@@ -15780,7 +15780,7 @@
     {
      "name": "Black Anthology",
      "aliases": [],
-     "tier": "junior"
+     "tier": "bearillion"
     },
     {
      "name": "Ashoka",
@@ -15962,7 +15962,7 @@
      "aliases": [
       "Yo WU"
      ],
-     "tier": "bearillion"
+     "tier": "supersenior"
     },
     {
      "name": "Samulnori",
@@ -16098,14 +16098,10 @@
     "https://www.studlife.com/scene/2019/09/19/breaking-the-olin-bubble-a-tour-of-the-university-libraries",
     "https://www.studlife.com/scene/2018/11/18/meet-me-at-the-bunny-the-history-of-the-iconic-campus-statue",
     "https://www.studlife.com/tag/repairs",
-    "https://marcomm.washu.edu/?p=542",
-    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
-    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
-    "https://reslife.washu.edu/?p=35",
-    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis",
     "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
     "https://reslife.washu.edu/hitzeman-hall/",
     "https://reslife.washu.edu/dauten-hall/",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis",
     "https://diningservices.wustl.edu/items/paws-go/",
     "https://reslife.washu.edu/umrath-house/",
     "https://reslife.washu.edu/park-house/",
@@ -16116,42 +16112,20 @@
     "https://studenthealthcenter.washu.edu/",
     "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
     "https://www.studlife.com/scene/2018/02/18/your-favorite-obscure-and-ridiculous-acronym-for-something-at-wash-u",
+    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
     "https://reslife.washu.edu/category/residence-halls/",
     "https://www.studlife.com/forum/2025/11/30/pros-and-cons-of-frat-row-if-youre-not-in-a-frat",
-    "https://www.studlife.com/tag/frat-row"
+    "https://www.studlife.com/tag/frat-row",
+    "https://marcomm.washu.edu/?p=542",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
+    "https://reslife.washu.edu/?p=35"
    ],
    "answers": [
-    {
-     "name": "Olin Business School",
-     "aliases": [
-      "olin",
-      "business school",
-      "olin business"
-     ],
-     "tier": "freshman"
-    },
-    {
-     "name": "Brookings Quadrangle",
-     "aliases": [
-      "brookings quad",
-      "the quad",
-      "quad",
-      "Quadrangle"
-     ],
-     "tier": "sophomore"
-    },
     {
      "name": "Clocktower",
      "aliases": [
       "South 40 clocktower",
       "clock tower"
-     ],
-     "tier": "sophomore"
-    },
-    {
-     "name": "Village House",
-     "aliases": [
-      "the Village"
      ],
      "tier": "sophomore"
     },
@@ -16356,6 +16330,29 @@
       "the Row"
      ],
      "tier": "sophomore"
+    },
+    {
+     "name": "Olin",
+     "aliases": [
+      "Olin Library",
+      "Olin Lib"
+     ],
+     "tier": "freshman"
+    },
+    {
+     "name": "Brookings Quad",
+     "aliases": [
+      "the Quad",
+      "Quad"
+     ],
+     "tier": "sophomore"
+    },
+    {
+     "name": "the Village",
+     "aliases": [
+      "Village"
+     ],
+     "tier": "sophomore"
     }
    ]
   },
@@ -16369,20 +16366,86 @@
     "https://reslife.washu.edu/category/residence-halls/",
     "https://en.wikipedia.org/wiki/KWUR",
     "https://sfs.wustl.edu",
+    "https://api.presence.io/wustl/v1/organizations",
     "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
     "https://www.studlife.com/news/2026/04/23/su-fy27-budget-increases-overall-student-group-funding-cuts-major-programming",
     "https://www.studlife.com/news/2026/09/30/wupd-escorts-trespassing-individual-off-danforth-campus",
     "https://reslife.washu.edu/",
-    "https://api.presence.io/wustl/v1/organizations",
     "https://wugo.wustl.edu/",
     "https://source.washu.edu/2026/03/whats-the-frequency-kwur/",
     "https://www.studlife.com/tag/association-of-black-students",
     "https://alumni.washu.edu/?p=59242",
+    "https://www.studlife.com/news/2026/04/30/new-housing-project-to-close-the-current-burning-kumquat-garden",
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://campuslife.washu.edu/?p=389",
+    "https://campuslife.washu.edu/?p=89",
     "https://financialaid.washu.edu/?p=28",
     "https://disability.washu.edu/for-students/faqs/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc/page/2",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life",
+    "https://api.presence.io/wustl/v1/organizations/asian-dance-collective",
+    "https://acac.wustl.edu/groups/",
+    "https://api.presence.io/wustl/v1/organizations/performing-musicians-resource-group",
+    "https://api.presence.io/wustl/v1/organizations/noir",
+    "https://api.presence.io/wustl/v1/organizations/asian-music-association",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx",
     "https://dm.wustl.edu/?p=1413"
    ],
    "answers": [
+    {
+     "name": "More Fools Than Wise",
+     "aliases": [
+      "Fools",
+      "MFTW"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sur Taal Laya",
+     "aliases": [
+      "STL"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "All Student Theatre",
+     "aliases": [
+      "AST",
+      "All Student Theater"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kids on Campus",
+     "aliases": [
+      "KOC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "K.A.R.L.",
+     "aliases": [
+      "KARL"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "SPISH",
+     "aliases": [
+      "Suspicious of Whistlers"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Hip Hop Union",
+     "aliases": [
+      "WUHHU",
+      "Hip Hop Union"
+     ],
+     "tier": "supersenior"
+    },
     {
      "name": "SU",
      "aliases": [
@@ -16595,6 +16658,13 @@
      "tier": "junior"
     },
     {
+     "name": "Association of Latin American Students",
+     "aliases": [
+      "ALAS"
+     ],
+     "tier": "junior"
+    },
+    {
      "name": "Association of Black Students",
      "aliases": [
       "ABS",
@@ -16602,6 +16672,325 @@
       "BSU"
      ],
      "tier": "senior"
+    },
+    {
+     "name": "Hillel",
+     "aliases": [
+      "WashU Hillel",
+      "Hillel Leadership Council",
+      "HLC"
+     ],
+     "tier": "junior"
+    },
+    {
+     "name": "Burning Kumquat",
+     "aliases": [
+      "BK",
+      "the Kumquat"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Chinese Student Association",
+     "aliases": [
+      "CSA"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Korean Students Association",
+     "aliases": [
+      "KSA",
+      "Korean Student Association"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Vietnamese Student Association",
+     "aliases": [
+      "VSA"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "African Students Association",
+     "aliases": [
+      "ASA",
+      "African Student Association"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Asian American Association",
+     "aliases": [
+      "AAA"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Muslim Student Association",
+     "aliases": [
+      "MSA"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Outing Club",
+     "aliases": [
+      "WUOC"
+     ],
+     "tier": "senior"
+    },
+    {
+     "name": "Asian Multicultural Collective",
+     "aliases": [
+      "Asian Multicultural Council",
+      "Asian Multicultural Organization",
+      "AMC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Caribbean American Student Association",
+     "aliases": [
+      "CASA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Philippine United Student Organization",
+     "aliases": [
+      "PUSO"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Jewish Student Association",
+     "aliases": [
+      "JSA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Catholic Student Union",
+     "aliases": [
+      "CSU"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "International Relations Council",
+     "aliases": [
+      "IRC",
+      "WUIRC",
+      "Model UN",
+      "MUN"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Society of Women Engineers",
+     "aliases": [
+      "SWE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Engineers Without Borders",
+     "aliases": [
+      "EWB"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Phi Omega",
+     "aliases": [
+      "APO"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WU Political Review",
+     "aliases": [
+      "WUPR",
+      "Political Review"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WUTV",
+     "aliases": [
+      "WashU TV"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Kappa Psi",
+     "aliases": [
+      "AKPsi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Interfraternity Council",
+     "aliases": [
+      "IFC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Epsilon Pi",
+     "aliases": [
+      "AEPi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Minority Association of Premedical Students",
+     "aliases": [
+      "MAPS"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Japanese Student Organization",
+     "aliases": [
+      "JSO"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Middle Eastern and North African Association",
+     "aliases": [
+      "MENA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Taiwanese Students Organization",
+     "aliases": [
+      "TSO"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hindu Students' Association",
+     "aliases": [
+      "HSA",
+      "Hindu Students Association"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Asian Christian Fellowship",
+     "aliases": [
+      "ACF"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Reformed University Fellowship",
+     "aliases": [
+      "RUF"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Design-Build-Fly",
+     "aliases": [
+      "DBF",
+      "WU Design-Build-Fly"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "TAMID",
+     "aliases": [
+      "TAMID Group"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Delta Sigma Pi",
+     "aliases": [
+      "DSP",
+      "DSig"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sigma Phi Epsilon",
+     "aliases": [
+      "SigEp",
+      "Sig Ep"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tau Kappa Epsilon",
+     "aliases": [
+      "TKE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Zeta Beta Tau",
+     "aliases": [
+      "ZBT"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sigma Alpha Epsilon",
+     "aliases": [
+      "SAE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kappa Kappa Gamma",
+     "aliases": [
+      "KKG",
+      "Kappa"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Kappa Delta",
+     "aliases": [
+      "KD"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Phi",
+     "aliases": [
+      "A Phi",
+      "APhi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Epsilon Phi",
+     "aliases": [
+      "AEPhi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Psi Lambda",
+     "aliases": [
+      "APL",
+      "Alpha Psi"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Kappa Alpha",
+     "aliases": [
+      "AKA"
+     ],
+     "tier": "supersenior"
     },
     {
      "name": "SFS",
@@ -16622,6 +17011,438 @@
      "aliases": [
       "Student Transitions & Engagement",
       "Student Transitions and Engagement"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Delta Phi",
+     "aliases": [
+      "ADPhi",
+      "A.D. Phi",
+      "Alpha Delt"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Sigma Gamma Rho",
+     "aliases": [
+      "Sigma Gamma Rho Sorority",
+      "SGRho",
+      "SGR"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "National Pan-Hellenic Council",
+     "aliases": [
+      "NPHC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Asian Dance Collective",
+     "aliases": [
+      "ADC",
+      "WU Asian Dance Collective"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "A Cappella Advisory Council",
+     "aliases": [
+      "ACAC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Performing Musicians Resource Group",
+     "aliases": [
+      "PMRG"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Audio and Vocal Engineering",
+     "aliases": [
+      "WAVE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "NOIR",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Washington University Journal of Undergraduate Research",
+     "aliases": [
+      "WUJUR"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Hong Kong Students Association",
+     "aliases": [
+      "HKSA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Korean International Student Society",
+     "aliases": [
+      "KISS"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Black Women and Femmes Collective",
+     "aliases": [
+      "BWFC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Black Men's Coalition",
+     "aliases": [
+      "BMC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "First-Generation Student Association",
+     "aliases": [
+      "FGSA",
+      "First Gen Student Association"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Turkish American Student Association",
+     "aliases": [
+      "TASA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Asian Music Association",
+     "aliases": [
+      "AMA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "National Society of Black Engineers",
+     "aliases": [
+      "NSBE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Society of Hispanic Professional Engineers",
+     "aliases": [
+      "SHPE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Association of Latino Professionals for America",
+     "aliases": [
+      "ALPFA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "First Year Students of Hillel",
+     "aliases": [
+      "FYSH",
+      "First Years of Hillel"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Finding Finance Association",
+     "aliases": [
+      "FFA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Women in Finance",
+     "aliases": [
+      "Women in Finance",
+      "WIF"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Washington University Investment Banking Association",
+     "aliases": [
+      "WUIBA",
+      "Investment Banking Association"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Student Investment Fund",
+     "aliases": [
+      "WUSIF",
+      "Student Investment Fund"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Washington University Marketing Association",
+     "aliases": [
+      "WUMA",
+      "Marketing Association"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Undergraduate Economics Association",
+     "aliases": [
+      "UEA",
+      "Econ Association"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Global Research and Consulting",
+     "aliases": [
+      "GRC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WU Consulting Association",
+     "aliases": [
+      "Consulting Association",
+      "WUCA"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Consult Your Community",
+     "aliases": [
+      "CYC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Quantitative Finance Club",
+     "aliases": [
+      "Quant Club",
+      "QFC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU Black Student Business Network",
+     "aliases": [
+      "BSBN",
+      "Black Student Business Network"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Developer Student Club",
+     "aliases": [
+      "DSC",
+      "Google Developer Student Club"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WU Women in STEM",
+     "aliases": [
+      "Women in STEM",
+      "WiSTEM"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Women in Computer Science",
+     "aliases": [
+      "WiCS"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "American Chemical Society",
+     "aliases": [
+      "ACS"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Biomedical Engineering Society",
+     "aliases": [
+      "BMES"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "American Society of Mechanical Engineers",
+     "aliases": [
+      "ASME"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "American Institute of Chemical Engineers",
+     "aliases": [
+      "AIChE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Institute of Electrical and Electronics Engineers",
+     "aliases": [
+      "IEEE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WashU VTOL",
+     "aliases": [
+      "VTOL"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phi Delta Epsilon",
+     "aliases": [
+      "PhiDE",
+      "Phi D E"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Phi Gamma Nu",
+     "aliases": [
+      "PGN"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Omega Epsilon",
+     "aliases": [
+      "AOE"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Alpha Rho Chi",
+     "aliases": [
+      "ARX"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Tau Beta Pi",
+     "aliases": [
+      "TBP"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Game Design + Development Studio",
+     "aliases": [
+      "Game Design and Development Studio",
+      "GDDS"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Student Athlete Advisory Committee",
+     "aliases": [
+      "SAAC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Doctors Without Borders",
+     "aliases": [
+      "MSF"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "MEDLIFE",
+     "aliases": [],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Food Recovery Network",
+     "aliases": [
+      "FRN"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "UNICEF",
+     "aliases": [
+      "WashU UNICEF"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Olin Business Council",
+     "aliases": [
+      "OBC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Student Sustainability Board",
+     "aliases": [
+      "SSB"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Graduate & Professional Student Council",
+     "aliases": [
+      "GPSC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Gateway to the Great Outdoors",
+     "aliases": [
+      "GGO"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Planned Parenthood Generation Action",
+     "aliases": [
+      "PPGA",
+      "Generation Action"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "WU Israel Public Affairs Committee",
+     "aliases": [
+      "WUIPAC",
+      "IPAC"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Anime Exploration Team",
+     "aliases": [
+      "AET",
+      "Anime Club"
+     ],
+     "tier": "supersenior"
+    },
+    {
+     "name": "Brazilian Jiu-Jitsu Club",
+     "aliases": [
+      "Jiu-Jitsu Club",
+      "BJJ"
      ],
      "tier": "supersenior"
     },

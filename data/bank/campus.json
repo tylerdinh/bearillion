@@ -10,8 +10,7 @@
    ],
    "questions": {
     "outdoor": "freshman",
-    "acronyms": "sophomore",
-    "nicknames": "sophomore"
+    "acronyms": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
@@ -656,8 +655,7 @@
    ],
    "questions": {
     "buildings": "senior",
-    "acronyms": "sophomore",
-    "nicknames": "sophomore"
+    "acronyms": "sophomore"
    },
    "sources": [
     "https://reslife.washu.edu/?p=35",
@@ -1827,7 +1825,7 @@
    "questions": {
     "traditions": "sophomore",
     "studentorgs": "junior",
-    "cultural": "junior",
+    "cultural": "bearillion",
     "performing": "junior"
    },
    "sources": [
@@ -2237,7 +2235,8 @@
    "questions": {
     "acappella": "senior",
     "performing": "senior",
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -2259,7 +2258,8 @@
    "questions": {
     "acappella": "senior",
     "performing": "senior",
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -2300,7 +2300,8 @@
    ],
    "questions": {
     "performing": "senior",
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -2310,7 +2311,8 @@
    ],
    "questions": {
     "performing": "junior",
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -2320,7 +2322,8 @@
    ],
    "questions": {
     "performing": "junior",
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -2330,7 +2333,8 @@
    ],
    "questions": {
     "performing": "senior",
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -2355,7 +2359,8 @@
    ],
    "questions": {
     "performing": "junior",
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    }
   },
   {
@@ -3297,7 +3302,8 @@
    ],
    "questions": {
     "studentorgs": "sophomore",
-    "cultural": "sophomore"
+    "cultural": "sophomore",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3333,7 +3339,8 @@
    ],
    "questions": {
     "studentorgs": "sophomore",
-    "cultural": "sophomore"
+    "cultural": "sophomore",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3388,7 +3395,8 @@
     "the Kumquat"
    ],
    "questions": {
-    "studentorgs": "bearillion"
+    "studentorgs": "bearillion",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3415,7 +3423,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "sophomore"
+    "cultural": "sophomore",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3430,7 +3439,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "junior"
+    "cultural": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3444,7 +3454,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "junior"
+    "cultural": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3459,7 +3470,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "junior"
+    "cultural": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3473,7 +3485,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "junior"
+    "cultural": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3503,7 +3516,8 @@
    ],
    "questions": {
     "studentorgs": "junior",
-    "cultural": "junior"
+    "cultural": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3528,7 +3542,8 @@
     "WUOC"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3543,7 +3558,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3558,7 +3574,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3572,7 +3589,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3586,7 +3604,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3600,7 +3619,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3642,7 +3662,8 @@
     "MUN"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3679,7 +3700,8 @@
     "SWE"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3691,7 +3713,8 @@
     "EWB"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3716,7 +3739,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "greek": "junior"
+    "greek": "bearillion",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3774,7 +3798,8 @@
     "Political Review"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3786,7 +3811,8 @@
     "WashU TV"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3811,7 +3837,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "greek": "junior"
+    "greek": "junior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3824,7 +3851,8 @@
     "IFC"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3850,7 +3878,8 @@
    ],
    "questions": {
     "studentorgs": "senior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3878,7 +3907,8 @@
     "MAPS"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3891,7 +3921,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3905,7 +3936,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3919,7 +3951,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "senior"
+    "cultural": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3934,7 +3967,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3947,7 +3981,8 @@
     "ACF"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -3959,7 +3994,8 @@
     "RUF"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -4007,7 +4043,8 @@
     "WU Design-Build-Fly"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -4103,7 +4140,8 @@
     "TAMID Group"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/"
@@ -4117,7 +4155,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "senior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4196,7 +4235,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4211,7 +4250,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4226,7 +4265,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4242,7 +4281,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4257,7 +4297,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4270,7 +4311,7 @@
    "aliases": [],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4285,7 +4326,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4300,7 +4342,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4315,7 +4358,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4331,7 +4374,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4346,7 +4390,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4362,7 +4407,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4377,7 +4423,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4392,7 +4438,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "senior"
+    "greek": "sophomore",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4408,7 +4455,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -4423,7 +4471,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -5615,7 +5664,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "bearillion"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/category/standing-and-conduct/ifc/page/2",
@@ -5677,7 +5727,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/?p=89",
@@ -5690,7 +5741,8 @@
     "NPHC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5807,7 +5859,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "performing": "supersenior"
+    "performing": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5821,7 +5874,7 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "bearillion",
+    "cultural": "supersenior",
     "performing": "supersenior"
    },
    "sources": [
@@ -5878,7 +5931,8 @@
     "ACAC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5927,7 +5981,8 @@
     "PMRG"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5940,7 +5995,8 @@
     "WAVE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6000,7 +6056,8 @@
   {
    "name": "NOIR",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -6036,7 +6093,8 @@
     "WUJUR"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6049,7 +6107,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6062,7 +6121,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6075,7 +6135,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6088,7 +6149,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6102,7 +6164,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6115,7 +6178,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6164,7 +6228,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -6198,7 +6263,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6211,7 +6277,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6224,7 +6291,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "cultural": "supersenior"
+    "cultural": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6260,7 +6328,8 @@
     "First Years of Hillel"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6296,7 +6365,8 @@
     "FFA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6309,7 +6379,8 @@
     "WIF"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6322,7 +6393,8 @@
     "Investment Banking Association"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6335,7 +6407,8 @@
     "Student Investment Fund"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6348,7 +6421,8 @@
     "Marketing Association"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6361,7 +6435,8 @@
     "Econ Association"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6386,7 +6461,8 @@
     "GRC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6408,7 +6484,8 @@
     "WUCA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6420,7 +6497,8 @@
     "CYC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6445,7 +6523,8 @@
     "QFC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6458,7 +6537,8 @@
     "Black Student Business Network"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6471,7 +6551,8 @@
     "Google Developer Student Club"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6484,7 +6565,8 @@
     "WiSTEM"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6496,7 +6578,8 @@
     "WiCS"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6560,7 +6643,8 @@
     "ACS"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6572,7 +6656,8 @@
     "BMES"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6584,7 +6669,8 @@
     "ASME"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6596,7 +6682,8 @@
     "AIChE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6608,7 +6695,8 @@
     "IEEE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6632,7 +6720,8 @@
     "VTOL"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6671,7 +6760,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6684,7 +6774,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6697,7 +6788,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6710,7 +6802,8 @@
    ],
    "questions": {
     "studentorgs": "supersenior",
-    "greek": "supersenior"
+    "greek": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6722,7 +6815,8 @@
     "TBP"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6735,7 +6829,8 @@
     "GDDS"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6822,7 +6917,8 @@
     "SAAC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6834,7 +6930,8 @@
     "MSF"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6843,7 +6940,8 @@
   {
    "name": "MEDLIFE",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6876,7 +6974,8 @@
     "FRN"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6931,7 +7030,8 @@
     "WashU UNICEF"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6968,7 +7068,8 @@
     "OBC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6980,7 +7081,8 @@
     "SSB"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6992,7 +7094,8 @@
     "GPSC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7013,7 +7116,8 @@
     "GGO"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7035,7 +7139,8 @@
     "Generation Action"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7048,7 +7153,8 @@
     "IPAC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7153,7 +7259,8 @@
     "Anime Club"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7334,7 +7441,8 @@
     "BJJ"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -7516,6 +7624,47 @@
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Olin",
+   "aliases": [
+    "Olin Library",
+    "Olin Lib"
+   ],
+   "questions": {
+    "nicknames": "freshman"
+   },
+   "sources": [
+    "https://www.studlife.com/scene/2019/09/19/breaking-the-olin-bubble-a-tour-of-the-university-libraries",
+    "https://marcomm.washu.edu/?p=542"
+   ]
+  },
+  {
+   "name": "Brookings Quad",
+   "aliases": [
+    "the Quad",
+    "Quad"
+   ],
+   "questions": {
+    "nicknames": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
+  },
+  {
+   "name": "the Village",
+   "aliases": [
+    "Village"
+   ],
+   "questions": {
+    "nicknames": "sophomore"
+   },
+   "sources": [
+    "https://reslife.washu.edu/?p=35",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
    ]
   }
  ]
