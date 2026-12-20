@@ -3,30 +3,46 @@
   {
    "name": "Blueberry Hill",
    "aliases": [
-    "Blueberry Hill Restaurant & Music Club"
+    "Blueberry Hill Restaurant & Music Club",
+    "Duck Room",
+    "The Duck Room"
    ],
    "questions": {
     "loop": "freshman"
-   }
+   },
+   "sources": [
+    "https://visittheloop.com/?p=9931",
+    "https://explorestlouis.com/neighborhood/the-delmar-loop/"
+   ]
   },
   {
    "name": "Fitz's",
    "aliases": [
     "Fitz's Root Beer",
-    "Fitz's American Grill & Bottling Works"
+    "Fitz's American Grill & Bottling Works",
+    "Fitz",
+    "Fitz's Bottling Company"
    ],
    "questions": {
     "loop": "sophomore"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop",
+    "https://explorestlouis.com/neighborhood/the-delmar-loop/"
+   ]
   },
   {
    "name": "Corner 17",
    "aliases": [
-    "Corner Seventeen"
+    "Corner Seventeen",
+    "Corner 17 Chinese Restaurant"
    ],
    "questions": {
     "loop": "bearillion"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop"
+   ]
   },
   {
    "name": "Salt + Smoke",
@@ -62,10 +78,15 @@
   },
   {
    "name": "Ranoush",
-   "aliases": [],
+   "aliases": [
+    "Ranoush Mediterranean"
+   ],
    "questions": {
     "loop": "senior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop"
+   ]
   },
   {
    "name": "Nudo House",
@@ -97,10 +118,15 @@
   },
   {
    "name": "Katsuya",
-   "aliases": [],
+   "aliases": [
+    "Katsuya STL"
+   ],
    "questions": {
     "loop": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop"
+   ]
   },
   {
    "name": "Sumo",
@@ -246,10 +272,15 @@
   },
   {
    "name": "Gyro House",
-   "aliases": [],
+   "aliases": [
+    "Gyro House Original"
+   ],
    "questions": {
     "loop": "supersenior"
-   }
+   },
+   "sources": [
+    "https://explorestlouis.com/neighborhood/the-delmar-loop/"
+   ]
   },
   {
    "name": "Africana",
@@ -276,10 +307,16 @@
   },
   {
    "name": "Paris Banh Mi",
-   "aliases": [],
+   "aliases": [
+    "Paris Bahn Mi",
+    "Paris Banh Mi STL"
+   ],
    "questions": {
     "loop": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop"
+   ]
   },
   {
    "name": "Soul 2 Soul",
@@ -308,10 +345,15 @@
   },
   {
    "name": "UpLate",
-   "aliases": [],
+   "aliases": [
+    "Up Late"
+   ],
    "questions": {
     "loop": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Delmar_Loop"
+   ]
   },
   {
    "name": "Brew Bites",
@@ -322,10 +364,17 @@
   },
   {
    "name": "Kingside Express",
-   "aliases": [],
+   "aliases": [
+    "Kingside Diner Express",
+    "Kingside",
+    "Kingside Diner"
+   ],
    "questions": {
     "loop": "supersenior"
-   }
+   },
+   "sources": [
+    "https://explorestlouis.com/neighborhood/the-delmar-loop/"
+   ]
   },
   {
    "name": "Euphoria Kitchen & Kocktails",
@@ -550,10 +599,15 @@
   },
   {
    "name": "CVS",
-   "aliases": [],
+   "aliases": [
+    "CVS Pharmacy"
+   ],
    "questions": {
     "loop": "senior"
-   }
+   },
+   "sources": [
+    "https://explorestlouis.com/neighborhood/the-delmar-loop/"
+   ]
   },
   {
    "name": "The Pageant",
@@ -616,11 +670,19 @@
    "name": "Gooey butter cake",
    "aliases": [
     "gooey butter",
-    "gooey cake"
+    "gooey cake",
+    "gooey butter bar",
+    "ooey gooey butter cake",
+    "gooey butter cookies",
+    "gooey butter cookie"
    ],
    "questions": {
     "stlfood": "freshman"
-   }
+   },
+   "sources": [
+    "https://www.studlife.com/scene/2014/08/28/your-first-40-freak-outs-food-to-do-list",
+    "https://en.wikipedia.org/wiki/Gooey_butter_cake"
+   ]
   },
   {
    "name": "St. Louis-style pizza",
@@ -628,20 +690,32 @@
     "Imo's pizza",
     "St. Louis pizza",
     "square-cut pizza",
-    "thin crust with Provel"
+    "thin crust with Provel",
+    "Imo's",
+    "Provel pizza",
+    "cracker crust pizza"
    ],
    "questions": {
     "stlfood": "freshman"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_St._Louis",
+    "https://explorestlouis.com/top-five-st-louis-signature-foods"
+   ]
   },
   {
    "name": "Provel",
    "aliases": [
-    "Provel cheese"
+    "Provel cheese",
+    "St. Louis-style cheese",
+    "St. Louis cheese"
    ],
    "questions": {
     "stlfood": "bearillion"
-   }
+   },
+   "sources": [
+    "https://www.gioiasdeli.com/"
+   ]
   },
   {
    "name": "Frozen custard concrete",
@@ -649,37 +723,61 @@
     "concrete",
     "Ted Drewes concrete",
     "frozen custard",
-    "Ted Drewes"
+    "Ted Drewes",
+    "concretes",
+    "Ted Drewes frozen custard",
+    "custard"
    ],
    "questions": {
     "stlfood": "sophomore"
-   }
+   },
+   "sources": [
+    "https://www.teddrewes.com/"
+   ]
   },
   {
    "name": "St. Louis-style ribs",
    "aliases": [
     "St. Louis ribs",
-    "St. Louis cut ribs"
+    "St. Louis cut ribs",
+    "St. Louis barbecue",
+    "St. Louis BBQ",
+    "St. Louis-style barbecue",
+    "St. Louis-style BBQ",
+    "spare ribs"
    ],
    "questions": {
     "stlfood": "sophomore"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis-style_barbecue"
+   ]
   },
   {
    "name": "St. Paul sandwich",
    "aliases": [
-    "St. Paul"
+    "St. Paul",
+    "egg foo young sandwich",
+    "egg foo yung sandwich"
    ],
    "questions": {
     "stlfood": "senior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_St._Louis"
+   ]
   },
   {
    "name": "Slinger",
-   "aliases": [],
+   "aliases": [
+    "slingers"
+   ],
    "questions": {
     "stlfood": "junior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_St._Louis"
+   ]
   },
   {
    "name": "Pork steak",
@@ -702,19 +800,31 @@
   },
   {
    "name": "Red Hot Riplets",
-   "aliases": [],
+   "aliases": [
+    "Riplets",
+    "Old Vienna",
+    "Old Vienna chips",
+    "Red Hot Riplet chips"
+   ],
    "questions": {
     "stlfood": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Red_Hot_Riplets"
+   ]
   },
   {
    "name": "Mayfair dressing",
    "aliases": [
-    "Mayfair salad dressing"
+    "Mayfair salad dressing",
+    "Mayfair"
    ],
    "questions": {
     "stlfood": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Cuisine_of_St._Louis"
+   ]
   },
   {
    "name": "St. Louis-style Italian salad",
@@ -729,11 +839,16 @@
    "name": "Gus' Pretzels",
    "aliases": [
     "Gus' pretzel",
-    "pretzel sticks"
+    "pretzel sticks",
+    "Gus's Pretzels",
+    "Gus'"
    ],
    "questions": {
     "stlfood": "supersenior"
-   }
+   },
+   "sources": [
+    "https://www.guspretzels.com/"
+   ]
   },
   {
    "name": "Baked mostaccioli",
@@ -791,11 +906,18 @@
   {
    "name": "Bagels sliced like bread",
    "aliases": [
-    "Bread Co. bagel"
+    "Bread Co. bagel",
+    "St. Louis-style bagel",
+    "St. Louis bagel",
+    "sliced bagel",
+    "bread-sliced bagel"
    ],
    "questions": {
     "stlfood": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Bagel"
+   ]
   },
   {
    "name": "Chop suey",
@@ -858,11 +980,16 @@
   {
    "name": "The Muny",
    "aliases": [
-    "Muny"
+    "Muny",
+    "Municipal Theatre",
+    "Municipal Opera"
    ],
    "questions": {
     "forestpark": "sophomore"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
   },
   {
    "name": "Art Hill",
@@ -905,11 +1032,18 @@
    "aliases": [
     "Steinberg",
     "Steinberg Rink",
-    "the ice rink"
+    "the ice rink",
+    "Steinberg at the Glade",
+    "Steinberg Ice Skating Rink",
+    "ice skating"
    ],
    "questions": {
     "forestpark": "junior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/steinberg-skating-rink-at-the-glade",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
   },
   {
    "name": "The Glade",
@@ -923,28 +1057,45 @@
    "aliases": [
     "Boathouse",
     "Boathouse Restaurant",
-    "Post-Dispatch Lake paddle boats"
+    "Post-Dispatch Lake paddle boats",
+    "Boathouse at Forest Park",
+    "Big Muddy Adventures",
+    "paddle boats",
+    "paddleboats"
    ],
    "questions": {
     "forestpark": "junior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/boathouse",
+    "https://www.forestparkmap.org/big-muddy-adventures-at-the-boathouse"
+   ]
   },
   {
    "name": "World's Fair Pavilion",
-   "aliases": [],
+   "aliases": [
+    "the Pavilion"
+   ],
    "questions": {
     "forestpark": "senior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/world-s-fair-pavilion"
+   ]
   },
   {
    "name": "Shakespeare Festival St. Louis",
    "aliases": [
     "Shakespeare in the Park",
-    "Shakespeare Festival"
+    "Shakespeare Festival",
+    "Shakespeare Glen"
    ],
    "questions": {
     "forestpark": "senior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/shakespeare-glen-shakespeare-festival-st-louis"
+   ]
   },
   {
    "name": "Dennis & Judith Jones Visitor and Education Center",
@@ -968,20 +1119,30 @@
    "aliases": [
     "Nathan Frank Bandstand",
     "the Bandstand",
-    "Pagoda Lake"
+    "Pagoda Lake",
+    "Nathan Frank Lake"
    ],
    "questions": {
     "forestpark": "supersenior"
-   }
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
   },
   {
    "name": "Kennedy Forest",
    "aliases": [
-    "John F. Kennedy Memorial Forest"
+    "John F. Kennedy Memorial Forest",
+    "Kennedy Woods",
+    "Kennedy Forest Boardwalks"
    ],
    "questions": {
     "forestpark": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)",
+    "https://www.forestparkmap.org/kennedy-forest-boardwalks"
+   ]
   },
   {
    "name": "Anne O'C. Albrecht Nature Playscape",
@@ -1001,28 +1162,49 @@
   },
   {
    "name": "Dwight Davis Tennis Center",
-   "aliases": [],
+   "aliases": [
+    "Dwight Davis Memorial Tennis Center",
+    "Dwight Davis"
+   ],
    "questions": {
     "forestpark": "supersenior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/dwight-davis-memorial-tennis-center"
+   ]
   },
   {
    "name": "Probstein Golf Course",
    "aliases": [
-    "Norman K. Probstein Golf Course"
+    "Norman K. Probstein Golf Course",
+    "Forest Park Golf Course",
+    "Probstein",
+    "the golf course",
+    "Ruthie's"
    ],
    "questions": {
     "forestpark": "supersenior"
-   }
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)",
+    "https://www.forestparkmap.org/probstein-golf-course",
+    "https://www.forestparkmap.org/ruthies-bar-grill"
+   ]
   },
   {
    "name": "The Highlands Golf & Tennis Center",
    "aliases": [
-    "The Highlands"
+    "The Highlands",
+    "Highlands Golf and Tennis",
+    "Keagan's"
    ],
    "questions": {
     "forestpark": "supersenior"
-   }
+   },
+   "sources": [
+    "https://www.forestparkmap.org/highlands-golf-tennis-center",
+    "https://www.forestparkmap.org/keagan-s-restaurant"
+   ]
   },
   {
    "name": "Post-Dispatch Lake",
@@ -3117,7 +3299,9 @@
    "name": "Mark McGwire",
    "aliases": [
     "Big Mac",
-    "McGwire"
+    "McGwire",
+    "Mark McGuire",
+    "McGuire"
    ],
    "questions": {
     "cardinals": "sophomore"
@@ -3125,7 +3309,8 @@
    "sources": [
     "https://www.baseball-reference.com/players/m/mcgwima01.shtml",
     "https://www.mlb.com/cardinals/history/awards",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://en.wikipedia.org/wiki/Mark_McGwire"
    ]
   },
   {
@@ -3162,7 +3347,8 @@
    "name": "Lars Nootbaar",
    "aliases": [
     "Nootbaar",
-    "Noot"
+    "Noot",
+    "Lars"
    ],
    "questions": {
     "cardinals": "sophomore"
@@ -3204,7 +3390,8 @@
   {
    "name": "Masyn Winn",
    "aliases": [
-    "Winn"
+    "Winn",
+    "Masyn"
    ],
    "questions": {
     "cardinals": "junior"
@@ -3212,7 +3399,8 @@
    "sources": [
     "https://www.baseball-reference.com/players/w/winnma01.shtml",
     "https://www.mlb.com/cardinals/roster/40-man",
-    "https://www.mlb.com/cardinals/history/awards"
+    "https://www.mlb.com/cardinals/history/awards",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
    ]
   },
   {
@@ -3260,23 +3448,28 @@
    "name": "Willson Contreras",
    "aliases": [
     "Contreras",
-    "Willy"
+    "Willy",
+    "Wilson Contreras"
    ],
    "questions": {
     "cardinals": "junior"
    },
    "sources": [
-    "https://www.baseball-reference.com/players/c/contrwi01.shtml"
+    "https://www.baseball-reference.com/players/c/contrwi01.shtml",
+    "https://en.wikipedia.org/wiki/Willson_Contreras"
    ]
   },
   {
    "name": "Sonny Gray",
-   "aliases": [],
+   "aliases": [
+    "Sonny"
+   ],
    "questions": {
     "cardinals": "junior"
    },
    "sources": [
-    "https://www.baseball-reference.com/players/g/grayso01.shtml"
+    "https://www.baseball-reference.com/players/g/grayso01.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
    ]
   },
   {
@@ -3747,7 +3940,8 @@
   {
    "name": "Vince Coleman",
    "aliases": [
-    "Vincent Van Go"
+    "Vincent Van Go",
+    "Coleman"
    ],
    "questions": {
     "cardinals": "supersenior"
@@ -3755,7 +3949,8 @@
    "sources": [
     "https://www.baseball-reference.com/players/c/colemvi01.shtml",
     "https://www.mlb.com/cardinals/history/awards",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
    ]
   },
   {
@@ -3856,26 +4051,31 @@
   },
   {
    "name": "Lance Lynn",
-   "aliases": [],
+   "aliases": [
+    "Lynn"
+   ],
    "questions": {
     "cardinals": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/l/lynnla01.shtml",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
    ]
   },
   {
    "name": "Allen Craig",
    "aliases": [
-    "The Wrench"
+    "The Wrench",
+    "Craig"
    ],
    "questions": {
     "cardinals": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/c/craigal01.shtml",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
    ]
   },
   {
@@ -3986,14 +4186,17 @@
   },
   {
    "name": "Riley O'Brien",
-   "aliases": [],
+   "aliases": [
+    "O'Brien"
+   ],
    "questions": {
     "cardinals": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/o/obrieri01.shtml",
     "https://www.mlb.com/cardinals/roster/40-man",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
    ]
   },
   {
@@ -4170,13 +4373,16 @@
   },
   {
    "name": "Matt Morris",
-   "aliases": [],
+   "aliases": [
+    "Morris"
+   ],
    "questions": {
     "cardinals": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/m/morrima01.shtml",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
    ]
   },
   {
@@ -4218,12 +4424,16 @@
   },
   {
    "name": "Jesse Haines",
-   "aliases": [],
+   "aliases": [
+    "Haines",
+    "Pop Haines"
+   ],
    "questions": {
     "cardinals": "supersenior"
    },
    "sources": [
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://www.baseball-reference.com/teams/STL/1934.shtml"
    ]
   },
   {
@@ -4267,7 +4477,9 @@
   },
   {
    "name": "Nathan Church",
-   "aliases": [],
+   "aliases": [
+    "Church"
+   ],
    "questions": {
     "cardinals": "supersenior"
    },
@@ -5020,6 +5232,2829 @@
    "questions": {
     "neighborhoods": "supersenior"
    }
+  },
+  {
+   "name": "Brasas STL",
+   "aliases": [
+    "Brasas"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://brasas-stl.com/",
+    "https://visittheloop.com/business/brasas-stl"
+   ]
+  },
+  {
+   "name": "Artisans in The Loop",
+   "aliases": [
+    "Artisans in the Loop",
+    "Artisans"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/artisans-in-the-loop",
+    "https://visittheloop.com/explore"
+   ]
+  },
+  {
+   "name": "Sapphire Farms & Co.",
+   "aliases": [
+    "Sapphire Farms",
+    "Sapphire Farms and Co"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/sapphire-farms",
+    "https://sapphirefarmsandco.com/"
+   ]
+  },
+  {
+   "name": "Emporium Smoke Shop",
+   "aliases": [
+    "Emporium"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/emporium-smoke-shop"
+   ]
+  },
+  {
+   "name": "SWADE Dispensary",
+   "aliases": [
+    "SWADE",
+    "Swade"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/swade-dispensary-delmar-loop"
+   ]
+  },
+  {
+   "name": "The NIC",
+   "aliases": [
+    "NIC"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/the-nic"
+   ]
+  },
+  {
+   "name": "STL Grillz",
+   "aliases": [
+    "STL GRILLZZ"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/stl-grillzz"
+   ]
+  },
+  {
+   "name": "Enigma Tattoos and Body Piercing",
+   "aliases": [
+    "Enigma Tattoo",
+    "Enigma"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/explore"
+   ]
+  },
+  {
+   "name": "Iron Age Tattoo",
+   "aliases": [
+    "Iron Age"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/explore"
+   ]
+  },
+  {
+   "name": "The House of Art Doll",
+   "aliases": [
+    "House of Art Doll"
+   ],
+   "questions": {
+    "loop": "supersenior"
+   },
+   "sources": [
+    "https://visittheloop.com/business/the-house-of-art-doll"
+   ]
+  },
+  {
+   "name": "Jimmy Crooks",
+   "aliases": [
+    "Crooks"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Joshua Báez",
+   "aliases": [
+    "Joshua Baez",
+    "Baez"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "José Fermín",
+   "aliases": [
+    "Jose Fermin",
+    "Fermin"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Ramón Urías",
+   "aliases": [
+    "Ramon Urias",
+    "Urias"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Nelson Velázquez",
+   "aliases": [
+    "Nelson Velazquez"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "Yohel Pozo",
+   "aliases": [
+    "Pozo"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Blaze Jordan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Leo Bernal",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Bryan Torres",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Everson Pereira",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "César Prieto",
+   "aliases": [
+    "Cesar Prieto"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Michael Siani",
+   "aliases": [
+    "Siani"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Luken Baker",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Kyle Leahy",
+   "aliases": [
+    "Leahy"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "JoJo Romero",
+   "aliases": [
+    "Jojo Romero"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Ryne Stanek",
+   "aliases": [
+    "Stanek"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "George Soriano",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Gordon Graceffo",
+   "aliases": [
+    "Graceffo"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Matt Svanson",
+   "aliases": [
+    "Svanson"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Justin Bruihl",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Luis Gastélum",
+   "aliases": [
+    "Luis Gastelum"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Dustin May",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "Hunter Dobbins",
+   "aliases": [
+    "Dobbins"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml",
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "Quinn Mathews",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Cooper Hjerpe",
+   "aliases": [
+    "Hjerpe"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2026.shtml"
+   ]
+  },
+  {
+   "name": "Pete Fairbanks",
+   "aliases": [
+    "Fairbanks"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season",
+    "https://www.mlb.com/cardinals/news/pete-fairbanks-cardinals-contract"
+   ]
+  },
+  {
+   "name": "Griffin Canning",
+   "aliases": [
+    "Canning"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2026_St._Louis_Cardinals_season"
+   ]
+  },
+  {
+   "name": "Erick Fedde",
+   "aliases": [
+    "Fedde"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Steven Matz",
+   "aliases": [
+    "Matz"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Phil Maton",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "John King",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml",
+    "https://www.baseball-reference.com/teams/STL/2025.shtml"
+   ]
+  },
+  {
+   "name": "Kyle Gibson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Andrew Kittredge",
+   "aliases": [
+    "Kittredge"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Brandon Crawford",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Marcell Ozuna",
+   "aliases": [
+    "Ozuna"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Dexter Fowler",
+   "aliases": [
+    "Fowler"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Jordan Hicks",
+   "aliases": [
+    "Hicks"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Tommy Pham",
+   "aliases": [
+    "Pham"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2015.shtml",
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Randy Arozarena",
+   "aliases": [
+    "Arozarena"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Jon Lester",
+   "aliases": [
+    "Lester"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "Kwang Hyun Kim",
+   "aliases": [
+    "Kwang-hyun Kim"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "J.A. Happ",
+   "aliases": [
+    "JA Happ",
+    "Happ"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "Jordan Montgomery",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "José Quintana",
+   "aliases": [
+    "Jose Quintana",
+    "Quintana"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Corey Dickerson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Juan Yepez",
+   "aliases": [
+    "Yepez"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Andrew Knizner",
+   "aliases": [
+    "Knizner"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Edmundo Sosa",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Génesis Cabrera",
+   "aliases": [
+    "Genesis Cabrera"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Giovanny Gallegos",
+   "aliases": [
+    "Gallegos"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml",
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Alex Reyes",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "Dakota Hudson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Andrew Miller",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "John Gant",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "John Brebbia",
+   "aliases": [
+    "Brebbia"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Lane Thomas",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml",
+    "https://www.baseball-reference.com/teams/STL/2021.shtml"
+   ]
+  },
+  {
+   "name": "Matt Wieters",
+   "aliases": [
+    "Wieters"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "José Martínez",
+   "aliases": [
+    "Jose Martinez"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Jake Woodford",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2021.shtml",
+    "https://www.baseball-reference.com/teams/STL/2022.shtml"
+   ]
+  },
+  {
+   "name": "Zack Thompson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2022.shtml",
+    "https://www.baseball-reference.com/teams/STL/2024.shtml"
+   ]
+  },
+  {
+   "name": "Jedd Gyorko",
+   "aliases": [
+    "Gyorko"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml",
+    "https://www.baseball-reference.com/teams/STL/2019.shtml"
+   ]
+  },
+  {
+   "name": "Aledmys Díaz",
+   "aliases": [
+    "Aledmys Diaz"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Luke Weaver",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Luke Voit",
+   "aliases": [
+    "Voit"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Carson Kelly",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Sandy Alcantara",
+   "aliases": [
+    "Alcantara"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Seung-hwan Oh",
+   "aliases": [
+    "Seunghwan Oh"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Mike Leake",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Brett Cecil",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Stephen Piscotty",
+   "aliases": [
+    "Piscotty"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2015.shtml",
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Randal Grichuk",
+   "aliases": [
+    "Grichuk"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml",
+    "https://www.baseball-reference.com/teams/STL/2017.shtml"
+   ]
+  },
+  {
+   "name": "Matt Adams",
+   "aliases": [
+    "Big City"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml",
+    "https://www.baseball-reference.com/teams/STL/2014.shtml",
+    "https://en.wikipedia.org/wiki/Matt_Adams"
+   ]
+  },
+  {
+   "name": "Óscar Taveras",
+   "aliases": [
+    "Oscar Taveras",
+    "Taveras"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml"
+   ]
+  },
+  {
+   "name": "Jhonny Peralta",
+   "aliases": [
+    "Peralta"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "Peter Bourjos",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "Mark Reynolds",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "John Lackey",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "Pat Neshek",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml"
+   ]
+  },
+  {
+   "name": "A.J. Pierzynski",
+   "aliases": [
+    "AJ Pierzynski"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2014.shtml"
+   ]
+  },
+  {
+   "name": "Shelby Miller",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml",
+    "https://www.baseball-reference.com/teams/STL/2014.shtml"
+   ]
+  },
+  {
+   "name": "Joe Kelly",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml",
+    "https://www.baseball-reference.com/teams/STL/2014.shtml"
+   ]
+  },
+  {
+   "name": "Pete Kozma",
+   "aliases": [
+    "Kozma"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml",
+    "https://www.baseball-reference.com/teams/STL/2013.shtml"
+   ]
+  },
+  {
+   "name": "Edward Mujica",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml"
+   ]
+  },
+  {
+   "name": "Kevin Siegrist",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "Seth Maness",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2013.shtml",
+    "https://www.baseball-reference.com/teams/STL/2015.shtml"
+   ]
+  },
+  {
+   "name": "Daniel Descalso",
+   "aliases": [
+    "Descalso"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml",
+    "https://www.baseball-reference.com/teams/STL/2013.shtml"
+   ]
+  },
+  {
+   "name": "Jason Motte",
+   "aliases": [
+    "Motte"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Jaime García",
+   "aliases": [
+    "Jaime Garcia"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml",
+    "https://www.baseball-reference.com/teams/STL/2013.shtml"
+   ]
+  },
+  {
+   "name": "Kyle Lohse",
+   "aliases": [
+    "Lohse"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Jake Westbrook",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml",
+    "https://www.baseball-reference.com/teams/STL/2013.shtml"
+   ]
+  },
+  {
+   "name": "Rafael Furcal",
+   "aliases": [
+    "Furcal"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Ryan Theriot",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Nick Punto",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Edwin Jackson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Octavio Dotel",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Colby Rasmus",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Ryan Ludwick",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml"
+   ]
+  },
+  {
+   "name": "Brendan Ryan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml"
+   ]
+  },
+  {
+   "name": "Mark DeRosa",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml"
+   ]
+  },
+  {
+   "name": "Troy Glaus",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml"
+   ]
+  },
+  {
+   "name": "Ryan Franklin",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "Kyle McClellan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2009.shtml",
+    "https://www.baseball-reference.com/teams/STL/2011.shtml"
+   ]
+  },
+  {
+   "name": "So Taguchi",
+   "aliases": [
+    "Taguchi"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml",
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Scott Spiezio",
+   "aliases": [
+    "Spiezio"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Juan Encarnación",
+   "aliases": [
+    "Juan Encarnacion"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Chris Duncan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml",
+    "https://www.baseball-reference.com/teams/STL/2009.shtml"
+   ]
+  },
+  {
+   "name": "Jeff Suppan",
+   "aliases": [
+    "Suppan"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml",
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Jeff Weaver",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Anthony Reyes",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Braden Looper",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Jason Marquis",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml",
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Mark Mulder",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Aaron Miles",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Preston Wilson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Ronnie Belliard",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2006.shtml"
+   ]
+  },
+  {
+   "name": "Woody Williams",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Reggie Sanders",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Tony Womack",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Julián Tavárez",
+   "aliases": [
+    "Julian Tavarez"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Steve Kline",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Ray King",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Dan Haren",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "John Mabry",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml",
+    "https://www.baseball-reference.com/teams/STL/2004.shtml"
+   ]
+  },
+  {
+   "name": "Fernando Tatís",
+   "aliases": [
+    "Fernando Tatis"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1999.shtml",
+    "https://en.wikipedia.org/wiki/Fernando_Tat%C3%ADs"
+   ]
+  },
+  {
+   "name": "J.D. Drew",
+   "aliases": [
+    "JD Drew",
+    "Drew"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1999.shtml"
+   ]
+  },
+  {
+   "name": "Plácido Polanco",
+   "aliases": [
+    "Placido Polanco"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1999.shtml"
+   ]
+  },
+  {
+   "name": "Eric Davis",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1999.shtml"
+   ]
+  },
+  {
+   "name": "Brian Jordan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Ron Gant",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Gary Gaetti",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Tom Pagnozzi",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Andy Benes",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Alan Benes",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml",
+    "https://www.baseball-reference.com/teams/STL/1999.shtml"
+   ]
+  },
+  {
+   "name": "Royce Clayton",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Dmitri Young",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1996.shtml"
+   ]
+  },
+  {
+   "name": "Roger Maris",
+   "aliases": [
+    "Maris"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml"
+   ]
+  },
+  {
+   "name": "Mike Shannon",
+   "aliases": [
+    "Moon Man",
+    "Shannon"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Al Hrabosky",
+   "aliases": [
+    "The Mad Hungarian",
+    "Mad Hungarian",
+    "Hrabosky"
+   ],
+   "questions": {
+    "cardinals": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Al_Hrabosky",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Dick Allen",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dick_Allen",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Jim Kaat",
+   "aliases": [
+    "Kitty Kaat"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jim_Kaat",
+    "https://www.baseball-reference.com/teams/STL/1982.shtml"
+   ]
+  },
+  {
+   "name": "Julián Javier",
+   "aliases": [
+    "Julian Javier"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Nelson Briles",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml"
+   ]
+  },
+  {
+   "name": "Bobby Tolan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml"
+   ]
+  },
+  {
+   "name": "Lonnie Smith",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml",
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "George Hendrick",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml"
+   ]
+  },
+  {
+   "name": "Darrell Porter",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml",
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "Joaquín Andújar",
+   "aliases": [
+    "Joaquin Andujar"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml",
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "Bob Forsch",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml",
+    "https://www.baseball-reference.com/teams/STL/1985.shtml",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "John Tudor",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1985.shtml",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Danny Cox",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "Ken Dayley",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "Andy Van Slyke",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1985.shtml"
+   ]
+  },
+  {
+   "name": "Ken Oberkfell",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1982.shtml"
+   ]
+  },
+  {
+   "name": "José Oquendo",
+   "aliases": [
+    "Jose Oquendo",
+    "Secret Weapon",
+    "The Secret Weapon"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jos%C3%A9_Oquendo",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Leo Durocher",
+   "aliases": [
+    "Leo the Lip"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1934.shtml"
+   ]
+  },
+  {
+   "name": "Paul Dean",
+   "aliases": [
+    "Daffy Dean"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1934.shtml"
+   ]
+  },
+  {
+   "name": "Ripper Collins",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1934.shtml"
+   ]
+  },
+  {
+   "name": "Chick Hafey",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml",
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Burleigh Grimes",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1934.shtml",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Dazzy Vance",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1934.shtml",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Rabbit Maranville",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Billy Southworth",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Billy_Southworth",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Miller Huggins",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Miller_Huggins",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "John McGraw",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_McGraw",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Wilbert Robinson",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/John_McGraw",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Walter Alston",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Walter_Alston",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Minnie Miñoso",
+   "aliases": [
+    "Minnie Minoso"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Minnie_Mi%C3%B1oso",
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Hoyt Wilhelm",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Roger Bresnahan",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Mordecai Brown",
+   "aliases": [
+    "Three Finger Brown"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Kid Nichols",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Jake Beckley",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Jesse Burkett",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Bobby Wallace",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Vic Willis",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/hof.shtml"
+   ]
+  },
+  {
+   "name": "Harry Brecheen",
+   "aliases": [
+    "The Cat"
+   ],
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Terry Moore",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Whitey Kurowski",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Max Lanier",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Bill Sherdel",
+   "questions": {
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Cardinals_Hall_of_Fame_Museum"
+   ]
+  },
+  {
+   "name": "Ice cream cone",
+   "aliases": [
+    "ice cream cones",
+    "waffle cone",
+    "World's Fair ice cream cone"
+   ],
+   "questions": {
+    "stlfood": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ice_cream_cone",
+    "https://en.wikipedia.org/wiki/Louisiana_Purchase_Exposition",
+    "https://everydaywanderer.com/famous-st-louis-foods"
+   ]
+  },
+  {
+   "name": "Pig snoots",
+   "aliases": [
+    "snoots",
+    "snoot",
+    "crispy snoots",
+    "pig snoot",
+    "pig snout",
+    "snoot sandwich",
+    "snouts"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pig_snoot",
+    "https://en.wikipedia.org/wiki/St._Louis-style_barbecue"
+   ]
+  },
+  {
+   "name": "Hot salami sandwich",
+   "aliases": [
+    "hot salami",
+    "Gioia's hot salami",
+    "Gioia's",
+    "Gioia's Deli"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Gioia%27s_Deli",
+    "https://www.gioiasdeli.com/"
+   ]
+  },
+  {
+   "name": "Crown Candy malt",
+   "aliases": [
+    "Crown Candy",
+    "Crown Candy Kitchen",
+    "Crown Candy milkshake",
+    "Crown Candy BLT",
+    "Heart-Stopping BLT",
+    "Heart Stopper BLT"
+   ],
+   "questions": {
+    "stlfood": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Crown_Candy_Kitchen",
+    "https://www.crowncandykitchen.net/"
+   ]
+  },
+  {
+   "name": "Maull's barbecue sauce",
+   "aliases": [
+    "Maull's",
+    "Maull's BBQ sauce",
+    "St. Louis barbecue sauce",
+    "St. Louis-style BBQ sauce",
+    "St. Louis-style barbecue sauce"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Maull%27s_barbecue_sauce",
+    "https://en.wikipedia.org/wiki/St._Louis-style_barbecue",
+    "https://www.stlmag.com/dining/maulls-barbecue-sauce-is-back/"
+   ]
+  },
+  {
+   "name": "Fried brain sandwich",
+   "aliases": [
+    "brain sandwich",
+    "brain sandwiches",
+    "brains sandwich",
+    "fried brains"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fried_brain_sandwich"
+   ]
+  },
+  {
+   "name": "Prosperity sandwich",
+   "aliases": [
+    "Prosperity",
+    "St. Louis Prosperity sandwich"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Hot_Brown"
+   ]
+  },
+  {
+   "name": "Amighetti's Special",
+   "aliases": [
+    "Amighetti's",
+    "Amighetti's sandwich",
+    "the Special"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://www.studlife.com/?p=1378",
+    "https://order.toasttab.com/online/amighettis-hanks-cheesecakes-the-hill"
+   ]
+  },
+  {
+   "name": "Volpi salami",
+   "aliases": [
+    "Volpi",
+    "Volpi Foods",
+    "Volpi salumi"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Volpi_Foods",
+    "https://www.volpifoods.com/about/"
+   ]
+  },
+  {
+   "name": "Rib tips",
+   "aliases": [
+    "BBQ rib tips",
+    "rib tip"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis-style_barbecue"
+   ]
+  },
+  {
+   "name": "Billy Goat chips",
+   "aliases": [
+    "Billy Goat Kicker chips",
+    "Kicker chips",
+    "Billy Goat potato chips"
+   ],
+   "questions": {
+    "stlfood": "supersenior"
+   },
+   "sources": [
+    "https://sites.wustl.edu/diso202021/items/type/life-in-the-lou/food/st-louis-quirks"
+   ]
+  },
+  {
+   "name": "Turtle Playground",
+   "aliases": [
+    "Turtle Park",
+    "the turtles",
+    "Turtle Playground Park"
+   ],
+   "questions": {
+    "forestpark": "sophomore"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/turtle-playground",
+    "https://en.wikipedia.org/wiki/Turtle_Park",
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Dual Recreational Path",
+   "aliases": [
+    "the bike path",
+    "the running path",
+    "Forest Park trail",
+    "the bike trail",
+    "Outer Loop Path"
+   ],
+   "questions": {
+    "forestpark": "junior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/dual-recreational-path"
+   ]
+  },
+  {
+   "name": "Dinosaur Replicas on the Planetarium Grounds",
+   "aliases": [
+    "the dinosaurs",
+    "Planetarium dinosaurs",
+    "T. rex and Triceratops",
+    "the T. rex"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/dinosaur-replicas-on-the-planetarium-grounds"
+   ]
+  },
+  {
+   "name": "Government Hill",
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/government-hill",
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Picnic Island",
+   "aliases": [
+    "the suspension bridge"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/picnic-island"
+   ]
+  },
+  {
+   "name": "Victorian Footbridge",
+   "aliases": [
+    "Victorian Bridge"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/victorian-footbridge"
+   ]
+  },
+  {
+   "name": "Emerson Central Fields",
+   "aliases": [
+    "Central Fields"
+   ],
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/emerson-central-fields",
+    "https://www.forestparkforever.org/park-attractions"
+   ]
+  },
+  {
+   "name": "Round Lake",
+   "questions": {
+    "forestpark": "senior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/round-lake",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1",
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Deer Lake",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1",
+    "https://www.forestparkmap.org/council-circle",
+    "https://www.forestparkmap.org/deer-lake-riffles"
+   ]
+  },
+  {
+   "name": "Bowl Lake",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/bowl-lake",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Murphy Lake",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/murphy-lake",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Lake Eisenhower",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/lake-eisenhower"
+   ]
+  },
+  {
+   "name": "Wise Falls",
+   "aliases": [
+    "Rudolf L. & Mary Frances Wise Falls"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/wise-falls"
+   ]
+  },
+  {
+   "name": "Seven Pools",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/seven-pools"
+   ]
+  },
+  {
+   "name": "Taylor Kindle River",
+   "aliases": [
+    "Forest Park River"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/taylor-kindle-river",
+    "https://www.forestparkforever.org/park-attractions"
+   ]
+  },
+  {
+   "name": "Wildlife Island",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/wildlife-island"
+   ]
+  },
+  {
+   "name": "Fish Hatchery",
+   "aliases": [
+    "Forest Park Fish Hatchery",
+    "Fish Hatchery Lakes"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/fish-hatchery",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Korean War Memorial",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/korean-war-memorial"
+   ]
+  },
+  {
+   "name": "General Franz Sigel Statue",
+   "aliases": [
+    "Sigel Statue",
+    "Franz Sigel"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/general-franz-sigel-statue"
+   ]
+  },
+  {
+   "name": "Edward Bates Statue",
+   "aliases": [
+    "Bates statue"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/edward-bates-statue",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1",
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Frank Preston Blair Jr. Statue",
+   "aliases": [
+    "Frank Blair Statue",
+    "Blair statue"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/frank-preston-blair-jr-statue",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Friedrich Jahn Memorial",
+   "aliases": [
+    "Jahn Memorial"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/friedrich-jahn-memorial",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Jewish Tercentenary Monument",
+   "aliases": [
+    "Jewish First American Settlement Commemorative Monument"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/jewish-tercentenary-monument",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Musicians Memorial and Fountain",
+   "aliases": [
+    "Musicians Memorial"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/musicians-memorial-and-fountain",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Joie de Vivre",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/joie-de-vivre",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "St. Francis of Assisi Statue",
+   "aliases": [
+    "St. Francis statue"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/st-francis-of-assisi",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Vandeventer Place Gates",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/vandeventer-place-gates"
+   ]
+  },
+  {
+   "name": "Spanish Cannon \"Examinador\"",
+   "aliases": [
+    "Spanish Cannon",
+    "Examinador"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/spanish-cannon-examinador"
+   ]
+  },
+  {
+   "name": "Pine: The St. Louis Award Statue",
+   "aliases": [
+    "Pine"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/pine-the-st-louis-award-statue"
+   ]
+  },
+  {
+   "name": "Turtle Monument",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/turtle-monument"
+   ]
+  },
+  {
+   "name": "Animals Always",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/animals-always"
+   ]
+  },
+  {
+   "name": "Giant Three-Way Plug",
+   "aliases": [
+    "Giant Three-Way Plug, Scale A",
+    "the giant plug"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/giant-three-way-plug-scale-a-by-claes-oldenburg"
+   ]
+  },
+  {
+   "name": "Placebo",
+   "aliases": [
+    "Placebo by Roxy Paine"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/placebo-by-roxy-paine"
+   ]
+  },
+  {
+   "name": "Grace Taylor Broughton Sculpture Garden",
+   "aliases": [
+    "SLAM sculpture garden"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/grace-taylor-broughton-sculpture-garden-saint-louis-art-museum"
+   ]
+  },
+  {
+   "name": "Looking Up",
+   "aliases": [
+    "Looking Up by Tom Friedman"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/looking-up-by-tom-friedman"
+   ]
+  },
+  {
+   "name": "Variety Wonderland Playground",
+   "aliases": [
+    "Variety Playground"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/variety-wonderland-playground"
+   ]
+  },
+  {
+   "name": "Oakland Avenue Playground",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/oakland-avenue-playground"
+   ]
+  },
+  {
+   "name": "Richard Hudlin Playground & Tennis Courts",
+   "aliases": [
+    "Hudlin Park",
+    "Hudlin tennis courts"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/richard-hudlin-playground-tennis-courts",
+    "https://en.wikipedia.org/wiki/Forest_Park_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Nicholas J. Booker Basketball Courts",
+   "aliases": [
+    "Forest Park basketball courts"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/nicholas-j-booker-basketball-courts-in-forest-park",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Archery Range",
+   "aliases": [
+    "Forest Park Archery Range"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/archery-range",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/view-park.cfm?parkID=1"
+   ]
+  },
+  {
+   "name": "Boeing Aviation Fields",
+   "aliases": [
+    "Aviation Field"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/boeing-aviation-fields",
+    "https://www.forestparkforever.org/park-attractions"
+   ]
+  },
+  {
+   "name": "St. Louis Mounted Police Horse Stables",
+   "aliases": [
+    "Mounted Police Stables",
+    "the stables"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/st-louis-mounted-police-horse-stables"
+   ]
+  },
+  {
+   "name": "Bayer Boardwalk",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/bayer-boardwalk"
+   ]
+  },
+  {
+   "name": "Klein Prairie",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/klein-prairie"
+   ]
+  },
+  {
+   "name": "Deer Lake Savanna",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/deer-lake-savanna"
+   ]
+  },
+  {
+   "name": "Successional Forest",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/successional-forest"
+   ]
+  },
+  {
+   "name": "Hidden Creek Savanna",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/hidden-creek-savanna"
+   ]
+  },
+  {
+   "name": "Moore Meadow",
+   "aliases": [
+    "stepping stones"
+   ],
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/moore-meadow"
+   ]
+  },
+  {
+   "name": "Council Circle",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/council-circle"
+   ]
+  },
+  {
+   "name": "Full Circle Healing Garden",
+   "questions": {
+    "forestpark": "supersenior"
+   },
+   "sources": [
+    "https://www.forestparkmap.org/full-circle-healing-garden"
+   ]
   }
  ]
 }

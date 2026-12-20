@@ -20,8 +20,13 @@
     "olin business"
    ],
    "questions": {
-    "schools": "freshman"
-   }
+    "schools": "freshman",
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://www.studlife.com/scene/2019/09/19/breaking-the-olin-bubble-a-tour-of-the-university-libraries",
+    "https://marcomm.washu.edu/?p=542"
+   ]
   },
   {
    "name": "McKelvey School of Engineering",
@@ -33,8 +38,13 @@
     "seas"
    ],
    "questions": {
-    "schools": "freshman"
-   }
+    "schools": "freshman",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://marcomm.washu.edu/?p=542",
+    "https://bulletin.wustl.edu/undergrad/engineering/"
+   ]
   },
   {
    "name": "School of Medicine",
@@ -68,8 +78,12 @@
     "architecture school"
    ],
    "questions": {
-    "schools": "junior"
-   }
+    "schools": "junior",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://marcomm.washu.edu/?p=542"
+   ]
   },
   {
    "name": "Brown School",
@@ -617,8 +631,13 @@
     "biomedical"
    ],
    "questions": {
-    "engmajors": "freshman"
-   }
+    "engmajors": "freshman",
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://bme.washu.edu/search.html",
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf"
+   ]
   },
   {
    "name": "Mechanical Engineering",
@@ -631,8 +650,13 @@
     "Mech"
    ],
    "questions": {
-    "engmajors": "sophomore"
-   }
+    "engmajors": "sophomore",
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://mems.washu.edu/documents/SP-2024-Pre-Registration-FAQ.pdf",
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf"
+   ]
   },
   {
    "name": "Electrical Engineering",
@@ -1009,8 +1033,12 @@
     "BIOL 2970"
    ],
    "questions": {
-    "courses": "sophomore"
-   }
+    "courses": "sophomore",
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://biology.wustl.edu/node/14459"
+   ]
   },
   {
    "name": "Introduction to Psychology",

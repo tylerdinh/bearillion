@@ -8,12 +8,14 @@
    ],
    "questions": {
     "sports": "freshman",
-    "allsports": "freshman"
+    "allsports": "freshman",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -23,12 +25,14 @@
    ],
    "questions": {
     "sports": "freshman",
-    "allsports": "freshman"
+    "allsports": "freshman",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -50,12 +54,14 @@
    ],
    "questions": {
     "sports": "sophomore",
-    "allsports": "sophomore"
+    "allsports": "sophomore",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -65,12 +71,14 @@
    ],
    "questions": {
     "sports": "sophomore",
-    "allsports": "sophomore"
+    "allsports": "sophomore",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -80,12 +88,14 @@
    ],
    "questions": {
     "sports": "junior",
-    "allsports": "sophomore"
+    "allsports": "sophomore",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -100,12 +110,14 @@
    ],
    "questions": {
     "sports": "junior",
-    "allsports": "sophomore"
+    "allsports": "sophomore",
+    "studentorgs": "junior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -137,12 +149,14 @@
    ],
    "questions": {
     "sports": "senior",
-    "allsports": "junior"
+    "allsports": "junior",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -167,12 +181,14 @@
    ],
    "questions": {
     "sports": "bearillion",
-    "allsports": "junior"
+    "allsports": "junior",
+    "studentorgs": "senior"
    },
    "sources": [
     "https://washubears.com/",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -265,13 +281,17 @@
     "club ultimate"
    ],
    "questions": {
-    "allsports": "sophomore"
+    "allsports": "sophomore",
+    "studentorgs": "junior"
    },
    "sources": [
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
     "https://wugo.wustl.edu/",
     "https://www.studlife.com/category/sports/club-sports-sports",
-    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx"
+    "https://washubears.com/news/2026/4/30/recreation-washington-university-in-st-louis-club-sports-finds-postseason-success.aspx",
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/mens-ultimate-frisbee.aspx",
+    "https://washubears.com/sports/2022/8/12/womens-ultimate-frisbee.aspx"
    ]
   },
   {
@@ -347,11 +367,13 @@
     "running club"
    ],
    "questions": {
-    "allsports": "junior"
+    "allsports": "junior",
+    "studentorgs": "junior"
    },
    "sources": [
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -360,12 +382,14 @@
     "club squash"
    ],
    "questions": {
-    "allsports": "bearillion"
+    "allsports": "bearillion",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
     "https://wugo.wustl.edu/",
-    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals"
+    "https://www.studlife.com/sports/2026/03/02/squashing-their-competition-washu-womens-club-squash-wins-nationals",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -611,11 +635,13 @@
     "club wrestling"
    ],
    "questions": {
-    "allsports": "supersenior"
+    "allsports": "supersenior",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {

@@ -9,8 +9,13 @@
     "Quadrangle"
    ],
    "questions": {
-    "outdoor": "freshman"
-   }
+    "outdoor": "freshman",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
   },
   {
    "name": "Mudd Field",
@@ -223,8 +228,12 @@
     "clock tower"
    ],
    "questions": {
-    "outdoor": "junior"
-   }
+    "outdoor": "junior",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/tag/repairs"
+   ]
   },
   {
    "name": "Ackert Walkway",
@@ -639,8 +648,13 @@
     "the Village"
    ],
    "questions": {
-    "buildings": "senior"
-   }
+    "buildings": "senior",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://reslife.washu.edu/?p=35",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
+   ]
   },
   {
    "name": "Village East",
@@ -1731,7 +1745,9 @@
   {
    "name": "WILD",
    "aliases": [
-    "Walk In Lay Down"
+    "Walk In Lay Down",
+    "Spring WILD",
+    "Fall WILD"
    ],
    "questions": {
     "traditions": "freshman",
@@ -1739,27 +1755,43 @@
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
-    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://www.studlife.com/pdf/special-issues-pdf/2026/08/23/a-guide-to-washus-biggest-events",
+    "https://www.studlife.com/news/2023/10/27/saint-motel-headlining-rebranded-fall-wild-held-off-campus-for-the-first-time"
    ]
   },
   {
    "name": "Thurtene Carnival",
    "aliases": [
     "Thurtene",
-    "ThurtenE"
+    "ThurtenE",
+    "Thurtene Fall Carnival",
+    "Thurtene Honorary"
    ],
    "questions": {
-    "traditions": "freshman"
-   }
+    "traditions": "freshman",
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/campus-traditions/",
+    "https://campuslife.washu.edu/programs-events/student-programming/",
+    "https://source.washu.edu/2026/04/photo-opportunity-thurtene-carnival-returns-to-washu/"
+   ]
   },
   {
    "name": "Diwali",
    "aliases": [
-    "Ashoka Diwali"
+    "Ashoka Diwali",
+    "Diwali show",
+    "Diwali Fireworks"
    ],
    "questions": {
     "traditions": "sophomore"
-   }
+   },
+   "sources": [
+    "https://campuslife.washu.edu/programs-events/student-programming/",
+    "https://www.studlife.com/scene/2025/10/23/diwali-fireworks-the-unifying-light-of-south-asias-biggest-holiday"
+   ]
   },
   {
    "name": "Lunar New Year Festival",
@@ -1807,11 +1839,15 @@
   {
    "name": "Night Market",
    "aliases": [
-    "AAA Night Market"
+    "AAA Night Market",
+    "Asian American Association Night Market"
    ],
    "questions": {
     "traditions": "junior"
-   }
+   },
+   "sources": [
+    "https://students.washu.edu/campus-traditions/"
+   ]
   },
   {
    "name": "Dr. G's Fun House",
@@ -2163,13 +2199,17 @@
    "aliases": [
     "Evergreens",
     "Greenleafs",
-    "The Greenleafs"
+    "The Greenleafs",
+    "Greenies"
    ],
    "questions": {
     "acappella": "junior",
     "performing": "junior",
     "studentorgs": "senior"
-   }
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations/evergreens"
+   ]
   },
   {
    "name": "More Fools Than Wise",
@@ -2268,11 +2308,16 @@
   },
   {
    "name": "SPISH",
-   "aliases": [],
+   "aliases": [
+    "Suspicious of Whistlers"
+   ],
    "questions": {
     "performing": "senior",
     "studentorgs": "supersenior"
-   }
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
   },
   {
    "name": "Mama's Pot Roast",
@@ -2320,12 +2365,17 @@
   {
    "name": "WU Fuego",
    "aliases": [
-    "Fuego"
+    "Fuego",
+    "Fuego Latin Dance Troupe",
+    "WU Fuego Latin Dance Troupe"
    ],
    "questions": {
     "performing": "senior",
     "studentorgs": "supersenior"
-   }
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
   },
   {
    "name": "WU Cypher",
@@ -2407,26 +2457,32 @@
    "aliases": [
     "Washington University in St. Louis",
     "WashU",
-    "Wash U"
+    "Wash U",
+    "WU"
    ],
    "questions": {
     "acronyms": "freshman"
    },
    "sources": [
-    "https://students.washu.edu/student-success-dictionary/"
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u"
    ]
   },
   {
    "name": "South 40",
    "aliases": [
     "the 40",
-    "S40"
+    "S40",
+    "South Forty",
+    "the Forty"
    ],
    "questions": {
     "acronyms": "freshman"
    },
    "sources": [
-    "https://students.washu.edu/student-success-dictionary/"
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
    ]
   },
   {
@@ -2473,14 +2529,19 @@
    "name": "Paws",
    "aliases": [
     "Paws & Go",
-    "Paws and Go"
+    "Paws and Go",
+    "Paws 'n' Go",
+    "Paws n Go",
+    "Bear Mart"
    ],
    "questions": {
     "acronyms": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
-    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis",
+    "https://diningservices.wustl.edu/items/paws-go/"
    ]
   },
   {
@@ -2818,12 +2879,14 @@
     "Sexual Assault and Rape Anonymous Helpline"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "studentorgs": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
     "https://students.washu.edu/student-success-dictionary/",
-    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms"
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3013,11 +3076,13 @@
     "Leaders in Interpersonal Violence Education"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "studentorgs": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3047,14 +3112,18 @@
   {
    "name": "Student Union",
    "aliases": [
-    "SU"
+    "SU",
+    "WashU Student Union",
+    "Washington University Student Union"
    ],
    "questions": {
     "studentorgs": "freshman"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life"
    ]
   },
   {
@@ -3064,11 +3133,13 @@
     "Stud Life"
    ],
    "questions": {
-    "studentorgs": "freshman"
+    "studentorgs": "freshman",
+    "traditions": "supersenior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
-    "https://source.washu.edu/2026/09/above-the-fold/"
+    "https://source.washu.edu/2026/09/above-the-fold/",
+    "https://students.washu.edu/campus-traditions/"
    ]
   },
   {
@@ -3078,11 +3149,13 @@
     "KWUR 90.3 FM"
    ],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "acronyms": "junior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://source.washu.edu/2026/03/whats-the-frequency-kwur/"
+    "https://source.washu.edu/2026/03/whats-the-frequency-kwur/",
+    "https://en.wikipedia.org/wiki/KWUR"
    ]
   },
   {
@@ -3104,13 +3177,16 @@
    "aliases": [
     "Thurtene",
     "ThurtenE Junior Honorary",
-    "Thurtene Honorary"
+    "Thurtene Honorary",
+    "Thurtene Carnival",
+    "ThurtenE Carnival"
    ],
    "questions": {
     "studentorgs": "sophomore"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3167,10 +3243,13 @@
     "BSU"
    ],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "acronyms": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://www.studlife.com/tag/association-of-black-students",
+    "https://alumni.washu.edu/?p=59242"
    ]
   },
   {
@@ -3670,13 +3749,15 @@
   {
    "name": "Lock & Chain",
    "aliases": [
-    "Lock and Chain"
+    "Lock and Chain",
+    "Lock and Chain Sophomore Honorary"
    ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3818,22 +3899,27 @@
     "HackWashU"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "traditions": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://skandalaris.wustl.edu/skandalaris-center-and-hack-washu-host-dynamic-fall-hackathon/",
+    "https://www.studlife.com/?p=118944"
    ]
   },
   {
    "name": "Robotics Club",
    "aliases": [
-    "WashU Robotics"
+    "WashU Robotics",
+    "WashU Robotics Club"
    ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3932,10 +4018,13 @@
    "name": "Relay For Life",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "traditions": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/programs-events/student-programming/",
+    "https://www.studlife.com/news/campus-events/2016/04/11/relay-for-life-raises-over-175k-ends-downward-trend"
    ]
   },
   {
@@ -3980,12 +4069,15 @@
   },
   {
    "name": "Sigma Chi",
-   "aliases": [],
+   "aliases": [
+    "Sig Chi"
+   ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc"
    ]
   },
   {
@@ -4002,12 +4094,15 @@
   },
   {
    "name": "Sigma Nu",
-   "aliases": [],
+   "aliases": [
+    "Sig Nu"
+   ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc"
    ]
   },
   {
@@ -4071,24 +4166,29 @@
   },
   {
    "name": "Chi Omega",
-   "aliases": [],
-   "questions": {
-    "studentorgs": "supersenior"
-   },
-   "sources": [
-    "https://wugo.wustl.edu/"
-   ]
-  },
-  {
-   "name": "Kappa Kappa Gamma",
    "aliases": [
-    "KKG"
+    "Chi O"
    ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct"
+   ]
+  },
+  {
+   "name": "Kappa Kappa Gamma",
+   "aliases": [
+    "KKG",
+    "Kappa"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct"
    ]
   },
   {
@@ -4105,12 +4205,16 @@
   },
   {
    "name": "Alpha Phi",
-   "aliases": [],
+   "aliases": [
+    "A Phi",
+    "APhi"
+   ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct"
    ]
   },
   {
@@ -4139,12 +4243,16 @@
   },
   {
    "name": "Alpha Psi Lambda",
-   "aliases": [],
+   "aliases": [
+    "APL",
+    "Alpha Psi"
+   ],
    "questions": {
     "studentorgs": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=389"
    ]
   },
   {
@@ -4746,6 +4854,2408 @@
    "questions": {
     "wild": "supersenior"
    }
+  },
+  {
+   "name": "Convocation",
+   "aliases": [
+    "First-Year Convocation",
+    "Freshman Convocation",
+    "New Student Convocation"
+   ],
+   "questions": {
+    "traditions": "freshman"
+   },
+   "sources": [
+    "https://newstudents.washu.edu/orientation-move-in/bear-beginnings-fall-welcome/convocation",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
+  },
+  {
+   "name": "Commencement",
+   "aliases": [
+    "Graduation",
+    "WashU Commencement"
+   ],
+   "questions": {
+    "traditions": "freshman"
+   },
+   "sources": [
+    "https://commencement.washu.edu/",
+    "https://source.washu.edu/2026/03/andy-cohen-to-give-washus-165th-commencement-address/"
+   ]
+  },
+  {
+   "name": "Bear Beginnings",
+   "aliases": [
+    "Fall Welcome",
+    "Bear Beginnings Fall Welcome"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   },
+   "sources": [
+    "https://newstudents.washu.edu/orientation-move-in/bear-beginnings-fall-welcome/convocation",
+    "https://newstudents.washu.edu/event-category/bear-beginnings-fall-welcome-2025"
+   ]
+  },
+  {
+   "name": "Moonlight Breakfast",
+   "aliases": [
+    "Midnight Breakfast"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/campus-traditions/",
+    "https://t.e2ma.net/webview/rgiyoh/efa863902eeafde8f973842cede9e3e0",
+    "https://washudining.sodexomyway.com/en-us/events/moonlight-breakfast-fall25"
+   ]
+  },
+  {
+   "name": "Parent & Family Weekend",
+   "aliases": [
+    "Family Weekend",
+    "Parents Weekend",
+    "Parents' Weekend",
+    "Parent and Family Weekend",
+    "Parents and Family Weekend"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   },
+   "sources": [
+    "https://students.washu.edu/campus-traditions/",
+    "https://www.studlife.com/sports/2021/11/02/washu-football-win-streak-four-carroll"
+   ]
+  },
+  {
+   "name": "Don't step on the seal",
+   "aliases": [
+    "Stepping on the seal",
+    "The seal",
+    "University seal",
+    "Brookings seal",
+    "Not stepping on the seal",
+    "Seal superstition"
+   ],
+   "questions": {
+    "traditions": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/"
+   ]
+  },
+  {
+   "name": "Residential College Olympics",
+   "aliases": [
+    "Res College Olympics",
+    "ResCollege Olympics",
+    "Residential Community Olympics",
+    "Res Comm Olympics",
+    "Res Olympics",
+    "CS40 Olympics"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://students.washu.edu/2024/06/25/residential-community-olympics/",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://source.washu.edu/2022/05/first-year-farewell/"
+   ]
+  },
+  {
+   "name": "Vertigo",
+   "aliases": [
+    "EnCouncil Vertigo",
+    "Vertigo dance party"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/news/2022/Vertigo-returns-to-McKelvey-Engineering.html",
+    "https://engineering.washu.edu/news/2025/Minielly-receives-2025-Ralph-S-Quatrano-Prize.html",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Night at the Pageant",
+   "aliases": [
+    "NAP",
+    "SPB Night at the Pageant"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/news/2025/09/30/unwritten-not-anymore-natasha-bedingfield-set-to-headline-nap",
+    "https://www.studlife.com/news/2024/11/13/second-annual-night-at-the-pageant-sees-lower-turnout"
+   ]
+  },
+  {
+   "name": "Activities Fair",
+   "aliases": [
+    "Activity Fair",
+    "SU Activities Fair",
+    "Club Fair",
+    "Student Group Fair"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/programs-events/student-programming/",
+    "https://students.washu.edu/calendar_event/student-union-spring-2026-activities-fair/"
+   ]
+  },
+  {
+   "name": "Holi",
+   "aliases": [
+    "Ashoka Holi",
+    "Holi on the Swamp"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://source.washu.edu/2022/05/first-year-farewell/",
+    "https://www.studlife.com/scene/2013/04/15/a-holi-without-water-balloons-establishes-a-new-wash-u-tradition-of-a-more-colorful-celebration"
+   ]
+  },
+  {
+   "name": "Painting the Underpass",
+   "aliases": [
+    "The Underpass",
+    "Underpass",
+    "Paint the Underpass",
+    "Underpass painting"
+   ],
+   "questions": {
+    "traditions": "junior"
+   },
+   "sources": [
+    "https://source.washu.edu/2018/08/50-things-every-first-year-washu-student-must-do/",
+    "https://www.studlife.com/news/2022/01/27/washu-underpass-vandalism-repainted",
+    "https://www.studlife.com/news/2025/10/11/washu-votes-underpass-mural-vandalized-by-maga-graffiti"
+   ]
+  },
+  {
+   "name": "Class Toast",
+   "aliases": [
+    "Senior Toast",
+    "Senior Class Toast"
+   ],
+   "questions": {
+    "traditions": "senior"
+   },
+   "sources": [
+    "https://source.washu.edu/2026/03/andy-cohen-to-give-washus-165th-commencement-address/"
+   ]
+  },
+  {
+   "name": "First Year Finale",
+   "aliases": [
+    "First-Year Finale",
+    "Freshman Finale"
+   ],
+   "questions": {
+    "traditions": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/campus-traditions/",
+    "https://newstudents.washu.edu/class-programs/first-year-experience/first-year-finale/"
+   ]
+  },
+  {
+   "name": "Symphony on the South 40",
+   "aliases": [
+    "St. Louis Symphony on the South 40",
+    "SLSO on the South 40"
+   ],
+   "questions": {
+    "traditions": "senior"
+   },
+   "sources": [
+    "https://newstudents.washu.edu/class-programs/first-year-experience/symphony-on-the-south-40/",
+    "https://music.washu.edu/past-events/st-louis-symphony-south-40"
+   ]
+  },
+  {
+   "name": "Day of Service",
+   "aliases": [
+    "Campus Life Day of Service",
+    "WashU Day of Service"
+   ],
+   "questions": {
+    "traditions": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/?p=6139",
+    "https://source.washu.edu/2025/05/the-view-from-here-05-05-25"
+   ]
+  },
+  {
+   "name": "Longest Table",
+   "aliases": [
+    "The Longest Table",
+    "Gephardt Longest Table"
+   ],
+   "questions": {
+    "traditions": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/news/2026/09/20/gephardt-institutes-longest-table-sees-538-attendees",
+    "https://source.washu.edu/2024/09/the-view-from-here-09-16-24/"
+   ]
+  },
+  {
+   "name": "Senior Sunrise",
+   "aliases": [
+    "Last Sunrise",
+    "Senior Sunrise on the Brookings steps"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   },
+   "sources": [
+    "https://t.e2ma.net/webview/rgiyoh/efa863902eeafde8f973842cede9e3e0"
+   ]
+  },
+  {
+   "name": "Halfway to Graduation Celebration",
+   "aliases": [
+    "Halfway to Graduation"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   },
+   "sources": [
+    "https://newstudents.washu.edu/orientation-move-in/bear-beginnings-fall-welcome/convocation"
+   ]
+  },
+  {
+   "name": "Reunion at Thurtene",
+   "aliases": [
+    "WashU Reunion",
+    "Reunion Weekend",
+    "Reunion"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   },
+   "sources": [
+    "https://alumni.wustl.edu/reunite/washu-reunion-at-thurtene-carnival",
+    "https://t.e2ma.net/webview/rgiyoh/efa863902eeafde8f973842cede9e3e0"
+   ]
+  },
+  {
+   "name": "Founders Day",
+   "aliases": [
+    "Founders' Day"
+   ],
+   "questions": {
+    "traditions": "supersenior"
+   },
+   "sources": [
+    "https://alumni.washu.edu/events/signature-events/founders-day",
+    "https://source.washu.edu/2024/11/founders-day-recognizes-faculty-alumni-friends-2/"
+   ]
+  },
+  {
+   "name": "Reading Week",
+   "questions": {
+    "traditions": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/programs-events/student-programming/"
+   ]
+  },
+  {
+   "name": "the Bunny",
+   "aliases": [
+    "Bunny",
+    "the Rabbit",
+    "Bronze Bunny",
+    "Thinker on a Rock"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/scene/2018/11/18/meet-me-at-the-bunny-the-history-of-the-iconic-campus-statue",
+    "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u"
+   ]
+  },
+  {
+   "name": "Northside",
+   "aliases": [
+    "North Side"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://reslife.washu.edu/category/residence-halls/",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Frat Row",
+   "aliases": [
+    "Fraternity Row",
+    "the Row"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://www.studlife.com/forum/2025/11/30/pros-and-cons-of-frat-row-if-youre-not-in-a-frat",
+    "https://www.studlife.com/tag/frat-row"
+   ]
+  },
+  {
+   "name": "Bear Bucks",
+   "aliases": [
+    "BearBucks"
+   ],
+   "questions": {
+    "acronyms": "freshman"
+   },
+   "sources": [
+    "https://card.wustl.edu/?p=7642",
+    "https://source.washu.edu/2011/08/campus-card-program-becomes-bear-bucks/"
+   ]
+  },
+  {
+   "name": "U-Pass",
+   "aliases": [
+    "UPass",
+    "U Pass",
+    "Metro U-Pass"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://universityservices.washu.edu/metro-u-pass/",
+    "https://parking.wustl.edu/?p=2227"
+   ]
+  },
+  {
+   "name": "WashU Key",
+   "aliases": [
+    "WUSTL Key"
+   ],
+   "questions": {
+    "acronyms": "sophomore"
+   },
+   "sources": [
+    "https://it.washu.edu/2fa/",
+    "https://it.wustl.edu/2025/05/the-wustl-key-is-now-washu-key/"
+   ]
+  },
+  {
+   "name": "res college",
+   "aliases": [
+    "res colleges",
+    "residential college",
+    "residential colleges"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://www.studlife.com/special-issues/starting-line/starting-line-2023/2023/08/28/a-guide-to-washus-most-confusing-acronyms",
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
+   ]
+  },
+  {
+   "name": "IPH",
+   "aliases": [
+    "Interdisciplinary Project in the Humanities"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://iph.wustl.edu",
+    "https://bulletin.wustl.edu/undergrad/artsci/interdisciplinaryprojectinthehumanities"
+   ]
+  },
+  {
+   "name": "Gephardt",
+   "aliases": [
+    "Gephardt Institute",
+    "Gephardt Institute for Civic and Community Engagement"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.gephardtinstitute.wustl.edu"
+   ]
+  },
+  {
+   "name": "SFS",
+   "aliases": [
+    "Student Financial Services"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://sfs.wustl.edu",
+    "https://financialaid.washu.edu/?p=28"
+   ]
+  },
+  {
+   "name": "DR",
+   "aliases": [
+    "Disability Resources"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://disability.washu.edu/for-students/faqs/"
+   ]
+  },
+  {
+   "name": "FLI",
+   "aliases": [
+    "first-gen limited-income",
+    "first-generation limited-income"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://taylorfamilycenter.washu.edu/about/history/",
+    "https://firstgen.naspa.org/blog/accelerating-and-boosting-the-first-generation-and/or-limited-income-student-experience-at-washu"
+   ]
+  },
+  {
+   "name": "STAE",
+   "aliases": [
+    "Student Transitions & Engagement",
+    "Student Transitions and Engagement"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://students.washu.edu/student-success-dictionary/"
+   ]
+  },
+  {
+   "name": "CSE",
+   "aliases": [
+    "Computer Science & Engineering",
+    "Computer Science and Engineering"
+   ],
+   "questions": {
+    "acronyms": "junior"
+   },
+   "sources": [
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf",
+    "https://faq.cse.wustl.edu/"
+   ]
+  },
+  {
+   "name": "ESE",
+   "aliases": [
+    "Electrical & Systems Engineering"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf"
+   ]
+  },
+  {
+   "name": "EECE",
+   "aliases": [
+    "Energy, Environmental & Chemical Engineering"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf",
+    "https://bulletin.wustl.edu/grad/engineering/"
+   ]
+  },
+  {
+   "name": "BLOC",
+   "aliases": [
+    "BLOCs"
+   ],
+   "questions": {
+    "acronyms": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Campus_life_at_Washington_University_in_St._Louis"
+   ]
+  },
+  {
+   "name": "WebSTAC",
+   "aliases": [
+    "Web STAC"
+   ],
+   "questions": {
+    "acronyms": "senior"
+   },
+   "sources": [
+    "https://www.studlife.com/news/2024/10/16/washu-to-make-transition-from-webstac-to-workday",
+    "https://www.studlife.com/news/2025/03/05/transitioning-to-workday-students-and-faculty-adjust-to-the-new-system"
+   ]
+  },
+  {
+   "name": "Alpha Delta Phi",
+   "aliases": [
+    "ADPhi",
+    "A.D. Phi",
+    "Alpha Delt"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc/page/2",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life"
+   ]
+  },
+  {
+   "name": "Kappa Alpha Psi",
+   "aliases": [
+    "Kappa Alpha Psi Fraternity",
+    "Kappas",
+    "Nupes"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/?p=89",
+    "https://campuslife.washu.edu/?p=389"
+   ]
+  },
+  {
+   "name": "Omega Psi Phi",
+   "aliases": [
+    "Omega Psi Phi Fraternity",
+    "Ques"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/?p=89",
+    "https://campuslife.washu.edu/?p=389"
+   ]
+  },
+  {
+   "name": "Iota Phi Theta",
+   "aliases": [
+    "Iota Phi Theta Fraternity",
+    "Iotas"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/?p=89",
+    "https://campuslife.washu.edu/?p=389"
+   ]
+  },
+  {
+   "name": "Sigma Gamma Rho",
+   "aliases": [
+    "Sigma Gamma Rho Sorority",
+    "SGRho",
+    "SGR"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/?p=89",
+    "https://campuslife.washu.edu/?p=389"
+   ]
+  },
+  {
+   "name": "National Pan-Hellenic Council",
+   "aliases": [
+    "NPHC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://campuslife.washu.edu/?p=89"
+   ]
+  },
+  {
+   "name": "WU Pops Orchestra",
+   "aliases": [
+    "WU Pops",
+    "Pops Orchestra",
+    "WashU Pops"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life"
+   ]
+  },
+  {
+   "name": "Bear Nation Varsity Band",
+   "aliases": [
+    "Varsity Band",
+    "Pep Band",
+    "WashU Band",
+    "Bear Nation Band"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "PL4Y",
+   "aliases": [
+    "PLAY",
+    "PL4Y K-Pop",
+    "PL4Y Dance"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/pl4y"
+   ]
+  },
+  {
+   "name": "TEDxWUSTL",
+   "aliases": [
+    "TEDx",
+    "TEDxWashU"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Unending Praise Gospel Choir",
+   "aliases": [
+    "Unending Praise",
+    "Gospel Choir"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Swing Theory",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/swing-theory"
+   ]
+  },
+  {
+   "name": "WU Lion Dance",
+   "aliases": [
+    "Lion Dance",
+    "WashU Lion Dance"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU Chaahat",
+   "aliases": [
+    "Chaahat",
+    "WashU Chaahat"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/wu-chaahat"
+   ]
+  },
+  {
+   "name": "Asian Dance Collective",
+   "aliases": [
+    "ADC",
+    "WU Asian Dance Collective"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/asian-dance-collective"
+   ]
+  },
+  {
+   "name": "YoWU",
+   "aliases": [
+    "Yo WU"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/yowu"
+   ]
+  },
+  {
+   "name": "WU Dance Team",
+   "aliases": [
+    "Dance Team",
+    "WashU Dance Team"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "The Mic",
+   "aliases": [
+    "Mic"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/the-mic"
+   ]
+  },
+  {
+   "name": "Washington University Stand Up Comedy Club",
+   "aliases": [
+    "Stand Up Comedy Club",
+    "Standup Comedy Club",
+    "Comedy Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "A Cappella Advisory Council",
+   "aliases": [
+    "ACAC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://acac.wustl.edu/groups/",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life"
+   ]
+  },
+  {
+   "name": "WU Juggling Club",
+   "aliases": [
+    "Juggling Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Samulnori",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Tinikling",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Performing Musicians Resource Group",
+   "aliases": [
+    "PMRG"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/performing-musicians-resource-group"
+   ]
+  },
+  {
+   "name": "WashU Audio and Vocal Engineering",
+   "aliases": [
+    "WAVE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Film Club",
+   "aliases": [
+    "Film Club"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WUnderground",
+   "aliases": [
+    "WU Underground",
+    "The WUnderground"
+   ],
+   "questions": {
+    "studentorgs": "junior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/wunderground"
+   ]
+  },
+  {
+   "name": "Spires Intercollegiate Literary and Arts Magazine",
+   "aliases": [
+    "Spires",
+    "Spires Magazine"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Aux Magazine",
+   "aliases": [
+    "Aux"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "NOIR",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/noir"
+   ]
+  },
+  {
+   "name": "Aperture",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/aperture"
+   ]
+  },
+  {
+   "name": "Spoon University WashU",
+   "aliases": [
+    "Spoon University",
+    "Spoon"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Washington University Journal of Undergraduate Research",
+   "aliases": [
+    "WUJUR"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Hong Kong Students Association",
+   "aliases": [
+    "HKSA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Korean International Student Society",
+   "aliases": [
+    "KISS"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Black Women and Femmes Collective",
+   "aliases": [
+    "BWFC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Black Men's Coalition",
+   "aliases": [
+    "BMC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "First-Generation Student Association",
+   "aliases": [
+    "FGSA",
+    "First Gen Student Association"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Turkish American Student Association",
+   "aliases": [
+    "TASA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Gaelic Cultural Society",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Ukrainian Student Association",
+   "aliases": [
+    "Ukrainian Student Association at WashU"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU China Connection",
+   "aliases": [
+    "China Connection"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Asian Music Association",
+   "aliases": [
+    "AMA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/asian-music-association"
+   ]
+  },
+  {
+   "name": "WashU Mixed Association",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Stories That Live",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/stories-that-live"
+   ]
+  },
+  {
+   "name": "National Society of Black Engineers",
+   "aliases": [
+    "NSBE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Society of Hispanic Professional Engineers",
+   "aliases": [
+    "SHPE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Association of Latino Professionals for America",
+   "aliases": [
+    "ALPFA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "oSTEM",
+   "aliases": [
+    "oSTEM@WashU"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Rural Students Collective",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "First Year Students of Hillel",
+   "aliases": [
+    "FYSH",
+    "First Years of Hillel"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Apologetics Club",
+   "aliases": [
+    "Apologetics Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Episcopal Campus Ministries",
+   "aliases": [
+    "Rockwell House"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Finding Finance Association",
+   "aliases": [
+    "FFA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Women in Finance",
+   "aliases": [
+    "Women in Finance",
+    "WIF"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Washington University Investment Banking Association",
+   "aliases": [
+    "WUIBA",
+    "Investment Banking Association"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Student Investment Fund",
+   "aliases": [
+    "WUSIF",
+    "Student Investment Fund"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Washington University Marketing Association",
+   "aliases": [
+    "WUMA",
+    "Marketing Association"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Undergraduate Economics Association",
+   "aliases": [
+    "UEA",
+    "Econ Association"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "180 Degrees Consulting",
+   "aliases": [
+    "180 Degrees",
+    "180DC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Global Research and Consulting",
+   "aliases": [
+    "GRC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Arch Consulting",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU Consulting Association",
+   "aliases": [
+    "Consulting Association",
+    "WUCA"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Consult Your Community",
+   "aliases": [
+    "CYC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Real Estate Club",
+   "aliases": [
+    "Real Estate Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Quantitative Finance Club",
+   "aliases": [
+    "Quant Club",
+    "QFC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Black Student Business Network",
+   "aliases": [
+    "BSBN",
+    "Black Student Business Network"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Developer Student Club",
+   "aliases": [
+    "DSC",
+    "Google Developer Student Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU Women in STEM",
+   "aliases": [
+    "Women in STEM",
+    "WiSTEM"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Women in Computer Science",
+   "aliases": [
+    "WiCS"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "ColorStack",
+   "aliases": [
+    "ColorStack at WashU"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "BearShell",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/bearshell"
+   ]
+  },
+  {
+   "name": "WU Math Club",
+   "aliases": [
+    "Math Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Synapse",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Cancer Research Club",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "American Chemical Society",
+   "aliases": [
+    "ACS"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Biomedical Engineering Society",
+   "aliases": [
+    "BMES"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "American Society of Mechanical Engineers",
+   "aliases": [
+    "ASME"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "American Institute of Chemical Engineers",
+   "aliases": [
+    "AIChE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Institute of Electrical and Electronics Engineers",
+   "aliases": [
+    "IEEE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Satellite",
+   "aliases": [
+    "Satellite Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU VTOL",
+   "aliases": [
+    "VTOL"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Pre-Law Society",
+   "aliases": [
+    "Pre-Law Society",
+    "Prelaw Society"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Pre-Dental Society",
+   "aliases": [
+    "Predental Society"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Phi Delta Epsilon",
+   "aliases": [
+    "PhiDE",
+    "Phi D E"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Phi Gamma Nu",
+   "aliases": [
+    "PGN"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Alpha Omega Epsilon",
+   "aliases": [
+    "AOE"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Alpha Rho Chi",
+   "aliases": [
+    "ARX"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Tau Beta Pi",
+   "aliases": [
+    "TBP"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Game Design + Development Studio",
+   "aliases": [
+    "Game Design and Development Studio",
+    "GDDS"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Undergraduate Moot Court",
+   "aliases": [
+    "Moot Court"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Heart for the Unhoused",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Night Off Program",
+   "aliases": [
+    "Night Off"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Washington University Hospice and Palliative Care",
+   "aliases": [
+    "Hospice and Palliative Care"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "MedEd",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Project Kindness",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Adopt A Grandparent",
+   "aliases": [
+    "Adopt-a-Grandparent"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Student Athlete Advisory Committee",
+   "aliases": [
+    "SAAC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Doctors Without Borders",
+   "aliases": [
+    "MSF"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "MEDLIFE",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Alzheimer's Buddies",
+   "aliases": [
+    "Alzheimers Buddies"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "GlobeMed",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Food Recovery Network",
+   "aliases": [
+    "FRN"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Challah for Hunger",
+   "aliases": [
+    "Challah"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Red Cross Club",
+   "aliases": [
+    "Red Cross",
+    "Red Cross Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "MoneyThink",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Mentor STL",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "UNICEF",
+   "aliases": [
+    "WashU UNICEF"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Engineering Student Council",
+   "aliases": [
+    "EnCouncil",
+    "Engineering Council"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Arts and Sciences Council",
+   "aliases": [
+    "ArtSci Council"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Olin Business Council",
+   "aliases": [
+    "OBC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Student Sustainability Board",
+   "aliases": [
+    "SSB"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Graduate & Professional Student Council",
+   "aliases": [
+    "GPSC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Green Action",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Gateway to the Great Outdoors",
+   "aliases": [
+    "GGO"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Wilderness Project",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Planned Parenthood Generation Action",
+   "aliases": [
+    "PPGA",
+    "Generation Action"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU Israel Public Affairs Committee",
+   "aliases": [
+    "WUIPAC",
+    "IPAC"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Bowling Club",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WU Bridge Club",
+   "aliases": [
+    "Bridge Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Roundnet Club",
+   "aliases": [
+    "Roundnet",
+    "Spikeball Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Belegarth Medieval Combat Society",
+   "aliases": [
+    "Belegarth"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Cricket",
+   "aliases": [
+    "Cricket Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WashU Curling Club",
+   "aliases": [
+    "Curling Club",
+    "Curling"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Kendo Club",
+   "aliases": [
+    "Kendo"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Puzzle Club",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Anime Exploration Team",
+   "aliases": [
+    "AET",
+    "Anime Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "String Theory",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://api.presence.io/wustl/v1/organizations/string-theory"
+   ]
+  },
+  {
+   "name": "Philosophy Club",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Creative Writing Cafe",
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "Rock Climbing Club",
+   "aliases": [
+    "Climbing Club",
+    "Club Climbing",
+    "Rock Climbing"
+   ],
+   "questions": {
+    "studentorgs": "sophomore"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Esports and Gaming Club",
+   "aliases": [
+    "Esports",
+    "WashU Esports",
+    "Esports Club"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Sailing Club",
+   "aliases": [
+    "Club Sailing",
+    "Sailing Team"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Pickleball Club",
+   "aliases": [
+    "Club Pickleball"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Rowing Club",
+   "aliases": [
+    "Club Rowing",
+    "Crew",
+    "Rowing Team"
+   ],
+   "questions": {
+    "studentorgs": "senior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Archery Club",
+   "aliases": [
+    "Club Archery"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Badminton Club",
+   "aliases": [
+    "Club Badminton"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Table Tennis Club",
+   "aliases": [
+    "Ping Pong Club",
+    "Club Table Tennis"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Triathlon Club",
+   "aliases": [
+    "Club Triathlon",
+    "Triathlon and Endurance Sports Training Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Equestrian Club",
+   "aliases": [
+    "Club Equestrian",
+    "Equestrian Team"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Brazilian Jiu-Jitsu Club",
+   "aliases": [
+    "Jiu-Jitsu Club",
+    "BJJ"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Tae Kwon Do Club",
+   "aliases": [
+    "Taekwondo Club",
+    "Taekwondo"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Club Gymnastics",
+   "aliases": [
+    "Gymnastics Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Fencing Club",
+   "aliases": [
+    "Club Fencing"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Club Ice Hockey",
+   "aliases": [
+    "Ice Hockey Club",
+    "Club Hockey",
+    "Hockey Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Club Field Hockey",
+   "aliases": [
+    "Field Hockey Club"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Powerlifting Club",
+   "aliases": [
+    "Club Powerlifting"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Club Lacrosse",
+   "aliases": [
+    "Men's Lacrosse Club",
+    "Women's Lacrosse Club",
+    "Club Lax"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Figure Skating Club",
+   "aliases": [
+    "Club Figure Skating"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Rugby Club",
+   "aliases": [
+    "Men's Rugby",
+    "Club Rugby"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Water Polo Club",
+   "aliases": [
+    "Club Water Polo"
+   ],
+   "questions": {
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
   }
  ]
 }

@@ -1970,8 +1970,12 @@
     "Maxvill"
    ],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "cardinals": "supersenior"
+   },
+   "sources": [
+    "https://www.baseball-reference.com/teams/STL/1967.shtml"
+   ]
   },
   {
    "name": "A. E. Hotchner",
