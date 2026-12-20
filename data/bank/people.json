@@ -8,8 +8,13 @@
     "Megan Daschbach Eckhardt"
    ],
    "questions": {
-    "professors": "freshman"
-   }
+    "professors": "freshman",
+    "chem-profs": "freshman"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/megan-daschbach",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Richard Loomis",
@@ -17,8 +22,13 @@
     "Loomis"
    ],
    "questions": {
-    "professors": "sophomore"
-   }
+    "professors": "sophomore",
+    "chem-profs": "freshman"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/richard-loomis",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Timothy Wencewicz",
@@ -26,8 +36,13 @@
     "Wencewicz"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "chem-profs": "sophomore"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/timothy-wencewicz",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Rong Chen",
@@ -35,8 +50,13 @@
     "Chen"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "chem-profs": "sophomore"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/rong-chen",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Maria de la Cruz",
@@ -45,8 +65,13 @@
     "delacruz"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "chem-profs": "sophomore"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/maria-de-la-cruz",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Jia Luo",
@@ -54,8 +79,13 @@
     "Luo"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "chem-profs": "sophomore"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/jia-luo",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "John Heemstra",
@@ -63,15 +93,25 @@
     "Heemstra"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "chem-profs": "sophomore"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/john-heemstra",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Jennifer Heemstra",
    "aliases": [],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "chem-profs": "junior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/jennifer-heemstra",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Matthew Kummer",
@@ -79,8 +119,13 @@
     "Kummer"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "chem-profs": "junior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/matthew-kummer",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Kevin Moeller",
@@ -88,8 +133,13 @@
     "Moeller"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "chem-profs": "junior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/kevin-moeller",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Bryce Sadtler",
@@ -97,8 +147,13 @@
     "Sadtler"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/bryce-sadtler",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Mark S. Wrighton",
@@ -108,8 +163,13 @@
     "Chancellor Wrighton"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "chem-profs": "bearillion"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/mark-s-wrighton",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
   },
   {
    "name": "Karl Schaefer",
@@ -521,8 +581,13 @@
     "Shook"
    ],
    "questions": {
-    "professors": "sophomore"
-   }
+    "professors": "sophomore",
+    "cse-profs": "freshman"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Doug-Shook.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Dennis Cosgrove",
@@ -530,8 +595,13 @@
     "Cosgrove"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "cse-profs": "bearillion"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Dennis-Cosgrove.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Todd Sproull",
@@ -539,8 +609,13 @@
     "Sproull"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "cse-profs": "sophomore"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Todd-Sproull.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Ian Bogost",
@@ -548,8 +623,13 @@
     "Bogost"
    ],
    "questions": {
-    "professors": "junior"
-   }
+    "professors": "junior",
+    "cse-profs": "sophomore"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Ian-Bogost.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Marion Neumann",
@@ -557,8 +637,13 @@
     "Neumann"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "cse-profs": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Marion-Neumann.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Bill Siever",
@@ -566,8 +651,13 @@
     "Siever"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "cse-profs": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Bill-Siever.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Jonathan Shidal",
@@ -575,8 +665,13 @@
     "Shidal"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "cse-profs": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Jonathan-Shidal.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Sara Nurollahian",
@@ -584,8 +679,13 @@
     "Nurollahian"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Sara-Nurollahian.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "David Ferry",
@@ -593,8 +693,13 @@
     "Ferry"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/David-Ferry.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Kate Holdener",
@@ -602,8 +707,13 @@
     "Holdener"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Kate-Holdener.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Steve Cole",
@@ -611,8 +721,13 @@
     "Cole"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "cse-profs": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Steve-Cole.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "William Yeoh",
@@ -620,8 +735,13 @@
     "Yeoh"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/William-Yeoh.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Jeff Krampf",
@@ -719,8 +839,13 @@
     "Bobick"
    ],
    "questions": {
-    "professors": "supersenior"
-   }
+    "professors": "supersenior",
+    "cse-profs": "junior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Aaron-Bobick.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
   },
   {
    "name": "Colin Bassett",
@@ -755,8 +880,12 @@
     "Early"
    ],
    "questions": {
-    "professors": "senior"
-   }
+    "professors": "senior",
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Erin Finneran",
@@ -1415,11 +1544,13 @@
    ],
    "questions": {
     "commencement": "freshman",
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "stlwalkoffame": "junior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/andy-cohen/",
-    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -1561,8 +1692,12 @@
     "Ramis"
    ],
    "questions": {
-    "alumni": "sophomore"
-   }
+    "alumni": "sophomore",
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Caleb Durbin",
@@ -1578,10 +1713,12 @@
    "aliases": [],
    "questions": {
     "alumni": "junior",
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "junior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/tennessee-williams/"
+    "https://stlouiswalkoffame.org/tennessee-williams/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -1686,8 +1823,12 @@
    "name": "Mike Peters",
    "aliases": [],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "W. E. Moerner",
@@ -1715,8 +1856,12 @@
     "Garroway"
    ],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Phyllis Schlafly",
@@ -1776,8 +1921,12 @@
     "Eames"
    ],
    "questions": {
-    "alumni": "senior"
-   }
+    "alumni": "senior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Bob Behnken",
@@ -1832,8 +1981,12 @@
     "Obata"
    ],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Ben H. Winters",
@@ -1892,10 +2045,12 @@
    ],
    "questions": {
     "alumni": "supersenior",
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/robert-guillaume/"
+    "https://stlouiswalkoffame.org/robert-guillaume/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -1904,8 +2059,12 @@
     "Wickes"
    ],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Dwight F. Davis",
@@ -1920,8 +2079,12 @@
     "Rombauer"
    ],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Jim Talent",
@@ -2081,8 +2244,12 @@
    "name": "Henry Hampton",
    "aliases": [],
    "questions": {
-    "alumni": "supersenior"
-   }
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
   },
   {
    "name": "Garth Risk Hallberg",
@@ -2219,11 +2386,13 @@
     "David Rowland Francis"
    ],
    "questions": {
-    "alumni": "supersenior"
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://source.washu.edu/2003/12/picturing-our-past-11/",
-    "https://millercenter.org/node/796"
+    "https://millercenter.org/node/796",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2232,10 +2401,12 @@
     "William Danforth"
    ],
    "questions": {
-    "alumni": "supersenior"
+    "alumni": "supersenior",
+    "stlwalkoffame": "bearillion"
    },
    "sources": [
-    "https://source.washu.edu/2006/09/danforth-foundation-has-funded-countless-education-opportunities/"
+    "https://source.washu.edu/2006/09/danforth-foundation-has-funded-countless-education-opportunities/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2330,11 +2501,13 @@
     "Merrick"
    ],
    "questions": {
-    "alumni": "supersenior"
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://libguides.wustl.edu/wustl-faq/daa",
-    "https://www.cbsnews.com/news/broadway-producer-merrick-dies"
+    "https://www.cbsnews.com/news/broadway-producer-merrick-dies",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2517,12 +2690,14 @@
     "Hartford"
    ],
    "questions": {
-    "alumni": "supersenior"
+    "alumni": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://libguides.wustl.edu/wustl-faq/daa",
     "https://encyclopedia.com/education/news-wires-white-papers-and-books/hartford-john",
-    "https://www.bluegrasshall.org/inductees/john-cowan-hartford/"
+    "https://www.bluegrasshall.org/inductees/john-cowan-hartford/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2785,6 +2960,2484 @@
    },
    "sources": [
     "https://olin.washu.edu/about/news-and-media/news/2019/12/olin-alum-hits-it-big-with-global-skin-care-brand.php"
+   ]
+  },
+  {
+   "name": "Phyllis Diller",
+   "aliases": [
+    "Diller"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Katherine Dunham",
+   "aliases": [
+    "Dunham"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Robert Duvall",
+   "aliases": [
+    "Duvall"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Charles Guggenheim",
+   "aliases": [
+    "Guggenheim"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Rocco Landesman",
+   "aliases": [
+    "Landesman"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Virginia Mayo",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "The Rockettes",
+   "aliases": [
+    "Rockettes",
+    "Radio City Rockettes"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Susan Blow",
+   "aliases": [
+    "Blow"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Robert S. Brookings",
+   "aliases": [
+    "Robert Brookings",
+    "Brookings"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Barry Commoner",
+   "aliases": [
+    "Commoner"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Arthur Holly Compton",
+   "aliases": [
+    "Arthur Compton",
+    "Compton"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Carl Cori",
+   "aliases": [
+    "Carl and Gerty Cori",
+    "Coris",
+    "The Coris"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Gerty Cori",
+   "aliases": [
+    "Gerty Theresa Cori"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Edward A. Doisy",
+   "aliases": [
+    "Edward Doisy",
+    "Doisy"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "St. Philippine Duchesne",
+   "aliases": [
+    "Philippine Duchesne",
+    "Rose Philippine Duchesne",
+    "Duchesne"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William Greenleaf Eliot",
+   "aliases": [
+    "William G. Eliot",
+    "W.G. Eliot"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Evarts Graham",
+   "aliases": [
+    "Evarts A. Graham"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Gene Kranz",
+   "aliases": [
+    "Kranz"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Rita Levi-Montalcini",
+   "aliases": [
+    "Levi-Montalcini",
+    "Rita Levi Montalcini"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William Masters",
+   "aliases": [
+    "Masters and Johnson",
+    "Masters & Johnson",
+    "William H. Masters"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Virginia Johnson",
+   "aliases": [
+    "Virginia E. Johnson"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Marlin Perkins",
+   "aliases": [
+    "Perkins"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Peter Raven",
+   "aliases": [
+    "Raven"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Paul C. Reinert",
+   "aliases": [
+    "Paul Reinert",
+    "Father Reinert"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Henry Shaw",
+   "aliases": [
+    "Shaw"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "James B. Eads",
+   "aliases": [
+    "James Eads",
+    "Eads"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Walker Evans",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Lee Falk",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Walker Hancock",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Al Hirschfeld",
+   "aliases": [
+    "Albert Hirschfeld",
+    "Hirschfeld"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William B. Ittner",
+   "aliases": [
+    "William Ittner",
+    "Ittner"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Theodore Link",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Charles M. Russell",
+   "aliases": [
+    "Charles Russell",
+    "Charlie Russell"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ernest Trova",
+   "aliases": [
+    "Trova"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Harry Weber",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Carl Wimar",
+   "aliases": [
+    "Wimar"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Chic Young",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Mel Bay",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Christine Brewer",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Dennis Edwards",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "The 5th Dimension",
+   "aliases": [
+    "5th Dimension",
+    "Fifth Dimension",
+    "The Fifth Dimension"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Isley Brothers",
+   "aliases": [
+    "The Isley Brothers",
+    "Isleys"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Johnnie Johnson",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Scott Joplin",
+   "aliases": [
+    "Joplin"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Albert King",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Robert McFerrin Sr.",
+   "aliases": [
+    "Robert McFerrin"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Leonard Slatkin",
+   "aliases": [
+    "Slatkin"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Willie Mae Ford Smith",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Henry Townsend",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Helen Traubel",
+   "aliases": [
+    "Traubel"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ike Turner",
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Henry Armstrong",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Cool Papa Bell",
+   "aliases": [
+    "James Bell"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Dwight Davis",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Dan Dierdorf",
+   "aliases": [
+    "Dierdorf"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Whitey Herzog",
+   "aliases": [
+    "Herzog",
+    "Whitey"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Brett Hull",
+   "aliases": [
+    "Hull"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Hale Irwin",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ed Macauley",
+   "aliases": [
+    "Easy Ed Macauley"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Bob Pettit",
+   "aliases": [
+    "Pettit"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Judy Rankin",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Branch Rickey",
+   "aliases": [
+    "Rickey"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "George Sisler",
+   "aliases": [
+    "Sisler"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Jackie Smith",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Kurt Warner",
+   "aliases": [
+    "Warner"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Dick Weber",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Pete Weber",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Elijah Lovejoy",
+   "aliases": [
+    "Elijah P. Lovejoy",
+    "Lovejoy"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Bill Mauldin",
+   "aliases": [
+    "Mauldin"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Joseph Pulitzer",
+   "aliases": [
+    "Pulitzer"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Stanley Elkin",
+   "aliases": [
+    "Elkin"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Eugene Field",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William Gass",
+   "aliases": [
+    "William H. Gass",
+    "Gass"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "A.E. Hotchner",
+   "aliases": [
+    "A. E. Hotchner",
+    "Hotchner"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William Inge",
+   "aliases": [
+    "Inge"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Howard Nemerov",
+   "aliases": [
+    "Nemerov"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ridley Pearson",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ntozake Shange",
+   "aliases": [
+    "Shange"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Mona Van Duyn",
+   "aliases": [
+    "Van Duyn"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Jack Buck",
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Bob Costas",
+   "aliases": [
+    "Costas"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Elizabeth Keckley",
+   "aliases": [
+    "Keckley",
+    "Elizabeth Keckly"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Frankie Muse Freeman",
+   "aliases": [
+    "Frankie Freeman"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Dred Scott",
+   "aliases": [
+    "Dred and Harriet Scott"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Harriet Scott",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Max Starkloff",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Edna Gellhorn",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Butch O'Hare",
+   "aliases": [
+    "Edward O'Hare",
+    "Edward \"Butch\" O'Hare",
+    "Butch OHare"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Auguste Chouteau",
+   "aliases": [
+    "Chouteau"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Pierre Laclede",
+   "aliases": [
+    "Pierre Laclède",
+    "Laclede"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William Clark",
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "William T. Sherman",
+   "aliases": [
+    "William Tecumseh Sherman",
+    "Sherman"
+   ],
+   "questions": {
+    "stlwalkoffame": "senior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Roscoe Robinson Jr.",
+   "aliases": [
+    "Roscoe Robinson"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Ulysses S. Grant",
+   "aliases": [
+    "Ulysses Grant",
+    "U.S. Grant",
+    "Grant"
+   ],
+   "questions": {
+    "stlwalkoffame": "sophomore"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Bill Clay",
+   "aliases": [
+    "William Clay",
+    "William \"Bill\" Clay",
+    "William L. Clay"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "John Danforth",
+   "aliases": [
+    "Jack Danforth",
+    "Senator Danforth"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Tom Eagleton",
+   "aliases": [
+    "Thomas Eagleton",
+    "Eagleton"
+   ],
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Harriett Woods",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Thomas Hart Benton",
+   "questions": {
+    "stlwalkoffame": "supersenior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Charles Lindbergh",
+   "aliases": [
+    "Charles A. Lindbergh",
+    "Lindbergh"
+   ],
+   "questions": {
+    "stlwalkoffame": "junior"
+   },
+   "sources": [
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
+   ]
+  },
+  {
+   "name": "Akon",
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Akon"
+   ]
+  },
+  {
+   "name": "Murphy Lee",
+   "aliases": [
+    "Murphy"
+   ],
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Murphy_Lee",
+    "https://en.wikipedia.org/wiki/St._Lunatics"
+   ]
+  },
+  {
+   "name": "J-Kwon",
+   "aliases": [
+    "J Kwon",
+    "JKwon"
+   ],
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/J-Kwon"
+   ]
+  },
+  {
+   "name": "St. Lunatics",
+   "aliases": [
+    "St Lunatics",
+    "The St. Lunatics",
+    "Saint Lunatics"
+   ],
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Lunatics",
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Luh Kel",
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Luh_Kel"
+   ]
+  },
+  {
+   "name": "Big Boss Vette",
+   "aliases": [
+    "BigBossVette"
+   ],
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Big_Boss_Vette"
+   ]
+  },
+  {
+   "name": "Jibbs",
+   "questions": {
+    "stlrappers": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Jibbs",
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Huey",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Huey_(rapper)",
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Ryan Trey",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Ryan_Trey"
+   ]
+  },
+  {
+   "name": "Tiffany Foxx",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Tiffany_Foxx"
+   ]
+  },
+  {
+   "name": "Ali",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Lunatics"
+   ]
+  },
+  {
+   "name": "City Spud",
+   "aliases": [
+    "Lavell Webb"
+   ],
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Lunatics"
+   ]
+  },
+  {
+   "name": "Kyjuan",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Lunatics"
+   ]
+  },
+  {
+   "name": "Slo Down",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Lunatics"
+   ]
+  },
+  {
+   "name": "Tef Poe",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Da Hol' 9",
+   "aliases": [
+    "Da Hol 9",
+    "Da Hol9"
+   ],
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Rockwell Knuckles",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Rockwell_Knuckles",
+    "https://revolt.tv/article/10-st-louis-rappers-who-put-their-city-on-the-hip-hop-map"
+   ]
+  },
+  {
+   "name": "Flame",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Flame_(rapper)"
+   ]
+  },
+  {
+   "name": "Json",
+   "aliases": [
+    "JSON"
+   ],
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Json_(rapper)"
+   ]
+  },
+  {
+   "name": "Jackie Hill Perry",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Jackie_Hill_Perry"
+   ]
+  },
+  {
+   "name": "Shorty da Prince",
+   "aliases": [
+    "Shorty the Prince"
+   ],
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Shorty_da_Prince"
+   ]
+  },
+  {
+   "name": "Thi'sl",
+   "aliases": [
+    "Thisl"
+   ],
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Thi%27sl"
+   ]
+  },
+  {
+   "name": "Stevie Stone",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Stevie_Stone"
+   ]
+  },
+  {
+   "name": "Yung Ro",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Yung_Ro"
+   ]
+  },
+  {
+   "name": "Domino",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Domino_(rapper)"
+   ]
+  },
+  {
+   "name": "Chester Watson",
+   "questions": {
+    "stlrappers": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Chester_Watson_(rapper)"
+   ]
+  },
+  {
+   "name": "Mark Allendorf",
+   "aliases": [
+    "Allendorf"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/mark-allendorf",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Thomas Bakupog",
+   "aliases": [
+    "Bakupog"
+   ],
+   "questions": {
+    "chem-profs": "junior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/thomas-bakupog",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Jonathan Barnes",
+   "aliases": [
+    "Barnes"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/jonathan-barnes",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Mikhail Berezin",
+   "aliases": [
+    "Berezin"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/mikhail-berezin",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Cory Berkland",
+   "aliases": [
+    "Berkland"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/cory-berkland",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Vladimir Birman",
+   "aliases": [
+    "Birman"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/vladimir-birman",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Robert Charity",
+   "aliases": [
+    "Charity"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/robert-charity",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Yifan Dai",
+   "aliases": [
+    "Dai"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/yifan-dai",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Benjamin Garcia",
+   "aliases": [
+    "Garcia"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/benjamin-garcia",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Michael L. Gross",
+   "aliases": [
+    "Michael Gross",
+    "Gross"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/michael-l-gross",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Julie Hamdi",
+   "aliases": [
+    "Hamdi"
+   ],
+   "questions": {
+    "chem-profs": "junior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/julie-hamdi",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Sophia E. Hayes",
+   "aliases": [
+    "Hayes",
+    "Sophia Hayes"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/sophia-e-hayes",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Meredith Jackrel",
+   "aliases": [
+    "Jackrel"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/meredith-jackrel",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Chenfeng Ke",
+   "aliases": [
+    "Ke"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/chenfeng-ke",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Richard Mabbs",
+   "aliases": [
+    "Mabbs"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/richard-mabbs",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Yusuke Okuno",
+   "aliases": [
+    "Okuno"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/yusuke-okuno",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Gary Patti",
+   "aliases": [
+    "Patti"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/gary-patti",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Jay Ponder",
+   "aliases": [
+    "Ponder"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/jay-ponder",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Kelly Powderly",
+   "aliases": [
+    "Powderly"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/kelly-powderly",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Courtney Reichhardt",
+   "aliases": [
+    "Reichhardt"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/courtney-reichhardt",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Janice L. Robertson",
+   "aliases": [
+    "Robertson",
+    "Janice Robertson"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/janice-l-robertson",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Leah Shriver",
+   "aliases": [
+    "Shriver"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/leah-shriver",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Lee Sobotka",
+   "aliases": [
+    "Sobotka"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/lee-sobotka",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "William Spees",
+   "aliases": [
+    "Spees",
+    "Bill Spees"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/william-spees",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "John-Stephen Taylor",
+   "aliases": [
+    "Taylor",
+    "John Stephen Taylor",
+    "J.S. Taylor"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/john-stephen-taylor",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Robert Wexler",
+   "aliases": [
+    "Wexler"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/robert-wexler",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Yan Yu",
+   "aliases": [
+    "Yu"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/yan-yu",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Zhiling Zheng",
+   "aliases": [
+    "Zheng"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/zhiling-zheng",
+    "https://chemistry.washu.edu/people?cat=88"
+   ]
+  },
+  {
+   "name": "Joseph Ackerman",
+   "aliases": [
+    "Ackerman",
+    "Joe Ackerman"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/joseph-ackerman",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Robert Blankenship",
+   "aliases": [
+    "Blankenship"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/robert-blankenship",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "John Bleeke",
+   "aliases": [
+    "Bleeke"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/john-bleeke",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "William Buhro",
+   "aliases": [
+    "Buhro",
+    "Bill Buhro"
+   ],
+   "questions": {
+    "chem-profs": "senior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/william-buhro",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Richard W. Gross",
+   "aliases": [
+    "Richard Gross"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/richard-w-gross",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Dewey Holten",
+   "aliases": [
+    "Holten"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/dewey-holten",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Alfred Holtzer",
+   "aliases": [
+    "Holtzer"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/alfred-holtzer",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Alfred Hortmann",
+   "aliases": [
+    "Hortmann"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/alfred-hortmann",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Christine Kirmaier",
+   "aliases": [
+    "Kirmaier"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/christine-kirmaier",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Tien-Sung Tom Lin",
+   "aliases": [
+    "Lin",
+    "Tom Lin",
+    "Tien-Sung Lin"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/tien-sung-tom-lin",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Ronald Lovett",
+   "aliases": [
+    "Lovett"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/ronald-lovett",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Edward Macias",
+   "aliases": [
+    "Macias",
+    "Ed Macias"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/edward-macias",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Garland Marshall",
+   "aliases": [
+    "Marshall"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/garland-marshall",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Demetrios Sarantites",
+   "aliases": [
+    "Sarantites"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/demetrios-sarantites",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Jacob Schaefer",
+   "aliases": [
+    "Schaefer"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/jacob-schaefer-0",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Robert Yarias",
+   "aliases": [
+    "Yarias"
+   ],
+   "questions": {
+    "chem-profs": "supersenior"
+   },
+   "sources": [
+    "https://chemistry.washu.edu/people/robert-yarias",
+    "https://chemistry.washu.edu/people?cat=94"
+   ]
+  },
+  {
+   "name": "Kunal Agrawal",
+   "aliases": [
+    "Agrawal"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Kunal-Agrawal.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Sanjoy Baruah",
+   "aliases": [
+    "Baruah"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Sanjoy-Baruah.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Michael Brent",
+   "aliases": [
+    "Brent"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Michael-Brent.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Jeremy Buhler",
+   "aliases": [
+    "Buhler"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Jeremy-Buhler.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Roger Chamberlain",
+   "aliases": [
+    "Chamberlain"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Roger-Chamberlain.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Yixin Chen",
+   "aliases": [
+    "Chen"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Yixin-Chen.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Patrick Crowley",
+   "aliases": [
+    "Crowley"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Patrick-Crowley.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Roman Garnett",
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Roman-Garnett.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Brian Garnett",
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Brian-Garnett.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Christopher Gill",
+   "aliases": [
+    "Gill",
+    "Chris Gill"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Christopher-Gill.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Roch Guérin",
+   "aliases": [
+    "Guérin",
+    "Guerin",
+    "Roch Guerin"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Roch-Guerin.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Michael Hall",
+   "aliases": [
+    "Hall"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Michael-Hall.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Chien-Ju Ho",
+   "aliases": [
+    "Ho"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Chien-Ju-Ho.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Jiaxin Huang",
+   "aliases": [
+    "Huang"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Jiaxin-Huang.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Umar Iqbal",
+   "aliases": [
+    "Iqbal"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Umar-Iqbal.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Nathan Jacobs",
+   "aliases": [
+    "Jacobs"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Nathan-Jacobs.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Raj Jain",
+   "aliases": [
+    "Jain"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Raj-Jain.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Tao Ju",
+   "aliases": [
+    "Ju"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Tao-Ju.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Brendan Juba",
+   "aliases": [
+    "Juba"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Brendan-Juba.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Gregory Kehne",
+   "aliases": [
+    "Kehne"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Gregory-Kehne.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Caitlin Kelleher",
+   "aliases": [
+    "Kelleher"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Caitlin-Kelleher.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "I-Ting Angelina Lee",
+   "aliases": [
+    "Lee",
+    "Angelina Lee",
+    "I-Ting Lee"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/I-Ting-Angelina-Lee.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Fuhai Li",
+   "aliases": [
+    "Li"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Fuhai-Li.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Chenyang Lu",
+   "aliases": [
+    "Lu"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Chenyang-Lu.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Cynthia Ma",
+   "aliases": [
+    "Ma"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Cynthia-Ma.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "James Orr",
+   "aliases": [
+    "Orr"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/James-Orr.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Alvitta Ottley",
+   "aliases": [
+    "Ottley"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Alvitta-Ottley.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Netanel Raviv",
+   "aliases": [
+    "Raviv"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Netanel-Raviv.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Hussein Sibai",
+   "aliases": [
+    "Sibai"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Hussein-Sibai.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Athena Tabakhi",
+   "aliases": [
+    "Tabakhi"
+   ],
+   "questions": {
+    "cse-profs": "senior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Athena-Tabakhi.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Yevgeniy Vorobeychik",
+   "aliases": [
+    "Vorobeychik",
+    "Eugene Vorobeychik"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Yevgeniy-Vorobeychik.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Andrew Witt",
+   "aliases": [
+    "Witt"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Andrew-Witt.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Chongjie Zhang",
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Chongjie-Zhang.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Ning Zhang",
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Ning-Zhang.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Takayuki Dan Kimura",
+   "aliases": [
+    "Kimura",
+    "Dan Kimura"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Dan-Kimura.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
+   ]
+  },
+  {
+   "name": "Jonathan Turner",
+   "aliases": [
+    "Turner"
+   ],
+   "questions": {
+    "cse-profs": "supersenior"
+   },
+   "sources": [
+    "https://engineering.washu.edu/faculty/Jon-Turner.html",
+    "https://cse.washu.edu/faculty-research/directory.html"
    ]
   }
  ]

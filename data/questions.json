@@ -217,7 +217,8 @@
     "https://artsci.washu.edu/faculty-staff/paolo-scartoni",
     "https://artsci.washu.edu/faculty-staff/nicole-svobodny",
     "https://poetsandquantsforundergrads.com/news/2025-best-undergraduate-business-professors-jon-bogard-olin-business-school-at-washington-university-in-st-louis/"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": "courses",
@@ -257,7 +258,8 @@
     "https://bulletin.wustl.edu/undergrad/engineering/energy-environmental-chemical/",
     "https://bulletin.wustl.edu/undergrad/engineering/biomedical/",
     "https://bulletin.wustl.edu/search/?P=Roots%20of%20Ferguson"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": "buildings",
@@ -725,11 +727,12 @@
   {
    "id": "performing",
    "prompt": "Name a WashU student performing group.",
-   "checked": "2026-12-18",
+   "checked": "2026-12-20",
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
     "https://www.studlife.com/scene/2026/11/12/classic-dances-new-twists-diwali-2026",
-    "https://acac.wustl.edu/groups/"
+    "https://acac.wustl.edu/groups/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -803,7 +806,8 @@
     "https://biology.wustl.edu/node/14459",
     "https://www.studlife.com/news/2024/10/16/washu-to-make-transition-from-webstac-to-workday",
     "https://www.studlife.com/news/2025/03/05/transitioning-to-workday-students-and-faculty-adjust-to-the-new-system"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": "studentorgs",
@@ -839,7 +843,8 @@
     "https://washubears.com/sports/2022/8/12/club-sports.aspx",
     "https://washubears.com/sports/2022/8/12/mens-ultimate-frisbee.aspx",
     "https://washubears.com/sports/2022/8/12/womens-ultimate-frisbee.aspx"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": "stlpeople",
@@ -862,7 +867,8 @@
     "https://teamusa.usahockey.com/news_article/show/1331503",
     "https://www.baseball-reference.com/players/h/howarry01.shtml",
     "https://www.baseball-reference.com/players/g/garagjo01.shtml"
-   ]
+   ],
+   "retired": true
   },
   {
    "id": "cardinals",
@@ -963,6 +969,129 @@
     "https://www.nps.gov/ulsg/index.htm",
     "https://campbellhousemuseum.org/",
     "https://www.bellefontainecemetery.org/"
+   ],
+   "retired": true
+  },
+  {
+   "id": "greek",
+   "prompt": "Name a WashU fraternity or sorority.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc/page/2",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life",
+    "https://campuslife.washu.edu/category/standing-and-conduct"
+   ]
+  },
+  {
+   "id": "cultural",
+   "prompt": "Name a WashU cultural or identity student organization.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "nicknames",
+   "prompt": "Name a WashU campus spot by its nickname or acronym.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://www.studlife.com/scene/2019/09/19/breaking-the-olin-bubble-a-tour-of-the-university-libraries",
+    "https://www.studlife.com/scene/2018/11/18/meet-me-at-the-bunny-the-history-of-the-iconic-campus-statue",
+    "https://www.studlife.com/tag/repairs"
+   ]
+  },
+  {
+   "id": "acronymoffices",
+   "prompt": "Name a WashU office, service or student-run group known by its acronym.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
+    "https://students.washu.edu/student-success-dictionary/",
+    "https://reslife.washu.edu/category/residence-halls/",
+    "https://en.wikipedia.org/wiki/KWUR",
+    "https://sfs.wustl.edu"
+   ]
+  },
+  {
+   "id": "ampersand",
+   "prompt": "Name a WashU Ampersand program.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "id": "stlwalkoffame",
+   "prompt": "Name someone on the St. Louis Walk of Fame.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://stlouiswalkoffame.org/josephine-baker/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/",
+    "https://stlouiswalkoffame.org/scott-bakula/",
+    "https://stlouiswalkoffame.org/cedric-the-entertainer/",
+    "https://stlouiswalkoffame.org/andy-cohen/"
+   ]
+  },
+  {
+   "id": "stlrappers",
+   "prompt": "Name a rapper from St. Louis.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://stlouiswalkoffame.org/nelly/",
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Nelly",
+    "https://www.stlpr.org/show/st-louis-on-the-air/2023-11-01/north-st-louis-native-sexyy-red-heats-up-her-hometown-with-hood-hottest-princess-tour"
+   ]
+  },
+  {
+   "id": "stlteams",
+   "prompt": "Name a St. Louis pro sports team, past or present.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "id": "stlmuseums",
+   "prompt": "Name a St. Louis museum outside Forest Park.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis",
+    "https://citymuseum.org/",
+    "https://www.nps.gov/jeff/index.htm",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri",
+    "https://www.magichouse.org/"
+   ]
+  },
+  {
+   "id": "chem-profs",
+   "prompt": "Name a WashU chemistry professor.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://chemistry.washu.edu/people/mark-allendorf",
+    "https://chemistry.washu.edu/people?cat=88",
+    "https://chemistry.washu.edu/people/thomas-bakupog",
+    "https://chemistry.washu.edu/people/jonathan-barnes",
+    "https://chemistry.washu.edu/people/mikhail-berezin"
+   ]
+  },
+  {
+   "id": "cse-profs",
+   "prompt": "Name a WashU computer science professor.",
+   "checked": "2026-12-20",
+   "sources": [
+    "https://engineering.washu.edu/faculty/Kunal-Agrawal.html",
+    "https://cse.washu.edu/faculty-research/directory.html",
+    "https://engineering.washu.edu/faculty/Sanjoy-Baruah.html",
+    "https://engineering.washu.edu/faculty/Aaron-Bobick.html",
+    "https://engineering.washu.edu/faculty/Ian-Bogost.html"
    ]
   }
  ]

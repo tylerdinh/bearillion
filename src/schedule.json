@@ -28,256 +28,274 @@
    "forestpark"
   ],
   "2026-12-21": [
-   "stlpeople",
+   "acronymoffices",
+   "stlmuseums",
+   "stlteams",
+   "metrolink",
    "dining",
-   "stlspots",
    "allsports",
-   "professors",
-   "commencement",
-   "performing"
+   "stlwalkoffame"
   ],
   "2026-12-22": [
    "uaa",
-   "brands",
-   "metrolink",
-   "outdoor",
-   "alumni",
-   "halls",
-   "olinmajors"
+   "cse-profs",
+   "ampersand",
+   "stlrappers",
+   "cultural",
+   "nicknames",
+   "greek"
   ],
   "2026-12-23": [
+   "commencement",
+   "performing",
+   "chem-profs",
+   "brands",
    "sports",
    "buildings",
-   "majors",
-   "schools",
-   "neighborhoods",
-   "courses",
-   "wild"
+   "alumni"
   ],
   "2026-12-24": [
-   "communities",
-   "engmajors",
-   "acappella",
-   "acronyms",
-   "forestpark",
-   "traditions",
-   "stlfood"
-  ],
-  "2026-12-25": [
-   "studentorgs",
-   "cardinals",
-   "loop",
-   "allsports",
-   "professors",
-   "stlpeople",
-   "performing"
-  ],
-  "2026-12-26": [
-   "commencement",
-   "dining",
-   "stlspots",
-   "brands",
-   "alumni",
    "outdoor",
-   "uaa"
-  ],
-  "2026-12-27": [
-   "halls",
    "olinmajors",
-   "metrolink",
-   "courses",
-   "wild",
-   "neighborhoods",
-   "schools"
-  ],
-  "2026-12-28": [
-   "buildings",
-   "sports",
    "majors",
-   "acronyms",
-   "engmajors",
-   "forestpark",
+   "halls",
+   "wild",
+   "acappella",
    "communities"
   ],
-  "2026-12-29": [
-   "stlfood",
-   "traditions",
-   "acappella",
-   "performing",
-   "stlpeople",
-   "studentorgs",
-   "cardinals"
-  ],
-  "2026-12-30": [
-   "allsports",
-   "professors",
-   "loop",
-   "uaa",
-   "brands",
-   "alumni",
-   "commencement"
-  ],
-  "2026-12-31": [
-   "stlspots",
-   "outdoor",
-   "dining",
-   "metrolink",
-   "olinmajors",
-   "courses",
-   "wild"
-  ],
-  "2027-01-01": [
+  "2026-12-25": [
    "schools",
    "neighborhoods",
-   "halls",
+   "engmajors",
+   "traditions",
+   "cardinals",
    "forestpark",
+   "loop"
+  ],
+  "2026-12-26": [
+   "stlfood",
+   "stlteams",
+   "allsports",
+   "metrolink",
+   "nicknames",
+   "stlwalkoffame",
+   "acronymoffices"
+  ],
+  "2026-12-27": [
+   "stlmuseums",
+   "greek",
+   "dining",
+   "uaa",
+   "ampersand",
+   "stlrappers",
+   "cse-profs"
+  ],
+  "2026-12-28": [
+   "cultural",
+   "alumni",
+   "commencement",
+   "performing",
+   "brands",
+   "chem-profs",
+   "buildings"
+  ],
+  "2026-12-29": [
+   "sports",
+   "wild",
+   "outdoor",
+   "olinmajors",
+   "communities",
+   "acappella",
+   "halls"
+  ],
+  "2026-12-30": [
    "majors",
    "engmajors",
-   "acronyms"
+   "cardinals",
+   "forestpark",
+   "loop",
+   "neighborhoods",
+   "traditions"
   ],
-  "2027-01-02": [
-   "communities",
-   "sports",
-   "buildings",
-   "studentorgs",
-   "traditions",
-   "stlpeople",
+  "2026-12-31": [
+   "schools",
+   "stlwalkoffame",
+   "stlteams",
+   "allsports",
+   "nicknames",
+   "acronymoffices",
    "stlfood"
   ],
-  "2027-01-03": [
-   "acappella",
-   "cardinals",
-   "performing",
-   "loop",
-   "professors",
-   "alumni",
-   "brands"
-  ],
-  "2027-01-04": [
-   "uaa",
-   "allsports",
-   "commencement",
-   "courses",
-   "stlspots",
-   "dining",
-   "olinmajors"
-  ],
-  "2027-01-05": [
-   "outdoor",
+  "2027-01-01": [
    "metrolink",
-   "wild",
-   "neighborhoods",
-   "acronyms",
-   "forestpark",
-   "schools"
+   "ampersand",
+   "uaa",
+   "greek",
+   "cse-profs",
+   "dining",
+   "stlrappers"
   ],
-  "2027-01-06": [
-   "majors",
-   "engmajors",
+  "2027-01-02": [
+   "stlmuseums",
+   "commencement",
+   "performing",
+   "buildings",
+   "brands",
+   "cultural",
+   "chem-profs"
+  ],
+  "2027-01-03": [
+   "alumni",
+   "acappella",
    "halls",
    "communities",
-   "studentorgs",
+   "olinmajors",
    "sports",
-   "stlpeople"
+   "outdoor"
+  ],
+  "2027-01-04": [
+   "wild",
+   "majors",
+   "engmajors",
+   "forestpark",
+   "cardinals",
+   "neighborhoods",
+   "loop"
+  ],
+  "2027-01-05": [
+   "traditions",
+   "allsports",
+   "stlteams",
+   "acronymoffices",
+   "schools",
+   "stlwalkoffame",
+   "stlfood"
+  ],
+  "2027-01-06": [
+   "nicknames",
+   "dining",
+   "stlrappers",
+   "greek",
+   "uaa",
+   "ampersand",
+   "cse-profs"
   ],
   "2027-01-07": [
-   "traditions",
+   "metrolink",
+   "performing",
    "buildings",
-   "stlfood",
-   "loop",
-   "cardinals",
-   "professors",
-   "acappella"
+   "cultural",
+   "chem-profs",
+   "commencement",
+   "stlmuseums"
   ],
   "2027-01-08": [
    "brands",
-   "performing",
-   "alumni",
-   "dining",
-   "uaa",
+   "communities",
+   "outdoor",
+   "acappella",
    "olinmajors",
-   "commencement"
+   "halls",
+   "alumni"
   ],
   "2027-01-09": [
-   "stlspots",
-   "allsports",
-   "courses",
-   "schools",
+   "sports",
+   "loop",
+   "forestpark",
+   "majors",
+   "engmajors",
    "wild",
-   "acronyms",
-   "forestpark"
+   "neighborhoods"
   ],
   "2027-01-10": [
-   "metrolink",
-   "neighborhoods",
-   "outdoor",
-   "majors",
-   "halls",
-   "engmajors",
-   "studentorgs"
+   "cardinals",
+   "traditions",
+   "schools",
+   "stlfood",
+   "stlteams",
+   "acronymoffices",
+   "stlwalkoffame"
   ],
   "2027-01-11": [
-   "stlpeople",
-   "communities",
-   "sports",
-   "acappella",
-   "traditions",
-   "professors",
-   "buildings"
+   "allsports",
+   "stlrappers",
+   "nicknames",
+   "greek",
+   "ampersand",
+   "uaa",
+   "dining"
   ],
   "2027-01-12": [
-   "cardinals",
-   "loop",
-   "stlfood",
+   "cse-profs",
+   "performing",
+   "stlmuseums",
    "commencement",
-   "olinmajors",
-   "alumni",
-   "brands"
+   "metrolink",
+   "buildings",
+   "cultural"
   ],
   "2027-01-13": [
-   "performing",
-   "uaa",
-   "dining",
-   "courses",
-   "wild",
-   "stlspots",
-   "forestpark"
-  ],
-  "2027-01-14": [
-   "allsports",
-   "schools",
-   "acronyms",
-   "metrolink",
-   "outdoor",
-   "studentorgs",
-   "engmajors"
-  ],
-  "2027-01-15": [
-   "neighborhoods",
-   "majors",
+   "chem-profs",
+   "alumni",
    "halls",
-   "sports",
-   "buildings",
-   "traditions",
+   "communities",
+   "outdoor",
+   "olinmajors",
    "acappella"
   ],
-  "2027-01-16": [
-   "professors",
-   "communities",
-   "stlpeople",
-   "alumni",
-   "stlfood",
+  "2027-01-14": [
+   "brands",
+   "wild",
+   "sports",
    "loop",
-   "commencement"
+   "neighborhoods",
+   "engmajors",
+   "forestpark"
+  ],
+  "2027-01-15": [
+   "majors",
+   "stlfood",
+   "stlteams",
+   "cardinals",
+   "schools",
+   "acronymoffices",
+   "stlwalkoffame"
+  ],
+  "2027-01-16": [
+   "traditions",
+   "allsports",
+   "nicknames",
+   "stlrappers",
+   "greek",
+   "uaa",
+   "ampersand"
   ],
   "2027-01-17": [
-   "olinmajors",
-   "brands",
-   "cardinals",
-   "forestpark",
-   "stlspots",
+   "dining",
+   "stlmuseums",
+   "cultural",
+   "buildings",
+   "commencement",
+   "metrolink",
+   "cse-profs"
+  ],
+  "2027-01-18": [
    "performing",
-   "courses"
+   "acappella",
+   "chem-profs",
+   "alumni",
+   "communities",
+   "halls",
+   "outdoor"
+  ],
+  "2027-01-19": [
+   "olinmajors",
+   "sports",
+   "neighborhoods",
+   "wild",
+   "forestpark",
+   "loop",
+   "engmajors"
   ]
  }
 }

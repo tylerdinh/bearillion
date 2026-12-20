@@ -2390,11 +2390,16 @@
     "Cornell Haynes"
    ],
    "questions": {
-    "stlpeople": "freshman"
+    "stlpeople": "freshman",
+    "stlwalkoffame": "freshman",
+    "stlrappers": "freshman"
    },
    "sources": [
     "https://stlouiswalkoffame.org/nelly/",
-    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/",
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Nelly"
    ]
   },
   {
@@ -2404,11 +2409,13 @@
    ],
    "questions": {
     "stlpeople": "sophomore",
-    "wild": "supersenior"
+    "wild": "supersenior",
+    "stlwalkoffame": "freshman"
    },
    "sources": [
     "https://stlouiswalkoffame.org/chuck-berry/",
-    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2417,11 +2424,13 @@
     "Hamm"
    ],
    "questions": {
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
     "https://stlouiswalkoffame.org/jon-hamm/",
-    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2431,10 +2440,12 @@
     "Marguerite Johnson"
    ],
    "questions": {
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/maya-angelou/"
+    "https://stlouiswalkoffame.org/maya-angelou/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2445,10 +2456,12 @@
     "Thomas Stearns Eliot"
    ],
    "questions": {
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/t-s-eliot/"
+    "https://stlouiswalkoffame.org/t-s-eliot/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2483,10 +2496,13 @@
     "Sexxy Red"
    ],
    "questions": {
-    "stlpeople": "sophomore"
+    "stlpeople": "sophomore",
+    "stlrappers": "sophomore"
    },
    "sources": [
-    "https://www.stlpr.org/show/st-louis-on-the-air/2023-11-01/north-st-louis-native-sexyy-red-heats-up-her-hometown-with-hood-hottest-princess-tour"
+    "https://www.stlpr.org/show/st-louis-on-the-air/2023-11-01/north-st-louis-native-sexyy-red-heats-up-her-hometown-with-hood-hottest-princess-tour",
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Sexyy_Red"
    ]
   },
   {
@@ -2495,11 +2511,13 @@
     "Miles"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "junior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/miles-davis/",
-    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2508,11 +2526,13 @@
     "Anna Mae Bullock"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
     "https://stlouiswalkoffame.org/tina-turner/",
-    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2534,10 +2554,12 @@
     "Kline"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/kevin-kline/"
+    "https://stlouiswalkoffame.org/kevin-kline/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2546,21 +2568,25 @@
     "Goodman"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "junior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/john-goodman/",
-    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Josephine Baker",
    "aliases": [],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/josephine-baker/"
+    "https://stlouiswalkoffame.org/josephine-baker/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2570,10 +2596,12 @@
     "Berra"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlwalkoffame": "junior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/yogi-berra/"
+    "https://stlouiswalkoffame.org/yogi-berra/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2607,10 +2635,13 @@
     "Metro"
    ],
    "questions": {
-    "stlpeople": "junior"
+    "stlpeople": "junior",
+    "stlrappers": "sophomore"
    },
    "sources": [
-    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
+    "https://en.wikipedia.org/wiki/Metro_Boomin",
+    "https://en.wikipedia.org/wiki/Category:Musicians_from_St._Louis"
    ]
   },
   {
@@ -2632,10 +2663,12 @@
     "Cedric Kyles"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/cedric-the-entertainer/"
+    "https://stlouiswalkoffame.org/cedric-the-entertainer/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2644,10 +2677,12 @@
     "Price"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/vincent-price/"
+    "https://stlouiswalkoffame.org/vincent-price/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2656,20 +2691,24 @@
     "Foxx"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/redd-foxx/"
+    "https://stlouiswalkoffame.org/redd-foxx/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Dick Gregory",
    "aliases": [],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/dick-gregory/"
+    "https://stlouiswalkoffame.org/dick-gregory/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2679,10 +2718,12 @@
     "Burroughs"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/william-burroughs/"
+    "https://stlouiswalkoffame.org/william-burroughs/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2691,10 +2732,12 @@
     "Chopin"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/kate-chopin/"
+    "https://stlouiswalkoffame.org/kate-chopin/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2703,11 +2746,13 @@
     "Franzen"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/jonathan-franzen/",
-    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis"
+    "https://www.studlife.com/cadenza/2014/02/17/celebrities-you-didnt-know-were-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2746,32 +2791,39 @@
     "Joyner-Kersee"
    ],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/jackie-joyner-kersee/",
-    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis"
+    "https://www.iheart.com/content/2020-11-13-15-celebrities-you-might-not-have-known-are-from-st-louis",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Smino",
    "aliases": [],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlrappers": "bearillion"
    },
    "sources": [
-    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio"
+    "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis",
+    "https://en.wikipedia.org/wiki/Smino"
    ]
   },
   {
    "name": "Chingy",
    "aliases": [],
    "questions": {
-    "stlpeople": "senior"
+    "stlpeople": "senior",
+    "stlrappers": "junior"
    },
    "sources": [
     "https://www.wfae.org/2023-07-28/how-st-louis-recalibrated-rap-radio",
-    "https://en.wikipedia.org/wiki/Chingy"
+    "https://en.wikipedia.org/wiki/Chingy",
+    "https://en.wikipedia.org/wiki/Category:Rappers_from_St._Louis"
    ]
   },
   {
@@ -2848,10 +2900,12 @@
     "Bakula"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/scott-bakula/"
+    "https://stlouiswalkoffame.org/scott-bakula/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2871,11 +2925,13 @@
    ],
    "questions": {
     "stlpeople": "supersenior",
-    "cardinals": "supersenior"
+    "cardinals": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://stlouiswalkoffame.org/joe-garagiola/",
-    "https://www.baseball-reference.com/players/g/garagjo01.shtml"
+    "https://www.baseball-reference.com/players/g/garagjo01.shtml",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2884,10 +2940,12 @@
     "Connors"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/jimmy-connors/"
+    "https://stlouiswalkoffame.org/jimmy-connors/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2904,10 +2962,12 @@
    "name": "Michael McDonald",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/michael-mcdonald/"
+    "https://stlouiswalkoffame.org/michael-mcdonald/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2916,40 +2976,48 @@
     "Caray"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/harry-caray/"
+    "https://stlouiswalkoffame.org/harry-caray/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Maxine Waters",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/maxine-waters/"
+    "https://stlouiswalkoffame.org/maxine-waters/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Leon Spinks",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/michael-leon-spinks/"
+    "https://stlouiswalkoffame.org/michael-leon-spinks/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Michael Spinks",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/michael-leon-spinks/"
+    "https://stlouiswalkoffame.org/michael-leon-spinks/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2958,30 +3026,36 @@
     "Hathaway"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/donny-hathaway/"
+    "https://stlouiswalkoffame.org/donny-hathaway/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Doris Roberts",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/doris-roberts/"
+    "https://stlouiswalkoffame.org/doris-roberts/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Jenifer Lewis",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/jenifer-lewis/"
+    "https://stlouiswalkoffame.org/jenifer-lewis/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -2990,20 +3064,24 @@
     "Grable"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/betty-grable/"
+    "https://stlouiswalkoffame.org/betty-grable/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Elston Howard",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/elston-howard/"
+    "https://stlouiswalkoffame.org/elston-howard/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3012,40 +3090,48 @@
     "Teasdale"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/sara-teasdale/"
+    "https://stlouiswalkoffame.org/sara-teasdale/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Marianne Moore",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/marianne-moore/"
+    "https://stlouiswalkoffame.org/marianne-moore/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Kay Thompson",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/kay-thompson/"
+    "https://stlouiswalkoffame.org/kay-thompson/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Sally Benson",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/sally-benson/"
+    "https://stlouiswalkoffame.org/sally-benson/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3054,10 +3140,12 @@
     "Gellhorn"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/martha-gellhorn/"
+    "https://stlouiswalkoffame.org/martha-gellhorn/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3066,30 +3154,36 @@
     "Engelbreit"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/mary-engelbreit/"
+    "https://stlouiswalkoffame.org/mary-engelbreit/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Fontella Bass",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/fontella-bass/"
+    "https://stlouiswalkoffame.org/fontella-bass/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Clark Terry",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/clark-terry/"
+    "https://stlouiswalkoffame.org/clark-terry/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3098,10 +3192,12 @@
     "Bumbry"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/grace-bumbry/"
+    "https://stlouiswalkoffame.org/grace-bumbry/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3110,10 +3206,12 @@
     "T-Bone Burnett"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/t-bone-burnett/"
+    "https://stlouiswalkoffame.org/t-bone-burnett/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3122,30 +3220,36 @@
     "Sanborn"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/david-sanborn/"
+    "https://stlouiswalkoffame.org/david-sanborn/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Shelley Winters",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/shelley-winters/"
+    "https://stlouiswalkoffame.org/shelley-winters/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Marsha Mason",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/marsha-mason/"
+    "https://stlouiswalkoffame.org/marsha-mason/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3154,20 +3258,24 @@
     "Moorehead"
    ],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/agnes-moorehead/"
+    "https://stlouiswalkoffame.org/agnes-moorehead/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Archie Moore",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/archie-moore/"
+    "https://stlouiswalkoffame.org/archie-moore/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3186,20 +3294,24 @@
    "name": "William Holden",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/william-holden/"
+    "https://stlouiswalkoffame.org/william-holden/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
    "name": "Buddy Ebsen",
    "aliases": [],
    "questions": {
-    "stlpeople": "supersenior"
+    "stlpeople": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
-    "https://stlouiswalkoffame.org/buddy-ebsen/"
+    "https://stlouiswalkoffame.org/buddy-ebsen/",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3241,12 +3353,14 @@
     "Musial"
    ],
    "questions": {
-    "cardinals": "sophomore"
+    "cardinals": "sophomore",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
     "https://www.baseball-reference.com/players/m/musiast01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3257,12 +3371,14 @@
     "Wizard of Oz"
    ],
    "questions": {
-    "cardinals": "sophomore"
+    "cardinals": "sophomore",
+    "stlwalkoffame": "sophomore"
    },
    "sources": [
     "https://www.baseball-reference.com/players/s/smithoz01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3287,12 +3403,14 @@
     "Gibson"
    ],
    "questions": {
-    "cardinals": "sophomore"
+    "cardinals": "sophomore",
+    "stlwalkoffame": "junior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/g/gibsobo01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3364,12 +3482,14 @@
     "Brock"
    ],
    "questions": {
-    "cardinals": "junior"
+    "cardinals": "junior",
+    "stlwalkoffame": "senior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/b/brocklo01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3379,12 +3499,14 @@
     "Dean"
    ],
    "questions": {
-    "cardinals": "junior"
+    "cardinals": "junior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/d/deandi01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3530,12 +3652,14 @@
     "Rajah"
    ],
    "questions": {
-    "cardinals": "senior"
+    "cardinals": "senior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/h/hornsro01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3544,12 +3668,14 @@
     "Schoendienst"
    ],
    "questions": {
-    "cardinals": "senior"
+    "cardinals": "senior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/s/schoere01.shtml",
     "https://www.mlb.com/cardinals/history/retired-numbers",
-    "https://www.mlb.com/cardinals/history/hall-of-famers"
+    "https://www.mlb.com/cardinals/history/hall-of-famers",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3587,12 +3713,14 @@
     "Flood"
    ],
    "questions": {
-    "cardinals": "senior"
+    "cardinals": "senior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/f/floodcu01.shtml",
     "https://www.mlb.com/cardinals/history/awards",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -3930,11 +4058,13 @@
     "McCarver"
    ],
    "questions": {
-    "cardinals": "supersenior"
+    "cardinals": "supersenior",
+    "stlwalkoffame": "supersenior"
    },
    "sources": [
     "https://www.baseball-reference.com/players/m/mccarti01.shtml",
-    "https://www.mlb.com/cardinals/history/all-stars"
+    "https://www.mlb.com/cardinals/history/all-stars",
+    "https://stlouiswalkoffame.org/lists-of-inductees/"
    ]
   },
   {
@@ -4496,21 +4626,25 @@
     "Gateway Arch National Park"
    ],
    "questions": {
-    "stlspots": "freshman"
+    "stlspots": "freshman",
+    "stlmuseums": "freshman"
    },
    "sources": [
     "https://www.gatewayarch.com/",
-    "https://www.nps.gov/jeff/index.htm"
+    "https://www.nps.gov/jeff/index.htm",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
    "name": "City Museum",
    "aliases": [],
    "questions": {
-    "stlspots": "freshman"
+    "stlspots": "freshman",
+    "stlmuseums": "freshman"
    },
    "sources": [
-    "https://citymuseum.org/"
+    "https://citymuseum.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4629,10 +4763,12 @@
     "New Cathedral"
    ],
    "questions": {
-    "stlspots": "junior"
+    "stlspots": "junior",
+    "stlmuseums": "senior"
    },
    "sources": [
-    "https://cathedralstl.org/"
+    "https://cathedralstl.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4641,10 +4777,12 @@
     "Magic House"
    ],
    "questions": {
-    "stlspots": "junior"
+    "stlspots": "junior",
+    "stlmuseums": "sophomore"
    },
    "sources": [
-    "https://www.magichouse.org/"
+    "https://www.magichouse.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
    ]
   },
   {
@@ -4740,10 +4878,12 @@
     "Laumeier"
    ],
    "questions": {
-    "stlspots": "senior"
+    "stlspots": "senior",
+    "stlmuseums": "junior"
    },
    "sources": [
-    "https://laumeiersculpturepark.org/"
+    "https://laumeiersculpturepark.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
    ]
   },
   {
@@ -4776,21 +4916,25 @@
     "Chess Hall of Fame"
    ],
    "questions": {
-    "stlspots": "senior"
+    "stlspots": "senior",
+    "stlmuseums": "junior"
    },
    "sources": [
-    "https://worldchesshof.org/"
+    "https://worldchesshof.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
    "name": "Old Courthouse",
    "aliases": [],
    "questions": {
-    "stlspots": "senior"
+    "stlspots": "senior",
+    "stlmuseums": "junior"
    },
    "sources": [
     "https://www.nps.gov/jeff/index.htm",
-    "https://www.gatewayarch.com/"
+    "https://www.gatewayarch.com/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4826,10 +4970,12 @@
     "Transportation Museum"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "sophomore"
    },
    "sources": [
-    "https://tnmot.org/"
+    "https://tnmot.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
    ]
   },
   {
@@ -4839,10 +4985,12 @@
     "Contemporary Art Museum St. Louis"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "junior"
    },
    "sources": [
-    "https://camstl.org/"
+    "https://camstl.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4852,10 +5000,12 @@
     "Pulitzer"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "junior"
    },
    "sources": [
-    "https://pulitzerarts.org/"
+    "https://pulitzerarts.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4943,10 +5093,12 @@
     "Scott Joplin House State Historic Site"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "senior"
    },
    "sources": [
-    "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site"
+    "https://mostateparks.com/historic-site/scott-joplin-house-state-historic-site",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -4956,10 +5108,12 @@
     "Grant National Historic Site"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "senior"
    },
    "sources": [
-    "https://www.nps.gov/ulsg/index.htm"
+    "https://www.nps.gov/ulsg/index.htm",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
    ]
   },
   {
@@ -4968,10 +5122,12 @@
     "Campbell House"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stlmuseums": "senior"
    },
    "sources": [
-    "https://campbellhousemuseum.org/"
+    "https://campbellhousemuseum.org/",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
    ]
   },
   {
@@ -8054,6 +8210,1006 @@
    },
    "sources": [
     "https://www.forestparkmap.org/full-circle-healing-garden"
+   ]
+  },
+  {
+   "name": "St. Louis Cardinals",
+   "aliases": [
+    "Cardinals",
+    "Cards",
+    "Redbirds",
+    "STL Cardinals"
+   ],
+   "questions": {
+    "stlteams": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Blues",
+   "aliases": [
+    "Blues",
+    "Bluenote"
+   ],
+   "questions": {
+    "stlteams": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis City SC",
+   "aliases": [
+    "CITY SC",
+    "City SC",
+    "STL City",
+    "St. Louis CITY",
+    "CITY"
+   ],
+   "questions": {
+    "stlteams": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Battlehawks",
+   "aliases": [
+    "Battlehawks",
+    "BattleHawks",
+    "St. Louis BattleHawks"
+   ],
+   "questions": {
+    "stlteams": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Rams",
+   "aliases": [
+    "Rams"
+   ],
+   "questions": {
+    "stlteams": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Football Cardinals",
+   "aliases": [
+    "Cardinals (NFL)",
+    "NFL Cardinals",
+    "Big Red",
+    "Football Cardinals"
+   ],
+   "questions": {
+    "stlteams": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Hawks",
+   "aliases": [
+    "Hawks"
+   ],
+   "questions": {
+    "stlteams": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Browns",
+   "aliases": [
+    "Browns"
+   ],
+   "questions": {
+    "stlteams": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Ambush",
+   "aliases": [
+    "Ambush"
+   ],
+   "questions": {
+    "stlteams": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Gateway Grizzlies",
+   "aliases": [
+    "Grizzlies"
+   ],
+   "questions": {
+    "stlteams": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis City 2",
+   "aliases": [
+    "CITY2",
+    "City 2",
+    "St. Louis CITY2"
+   ],
+   "questions": {
+    "stlteams": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Spirits of St. Louis",
+   "aliases": [
+    "Spirits",
+    "St. Louis Spirits"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Steamers",
+   "aliases": [
+    "Steamers",
+    "St. Louis Storm"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Stars",
+   "aliases": [
+    "Stars"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Saint Louis Athletica",
+   "aliases": [
+    "Athletica",
+    "St. Louis Athletica"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Saint Louis FC",
+   "aliases": [
+    "STLFC",
+    "St. Louis FC"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "River City Rascals",
+   "aliases": [
+    "Rascals"
+   ],
+   "questions": {
+    "stlteams": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Jr. Blues",
+   "aliases": [
+    "Jr. Blues",
+    "Junior Blues"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Club Atletico Saint Louis",
+   "aliases": [
+    "Club Atletico"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Surge",
+   "aliases": [
+    "Surge"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Giants",
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Maroons",
+   "aliases": [
+    "Maroons"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Terriers",
+   "aliases": [
+    "Terriers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Bombers",
+   "aliases": [
+    "Bombers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Swarm",
+   "aliases": [
+    "Swarm"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Stampede",
+   "aliases": [
+    "Stampede"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "RiverCity Rage",
+   "aliases": [
+    "River City Rage",
+    "St. Louis Renegades",
+    "Show-Me Believers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Attack",
+   "aliases": [
+    "Missouri Monsters",
+    "River City Raiders"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis All Stars",
+   "aliases": [
+    "All Stars"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Gunners",
+   "aliases": [
+    "Gunners"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Saints",
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri River Otters",
+   "aliases": [
+    "River Otters"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Charles Chill",
+   "aliases": [
+    "Chill"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Bandits",
+   "aliases": [
+    "Bandits"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Braves",
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Eagles",
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Flyers",
+   "aliases": [
+    "Flyers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Heartland Eagles",
+   "aliases": [
+    "Heartland Eagles"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Vipers",
+   "aliases": [
+    "Vipers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "AC St. Louis",
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Saint Louis Hummers",
+   "aliases": [
+    "Hummers"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Aces",
+   "aliases": [
+    "Aces"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Slims",
+   "aliases": [
+    "Slims"
+   ],
+   "questions": {
+    "stlteams": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sports_in_St._Louis"
+   ]
+  },
+  {
+   "name": "National Blues Museum",
+   "aliases": [
+    "Blues Museum"
+   ],
+   "questions": {
+    "stlmuseums": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Cardinals Hall of Fame Museum",
+   "aliases": [
+    "Cardinals Hall of Fame",
+    "Cardinals Museum",
+    "Cardinals Hall of Fame Museum"
+   ],
+   "questions": {
+    "stlmuseums": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Kaplan Feldman Holocaust Museum",
+   "aliases": [
+    "Holocaust Museum",
+    "St. Louis Holocaust Museum",
+    "Kaplan Feldman Holocaust Museum"
+   ],
+   "questions": {
+    "stlmuseums": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "The Griot Museum of Black History",
+   "aliases": [
+    "Griot Museum",
+    "The Griot",
+    "Griot"
+   ],
+   "questions": {
+    "stlmuseums": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Center of Creative Arts",
+   "aliases": [
+    "COCA"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Soldiers' Memorial",
+   "aliases": [
+    "Soldiers Memorial",
+    "Soldiers Memorial Military Museum"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Saint Louis University Museum of Art",
+   "aliases": [
+    "SLU Museum of Art",
+    "SLUMA"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "The Sheldon",
+   "aliases": [
+    "Sheldon",
+    "Sheldon Concert Hall"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Jefferson Barracks Museums",
+   "aliases": [
+    "Jefferson Barracks"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Missouri Civil War Museum",
+   "aliases": [
+    "Civil War Museum"
+   ],
+   "questions": {
+    "stlmuseums": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "International Photography Hall of Fame and Museum",
+   "aliases": [
+    "Photography Hall of Fame",
+    "International Photography Hall of Fame"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Museum of Contemporary Religious Art",
+   "aliases": [
+    "MOCRA"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Field House Museum",
+   "aliases": [
+    "Eugene Field House",
+    "Field House"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Chatillon-DeMenil House",
+   "aliases": [
+    "DeMenil House",
+    "Chatillon–DeMenil Mansion",
+    "DeMenil Mansion"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Samuel Cupples House",
+   "aliases": [
+    "Cupples House"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Craft Alliance Center of Art + Design",
+   "aliases": [
+    "Craft Alliance"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Inside the Economy Museum",
+   "aliases": [
+    "St. Louis Fed museum",
+    "Federal Reserve museum"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Judicial Learning Center",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "The MOTO Museum",
+   "aliases": [
+    "MOTO Museum",
+    "Moto Museum"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Miniature Museum of Greater St. Louis",
+   "aliases": [
+    "Miniature Museum"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Carondelet Historic Center",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Lemp Neighborhood Arts Center",
+   "aliases": [
+    "Lemp Arts Center"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Henry Miller Museum",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Union Station Memories Museum",
+   "aliases": [
+    "Union Station Memories Museum",
+    "Memories Museum"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis"
+   ]
+  },
+  {
+   "name": "St. Louis Mercantile Library",
+   "aliases": [
+    "Mercantile Library"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Gallery 210",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Kemp Auto Museum",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Historic Aircraft Restoration Museum",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Concordia Historical Institute",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Faust Village",
+   "aliases": [
+    "Faust Park",
+    "Faust Park Historic Village"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Frank Lloyd Wright House in Ebsworth Park",
+   "aliases": [
+    "Frank Lloyd Wright House",
+    "Kraus House",
+    "Ebsworth Park"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Fenton Historical Museum",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "General Daniel Bissell House",
+   "aliases": [
+    "Bissell House"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Hawken House",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Historic Hanley House",
+   "aliases": [
+    "Hanley House"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Jefferson Barracks Telephone Museum",
+   "aliases": [
+    "Telephone Museum"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "May Gallery",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Route 66 State Park Visitors Center",
+   "aliases": [
+    "Route 66 State Park"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Taille de Noyer",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Thomas Sappington House",
+   "aliases": [
+    "Sappington House"
+   ],
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Thornhill",
+   "questions": {
+    "stlmuseums": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
    ]
   }
  ]

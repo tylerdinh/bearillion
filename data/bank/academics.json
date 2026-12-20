@@ -21,7 +21,8 @@
    ],
    "questions": {
     "schools": "freshman",
-    "acronyms": "freshman"
+    "acronyms": "freshman",
+    "nicknames": "freshman"
    },
    "sources": [
     "https://www.studlife.com/scene/2019/09/19/breaking-the-olin-bubble-a-tour-of-the-university-libraries",
@@ -1172,8 +1173,14 @@
     "BIOL 1910"
    ],
    "questions": {
-    "courses": "supersenior"
-   }
+    "courses": "supersenior",
+    "ampersand": "freshman"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
   },
   {
    "name": "Cognitive Neuroscience",
@@ -1524,6 +1531,359 @@
    "questions": {
     "courses": "supersenior"
    }
+  },
+  {
+   "name": "Mind, Brain, and Behavior",
+   "aliases": [
+    "Mind Brain Behavior",
+    "Mind, Brain, Behavior",
+    "MBB",
+    "PNP",
+    "PNP 1200",
+    "PNP 1201"
+   ],
+   "questions": {
+    "ampersand": "freshman"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Text and Traditions",
+   "aliases": [
+    "Text & Traditions",
+    "Text and Tradition",
+    "Text & Tradition",
+    "T&T",
+    "TNT"
+   ],
+   "questions": {
+    "ampersand": "sophomore"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Medicine and Society",
+   "aliases": [
+    "Medicine & Society",
+    "Med and Society",
+    "Med & Soc",
+    "MedSoc",
+    "ANTHRO 1141",
+    "ANTHRO 1142"
+   ],
+   "questions": {
+    "ampersand": "sophomore"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Pathfinder Fellows in Environmental Leadership",
+   "aliases": [
+    "Pathfinder",
+    "Pathfinders",
+    "Pathfinder Fellows",
+    "Pathfinder Program",
+    "A Sense of Place"
+   ],
+   "questions": {
+    "ampersand": "bearillion"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Global Citizenship Program",
+   "aliases": [
+    "Global Citizenship",
+    "GCP"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "All the World's a Stage",
+   "aliases": [
+    "Shakespeare's Globe",
+    "Shakespeare",
+    "All the Worlds a Stage",
+    "DRAMA 1191"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Biotech Explorers Pathway",
+   "aliases": [
+    "Biotech Explorers",
+    "BEP",
+    "Biotech",
+    "Science of Biotechnology"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "The Hallmarks of Cancer and Patient Care",
+   "aliases": [
+    "Hallmarks of Cancer",
+    "Biology of Cancer",
+    "Cancer"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "People, Planet, Health",
+   "aliases": [
+    "People Planet Health",
+    "PPH",
+    "One Health"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "50 Years of Hip-Hop",
+   "aliases": [
+    "50 Years of Hip Hop",
+    "Fifty Years of Hip-Hop",
+    "Hip-Hop",
+    "Hip Hop",
+    "Beats, Rhymes & Life",
+    "Beats Rhymes and Life"
+   ],
+   "questions": {
+    "ampersand": "junior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/"
+   ]
+  },
+  {
+   "name": "History, Memory, and Representation of the Holocaust",
+   "aliases": [
+    "Holocaust",
+    "The Holocaust",
+    "History Memory and Representation of the Holocaust"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Literary Culture of Modern Ireland",
+   "aliases": [
+    "Modern Ireland",
+    "Ireland",
+    "Irish Lit"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Safe Asylum: Refugee Politics and Pathways",
+   "aliases": [
+    "Safe Asylum",
+    "Refugee Politics and Pathways"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "American Stories: Place, Power, and Imagination",
+   "aliases": [
+    "American Stories"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/"
+   ]
+  },
+  {
+   "name": "Trendsetters and Troublemakers",
+   "aliases": [
+    "Trendsetters & Troublemakers",
+    "Trendsetters",
+    "Undressing Fashion"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Gateway Expeditions into Black Holes and Exoplanets",
+   "aliases": [
+    "Black Holes and Exoplanets",
+    "Gateway Expeditions",
+    "Black Holes",
+    "Exoplanets"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Democracy and Myth in Ancient Greece",
+   "aliases": [
+    "Democracy and Myth",
+    "Ancient Greece",
+    "Age of Pericles"
+   ],
+   "questions": {
+    "ampersand": "senior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "The Art(s) of Writing",
+   "aliases": [
+    "Arts of Writing",
+    "Art of Writing",
+    "The Arts of Writing"
+   ],
+   "questions": {
+    "ampersand": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "(Human) Environments, Cultures, Health, and Origins",
+   "aliases": [
+    "ECHO",
+    "Human Environments, Cultures, Health, and Origins",
+    "Ecology, Culture, Health, and Origins",
+    "What Makes Us Human"
+   ],
+   "questions": {
+    "ampersand": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs",
+    "https://bulletin.wustl.edu/undergrad/artsci/requirements/ampersand-programs/",
+    "https://bulletin.wustl.edu/undergrad/artsci/additional/ampersand/"
+   ]
+  },
+  {
+   "name": "Confronting the Past: Transformative Justice in St. Louis and Beyond",
+   "aliases": [
+    "Confronting the Past",
+    "Transformative Justice"
+   ],
+   "questions": {
+    "ampersand": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs"
+   ]
+  },
+  {
+   "name": "Modern Media: the Good, the Bad, and the Future",
+   "aliases": [
+    "Modern Media"
+   ],
+   "questions": {
+    "ampersand": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs"
+   ]
+  },
+  {
+   "name": "Rome: The Eternal City?",
+   "aliases": [
+    "Rome",
+    "The Eternal City",
+    "Eternal City"
+   ],
+   "questions": {
+    "ampersand": "supersenior"
+   },
+   "sources": [
+    "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs"
+   ]
   }
  ]
 }

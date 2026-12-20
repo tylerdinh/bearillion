@@ -10,7 +10,8 @@
    ],
    "questions": {
     "outdoor": "freshman",
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/freshman-press/2017/08/24/a-freshmans-guide-to-wacky-staples-of-wash-u",
@@ -229,7 +230,8 @@
    ],
    "questions": {
     "outdoor": "junior",
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/tag/repairs"
@@ -432,8 +434,13 @@
     "Mildred Kemper"
    ],
    "questions": {
-    "buildings": "junior"
-   }
+    "buildings": "junior",
+    "stlmuseums": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_museums_in_St._Louis",
+    "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
   },
   {
    "name": "Holmes Lounge",
@@ -649,7 +656,8 @@
    ],
    "questions": {
     "buildings": "senior",
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://reslife.washu.edu/?p=35",
@@ -1098,7 +1106,8 @@
    ],
    "questions": {
     "dining": "freshman",
-    "acronyms": "freshman"
+    "acronyms": "freshman",
+    "nicknames": "freshman"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -1700,7 +1709,8 @@
    ],
    "questions": {
     "communities": "junior",
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/hitzeman-hall/"
@@ -1713,7 +1723,8 @@
    ],
    "questions": {
     "communities": "junior",
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/dauten-hall/"
@@ -1801,10 +1812,13 @@
    ],
    "questions": {
     "traditions": "sophomore",
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior",
+    "performing": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -1812,10 +1826,13 @@
    "aliases": [],
    "questions": {
     "traditions": "sophomore",
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior",
+    "performing": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -2444,7 +2461,8 @@
     "Bears Den"
    ],
    "questions": {
-    "acronyms": "freshman"
+    "acronyms": "freshman",
+    "nicknames": "freshman"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2478,7 +2496,8 @@
     "the Forty"
    ],
    "questions": {
-    "acronyms": "freshman"
+    "acronyms": "freshman",
+    "nicknames": "freshman"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -2491,7 +2510,8 @@
     "Student Union"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "acronymoffices": "freshman"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2519,7 +2539,8 @@
     "the Swamp"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -2535,7 +2556,8 @@
     "Bear Mart"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2551,7 +2573,8 @@
     "Residential Advisor"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "acronymoffices": "freshman"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -2565,7 +2588,8 @@
     "Umrath and Zetcher"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://reslife.washu.edu/umrath-house/"
@@ -2578,7 +2602,8 @@
     "Park & Mudd"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://reslife.washu.edu/park-house/"
@@ -2592,7 +2617,8 @@
     "wigee"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://reslife.washu.edu/danforth-house/"
@@ -2604,7 +2630,8 @@
     "Lunar New Year Festival"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -2616,7 +2643,8 @@
     "Tisch Commons"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2630,7 +2658,8 @@
     "Bergson"
    ],
    "questions": {
-    "acronyms": "bearillion"
+    "acronyms": "bearillion",
+    "nicknames": "bearillion"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
@@ -2645,7 +2674,8 @@
     "Rec Center"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -2658,7 +2688,8 @@
     "Congress of the South 40"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2671,7 +2702,8 @@
     "Social Programming Board"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2685,7 +2717,8 @@
     "WashU Police"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2699,7 +2732,8 @@
     "Peer Led Team Learning"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2713,7 +2747,8 @@
     "Washington University Student Associate"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2728,7 +2763,8 @@
     "Liggett Koenig"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/koenig-house/"
@@ -2741,7 +2777,8 @@
     "Lee Beaumont"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/lee-hall/"
@@ -2754,7 +2791,8 @@
     "Dardick Nemerov"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/dardick-house/"
@@ -2766,10 +2804,12 @@
     "Residential Life"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "sophomore"
    },
    "sources": [
-    "https://reslife.washu.edu/"
+    "https://reslife.washu.edu/",
+    "https://reslife.washu.edu/category/residence-halls/"
    ]
   },
   {
@@ -2793,7 +2833,8 @@
     "Student Health Center"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://studenthealthcenter.washu.edu/",
@@ -2820,7 +2861,8 @@
     "Emergency Support Team"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2835,7 +2877,8 @@
     "Center for Counseling and Psychological Services"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2849,7 +2892,8 @@
     "Center for Diversity and Inclusion"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2864,7 +2908,8 @@
     "RSVP Center"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2880,7 +2925,8 @@
    ],
    "questions": {
     "acronyms": "senior",
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "acronymoffices": "bearillion"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms",
@@ -2896,7 +2942,8 @@
     "First Year Programs"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
@@ -2908,7 +2955,8 @@
     "Residential Peer Mentoring"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/22/washu-abcs-a-guide-to-campus-acronyms"
@@ -2921,7 +2969,8 @@
     "Residential College Director"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -2935,7 +2984,8 @@
     "Presence"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -2949,7 +2999,8 @@
     "Francis Field"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "nicknames": "senior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -2963,7 +3014,8 @@
     "IMs"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -2988,7 +3040,8 @@
     "Center for Career Engagement"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3002,7 +3055,8 @@
     "560 Music Building"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "nicknames": "supersenior"
    },
    "sources": [
     "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
@@ -3016,7 +3070,8 @@
     "Wellbeing Wednesdays"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3028,7 +3083,8 @@
     "Field House"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "nicknames": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3040,7 +3096,9 @@
     "Taylor Family Center"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "nicknames": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3052,7 +3110,8 @@
     "Office for International Student Engagement"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3064,7 +3123,8 @@
     "Office for Religious, Spiritual & Ethical Life"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3077,7 +3137,8 @@
    ],
    "questions": {
     "acronyms": "supersenior",
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -3091,7 +3152,8 @@
     "Stand By Me"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3103,7 +3165,8 @@
     "Office of Student Conduct & Community Standards"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -3150,7 +3213,8 @@
    ],
    "questions": {
     "studentorgs": "sophomore",
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "acronymoffices": "junior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
@@ -3217,10 +3281,13 @@
    "name": "Ashoka",
    "aliases": [],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "cultural": "sophomore",
+    "performing": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3229,10 +3296,12 @@
     "ALAS"
    ],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "cultural": "sophomore"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3244,12 +3313,15 @@
    ],
    "questions": {
     "studentorgs": "sophomore",
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "cultural": "sophomore",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
     "https://www.studlife.com/tag/association-of-black-students",
-    "https://alumni.washu.edu/?p=59242"
+    "https://alumni.washu.edu/?p=59242",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3260,10 +3332,12 @@
     "HLC"
    ],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "cultural": "sophomore"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3273,10 +3347,12 @@
     "Chabad House"
    ],
    "questions": {
-    "studentorgs": "sophomore"
+    "studentorgs": "sophomore",
+    "cultural": "sophomore"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3338,10 +3414,12 @@
     "CSA"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "sophomore"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3351,10 +3429,12 @@
     "Korean Student Association"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3363,10 +3443,12 @@
     "VSA"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3376,10 +3458,12 @@
     "African Student Association"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3388,11 +3472,13 @@
     "AAA"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3401,10 +3487,13 @@
     "Carnaval"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior",
+    "performing": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3413,10 +3502,12 @@
     "MSA"
    ],
    "questions": {
-    "studentorgs": "junior"
+    "studentorgs": "junior",
+    "cultural": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3451,11 +3542,13 @@
     "AMC"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu"
+    "https://www.studlife.com/special-issues/2026/08/15/whats-happening-everything-to-do-at-washu",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3464,10 +3557,12 @@
     "CASA"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3476,10 +3571,12 @@
     "PUSO"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3488,10 +3585,12 @@
     "JSA"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3500,20 +3599,24 @@
     "CSU"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Pride Alliance",
    "aliases": [],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3522,10 +3625,12 @@
     "QuestBridge"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3610,10 +3715,12 @@
     "APO"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "greek": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3703,10 +3810,12 @@
     "AKPsi"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "greek": "junior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3740,10 +3849,13 @@
     "AEPi"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3778,10 +3890,12 @@
     "JSO"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3790,10 +3904,12 @@
     "MENA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3802,10 +3918,12 @@
     "TSO"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3815,10 +3933,12 @@
     "Hindu Students Association"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -3996,10 +4116,12 @@
     "DSig"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4073,11 +4195,13 @@
     "Sig Chi"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/category/standing-and-conduct/ifc"
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4086,10 +4210,13 @@
     "Beta"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4098,11 +4225,13 @@
     "Sig Nu"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/category/standing-and-conduct/ifc"
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4112,10 +4241,13 @@
     "Sig Ep"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4124,20 +4256,26 @@
     "TKE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Theta Xi",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4146,10 +4284,13 @@
     "ZBT"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4158,10 +4299,13 @@
     "SAE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4170,11 +4314,13 @@
     "Chi O"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/category/standing-and-conduct"
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4184,11 +4330,13 @@
     "Kappa"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/category/standing-and-conduct"
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4197,10 +4345,13 @@
     "KD"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4210,11 +4361,13 @@
     "APhi"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/category/standing-and-conduct"
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4223,10 +4376,13 @@
     "Gamma Phi"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4235,10 +4391,13 @@
     "AEPhi"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "senior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/category/standing-and-conduct",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4248,11 +4407,13 @@
     "Alpha Psi"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://wugo.wustl.edu/",
-    "https://campuslife.washu.edu/?p=389"
+    "https://campuslife.washu.edu/?p=389",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4261,50 +4422,65 @@
     "AKA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=89",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Alpha Phi Alpha",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=89",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Delta Sigma Theta",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=89",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Zeta Phi Beta",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=89",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
    "name": "Phi Beta Sigma",
    "aliases": [],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
-    "https://wugo.wustl.edu/"
+    "https://wugo.wustl.edu/",
+    "https://campuslife.washu.edu/?p=89",
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   },
   {
@@ -4429,10 +4605,18 @@
   },
   {
    "name": "Unending Praise",
-   "aliases": [],
+   "aliases": [
+    "Unending Praise Gospel Choir",
+    "Unending Praise",
+    "Gospel Choir"
+   ],
    "questions": {
-    "acappella": "supersenior"
-   }
+    "acappella": "supersenior",
+    "studentorgs": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
   },
   {
    "name": "Loud Luxury",
@@ -5182,7 +5366,8 @@
     "Thinker on a Rock"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/scene/2018/11/18/meet-me-at-the-bunny-the-history-of-the-iconic-campus-statue",
@@ -5195,7 +5380,8 @@
     "North Side"
    ],
    "questions": {
-    "acronyms": "junior"
+    "acronyms": "junior",
+    "nicknames": "junior"
    },
    "sources": [
     "https://reslife.washu.edu/category/residence-halls/",
@@ -5209,7 +5395,8 @@
     "the Row"
    ],
    "questions": {
-    "acronyms": "sophomore"
+    "acronyms": "sophomore",
+    "nicknames": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/forum/2025/11/30/pros-and-cons-of-frat-row-if-youre-not-in-a-frat",
@@ -5305,7 +5492,8 @@
     "Student Financial Services"
    ],
    "questions": {
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "acronymoffices": "senior"
    },
    "sources": [
     "https://sfs.wustl.edu",
@@ -5318,7 +5506,8 @@
     "Disability Resources"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/",
@@ -5346,7 +5535,8 @@
     "Student Transitions and Engagement"
    ],
    "questions": {
-    "acronyms": "supersenior"
+    "acronyms": "supersenior",
+    "acronymoffices": "supersenior"
    },
    "sources": [
     "https://students.washu.edu/student-success-dictionary/"
@@ -5424,7 +5614,8 @@
     "Alpha Delt"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "bearillion"
    },
    "sources": [
     "https://campuslife.washu.edu/category/standing-and-conduct/ifc/page/2",
@@ -5439,7 +5630,8 @@
     "Nupes"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/?p=89",
@@ -5453,7 +5645,8 @@
     "Ques"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/?p=89",
@@ -5467,7 +5660,8 @@
     "Iotas"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/?p=89",
@@ -5482,7 +5676,8 @@
     "SGR"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://campuslife.washu.edu/?p=89",
@@ -5510,7 +5705,8 @@
     "WashU Pops"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "performing": "senior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5526,7 +5722,8 @@
     "Bear Nation Band"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "performing": "senior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5540,7 +5737,8 @@
     "PL4Y Dance"
    ],
    "questions": {
-    "studentorgs": "senior"
+    "studentorgs": "senior",
+    "performing": "junior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5561,22 +5759,10 @@
    ]
   },
   {
-   "name": "Unending Praise Gospel Choir",
-   "aliases": [
-    "Unending Praise",
-    "Gospel Choir"
-   ],
-   "questions": {
-    "studentorgs": "supersenior"
-   },
-   "sources": [
-    "https://api.presence.io/wustl/v1/organizations"
-   ]
-  },
-  {
    "name": "Swing Theory",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5590,7 +5776,9 @@
     "WashU Lion Dance"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5603,7 +5791,8 @@
     "WashU Chaahat"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5617,7 +5806,8 @@
     "WU Asian Dance Collective"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5630,7 +5820,9 @@
     "Yo WU"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "bearillion",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5644,7 +5836,8 @@
     "WashU Dance Team"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5656,7 +5849,8 @@
     "Mic"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5671,7 +5865,8 @@
     "Comedy Club"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5697,7 +5892,8 @@
     "Juggling Club"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5706,7 +5902,9 @@
   {
    "name": "Samulnori",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5715,7 +5913,9 @@
   {
    "name": "Tinikling",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior",
+    "performing": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5848,7 +6048,8 @@
     "HKSA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5860,7 +6061,8 @@
     "KISS"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5872,7 +6074,8 @@
     "BWFC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5884,7 +6087,8 @@
     "BMC"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5897,7 +6101,8 @@
     "First Gen Student Association"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5909,7 +6114,8 @@
     "TASA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5918,7 +6124,8 @@
   {
    "name": "Gaelic Cultural Society",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5930,7 +6137,8 @@
     "Ukrainian Student Association at WashU"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5942,7 +6150,8 @@
     "China Connection"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5954,7 +6163,8 @@
     "AMA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
@@ -5964,7 +6174,8 @@
   {
    "name": "WashU Mixed Association",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5986,7 +6197,8 @@
     "NSBE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -5998,7 +6210,8 @@
     "SHPE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6010,7 +6223,8 @@
     "ALPFA"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6022,7 +6236,8 @@
     "oSTEM@WashU"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6031,7 +6246,8 @@
   {
    "name": "Rural Students Collective",
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "cultural": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6454,7 +6670,8 @@
     "Phi D E"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6466,7 +6683,8 @@
     "PGN"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6478,7 +6696,8 @@
     "AOE"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -6490,7 +6709,8 @@
     "ARX"
    ],
    "questions": {
-    "studentorgs": "supersenior"
+    "studentorgs": "supersenior",
+    "greek": "supersenior"
    },
    "sources": [
     "https://api.presence.io/wustl/v1/organizations"
@@ -7255,6 +7475,47 @@
    "sources": [
     "https://api.presence.io/wustl/v1/organizations",
     "https://washubears.com/sports/2022/8/12/club-sports.aspx"
+   ]
+  },
+  {
+   "name": "Kappa Sigma",
+   "questions": {
+    "greek": "supersenior"
+   },
+   "sources": [
+    "https://campuslife.washu.edu/category/standing-and-conduct/ifc",
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis_student_life"
+   ]
+  },
+  {
+   "name": "Native Student Association",
+   "questions": {
+    "cultural": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "name": "WUDM",
+   "aliases": [
+    "DM",
+    "Dance Marathon"
+   ],
+   "questions": {
+    "acronymoffices": "senior"
+   },
+   "sources": [
+    "https://dm.wustl.edu/?p=1413"
+   ]
+  },
+  {
+   "name": "WashU Spring Ensemble",
+   "questions": {
+    "performing": "supersenior"
+   },
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
    ]
   }
  ]
