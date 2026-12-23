@@ -196,11 +196,16 @@
    "aliases": [
     "uchicago",
     "chicago",
-    "u chicago"
+    "u chicago",
+    "U of C"
    ],
    "questions": {
-    "uaa": "freshman"
-   }
+    "uaa": "freshman",
+    "basketball-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "New York University",
@@ -208,8 +213,12 @@
     "nyu"
    ],
    "questions": {
-    "uaa": "freshman"
-   }
+    "uaa": "freshman",
+    "basketball-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "Emory University",
@@ -217,8 +226,12 @@
     "emory"
    ],
    "questions": {
-    "uaa": "sophomore"
-   }
+    "uaa": "sophomore",
+    "basketball-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "Carnegie Mellon University",
@@ -227,29 +240,43 @@
     "cmu"
    ],
    "questions": {
-    "uaa": "junior"
-   }
+    "uaa": "junior",
+    "basketball-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "Case Western Reserve University",
    "aliases": [
     "case western",
     "cwru",
-    "case"
+    "case",
+    "Case Western Reserve"
    ],
    "questions": {
-    "uaa": "junior"
-   }
+    "uaa": "junior",
+    "basketball-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "University of Rochester",
    "aliases": [
     "rochester",
-    "u of r"
+    "u of r",
+    "URochester"
    ],
    "questions": {
-    "uaa": "senior"
-   }
+    "uaa": "senior",
+    "basketball-opponents": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "Brandeis University",
@@ -257,8 +284,12 @@
     "brandeis"
    ],
    "questions": {
-    "uaa": "senior"
-   }
+    "uaa": "senior",
+    "basketball-opponents": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
   },
   {
    "name": "Johns Hopkins University",
@@ -707,6 +738,4006 @@
    },
    "sources": [
     "https://wugo.wustl.edu/"
+   ]
+  },
+  {
+   "name": "Aaron Keen",
+   "aliases": [
+    "Keen",
+    "Coach Keen"
+   ],
+   "questions": {
+    "coaches": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Pat Juckem",
+   "aliases": [
+    "Juckem",
+    "Coach Juckem",
+    "Patrick Juckem"
+   ],
+   "questions": {
+    "coaches": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Lisa Stone",
+   "aliases": [
+    "Stone",
+    "Coach Stone"
+   ],
+   "questions": {
+    "coaches": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Jim Conlon",
+   "aliases": [
+    "Conlon",
+    "Coach Conlon"
+   ],
+   "questions": {
+    "coaches": "bearillion"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Vanessa Walby",
+   "aliases": [
+    "Walby",
+    "Coach Walby"
+   ],
+   "questions": {
+    "coaches": "junior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Jeff Stiles",
+   "aliases": [
+    "Stiles",
+    "Coach Stiles"
+   ],
+   "questions": {
+    "coaches": "junior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Pat Bloom",
+   "aliases": [
+    "Bloom",
+    "Coach Bloom"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Brad Shively",
+   "aliases": [
+    "Shively",
+    "Coach Shively"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Andrew Bordelon",
+   "aliases": [
+    "Bordelon",
+    "Coach Bordelon"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Roger Follmer",
+   "aliases": [
+    "Follmer",
+    "Coach Follmer"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Paige Madara",
+   "aliases": [
+    "Madara",
+    "Coach Madara"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Casey Cromwell",
+   "aliases": [
+    "Cromwell",
+    "Coach Cromwell"
+   ],
+   "questions": {
+    "coaches": "senior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Dave Reinhardt",
+   "aliases": [
+    "Reinhardt",
+    "Coach Reinhardt",
+    "David Reinhardt"
+   ],
+   "questions": {
+    "coaches": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Andrew Black",
+   "aliases": [
+    "Black",
+    "Coach Black"
+   ],
+   "questions": {
+    "coaches": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Meggie Meisinger",
+   "aliases": [
+    "Meisinger",
+    "Coach Meisinger"
+   ],
+   "questions": {
+    "coaches": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "name": "Oberlin College",
+   "aliases": [
+    "Oberlin"
+   ],
+   "questions": {
+    "football-opponents": "freshman"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Denison University",
+   "aliases": [
+    "Denison"
+   ],
+   "questions": {
+    "football-opponents": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Kenyon College",
+   "aliases": [
+    "Kenyon"
+   ],
+   "questions": {
+    "football-opponents": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "John Carroll University",
+   "aliases": [
+    "John Carroll",
+    "JCU"
+   ],
+   "questions": {
+    "football-opponents": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "DePauw University",
+   "aliases": [
+    "DePauw"
+   ],
+   "questions": {
+    "football-opponents": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "College of Wooster",
+   "aliases": [
+    "Wooster"
+   ],
+   "questions": {
+    "football-opponents": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Rhodes College",
+   "aliases": [
+    "Rhodes"
+   ],
+   "questions": {
+    "football-opponents": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Ohio Wesleyan University",
+   "aliases": [
+    "Ohio Wesleyan",
+    "OWU"
+   ],
+   "questions": {
+    "football-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Wabash College",
+   "aliases": [
+    "Wabash"
+   ],
+   "questions": {
+    "football-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Wittenberg University",
+   "aliases": [
+    "Wittenberg",
+    "Witt"
+   ],
+   "questions": {
+    "football-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Wartburg College",
+   "aliases": [
+    "Wartburg"
+   ],
+   "questions": {
+    "football-opponents": "bearillion"
+   },
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "name": "Webster University",
+   "aliases": [
+    "Webster",
+    "Gorloks",
+    "Webster Gorloks"
+   ],
+   "questions": {
+    "basketball-opponents": "bearillion",
+    "stlcolleges": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27",
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Illinois Wesleyan University",
+   "aliases": [
+    "Illinois Wesleyan",
+    "IWU"
+   ],
+   "questions": {
+    "basketball-opponents": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "UC Santa Cruz",
+   "aliases": [
+    "UCSC",
+    "Santa Cruz",
+    "University of California Santa Cruz",
+    "Banana Slugs"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Colorado College",
+   "aliases": [
+    "Colorado"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Millikin University",
+   "aliases": [
+    "Millikin"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Westminster College",
+   "aliases": [
+    "Westminster",
+    "Westminster College Missouri"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Greenville University",
+   "aliases": [
+    "Greenville"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Elmhurst University",
+   "aliases": [
+    "Elmhurst"
+   ],
+   "questions": {
+    "basketball-opponents": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "University of Wisconsin-Whitewater",
+   "aliases": [
+    "Whitewater",
+    "UW-Whitewater",
+    "Wisconsin Whitewater",
+    "UWW",
+    "Wis.-Whitewater"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Clarkson University",
+   "aliases": [
+    "Clarkson"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Trine University",
+   "aliases": [
+    "Trine"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Hanover College",
+   "aliases": [
+    "Hanover"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Mount St. Joseph University",
+   "aliases": [
+    "Mount St. Joseph",
+    "Mount Saint Joseph",
+    "MSJ"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Gustavus Adolphus College",
+   "aliases": [
+    "Gustavus Adolphus",
+    "Gustavus"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Bethany Lutheran College",
+   "aliases": [
+    "Bethany Lutheran",
+    "Bethany"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Central College",
+   "aliases": [
+    "Central"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Blackburn College",
+   "aliases": [
+    "Blackburn"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "University of Redlands",
+   "aliases": [
+    "Redlands"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Linfield University",
+   "aliases": [
+    "Linfield"
+   ],
+   "questions": {
+    "basketball-opponents": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "name": "Field House",
+   "aliases": [
+    "The Field House",
+    "WashU Field House",
+    "Francis Field House",
+    "Francis Gymnasium",
+    "basketball arena"
+   ],
+   "questions": {
+    "athletic-facilities": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-athletic-complex.aspx"
+   ]
+  },
+  {
+   "name": "Millstone Pool",
+   "aliases": [
+    "Millstone",
+    "the pool",
+    "pool",
+    "swimming pool"
+   ],
+   "questions": {
+    "athletic-facilities": "sophomore"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Intramural Field",
+   "aliases": [
+    "IM Field",
+    "IM Fields",
+    "Intramural Fields"
+   ],
+   "questions": {
+    "athletic-facilities": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "South 40 Dance Studio",
+   "aliases": [
+    "Zetcher Dance Studio",
+    "dance studio",
+    "Zetcher House dance studio",
+    "Zetcher"
+   ],
+   "questions": {
+    "athletic-facilities": "junior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Kelly Field at Irv Utz Stadium",
+   "aliases": [
+    "Kelly Field",
+    "Irv Utz Stadium",
+    "Irv Utz",
+    "Utz Stadium",
+    "Utz",
+    "baseball field",
+    "baseball stadium"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-kelly-field.aspx"
+   ]
+  },
+  {
+   "name": "Softball Field",
+   "aliases": [
+    "WashU Softball Field",
+    "softball stadium"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-softball.aspx"
+   ]
+  },
+  {
+   "name": "Sumers Fitness Center",
+   "aliases": [
+    "fitness center",
+    "weight room",
+    "Gary M. Sumers Fitness Center"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Sumers Elevated Track",
+   "aliases": [
+    "elevated track",
+    "indoor track"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Rec Courts",
+   "aliases": [
+    "rec gym courts",
+    "basketball courts",
+    "Sumers courts",
+    "courts"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Boathouse",
+   "aliases": [
+    "the boathouse",
+    "crew boathouse"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "The Dark Room",
+   "aliases": [
+    "Wigdor Cycling Studio",
+    "cycling studio",
+    "spin studio",
+    "Wigdor",
+    "spin room",
+    "Dark Room"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Grimm Racquet Courts",
+   "aliases": [
+    "racquetball courts",
+    "squash courts",
+    "racquet courts",
+    "Grimm",
+    "Grimm Courts"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Zen Den",
+   "aliases": [
+    "the Zen Den"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Olympic Studio",
+   "aliases": [],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Studio 1904",
+   "aliases": [
+    "1904 Studio"
+   ],
+   "questions": {
+    "athletic-facilities": "senior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Varsity Gym",
+   "aliases": [],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-athletic-complex.aspx"
+   ]
+  },
+  {
+   "name": "Pilates Reformer Studio",
+   "aliases": [
+    "Pilates studio"
+   ],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Rowing Training Center",
+   "aliases": [
+    "erg room",
+    "rowing center"
+   ],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "South Campus Field",
+   "aliases": [
+    "South Campus"
+   ],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx"
+   ]
+  },
+  {
+   "name": "Looby Golf Simulator",
+   "aliases": [
+    "golf simulator",
+    "Looby"
+   ],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-athletic-complex.aspx"
+   ]
+  },
+  {
+   "name": "Sports Performance Center",
+   "aliases": [
+    "SPC",
+    "performance center"
+   ],
+   "questions": {
+    "athletic-facilities": "supersenior"
+   },
+   "sources": [
+    "https://washubears.com/sports/2022/6/6/facilities-athletic-complex.aspx"
+   ]
+  },
+  {
+   "name": "Jordan Binnington",
+   "aliases": [
+    "Binnington",
+    "Binner",
+    "Winnington"
+   ],
+   "questions": {
+    "blues-2019": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Vladimir Tarasenko",
+   "aliases": [
+    "Tarasenko",
+    "Vladi",
+    "Vlady",
+    "Tank"
+   ],
+   "questions": {
+    "blues-2019": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Ryan O'Reilly",
+   "aliases": [
+    "O'Reilly",
+    "ROR",
+    "OReilly"
+   ],
+   "questions": {
+    "blues-2019": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Alex Pietrangelo",
+   "aliases": [
+    "Pietrangelo",
+    "Petro",
+    "Alexander Pietrangelo"
+   ],
+   "questions": {
+    "blues-2019": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Colton Parayko",
+   "aliases": [
+    "Parayko"
+   ],
+   "questions": {
+    "blues-2019": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Robert Thomas",
+   "aliases": [
+    "Thomas",
+    "Rob Thomas"
+   ],
+   "questions": {
+    "blues-2019": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Pat Maroon",
+   "aliases": [
+    "Maroon",
+    "Patrick Maroon",
+    "Big Rig",
+    "The Big Rig"
+   ],
+   "questions": {
+    "blues-2019": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Brayden Schenn",
+   "aliases": [
+    "Schenn"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Jaden Schwartz",
+   "aliases": [
+    "Schwartz",
+    "Schwartzy"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "David Perron",
+   "aliases": [
+    "Perron"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Jake Allen",
+   "aliases": [
+    "Allen"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Alexander Steen",
+   "aliases": [
+    "Steen",
+    "Alex Steen",
+    "Steener"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Jay Bouwmeester",
+   "aliases": [
+    "Bouwmeester",
+    "Bouw",
+    "JBo"
+   ],
+   "questions": {
+    "blues-2019": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Ivan Barbashev",
+   "aliases": [
+    "Barbashev",
+    "Barby"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Vince Dunn",
+   "aliases": [
+    "Dunn"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Tyler Bozak",
+   "aliases": [
+    "Bozak",
+    "Bozie"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Robby Fabbri",
+   "aliases": [
+    "Fabbri"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Oskar Sundqvist",
+   "aliases": [
+    "Sundqvist",
+    "Sunny",
+    "Oscar Sundqvist"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Sammy Blais",
+   "aliases": [
+    "Blais",
+    "Samuel Blais"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Carl Gunnarsson",
+   "aliases": [
+    "Gunnarsson",
+    "Gunny",
+    "Gunnar"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Joel Edmundson",
+   "aliases": [
+    "Edmundson",
+    "Eddy"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Robert Bortuzzo",
+   "aliases": [
+    "Bortuzzo",
+    "Borts"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Zach Sanford",
+   "aliases": [
+    "Sanford"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Ville Husso",
+   "aliases": [
+    "Husso"
+   ],
+   "questions": {
+    "blues-2019": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Michael Del Zotto",
+   "aliases": [
+    "Del Zotto"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Mackenzie MacEachern",
+   "aliases": [
+    "MacEachern"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Jordan Nolan",
+   "aliases": [
+    "Nolan"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Chris Butler",
+   "aliases": [
+    "Butler"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Chris Thorburn",
+   "aliases": [
+    "Thorburn"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Mitch Reinke",
+   "aliases": [
+    "Reinke"
+   ],
+   "questions": {
+    "blues-2019": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "name": "Clayton High School",
+   "aliases": [
+    "Clayton",
+    "CHS"
+   ],
+   "questions": {
+    "stlhighschools": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Ladue Horton Watkins High School",
+   "aliases": [
+    "Ladue",
+    "Ladue High School",
+    "Horton Watkins",
+    "LHWHS"
+   ],
+   "questions": {
+    "stlhighschools": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Louis University High School",
+   "aliases": [
+    "SLUH",
+    "SLU High",
+    "Saint Louis University High",
+    "Jr Bills"
+   ],
+   "questions": {
+    "stlhighschools": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Mary Institute and St. Louis Country Day School",
+   "aliases": [
+    "MICDS",
+    "Mary Institute",
+    "Country Day"
+   ],
+   "questions": {
+    "stlhighschools": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "John Burroughs School",
+   "aliases": [
+    "Burroughs",
+    "John Burroughs",
+    "JBS"
+   ],
+   "questions": {
+    "stlhighschools": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Kirkwood High School",
+   "aliases": [
+    "Kirkwood",
+    "KHS"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Webster Groves High School",
+   "aliases": [
+    "Webster Groves",
+    "Webster",
+    "Webster High School",
+    "WGHS"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "University City High School",
+   "aliases": [
+    "U City High School",
+    "U City",
+    "University City",
+    "UCHS",
+    "U City High"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Parkway Central High School",
+   "aliases": [
+    "Parkway Central",
+    "Parkway",
+    "PCH"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Parkway West High School",
+   "aliases": [
+    "Parkway West",
+    "PWH"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Christian Brothers College High School",
+   "aliases": [
+    "CBC",
+    "Christian Brothers",
+    "Christian Brothers College",
+    "CBC High School"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "De Smet Jesuit High School",
+   "aliases": [
+    "De Smet",
+    "DeSmet",
+    "De Smet Jesuit",
+    "DeSmet Jesuit"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Chaminade College Preparatory School",
+   "aliases": [
+    "Chaminade",
+    "Chaminade College Prep"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lafayette High School",
+   "aliases": [
+    "Lafayette",
+    "Lafayette High School Wildwood"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lindbergh High School",
+   "aliases": [
+    "Lindbergh"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Marquette High School",
+   "aliases": [
+    "Marquette",
+    "Rockwood Marquette"
+   ],
+   "questions": {
+    "stlhighschools": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Parkway North High School",
+   "aliases": [
+    "Parkway North",
+    "PNH"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Parkway South High School",
+   "aliases": [
+    "Parkway South",
+    "PSH"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Villa Duchesne",
+   "aliases": [
+    "Villa",
+    "Villa Duchesne and Oak Hill School",
+    "Villa Duchesne Oak Hill"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Visitation Academy",
+   "aliases": [
+    "Viz",
+    "Visitation",
+    "Visitation Academy of St. Louis"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Westminster Christian Academy",
+   "aliases": [
+    "Westminster",
+    "Westminster Christian",
+    "WCA"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Louis Priory School",
+   "aliases": [
+    "Priory",
+    "Saint Louis Priory",
+    "Priory School"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. John Vianney High School",
+   "aliases": [
+    "Vianney",
+    "St. John Vianney"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Cor Jesu Academy",
+   "aliases": [
+    "Cor Jesu"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Nerinx Hall High School",
+   "aliases": [
+    "Nerinx",
+    "Nerinx Hall"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Ursuline Academy",
+   "aliases": [
+    "Ursuline"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Joseph's Academy",
+   "aliases": [
+    "St. Joe's",
+    "SJA",
+    "St. Joseph's",
+    "St. Joe",
+    "St. Joseph"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Whitfield School",
+   "aliases": [
+    "Whitfield"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Maplewood Richmond Heights High School",
+   "aliases": [
+    "MRH",
+    "Maplewood",
+    "Maplewood Richmond Heights"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Metro Academic and Classical High School",
+   "aliases": [
+    "Metro",
+    "Metro High School",
+    "Metro Academic"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Brentwood High School",
+   "aliases": [
+    "Brentwood"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Eureka High School",
+   "aliases": [
+    "Eureka"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Hazelwood Central High School",
+   "aliases": [
+    "Hazelwood Central",
+    "Hazelwood",
+    "HCHS"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Hazelwood West High School",
+   "aliases": [
+    "Hazelwood West"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Hazelwood East High School",
+   "aliases": [
+    "Hazelwood East"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Pattonville High School",
+   "aliases": [
+    "Pattonville"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Ritenour High School",
+   "aliases": [
+    "Ritenour"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Mehlville High School",
+   "aliases": [
+    "Mehlville"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Oakville High School",
+   "aliases": [
+    "Oakville"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Soldan International Studies High School",
+   "aliases": [
+    "Soldan",
+    "Soldan High School"
+   ],
+   "questions": {
+    "stlhighschools": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Sumner High School",
+   "aliases": [
+    "Sumner",
+    "Charles Sumner High School",
+    "Sumner High"
+   ],
+   "questions": {
+    "stlhighschools": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri",
+    "https://en.wikipedia.org/wiki/Sumner_High_School_(St._Louis)"
+   ]
+  },
+  {
+   "name": "Vashon High School",
+   "aliases": [
+    "Vashon"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Roosevelt High School",
+   "aliases": [
+    "Roosevelt"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Normandy High School",
+   "aliases": [
+    "Normandy",
+    "Normandy High School Missouri"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Affton High School",
+   "aliases": [
+    "Affton"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Bayless Senior High School",
+   "aliases": [
+    "Bayless",
+    "Bayless High School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Rockwood Summit High School",
+   "aliases": [
+    "Rockwood Summit",
+    "Summit",
+    "Rockwood"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "McCluer High School",
+   "aliases": [
+    "McCluer"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "McCluer North High School",
+   "aliases": [
+    "McCluer North"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lutheran High School South",
+   "aliases": [
+    "Lutheran South",
+    "Lutheran",
+    "Lutheran High School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lutheran High School North",
+   "aliases": [
+    "Lutheran North"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Bishop DuBourg High School",
+   "aliases": [
+    "DuBourg",
+    "Bishop DuBourg"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Cardinal Ritter College Prep High School",
+   "aliases": [
+    "Cardinal Ritter",
+    "Ritter",
+    "Cardinal Ritter College Prep"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Rosati-Kain High School",
+   "aliases": [
+    "Rosati-Kain",
+    "Rosati-Kain Academy",
+    "Rosati",
+    "RK"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Mary's High School",
+   "aliases": [
+    "St. Mary's",
+    "St. Mary's South Side"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Incarnate Word Academy",
+   "aliases": [
+    "Incarnate Word",
+    "IWA"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Notre Dame High School",
+   "aliases": [
+    "Notre Dame"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Crossroads College Preparatory School",
+   "aliases": [
+    "Crossroads",
+    "Crossroads College Prep"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Thomas Jefferson School",
+   "aliases": [
+    "Thomas Jefferson",
+    "TJ"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "The Principia School",
+   "aliases": [
+    "Principia",
+    "Prin",
+    "Principia High School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Trinity Catholic High School",
+   "aliases": [
+    "Trinity Catholic",
+    "Trinity"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Gateway STEM High School",
+   "aliases": [
+    "Gateway",
+    "Gateway STEM",
+    "Gateway Tech",
+    "Gateway High School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Central Visual and Performing Arts High School",
+   "aliases": [
+    "CVPA",
+    "Central VPA",
+    "Central",
+    "Central High School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "McKinley Classical Leadership Academy",
+   "aliases": [
+    "McKinley",
+    "McKinley CLA"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Collegiate School of Medicine and Bioscience",
+   "aliases": [
+    "Collegiate",
+    "CSMB",
+    "Collegiate School"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Jennings High School",
+   "aliases": [
+    "Jennings"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Riverview Gardens High School",
+   "aliases": [
+    "Riverview Gardens",
+    "Riverview"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Valley Park High School",
+   "aliases": [
+    "Valley Park"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Hancock High School",
+   "aliases": [
+    "Hancock"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "John F. Kennedy Catholic High School",
+   "aliases": [
+    "Kennedy",
+    "JFK",
+    "Kennedy Catholic",
+    "John F. Kennedy"
+   ],
+   "questions": {
+    "stlhighschools": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Catholic_secondary_schools_in_St._Louis_County%2C_Missouri"
+   ]
+  },
+  {
+   "name": "McCluer South-Berkeley High School",
+   "aliases": [
+    "McCluer South",
+    "McCluer South-Berkeley",
+    "STEAM Academy",
+    "Berkeley",
+    "STEAM Academy at McCluer South-Berkeley"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Carnahan High School of the Future",
+   "aliases": [
+    "Carnahan"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Clyde C. Miller Career Academy",
+   "aliases": [
+    "Clyde C. Miller",
+    "Clyde Miller",
+    "Miller Career Academy",
+    "Career Academy"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Beaumont Technical Center",
+   "aliases": [
+    "Beaumont",
+    "Beaumont High School"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Fresh Start Academy at Sumner",
+   "aliases": [
+    "Fresh Start",
+    "Fresh Start Academy"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Griscom Alternative School",
+   "aliases": [
+    "Griscom"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Innovative Concept Academy at Blewett",
+   "aliases": [
+    "Innovative Concept Academy",
+    "Blewett"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Nottingham Community Access and Job Training School",
+   "aliases": [
+    "Nottingham",
+    "Nottingham CAJT"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Al Manara Academy",
+   "aliases": [
+    "Al Manara"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Fern Ridge High School",
+   "aliases": [
+    "Fern Ridge",
+    "Parkway Fern Ridge"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Heritage Classical Christian Academy",
+   "aliases": [
+    "Heritage Classical",
+    "Heritage"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "North County Christian School",
+   "aliases": [
+    "North County Christian"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "North Technical High School",
+   "aliases": [
+    "North Tech",
+    "North Technical"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "South Technical High School",
+   "aliases": [
+    "South Tech",
+    "South Technical"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Neuwoehner High School",
+   "aliases": [
+    "Neuwoehner"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lift for Life Academy",
+   "aliases": [
+    "Lift for Life"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:High_schools_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Cleveland Junior Naval Academy",
+   "aliases": [
+    "Cleveland",
+    "Cleveland NJROTC",
+    "Cleveland High School"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:High_schools_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Barat Academy",
+   "aliases": [
+    "Barat"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Catholic_secondary_schools_in_St._Louis_County%2C_Missouri"
+   ]
+  },
+  {
+   "name": "Yeshivat Kadimah High School",
+   "aliases": [
+    "Yeshivat Kadimah",
+    "Kadimah"
+   ],
+   "questions": {
+    "stlhighschools": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:High_schools_in_St._Louis_County%2C_Missouri"
+   ]
+  },
+  {
+   "name": "Washington University in St. Louis",
+   "aliases": [
+    "WashU",
+    "Wash U",
+    "WUSTL",
+    "Washington University",
+    "WU"
+   ],
+   "questions": {
+    "stlcolleges": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Saint Louis University",
+   "aliases": [
+    "SLU",
+    "St. Louis University",
+    "Billikens"
+   ],
+   "questions": {
+    "stlcolleges": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "University of Missouri-St. Louis",
+   "aliases": [
+    "UMSL",
+    "Mizzou St. Louis",
+    "University of Missouri St. Louis",
+    "Missouri St. Louis"
+   ],
+   "questions": {
+    "stlcolleges": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Lindenwood University",
+   "aliases": [
+    "Lindenwood"
+   ],
+   "questions": {
+    "stlcolleges": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Maryville University",
+   "aliases": [
+    "Maryville"
+   ],
+   "questions": {
+    "stlcolleges": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Louis Community College",
+   "aliases": [
+    "STLCC",
+    "Saint Louis Community College",
+    "community college",
+    "STLCC Forest Park",
+    "STLCC Meramec",
+    "Meramec",
+    "Forest Park Community College",
+    "Flo Valley",
+    "STLCC Florissant Valley",
+    "STLCC Wildwood",
+    "Florissant Valley"
+   ],
+   "questions": {
+    "stlcolleges": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Fontbonne University",
+   "aliases": [
+    "Fontbonne",
+    "Font"
+   ],
+   "questions": {
+    "stlcolleges": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Harris-Stowe State University",
+   "aliases": [
+    "Harris-Stowe",
+    "HSSU",
+    "Harris Stowe State"
+   ],
+   "questions": {
+    "stlcolleges": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Missouri Baptist University",
+   "aliases": [
+    "Missouri Baptist",
+    "MoBap",
+    "MBU",
+    "Mo Bap"
+   ],
+   "questions": {
+    "stlcolleges": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "University of Health Sciences and Pharmacy",
+   "aliases": [
+    "UHSP",
+    "St. Louis College of Pharmacy",
+    "STLCOP",
+    "College of Pharmacy",
+    "pharmacy school",
+    "University of Health Sciences and Pharmacy in St. Louis"
+   ],
+   "questions": {
+    "stlcolleges": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Charles Community College",
+   "aliases": [
+    "SCC",
+    "St. Charles"
+   ],
+   "questions": {
+    "stlcolleges": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Ranken Technical College",
+   "aliases": [
+    "Ranken",
+    "Ranken Tech"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Goldfarb School of Nursing at Barnes-Jewish College",
+   "aliases": [
+    "Goldfarb",
+    "Goldfarb School of Nursing",
+    "Barnes-Jewish College"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Logan University",
+   "aliases": [
+    "Logan",
+    "Logan College of Chiropractic"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Concordia Seminary",
+   "aliases": [
+    "Concordia"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Covenant Theological Seminary",
+   "aliases": [
+    "Covenant",
+    "Covenant Seminary"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Eden Theological Seminary",
+   "aliases": [
+    "Eden",
+    "Eden Seminary"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Kenrick-Glennon Seminary",
+   "aliases": [
+    "Kenrick-Glennon",
+    "Kenrick",
+    "Kenrick Seminary"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Jefferson College",
+   "aliases": [
+    "Jeffco",
+    "Jefferson"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "East Central College",
+   "aliases": [
+    "East Central",
+    "ECC"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Aquinas Institute of Theology",
+   "aliases": [
+    "Aquinas",
+    "Aquinas Institute"
+   ],
+   "questions": {
+    "stlcolleges": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Stevens Institute of Business and Arts",
+   "aliases": [
+    "Stevens",
+    "SIBA",
+    "Stevens Institute"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Louis Christian College",
+   "aliases": [
+    "St. Louis Christian",
+    "SLCC"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Urshan University",
+   "aliases": [
+    "Urshan"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Midwest University",
+   "aliases": [],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Ponce Health Sciences University",
+   "aliases": [
+    "Ponce",
+    "Ponce Health Sciences"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "St. Louis College of Health Careers",
+   "aliases": [
+    "College of Health Careers",
+    "SLCHC"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "name": "Augustine Institute",
+   "aliases": [
+    "Augustine"
+   ],
+   "questions": {
+    "stlcolleges": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Category:Universities_and_colleges_in_St._Louis_County%2C_Missouri"
+   ]
+  },
+  {
+   "name": "Lake of the Ozarks State Park",
+   "aliases": [
+    "Lake of the Ozarks",
+    "the Ozarks",
+    "Ozarks",
+    "Lake Ozark"
+   ],
+   "questions": {
+    "moparks": "freshman"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Johnson's Shut-Ins State Park",
+   "aliases": [
+    "Johnson's Shut-Ins",
+    "Shut-Ins",
+    "Johnson Shut Ins"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Elephant Rocks State Park",
+   "aliases": [
+    "Elephant Rocks",
+    "Elephant Rock"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Katy Trail State Park",
+   "aliases": [
+    "Katy Trail",
+    "the Katy"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Meramec State Park",
+   "aliases": [
+    "Meramec",
+    "Meramec River"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Route 66 State Park",
+   "aliases": [
+    "Route 66"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Dr. Edmund A. Babler Memorial State Park",
+   "aliases": [
+    "Babler",
+    "Babler State Park"
+   ],
+   "questions": {
+    "moparks": "sophomore"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Ha Ha Tonka State Park",
+   "aliases": [
+    "Ha Ha Tonka",
+    "Hahatonka"
+   ],
+   "questions": {
+    "moparks": "bearillion"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Mark Twain State Park",
+   "aliases": [
+    "Mark Twain"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Mastodon State Historic Site",
+   "aliases": [
+    "Mastodon",
+    "Mastodon State Park"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Onondaga Cave State Park",
+   "aliases": [
+    "Onondaga Cave",
+    "Onondaga"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Table Rock State Park",
+   "aliases": [
+    "Table Rock",
+    "Table Rock Lake"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Taum Sauk Mountain State Park",
+   "aliases": [
+    "Taum Sauk",
+    "Taum Sauk Mountain"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Edward \"Ted\" and Pat Jones-Confluence Point State Park",
+   "aliases": [
+    "Confluence Point",
+    "Confluence State Park",
+    "Confluence Point State Park",
+    "Jones-Confluence Point",
+    "Confluence"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Cuivre River State Park",
+   "aliases": [
+    "Cuivre River"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Hawn State Park",
+   "aliases": [
+    "Hawn"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Trail of Tears State Park",
+   "aliases": [
+    "Trail of Tears"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Rock Bridge Memorial State Park",
+   "aliases": [
+    "Rock Bridge",
+    "Rock Bridge State Park",
+    "Devil's Icebox"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Harry S Truman State Park",
+   "aliases": [
+    "Truman State Park",
+    "Truman",
+    "Harry Truman State Park"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Lewis and Clark State Park",
+   "aliases": [
+    "Lewis and Clark"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Washington State Park",
+   "aliases": [
+    "Washington"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Scott Joplin House State Historic Site",
+   "aliases": [
+    "Scott Joplin House",
+    "Scott Joplin",
+    "Joplin House"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "First Missouri State Capitol State Historic Site",
+   "aliases": [
+    "First Missouri State Capitol",
+    "First State Capitol",
+    "First Capitol"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Bennett Spring State Park",
+   "aliases": [
+    "Bennett Spring",
+    "Bennett Springs"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "St. Francois State Park",
+   "aliases": [
+    "St. Francois",
+    "Saint Francois"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "St. Joe State Park",
+   "aliases": [
+    "St. Joe",
+    "Saint Joe"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Don Robinson State Park",
+   "aliases": [
+    "Don Robinson",
+    "Robinson State Park"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Robertsville State Park",
+   "aliases": [
+    "Robertsville"
+   ],
+   "questions": {
+    "moparks": "junior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Echo Bluff State Park",
+   "aliases": [
+    "Echo Bluff"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Current River State Park",
+   "aliases": [
+    "Current River"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Eleven Point State Park",
+   "aliases": [
+    "Eleven Point",
+    "11 Point"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Roaring River State Park",
+   "aliases": [
+    "Roaring River"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Montauk State Park",
+   "aliases": [
+    "Montauk"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Sam A. Baker State Park",
+   "aliases": [
+    "Sam Baker",
+    "Sam A. Baker",
+    "Sam Baker State Park",
+    "Baker State Park"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Rock Island Trail State Park",
+   "aliases": [
+    "Rock Island Trail",
+    "Rock Island"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Grand Gulf State Park",
+   "aliases": [
+    "Grand Gulf"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Finger Lakes State Park",
+   "aliases": [
+    "Finger Lakes"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Stockton State Park",
+   "aliases": [
+    "Stockton",
+    "Stockton Lake"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Pomme de Terre State Park",
+   "aliases": [
+    "Pomme de Terre"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Graham Cave State Park",
+   "aliases": [
+    "Graham Cave"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Weston Bend State Park",
+   "aliases": [
+    "Weston Bend",
+    "Weston"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Knob Noster State Park",
+   "aliases": [
+    "Knob Noster"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Prairie State Park",
+   "aliases": [
+    "Prairie"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Shepherd of the Hills State Park",
+   "aliases": [
+    "Shepherd of the Hills"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Lake Wappapello State Park",
+   "aliases": [
+    "Lake Wappapello",
+    "Wappapello"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Watkins Mill State Park",
+   "aliases": [
+    "Watkins Mill"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Arrow Rock State Historic Site",
+   "aliases": [
+    "Arrow Rock"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Battle of Pilot Knob State Historic Site",
+   "aliases": [
+    "Pilot Knob",
+    "Battle of Pilot Knob",
+    "Fort Davidson"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Mark Twain Birthplace State Historic Site",
+   "aliases": [
+    "Mark Twain Birthplace",
+    "Mark Twain's Birthplace"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Harry S Truman Birthplace State Historic Site",
+   "aliases": [
+    "Truman Birthplace",
+    "Harry Truman Birthplace",
+    "Harry S Truman Birthplace"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Missouri State Museum/Jefferson Landing State Historic Site",
+   "aliases": [
+    "Missouri State Museum",
+    "Jefferson Landing",
+    "Jefferson Landing State Historic Site"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Missouri Mines State Historic Site",
+   "aliases": [
+    "Missouri Mines"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Sandy Creek Covered Bridge State Historic Site",
+   "aliases": [
+    "Sandy Creek Covered Bridge",
+    "Sandy Creek"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Big Sugar Creek State Park",
+   "aliases": [
+    "Big Sugar Creek"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Battle of Lexington State Historic Site",
+   "aliases": [
+    "Battle of Lexington",
+    "Lexington"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Boone's Lick State Historic Site",
+   "aliases": [
+    "Boone's Lick",
+    "Boonslick"
+   ],
+   "questions": {
+    "moparks": "senior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Big Lake State Park",
+   "aliases": [
+    "Big Lake"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Big Oak Tree State Park",
+   "aliases": [
+    "Big Oak Tree"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Bryant Creek State Park",
+   "aliases": [
+    "Bryant Creek"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Crowder State Park",
+   "aliases": [
+    "Crowder"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Long Branch State Park",
+   "aliases": [
+    "Long Branch"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Morris State Park",
+   "aliases": [
+    "Morris"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Jay Nixon Backcountry",
+   "aliases": [
+    "Jay Nixon State Park",
+    "Jay Nixon"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Pershing State Park",
+   "aliases": [
+    "Pershing"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Thousand Hills State Park",
+   "aliases": [
+    "Thousand Hills"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Annie and Abel Van Meter State Park",
+   "aliases": [
+    "Van Meter State Park",
+    "Van Meter"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Wakonda State Park",
+   "aliases": [
+    "Wakonda"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Wallace State Park",
+   "aliases": [
+    "Wallace"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Battle of Athens State Historic Site",
+   "aliases": [
+    "Battle of Athens",
+    "Athens"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Battle of Carthage State Historic Site",
+   "aliases": [
+    "Battle of Carthage",
+    "Carthage"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Battle of Island Mound State Historic Site",
+   "aliases": [
+    "Battle of Island Mound",
+    "Island Mound"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Thomas Hart Benton Home and Studio State Historic Site",
+   "aliases": [
+    "Thomas Hart Benton Home",
+    "Thomas Hart Benton",
+    "Benton Home and Studio"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Bollinger Mill State Historic Site",
+   "aliases": [
+    "Bollinger Mill"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Nathan and Olive Boone Homestead State Historic Site",
+   "aliases": [
+    "Boone Homestead",
+    "Nathan Boone Homestead",
+    "Nathan Boone"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Bothwell Lodge State Historic Site",
+   "aliases": [
+    "Bothwell Lodge",
+    "Bothwell"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Clark's Hill/Norton State Historic Site",
+   "aliases": [
+    "Clark's Hill",
+    "Clark's Hill Norton"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Confederate Memorial State Historic Site",
+   "aliases": [
+    "Confederate Memorial"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Deutschheim State Historic Site",
+   "aliases": [
+    "Deutschheim"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Dillard Mill State Historic Site",
+   "aliases": [
+    "Dillard Mill"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Gov. Daniel Dunklin's Grave State Historic Site",
+   "aliases": [
+    "Dunklin's Grave",
+    "Daniel Dunklin's Grave"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Hunter-Dawson State Historic Site",
+   "aliases": [
+    "Hunter-Dawson"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Iliniwek Village State Historic Site",
+   "aliases": [
+    "Iliniwek Village",
+    "Iliniwek"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Jewell Cemetery State Historic Site",
+   "aliases": [
+    "Jewell Cemetery"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Locust Creek Covered Bridge State Historic Site",
+   "aliases": [
+    "Locust Creek Covered Bridge",
+    "Locust Creek"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Osage Village State Historic Site",
+   "aliases": [
+    "Osage Village"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Gen. John J. Pershing Boyhood Home State Historic Site",
+   "aliases": [
+    "Pershing Boyhood Home",
+    "Pershing Home"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Sappington African American Cemetery State Historic Site",
+   "aliases": [
+    "Sappington African American Cemetery"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Sappington Cemetery State Historic Site",
+   "aliases": [
+    "Sappington Cemetery"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Towosahgy State Historic Site",
+   "aliases": [
+    "Towosahgy"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Union Covered Bridge State Historic Site",
+   "aliases": [
+    "Union Covered Bridge"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Felix Vallé House State Historic Site",
+   "aliases": [
+    "Felix Valle House",
+    "Felix Valle"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Watkins Woolen Mill State Historic Site",
+   "aliases": [
+    "Watkins Woolen Mill"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Roger Pryor Pioneer Backcountry",
+   "aliases": [
+    "Pioneer Backcountry",
+    "Roger Pryor"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "name": "Bruce R. Watkins Cultural Heritage Center",
+   "aliases": [
+    "Bruce Watkins Center",
+    "Bruce R. Watkins Center"
+   ],
+   "questions": {
+    "moparks": "supersenior"
+   },
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
    ]
   }
  ]

@@ -48,8 +48,9 @@ Run any step by hand:
   bank, and `npm run check` and every deploy run the build first. Never edit
   it by hand.
 - **`src/schedule.json` maps each date to its seven question ids.** Past days,
-  today and tomorrow are locked. `npm run schedule` re-plans the later days,
-  putting never-used questions first, then the longest unused.
+  today and tomorrow are locked, and so is every day up to the optional
+  `pinnedThrough` date. `npm run schedule` re-plans the later days, putting
+  never-used questions first, then the longest unused.
 - **Never delete a question that has been scheduled.** Retire it, so the Past
   list still plays. Never edit a locked day by hand.
 
@@ -100,11 +101,16 @@ bad gem.
 2. Re-verify any question whose `checked` date is older than 180 days.
    Remove answers that no longer exist (e.g. a closed café), add new ones,
    and update `checked`.
-3. Add 3–7 new questions on current campus or St. Louis topics, following the
-   rules above. Include `sources` and `checked` on each.
+3. Add 49 new questions, enough for seven days without a repeat, following the
+   rules above. At least 28 must be about WashU. Keep each one narrow enough
+   that one or two official pages hold every answer. Include `sources` and
+   `checked` on each. `npm run check` warns when upcoming days start repeating.
 4. Make every change in `data/bank/` and `data/questions.json`, never in
    `src/prompts.json`. Run `npm run check` (which builds), `npm run schedule`
    and `npm test`. Fix any failures.
-5. Open a pull request. In its description, list every added or removed
+5. Arrange the new days in `src/schedule.json` so each has at least four WashU
+   questions, a mix of topics and at most one professor question. Set
+   `pinnedThrough` to the last day you arranged, so `npm run schedule` keeps it.
+6. Open a pull request. In its description, list every added or removed
    answer with its source, and the gem for each new question with a one-line
    reason.

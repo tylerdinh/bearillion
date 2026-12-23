@@ -129,10 +129,12 @@
     "Ecology and Evolution"
    ],
    "questions": {
-    "majors": "freshman"
+    "majors": "freshman",
+    "as-minors": "freshman"
    },
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
    ]
   },
   {
@@ -149,11 +151,16 @@
    "aliases": [
     "psychology",
     "psych",
-    "pbs"
+    "pbs",
+    "brain sciences"
    ],
    "questions": {
-    "majors": "freshman"
-   }
+    "majors": "freshman",
+    "as-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Philosophy-Neuroscience-Psychology",
@@ -162,8 +169,12 @@
     "philosophy neuroscience psychology"
    ],
    "questions": {
-    "majors": "sophomore"
-   }
+    "majors": "sophomore",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "English Literature",
@@ -181,8 +192,12 @@
     "polisci"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Chemistry",
@@ -190,8 +205,12 @@
     "chem"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Mathematics",
@@ -199,15 +218,23 @@
     "math"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "History",
    "aliases": [],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Physics",
@@ -215,10 +242,12 @@
     "Biophysics"
    ],
    "questions": {
-    "majors": "junior"
+    "majors": "junior",
+    "as-minors": "sophomore"
    },
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
    ]
   },
   {
@@ -227,8 +256,12 @@
     "anthro"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Biochemistry",
@@ -253,8 +286,12 @@
     "stats"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Sociology",
@@ -282,27 +319,49 @@
   },
   {
    "name": "Spanish",
-   "aliases": [],
+   "aliases": [
+    "espanol",
+    "castilian"
+   ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore",
+    "languages": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
   },
   {
    "name": "French",
-   "aliases": [],
+   "aliases": [
+    "francais"
+   ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "junior",
+    "languages": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
   },
   {
    "name": "Film and Media Studies",
    "aliases": [
     "film",
-    "film studies"
+    "film studies",
+    "media studies"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Global Studies",
@@ -313,10 +372,16 @@
   },
   {
    "name": "Linguistics",
-   "aliases": [],
+   "aliases": [
+    "ling"
+   ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Public Health & Society",
@@ -324,8 +389,12 @@
     "public health"
    ],
    "questions": {
-    "majors": "junior"
-   }
+    "majors": "junior",
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Environmental Analysis",
@@ -354,8 +423,12 @@
     "enviro sci"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Applied Mathematics",
@@ -375,27 +448,44 @@
   },
   {
    "name": "Earth Science",
-   "aliases": [],
+   "aliases": [
+    "earth sciences",
+    "geology"
+   ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Drama",
    "aliases": [
     "theater",
-    "theatre"
+    "theatre",
+    "acting",
+    "performing arts"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Dance",
    "aliases": [],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Music",
@@ -416,24 +506,37 @@
     "Archaeology"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Classics",
    "aliases": [],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Educational Studies",
    "aliases": [
-    "education"
+    "education",
+    "ed studies"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Women, Gender, and Sexuality Studies",
@@ -443,30 +546,48 @@
     "Women and Gender Studies",
     "Women in Gender Studies",
     "Women Studies",
-    "wigs"
+    "wigs",
+    "womens studies",
+    "sexuality studies"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "African & African American Studies",
    "aliases": [
     "african american studies",
-    "afas"
+    "afas",
+    "african studies",
+    "black studies"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "American Culture Studies",
    "aliases": [
-    "amcs"
+    "amcs",
+    "american studies",
+    "american culture"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Economics and Computer Science",
@@ -501,8 +622,12 @@
     "religion"
    ],
    "questions": {
-    "majors": "senior"
-   }
+    "majors": "senior",
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "East Asian Languages and Cultures",
@@ -511,23 +636,33 @@
     "East Asian Studies",
     "Asian Studies",
     "East Asian Culture",
-    "Korean Studies"
+    "Korean Studies",
+    "chinese",
+    "japanese",
+    "korean"
    ],
    "questions": {
-    "majors": "supersenior"
+    "majors": "supersenior",
+    "as-minors": "senior"
    },
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
    ]
   },
   {
    "name": "Germanic Languages and Literatures",
    "aliases": [
-    "german"
+    "german",
+    "germanic languages"
    ],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Romance Languages and Literatures",
@@ -545,8 +680,12 @@
     "comparative literature"
    ],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Jewish, Islamic, and Middle Eastern Studies",
@@ -554,21 +693,31 @@
     "jimes",
     "Middle Eastern Studies",
     "Jewish Studies",
-    "Islamic Studies"
+    "Islamic Studies",
+    "modern middle eastern studies",
+    "comparative jewish and islamic studies"
    ],
    "questions": {
-    "majors": "supersenior"
+    "majors": "supersenior",
+    "as-minors": "senior"
    },
    "sources": [
-    "https://bulletin.wustl.edu/undergrad/artsci/majors/"
+    "https://bulletin.wustl.edu/undergrad/artsci/majors/",
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
    ]
   },
   {
    "name": "Latin American Studies",
-   "aliases": [],
+   "aliases": [
+    "latam"
+   ],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Mathematical Sciences",
@@ -581,36 +730,68 @@
    "name": "Ancient Studies",
    "aliases": [],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Arabic",
    "aliases": [],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior",
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
   },
   {
    "name": "Hebrew",
-   "aliases": [],
+   "aliases": [
+    "modern hebrew"
+   ],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior",
+    "languages": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
   },
   {
    "name": "Italian",
-   "aliases": [],
+   "aliases": [
+    "italiano"
+   ],
    "questions": {
-    "majors": "supersenior"
-   }
+    "majors": "supersenior",
+    "as-minors": "senior",
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
   },
   {
    "name": "Planetary Science",
-   "aliases": [],
+   "aliases": [
+    "planetary"
+   ],
    "questions": {
-    "majors": "bearillion"
-   }
+    "majors": "bearillion",
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
   },
   {
    "name": "Computer Science",
@@ -620,8 +801,12 @@
     "comp sci"
    ],
    "questions": {
-    "engmajors": "freshman"
-   }
+    "engmajors": "freshman",
+    "mckelvey-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
   },
   {
    "name": "Biomedical Engineering",
@@ -651,22 +836,29 @@
    ],
    "questions": {
     "engmajors": "sophomore",
-    "acronyms": "senior"
+    "acronyms": "senior",
+    "mckelvey-minors": "freshman"
    },
    "sources": [
     "https://mems.washu.edu/documents/SP-2024-Pre-Registration-FAQ.pdf",
-    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf"
+    "https://research-archive.wustl.edu/wp-content/uploads/2021/04/McKelvey_Engineering_Contact_List.pdf",
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
    ]
   },
   {
    "name": "Electrical Engineering",
    "aliases": [
     "ee",
-    "electrical"
+    "electrical",
+    "double e"
    ],
    "questions": {
-    "engmajors": "junior"
-   }
+    "engmajors": "junior",
+    "mckelvey-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
   },
   {
    "name": "Chemical Engineering",
@@ -744,8 +936,12 @@
     "Systems"
    ],
    "questions": {
-    "engmajors": "supersenior"
-   }
+    "engmajors": "supersenior",
+    "mckelvey-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
   },
   {
    "name": "Applied Science",
@@ -756,24 +952,42 @@
   },
   {
    "name": "Finance",
-   "aliases": [],
+   "aliases": [
+    "fin"
+   ],
    "questions": {
-    "olinmajors": "freshman"
-   }
+    "olinmajors": "freshman",
+    "olin-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Accounting",
-   "aliases": [],
+   "aliases": [
+    "acct"
+   ],
    "questions": {
-    "olinmajors": "freshman"
-   }
+    "olinmajors": "freshman",
+    "olin-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Marketing",
-   "aliases": [],
+   "aliases": [
+    "mkt"
+   ],
    "questions": {
-    "olinmajors": "sophomore"
-   }
+    "olinmajors": "sophomore",
+    "olin-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Economics and Strategy",
@@ -788,31 +1002,49 @@
   },
   {
    "name": "Entrepreneurship",
-   "aliases": [],
+   "aliases": [
+    "entrepreneur",
+    "entrepreneurial"
+   ],
    "questions": {
-    "olinmajors": "junior"
-   }
+    "olinmajors": "junior",
+    "olin-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Organization and Strategic Management",
    "aliases": [
     "osm",
     "strategic management",
-    "Organization and Strategy"
+    "Organization and Strategy",
+    "organizational management",
+    "management"
    ],
    "questions": {
-    "olinmajors": "senior"
-   }
+    "olinmajors": "senior",
+    "olin-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Health Care Management",
    "aliases": [
     "healthcare management",
-    "Health Management"
+    "Health Management",
+    "healthcare"
    ],
    "questions": {
-    "olinmajors": "senior"
-   }
+    "olinmajors": "senior",
+    "olin-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Supply Chain, Operations, and Technology",
@@ -820,11 +1052,16 @@
     "supply chain",
     "scot",
     "operations",
-    "Supply Chain Management"
+    "Supply Chain Management",
+    "supply chain and operations"
    ],
    "questions": {
-    "olinmajors": "supersenior"
-   }
+    "olinmajors": "supersenior",
+    "olin-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
   },
   {
    "name": "Financial Engineering",
@@ -962,11 +1199,22 @@
     "Intro to CS",
     "Intro to Computer Science",
     "CSE 131",
-    "CSE 1301"
+    "CSE 1301",
+    "intro cs",
+    "intro comp sci",
+    "1301",
+    "CS 1301",
+    "131",
+    "CS 131"
    ],
    "questions": {
-    "courses": "freshman"
-   }
+    "courses": "freshman",
+    "cse-courses-under-4000": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Data Structures and Algorithms",
@@ -974,41 +1222,95 @@
     "DSA",
     "Data Structures",
     "CSE 247",
-    "CSE 2407"
+    "CSE 2407",
+    "algorithms and data structures",
+    "2407",
+    "CS 2407",
+    "247",
+    "CS 247"
    ],
    "questions": {
-    "courses": "sophomore"
-   }
+    "courses": "sophomore",
+    "cse-courses-under-4000": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Introduction to Computer Engineering",
    "aliases": [
-    "CSE 1302"
+    "CSE 1302",
+    "intro to computer engineering",
+    "intro to comp e",
+    "intro compe",
+    "computer engineering",
+    "1302",
+    "CS 1302",
+    "132",
+    "CSE 132",
+    "CS 132"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Logic and Discrete Mathematics",
    "aliases": [
     "discrete",
     "discrete math",
-    "CSE 2400"
+    "CSE 2400",
+    "logic",
+    "logic and discrete",
+    "logic and discrete math",
+    "2400",
+    "CS 2400",
+    "240",
+    "CSE 240",
+    "CS 240"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Rapid Prototype Development and Creative Programming",
    "aliases": [
     "Rapid Prototype",
-    "CSE 3300"
+    "CSE 3300",
+    "rapid prototyping",
+    "rapid prototype development",
+    "rapid",
+    "creative programming",
+    "3300",
+    "CS 3300",
+    "330S",
+    "CSE 330S",
+    "CS 330S",
+    "330",
+    "CSE 330",
+    "CS 330"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Analysis of Algorithms",
@@ -1017,11 +1319,21 @@
     "CSE 3407",
     "Algorithms",
     "CSE 347",
-    "347"
+    "347",
+    "algo",
+    "analysis of algos",
+    "3407",
+    "CS 3407",
+    "CS 347"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Principles of Biology I / II",
@@ -1411,11 +1723,25 @@
     "Systems Software",
     "CSE 361",
     "CSE 361S",
-    "CSE 3601"
+    "CSE 3601",
+    "intro to systems software",
+    "intro to systems",
+    "systems",
+    "3601",
+    "CS 3601",
+    "361S",
+    "CS 361S",
+    "361",
+    "CS 361"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Introduction to Machine Learning",
@@ -1436,11 +1762,26 @@
     "OOP",
     "CSE 332",
     "CSE 332S",
-    "CSE 3302"
+    "CSE 3302",
+    "object oriented",
+    "object oriented software development",
+    "oop lab",
+    "object oriented lab",
+    "3302",
+    "CS 3302",
+    "332S",
+    "CS 332S",
+    "332",
+    "CS 332"
    ],
    "questions": {
-    "courses": "senior"
-   }
+    "courses": "senior",
+    "cse-courses-under-4000": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
   },
   {
    "name": "Quantitative Physiology",
@@ -1882,6 +2223,3134 @@
    },
    "sources": [
     "https://artsci.washu.edu/academics/first-year-programs/ampersand-programs"
+   ]
+  },
+  {
+   "name": "General Economics",
+   "aliases": [
+    "economics",
+    "econ"
+   ],
+   "questions": {
+    "as-minors": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "English",
+   "aliases": [
+    "english literature",
+    "english lit",
+    "esl"
+   ],
+   "questions": {
+    "as-minors": "sophomore",
+    "languages": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Philosophy",
+   "aliases": [
+    "phil"
+   ],
+   "questions": {
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Sociology",
+   "aliases": [
+    "soc"
+   ],
+   "questions": {
+    "as-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Writing",
+   "aliases": [
+    "creative writing"
+   ],
+   "questions": {
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Music - General Studies",
+   "aliases": [
+    "music"
+   ],
+   "questions": {
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Medical Humanities",
+   "aliases": [
+    "med humanities",
+    "medhum"
+   ],
+   "questions": {
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Legal Studies",
+   "aliases": [
+    "law",
+    "legal"
+   ],
+   "questions": {
+    "as-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Environmental Studies",
+   "aliases": [
+    "enviro studies"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Asian American Studies",
+   "aliases": [
+    "aas"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Astrophysics and Astroparticle Physics",
+   "aliases": [
+    "astrophysics",
+    "astro",
+    "astroparticle physics",
+    "astronomy"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Urban Studies",
+   "aliases": [
+    "sociology urban studies"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Bioinformatics",
+   "aliases": [
+    "bioinfo"
+   ],
+   "questions": {
+    "as-minors": "senior",
+    "mckelvey-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/",
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Applied Microeconomics",
+   "aliases": [
+    "micro",
+    "microeconomics",
+    "applied micro"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Jazz Studies",
+   "aliases": [
+    "jazz"
+   ],
+   "questions": {
+    "as-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Children's Studies",
+   "aliases": [
+    "child studies",
+    "childrens"
+   ],
+   "questions": {
+    "as-minors": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Data Science in the Humanities",
+   "aliases": [
+    "digital humanities",
+    "humanities data science"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Applied Linguistics",
+   "aliases": [],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Biomedical Physics",
+   "aliases": [
+    "medical physics"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Geospatial Science",
+   "aliases": [
+    "geospatial",
+    "gis"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Global Film and Media Studies",
+   "aliases": [
+    "global film"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Medieval and Renaissance Studies",
+   "aliases": [
+    "medieval studies",
+    "renaissance studies",
+    "medieval"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Philosophy of Science",
+   "aliases": [],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Religion and Politics",
+   "aliases": [],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "South Asian Studies (Hindi)",
+   "aliases": [
+    "south asian studies",
+    "hindi"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Speech and Hearing",
+   "aliases": [
+    "speech",
+    "hearing"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Translation Studies",
+   "aliases": [
+    "translation"
+   ],
+   "questions": {
+    "as-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "name": "Robotics",
+   "aliases": [
+    "robots"
+   ],
+   "questions": {
+    "mckelvey-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Aerospace Engineering",
+   "aliases": [
+    "aerospace",
+    "aero",
+    "aeronautics"
+   ],
+   "questions": {
+    "mckelvey-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Computational Artificial Intelligence",
+   "aliases": [
+    "ai",
+    "artificial intelligence",
+    "computational ai"
+   ],
+   "questions": {
+    "mckelvey-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Human-Computer Interaction",
+   "aliases": [
+    "hci"
+   ],
+   "questions": {
+    "mckelvey-minors": "junior",
+    "sam-fox-programs": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/",
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Materials Science & Engineering",
+   "aliases": [
+    "materials science",
+    "materials",
+    "matsci",
+    "materials engineering",
+    "mse"
+   ],
+   "questions": {
+    "mckelvey-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Environmental Engineering Science",
+   "aliases": [
+    "environmental engineering",
+    "enviro",
+    "environmental",
+    "enviro engineering"
+   ],
+   "questions": {
+    "mckelvey-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Energy Engineering",
+   "aliases": [
+    "energy"
+   ],
+   "questions": {
+    "mckelvey-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Biomedical Data Science",
+   "aliases": [
+    "biomed data science",
+    "bme data science"
+   ],
+   "questions": {
+    "mckelvey-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Mechatronics",
+   "aliases": [
+    "mechatronic engineering"
+   ],
+   "questions": {
+    "mckelvey-minors": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Quantum Engineering",
+   "aliases": [
+    "quantum"
+   ],
+   "questions": {
+    "mckelvey-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Nanoscale Science & Engineering",
+   "aliases": [
+    "nano",
+    "nanoscale",
+    "nanotechnology",
+    "nanotech",
+    "nanoscience",
+    "nanoengineering",
+    "nanoscale engineering",
+    "nanoscale science"
+   ],
+   "questions": {
+    "mckelvey-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Systems Engineering for Social Good",
+   "aliases": [
+    "engineering for social good",
+    "social good",
+    "engineering systems for social good"
+   ],
+   "questions": {
+    "mckelvey-minors": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "name": "Business of Sports",
+   "aliases": [
+    "sports business",
+    "sports",
+    "sports management"
+   ],
+   "questions": {
+    "olin-minors": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Business Analytics",
+   "aliases": [
+    "analytics",
+    "business data analytics"
+   ],
+   "questions": {
+    "olin-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Business of Entertainment",
+   "aliases": [
+    "entertainment",
+    "entertainment business"
+   ],
+   "questions": {
+    "olin-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Strategy",
+   "aliases": [
+    "business strategy",
+    "strat"
+   ],
+   "questions": {
+    "olin-minors": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Business of the Arts",
+   "aliases": [
+    "arts",
+    "art business",
+    "arts business",
+    "arts management"
+   ],
+   "questions": {
+    "olin-minors": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Business of Social Impact",
+   "aliases": [
+    "social impact",
+    "social enterprise"
+   ],
+   "questions": {
+    "olin-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Managerial Economics",
+   "aliases": [
+    "economics",
+    "econ",
+    "managerial econ",
+    "mec"
+   ],
+   "questions": {
+    "olin-minors": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "name": "Chinese",
+   "aliases": [
+    "mandarin",
+    "mandarin chinese",
+    "modern chinese"
+   ],
+   "questions": {
+    "languages": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "German",
+   "aliases": [
+    "deutsch"
+   ],
+   "questions": {
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Japanese",
+   "aliases": [],
+   "questions": {
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Korean",
+   "aliases": [],
+   "questions": {
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Latin",
+   "aliases": [],
+   "questions": {
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "American Sign Language",
+   "aliases": [
+    "asl",
+    "sign language",
+    "sign"
+   ],
+   "questions": {
+    "languages": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Russian",
+   "aliases": [],
+   "questions": {
+    "languages": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Portuguese",
+   "aliases": [
+    "brazilian portuguese"
+   ],
+   "questions": {
+    "languages": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Greek",
+   "aliases": [
+    "ancient greek",
+    "classical greek"
+   ],
+   "questions": {
+    "languages": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Hindi",
+   "aliases": [],
+   "questions": {
+    "languages": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Swahili",
+   "aliases": [
+    "kiswahili"
+   ],
+   "questions": {
+    "languages": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Urdu",
+   "aliases": [],
+   "questions": {
+    "languages": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Sanskrit",
+   "aliases": [],
+   "questions": {
+    "languages": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Wolof",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Yiddish",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Irish",
+   "aliases": [
+    "gaelic",
+    "irish gaelic",
+    "modern irish"
+   ],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Swedish",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Coptic",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Aramaic",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Akkadian",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Old English",
+   "aliases": [
+    "anglo saxon"
+   ],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Old French",
+   "aliases": [],
+   "questions": {
+    "languages": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "name": "Architecture",
+   "aliases": [
+    "arch"
+   ],
+   "questions": {
+    "sam-fox-programs": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Art",
+   "aliases": [
+    "studio art",
+    "fine art",
+    "fine arts"
+   ],
+   "questions": {
+    "sam-fox-programs": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Fashion Design",
+   "aliases": [
+    "fashion"
+   ],
+   "questions": {
+    "sam-fox-programs": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Communication Design",
+   "aliases": [
+    "comm design",
+    "communication",
+    "graphic design",
+    "comdes",
+    "illustration"
+   ],
+   "questions": {
+    "sam-fox-programs": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Design",
+   "aliases": [],
+   "questions": {
+    "sam-fox-programs": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Painting",
+   "aliases": [],
+   "questions": {
+    "sam-fox-programs": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Photography",
+   "aliases": [
+    "photo"
+   ],
+   "questions": {
+    "sam-fox-programs": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Sculpture",
+   "aliases": [],
+   "questions": {
+    "sam-fox-programs": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Printmaking",
+   "aliases": [
+    "print making",
+    "prints"
+   ],
+   "questions": {
+    "sam-fox-programs": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Landscape Architecture",
+   "aliases": [
+    "landscape",
+    "landscape design",
+    "larch"
+   ],
+   "questions": {
+    "sam-fox-programs": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Urban Design",
+   "aliases": [
+    "urbanism",
+    "urban planning"
+   ],
+   "questions": {
+    "sam-fox-programs": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Time-Based + Media Art",
+   "aliases": [
+    "time based media",
+    "media art",
+    "time based media art",
+    "time based art",
+    "tbma",
+    "video art",
+    "new media"
+   ],
+   "questions": {
+    "sam-fox-programs": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Architectural History and Theory",
+   "aliases": [
+    "architecture history",
+    "architectural history",
+    "history of architecture",
+    "architectural theory"
+   ],
+   "questions": {
+    "sam-fox-programs": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Creative Practice for Social Change",
+   "aliases": [
+    "social change",
+    "creative practice"
+   ],
+   "questions": {
+    "sam-fox-programs": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/"
+   ]
+  },
+  {
+   "name": "Data Science Playground",
+   "aliases": [
+    "data playground",
+    "1007",
+    "CSE 1007",
+    "CS 1007",
+    "107",
+    "CSE 107",
+    "CS 107"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Seminar: Computer Science I",
+   "aliases": [
+    "cs1 seminar",
+    "computer science 1 seminar",
+    "1391",
+    "CSE 1391",
+    "CS 1391",
+    "131R",
+    "CSE 131R",
+    "CS 131R"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Seminar: Computer Science II",
+   "aliases": [
+    "cs2 seminar",
+    "computer science 2 seminar",
+    "1392",
+    "CSE 1392",
+    "CS 1392",
+    "132R",
+    "CSE 132R",
+    "CS 132R"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Computer Science Department Seminar",
+   "aliases": [
+    "department seminar",
+    "cs department seminar",
+    "1997",
+    "CSE 1997",
+    "CS 1997",
+    "100A",
+    "CSE 100A",
+    "CS 100A",
+    "100",
+    "CSE 100",
+    "CS 100"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Engineering and Scientific Computing",
+   "aliases": [
+    "scientific computing",
+    "matlab",
+    "2000",
+    "CSE 2000",
+    "CS 2000"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Web Development",
+   "aliases": [
+    "web dev",
+    "webdev",
+    "2004",
+    "CSE 2004",
+    "CS 2004",
+    "204A",
+    "CSE 204A",
+    "CS 204A",
+    "204",
+    "CSE 204",
+    "CS 204"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Introduction to Data Science",
+   "aliases": [
+    "data science",
+    "intro to data science",
+    "2107",
+    "CSE 2107",
+    "CS 2107",
+    "217A",
+    "CSE 217A",
+    "CS 217A",
+    "217",
+    "CSE 217",
+    "CS 217"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Internet of Things",
+   "aliases": [
+    "iot",
+    "2201",
+    "CSE 2201",
+    "CS 2201",
+    "222S",
+    "CSE 222S",
+    "CS 222S",
+    "222",
+    "CSE 222",
+    "CS 222"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Introduction to Parallel and Concurrent Programming",
+   "aliases": [
+    "parallel programming",
+    "concurrent programming",
+    "parallel and concurrent",
+    "intro to parallel programming",
+    "2301",
+    "CSE 2301",
+    "CS 2301",
+    "231S",
+    "CSE 231S",
+    "CS 231S",
+    "231",
+    "CSE 231",
+    "CS 231"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Programming Skills Workshop",
+   "aliases": [
+    "programming skills",
+    "2302",
+    "CSE 2302",
+    "CS 2302",
+    "232",
+    "CSE 232",
+    "CS 232"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Programming Tools and Techniques",
+   "aliases": [
+    "programming tools",
+    "tools and techniques",
+    "2307",
+    "CSE 2307",
+    "CS 2307",
+    "237S",
+    "CSE 237S",
+    "CS 237S",
+    "237",
+    "CSE 237",
+    "CS 237"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Discrete Math Seminar",
+   "aliases": [
+    "discrete seminar",
+    "2402",
+    "CSE 2402",
+    "CS 2402"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Seminar: Data Structures and Algorithms",
+   "aliases": [
+    "data structures seminar",
+    "dsa seminar",
+    "2497",
+    "CSE 2497",
+    "CS 2497",
+    "247R",
+    "CSE 247R",
+    "CS 247R"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Introduction to Human-Centered Design",
+   "aliases": [
+    "human centered design",
+    "hcd",
+    "intro to human centered design",
+    "2506",
+    "CSE 2506",
+    "CS 2506",
+    "256A",
+    "CSE 256A",
+    "CS 256A",
+    "256",
+    "CSE 256",
+    "CS 256"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Introduction to Digital Logic and Computer Design",
+   "aliases": [
+    "digital logic",
+    "computer design",
+    "intro to digital logic",
+    "logic design",
+    "2600",
+    "CSE 2600",
+    "CS 2600",
+    "260M",
+    "CSE 260M",
+    "CS 260M",
+    "260",
+    "CSE 260",
+    "CS 260"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Responsible Data Science",
+   "aliases": [
+    "responsible ai",
+    "3050",
+    "CSE 3050",
+    "CS 3050"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Programming Usable Interfaces",
+   "aliases": [
+    "usable interfaces",
+    "ui programming",
+    "programming interfaces",
+    "user interfaces",
+    "3058",
+    "CSE 3058",
+    "CS 3058"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Introduction to Intelligent Agents Using Science Fiction",
+   "aliases": [
+    "science fiction",
+    "sci fi",
+    "scifi",
+    "intelligent agents",
+    "ai and science fiction",
+    "ai and sci fi",
+    "intelligent agents using science fiction",
+    "3101",
+    "CSE 3101",
+    "CS 3101",
+    "311A",
+    "CSE 311A",
+    "CS 311A",
+    "311",
+    "CSE 311",
+    "CS 311"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Artificial Intelligence Lab",
+   "aliases": [
+    "ai lab",
+    "3103",
+    "CSE 3103",
+    "CS 3103"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Data Manipulation and Management",
+   "aliases": [
+    "data manipulation",
+    "data management",
+    "3104",
+    "CSE 3104",
+    "CS 3104",
+    "314A",
+    "CSE 314A",
+    "CS 314A",
+    "314",
+    "CSE 314",
+    "CS 314"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Social Network Analysis",
+   "aliases": [
+    "social networks",
+    "network analysis",
+    "3106",
+    "CSE 3106",
+    "CS 3106",
+    "316A",
+    "CSE 316A",
+    "CS 316A",
+    "316",
+    "CSE 316",
+    "CS 316"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Spatial AI Applications",
+   "aliases": [
+    "spatial ai",
+    "3201",
+    "CSE 3201",
+    "CS 3201"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Parallel and Sequential Algorithms",
+   "aliases": [
+    "parallel algorithms",
+    "sequential algorithms",
+    "3401",
+    "CSE 3401",
+    "CS 3401",
+    "341T",
+    "CSE 341T",
+    "CS 341T",
+    "341",
+    "CSE 341",
+    "CS 341"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Analysis of Algorithms Recitation",
+   "aliases": [
+    "algorithms recitation",
+    "algos recitation",
+    "3487",
+    "CSE 3487",
+    "CS 3487",
+    "347R",
+    "CSE 347R",
+    "CS 347R"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Computer Architecture",
+   "aliases": [
+    "comp arch",
+    "architecture",
+    "3602",
+    "CSE 3602",
+    "CS 3602",
+    "362M",
+    "CSE 362M",
+    "CS 362M",
+    "362",
+    "CSE 362",
+    "CS 362"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "Elements of Computing Systems",
+   "aliases": [
+    "elements of computing",
+    "computing systems",
+    "tetris class",
+    "3605",
+    "CSE 3605",
+    "CS 3605",
+    "365S",
+    "CSE 365S",
+    "CS 365S",
+    "365",
+    "CSE 365",
+    "CS 365"
+   ],
+   "questions": {
+    "cse-courses-under-4000": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "name": "United Kingdom",
+   "aliases": [
+    "uk",
+    "england",
+    "britain",
+    "great britain",
+    "scotland",
+    "london",
+    "edinburgh"
+   ],
+   "questions": {
+    "semester-abroad-countries": "freshman"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Spain",
+   "aliases": [
+    "madrid",
+    "barcelona",
+    "granada"
+   ],
+   "questions": {
+    "semester-abroad-countries": "freshman"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Italy",
+   "aliases": [
+    "florence",
+    "rome",
+    "bologna",
+    "milan"
+   ],
+   "questions": {
+    "semester-abroad-countries": "freshman"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "France",
+   "aliases": [
+    "paris",
+    "nice"
+   ],
+   "questions": {
+    "semester-abroad-countries": "freshman"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Australia",
+   "aliases": [
+    "sydney"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Germany",
+   "aliases": [
+    "tubingen"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Japan",
+   "aliases": [
+    "tokyo",
+    "nagoya"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Denmark",
+   "aliases": [
+    "copenhagen"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Ireland",
+   "aliases": [
+    "dublin"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "South Korea",
+   "aliases": [
+    "korea",
+    "seoul"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "China",
+   "aliases": [
+    "beijing",
+    "shanghai"
+   ],
+   "questions": {
+    "semester-abroad-countries": "sophomore"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Israel",
+   "aliases": [
+    "jerusalem",
+    "haifa"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Greece",
+   "aliases": [
+    "athens",
+    "thessaloniki"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Hong Kong",
+   "aliases": [
+    "hk"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Sweden",
+   "aliases": [
+    "stockholm"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "aliases": [
+    "holland",
+    "amsterdam",
+    "utrecht",
+    "maastricht"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Singapore",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Czech Republic",
+   "aliases": [
+    "czechia",
+    "prague"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "South Africa",
+   "aliases": [
+    "cape town",
+    "durban"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "New Zealand",
+   "aliases": [
+    "nz",
+    "auckland"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Chile",
+   "aliases": [
+    "santiago"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "aliases": [
+    "geneva",
+    "zurich",
+    "bern"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Mexico",
+   "aliases": [
+    "oaxaca"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Argentina",
+   "aliases": [
+    "buenos aires"
+   ],
+   "questions": {
+    "semester-abroad-countries": "junior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Austria",
+   "aliases": [
+    "vienna"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Hungary",
+   "aliases": [
+    "budapest"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Brazil",
+   "aliases": [
+    "sao paulo"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Portugal",
+   "aliases": [
+    "lisbon"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "India",
+   "aliases": [
+    "new delhi"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Taiwan",
+   "aliases": [
+    "taipei"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Thailand",
+   "aliases": [
+    "bangkok"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Belgium",
+   "aliases": [
+    "brussels"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Ecuador",
+   "aliases": [
+    "quito"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Peru",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Kenya",
+   "aliases": [
+    "nairobi"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Vietnam",
+   "aliases": [
+    "ho chi minh city",
+    "saigon"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Jordan",
+   "aliases": [
+    "amman"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Colombia",
+   "aliases": [
+    "cali"
+   ],
+   "questions": {
+    "semester-abroad-countries": "senior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Madagascar",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "bearillion"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Tanzania",
+   "aliases": [
+    "zanzibar",
+    "arusha"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Nepal",
+   "aliases": [
+    "kathmandu"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Panama",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Indonesia",
+   "aliases": [
+    "bali"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Cambodia",
+   "aliases": [
+    "siem reap"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Cameroon",
+   "aliases": [
+    "yaounde"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Malaysia",
+   "aliases": [
+    "kuala lumpur"
+   ],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Samoa",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Tunisia",
+   "aliases": [],
+   "questions": {
+    "semester-abroad-countries": "supersenior"
+   },
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "name": "Surgery",
+   "aliases": [
+    "general surgery",
+    "urology",
+    "urologic surgery"
+   ],
+   "questions": {
+    "med-departments": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Neurology",
+   "aliases": [
+    "neuro"
+   ],
+   "questions": {
+    "med-departments": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Pediatrics",
+   "aliases": [
+    "peds"
+   ],
+   "questions": {
+    "med-departments": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Psychiatry",
+   "aliases": [
+    "psych"
+   ],
+   "questions": {
+    "med-departments": "freshman"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Radiology",
+   "aliases": [
+    "imaging"
+   ],
+   "questions": {
+    "med-departments": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Neuroscience",
+   "aliases": [],
+   "questions": {
+    "med-departments": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Emergency Medicine",
+   "aliases": [
+    "emergency",
+    "em",
+    "er"
+   ],
+   "questions": {
+    "med-departments": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Genetics",
+   "aliases": [],
+   "questions": {
+    "med-departments": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Obstetrics and Gynecology",
+   "aliases": [
+    "obgyn",
+    "ob gyn",
+    "obstetrics",
+    "gynecology"
+   ],
+   "questions": {
+    "med-departments": "sophomore"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Internal Medicine",
+   "aliases": [
+    "medicine",
+    "im",
+    "cardiology",
+    "dermatology",
+    "gastroenterology",
+    "hematology",
+    "endocrinology",
+    "infectious diseases"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Anesthesiology",
+   "aliases": [
+    "anesthesia"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Orthopaedic Surgery",
+   "aliases": [
+    "ortho",
+    "orthopedics",
+    "orthopedic surgery",
+    "orthopaedics"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Neurosurgery",
+   "aliases": [
+    "neurological surgery",
+    "brain surgery"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Radiation Oncology",
+   "aliases": [
+    "oncology",
+    "rad onc"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Pathology and Immunology",
+   "aliases": [
+    "pathology",
+    "immunology",
+    "path"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Ophthalmology and Visual Sciences",
+   "aliases": [
+    "ophthalmology",
+    "optho",
+    "ophtho",
+    "visual sciences"
+   ],
+   "questions": {
+    "med-departments": "junior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Biochemistry and Molecular Biophysics",
+   "aliases": [
+    "biochemistry",
+    "biochem",
+    "biophysics",
+    "molecular biophysics"
+   ],
+   "questions": {
+    "med-departments": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Cell Biology and Physiology",
+   "aliases": [
+    "cell biology",
+    "cell bio",
+    "physiology"
+   ],
+   "questions": {
+    "med-departments": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Molecular Microbiology",
+   "aliases": [
+    "microbiology",
+    "microbio"
+   ],
+   "questions": {
+    "med-departments": "senior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Otolaryngology",
+   "aliases": [
+    "ent",
+    "ear nose and throat",
+    "otolaryngology head and neck surgery",
+    "oto"
+   ],
+   "questions": {
+    "med-departments": "bearillion"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Developmental Biology",
+   "aliases": [
+    "dev bio"
+   ],
+   "questions": {
+    "med-departments": "supersenior"
+   },
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "name": "Rhodes Scholarship",
+   "aliases": [
+    "rhodes"
+   ],
+   "questions": {
+    "fellowships": "freshman"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Fulbright U.S. Student Program",
+   "aliases": [
+    "fulbright",
+    "fulbright scholarship"
+   ],
+   "questions": {
+    "fellowships": "freshman"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Marshall Scholarship",
+   "aliases": [
+    "marshall"
+   ],
+   "questions": {
+    "fellowships": "sophomore"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Goldwater Scholarship",
+   "aliases": [
+    "goldwater"
+   ],
+   "questions": {
+    "fellowships": "sophomore"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Truman Scholarship",
+   "aliases": [
+    "truman"
+   ],
+   "questions": {
+    "fellowships": "sophomore"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Gates Cambridge Scholarship",
+   "aliases": [
+    "gates",
+    "gates cambridge"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Churchill Scholarship",
+   "aliases": [
+    "churchill"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Critical Language Scholarship",
+   "aliases": [
+    "cls",
+    "critical language"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Gilman Scholarship",
+   "aliases": [
+    "gilman"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "NSF Graduate Research Fellowship",
+   "aliases": [
+    "nsf",
+    "nsf grfp",
+    "grfp",
+    "national science foundation",
+    "nsf graduate",
+    "US National Science Foundation Graduate Research Fellowship Program"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Schwarzman Scholarship",
+   "aliases": [
+    "schwarzman",
+    "schwarzman scholars"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Knight-Hennessy Scholars",
+   "aliases": [
+    "knight hennessy",
+    "knight hennessy scholars program"
+   ],
+   "questions": {
+    "fellowships": "junior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "NSF Research Experiences for Undergraduates",
+   "aliases": [
+    "reu",
+    "nsf reu",
+    "reus",
+    "US National Science Foundation Research Experiences for Undergraduate Students"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Boren Awards",
+   "aliases": [
+    "boren",
+    "boren scholarship",
+    "boren fellowship",
+    "boren undergraduate scholarship",
+    "boren graduate fellowship"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "DAAD",
+   "aliases": [
+    "daad scholarship",
+    "daad undergraduate scholarship",
+    "daad graduate study scholarship",
+    "daad research grants"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Udall Scholarship",
+   "aliases": [
+    "udall"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Luce Scholars Program",
+   "aliases": [
+    "luce",
+    "luce scholarship"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Paul & Daisy Soros Fellowship",
+   "aliases": [
+    "soros",
+    "paul and daisy soros"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Hertz Fellowship",
+   "aliases": [
+    "hertz"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Obama Voyager Scholarship",
+   "aliases": [
+    "obama",
+    "voyager",
+    "obama scholarship"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Yenching Academy Scholarship",
+   "aliases": [
+    "yenching",
+    "yenching academy"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Beinecke Scholarship",
+   "aliases": [
+    "beinecke",
+    "beinecke brothers",
+    "beinecke brothers memorial scholarship"
+   ],
+   "questions": {
+    "fellowships": "senior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Astronaut Scholarship",
+   "aliases": [
+    "astronaut"
+   ],
+   "questions": {
+    "fellowships": "bearillion"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Princeton in Asia",
+   "aliases": [
+    "pia"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Princeton in Africa",
+   "aliases": [],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Princeton in Latin America",
+   "aliases": [],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "CORO Fellowship",
+   "aliases": [
+    "coro"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Emerson National Hunger Fellowship",
+   "aliases": [
+    "emerson",
+    "hunger fellowship",
+    "national hunger fellowship"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "FAO Schwarz Fellowship",
+   "aliases": [
+    "fao schwarz"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Goldwater Summer Research Internship Program",
+   "aliases": [
+    "goldwater internship",
+    "goldwater summer"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Harris Social Impact Fellowship",
+   "aliases": [
+    "harris",
+    "harris fellowship"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Humanity in Action Fellowship",
+   "aliases": [
+    "humanity in action"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "James C. Gaither Junior Fellows Program",
+   "aliases": [
+    "gaither",
+    "gaither junior fellows"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Lafayette Fellowship",
+   "aliases": [
+    "lafayette"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Mentora Scholars Program",
+   "aliases": [
+    "mentora"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "McCall MacBain Scholarship",
+   "aliases": [
+    "mccall macbain",
+    "macbain",
+    "mcgill"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Michel David-Weill Scholarship",
+   "aliases": [
+    "david weill",
+    "michel david weill"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "NYC Urban Fellows",
+   "aliases": [
+    "urban fellows",
+    "new york city urban fellows"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Samvid Scholars Program",
+   "aliases": [
+    "samvid"
+   ],
+   "questions": {
+    "fellowships": "supersenior"
+   },
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "name": "Danforth Scholars Program",
+   "aliases": [
+    "danforth",
+    "danforth scholarship"
+   ],
+   "questions": {
+    "first-year-scholarships": "freshman"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "John B. Ervin Scholars Program",
+   "aliases": [
+    "ervin",
+    "ervin scholarship",
+    "john b ervin"
+   ],
+   "questions": {
+    "first-year-scholarships": "freshman"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Annika Rodriguez Scholars Program",
+   "aliases": [
+    "rodriguez",
+    "annika rodriguez",
+    "rodriguez scholarship",
+    "arsp"
+   ],
+   "questions": {
+    "first-year-scholarships": "freshman"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Ampersand Scholarships",
+   "aliases": [
+    "ampersand",
+    "ampersand scholars"
+   ],
+   "questions": {
+    "first-year-scholarships": "junior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Alexander S. Langsdorf Fellowships",
+   "aliases": [
+    "langsdorf",
+    "langsdorf scholarship",
+    "langsdorf scholars"
+   ],
+   "questions": {
+    "first-year-scholarships": "junior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Kessler Scholars Program",
+   "aliases": [
+    "kessler",
+    "kessler scholarship"
+   ],
+   "questions": {
+    "first-year-scholarships": "junior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Enterprise Mobility Scholarships",
+   "aliases": [
+    "enterprise",
+    "enterprise scholars",
+    "enterprise holdings scholars",
+    "taylor",
+    "enterprise holdings",
+    "enterprise mobility scholars"
+   ],
+   "questions": {
+    "first-year-scholarships": "junior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Army and Air Force ROTC Scholarships",
+   "aliases": [
+    "rotc",
+    "army rotc",
+    "air force rotc",
+    "army",
+    "air force"
+   ],
+   "questions": {
+    "first-year-scholarships": "junior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "James W. Fitzgibbon Scholarship in Architecture",
+   "aliases": [
+    "fitzgibbon"
+   ],
+   "questions": {
+    "first-year-scholarships": "senior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Conway/Proetz Scholarship in Art",
+   "aliases": [
+    "conway",
+    "proetz",
+    "conway proetz"
+   ],
+   "questions": {
+    "first-year-scholarships": "senior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Howard Nemerov Writing Scholars Program",
+   "aliases": [
+    "nemerov",
+    "writing scholars",
+    "howard nemerov",
+    "nemerov scholarship",
+    "nemerov scholars"
+   ],
+   "questions": {
+    "first-year-scholarships": "bearillion"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Distinguished Scholars Program",
+   "aliases": [
+    "distinguished",
+    "distinguished scholarship",
+    "olin distinguished scholars"
+   ],
+   "questions": {
+    "first-year-scholarships": "senior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
+   ]
+  },
+  {
+   "name": "Dr. Thomas F. Frist, Jr. Scholarship",
+   "aliases": [
+    "frist",
+    "thomas frist",
+    "ensworth"
+   ],
+   "questions": {
+    "first-year-scholarships": "supersenior"
+   },
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/"
    ]
   }
  ]

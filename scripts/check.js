@@ -1,6 +1,7 @@
 /**
  * @fileoverview Validates the question bank and schedule before a deploy.
- * Fails on errors; prints warnings for questions due for a fresh check.
+ * Fails on errors; prints warnings for questions due for a fresh check and
+ * for the first upcoming day that repeats a question.
  */
 
 import {readFileSync} from 'node:fs';
@@ -41,6 +42,13 @@ for (const [date, list] of Object.entries(days)) {
   }
   for (const id of list) if (!ids.has(id)) errors.push(`${date}: unknown question ${id}`);
 }
+const seen = new Set();
+let firstRepeat = '';
+for (const date of Object.keys(days).sort()) {
+  if (!firstRepeat && date > today && days[date].some((id) => seen.has(id))) firstRepeat = date;
+  for (const id of days[date]) seen.add(id);
+}
+if (firstRepeat) warnings.push(`questions start repeating on ${firstRepeat}; add new ones before then`);
 if (!days[today]) warnings.push(`no schedule for today (${today}); run npm run schedule`);
 
 for (const w of warnings) console.warn(`warning: ${w}`);

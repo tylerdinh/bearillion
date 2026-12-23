@@ -40,6 +40,7 @@ for (const e of incoming.entries || []) {
   const existing = byName.get(normalize(e.name));
   if (existing) {
     Object.assign(existing.questions, e.questions);
+    existing.aliases ||= [];
     const have = new Set(existing.aliases.map(normalize));
     for (const a of e.aliases || []) if (!have.has(normalize(a))) existing.aliases.push(a);
     if (e.sources) existing.sources = [...new Set([...(existing.sources || []), ...e.sources])];

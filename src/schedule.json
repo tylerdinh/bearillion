@@ -1,4 +1,5 @@
 {
+ "pinnedThrough": "2026-12-30",
  "days": {
   "2026-12-18": [
    "alumni",
@@ -55,247 +56,274 @@
    "alumni"
   ],
   "2026-12-24": [
-   "outdoor",
-   "olinmajors",
-   "majors",
-   "halls",
-   "wild",
-   "acappella",
-   "communities"
+   "north-side-housing",
+   "mobot-gardens",
+   "languages",
+   "sza-sos-songs",
+   "hobby-clubs",
+   "mo-borders",
+   "psych-profs"
   ],
   "2026-12-25": [
-   "schools",
-   "neighborhoods",
-   "engmajors",
-   "traditions",
-   "cardinals",
-   "forestpark",
-   "loop"
+   "student-media",
+   "ted-drewes",
+   "mckelvey-minors",
+   "office-characters",
+   "campus-art",
+   "stlhighschools",
+   "econ-profs"
   ],
   "2026-12-26": [
-   "stlfood",
-   "stlteams",
-   "allsports",
-   "metrolink",
-   "nicknames",
-   "stlwalkoffame",
-   "acronymoffices"
+   "semester-abroad-countries",
+   "six-flags-rides",
+   "business-clubs",
+   "nelly-album-songs",
+   "fellowships",
+   "stlcolleges",
+   "bio-profs"
   ],
   "2026-12-27": [
-   "stlmuseums",
-   "greek",
-   "dining",
-   "uaa",
-   "ampersand",
-   "stlrappers",
-   "cse-profs"
+   "washu-debates",
+   "sam-fox-programs",
+   "imos-menu",
+   "service-groups",
+   "basketball-opponents",
+   "blues-2019",
+   "math-stats-profs"
   ],
   "2026-12-28": [
-   "cultural",
-   "alumni",
-   "commencement",
-   "performing",
-   "brands",
-   "chem-profs",
-   "buildings"
+   "as-minors",
+   "harold-ramis-movies",
+   "stl-nonstops",
+   "faith-groups",
+   "athletic-facilities",
+   "moparks",
+   "physics-profs"
   ],
   "2026-12-29": [
-   "sports",
-   "wild",
-   "outdoor",
-   "olinmajors",
-   "communities",
-   "acappella",
-   "halls"
+   "inside-the-duc",
+   "olin-minors",
+   "the-hill-spots",
+   "stem-clubs",
+   "first-year-scholarships",
+   "jon-hamm-roles",
+   "polisci-profs"
   ],
   "2026-12-30": [
-   "majors",
-   "engmajors",
-   "cardinals",
-   "forestpark",
-   "loop",
-   "neighborhoods",
-   "traditions"
+   "cse-courses-under-4000",
+   "zoo-mammals",
+   "health-groups",
+   "stl-city-parks",
+   "administrators",
+   "stl-highways",
+   "english-profs"
   ],
   "2026-12-31": [
-   "schools",
-   "stlwalkoffame",
-   "stlteams",
-   "allsports",
-   "nicknames",
-   "acronymoffices",
-   "stlfood"
+   "peter-sarsgaard-movies",
+   "med-departments",
+   "football-opponents",
+   "tennessee-williams-plays",
+   "coaches",
+   "halls",
+   "outdoor"
   ],
   "2027-01-01": [
-   "metrolink",
-   "ampersand",
-   "uaa",
-   "greek",
-   "cse-profs",
-   "dining",
-   "stlrappers"
-  ],
-  "2027-01-02": [
-   "stlmuseums",
-   "commencement",
-   "performing",
-   "buildings",
-   "brands",
-   "cultural",
-   "chem-profs"
-  ],
-  "2027-01-03": [
-   "alumni",
-   "acappella",
-   "halls",
-   "communities",
    "olinmajors",
-   "sports",
-   "outdoor"
-  ],
-  "2027-01-04": [
-   "wild",
    "majors",
+   "schools",
+   "communities",
    "engmajors",
-   "forestpark",
-   "cardinals",
    "neighborhoods",
-   "loop"
-  ],
-  "2027-01-05": [
-   "traditions",
-   "allsports",
-   "stlteams",
-   "acronymoffices",
-   "schools",
-   "stlwalkoffame",
-   "stlfood"
-  ],
-  "2027-01-06": [
-   "nicknames",
-   "dining",
-   "stlrappers",
-   "greek",
-   "uaa",
-   "ampersand",
-   "cse-profs"
-  ],
-  "2027-01-07": [
-   "metrolink",
-   "performing",
-   "buildings",
-   "cultural",
-   "chem-profs",
-   "commencement",
-   "stlmuseums"
-  ],
-  "2027-01-08": [
-   "brands",
-   "communities",
-   "outdoor",
-   "acappella",
-   "olinmajors",
-   "halls",
-   "alumni"
-  ],
-  "2027-01-09": [
-   "sports",
-   "loop",
-   "forestpark",
-   "majors",
-   "engmajors",
-   "wild",
-   "neighborhoods"
-  ],
-  "2027-01-10": [
-   "cardinals",
-   "traditions",
-   "schools",
-   "stlfood",
-   "stlteams",
-   "acronymoffices",
-   "stlwalkoffame"
-  ],
-  "2027-01-11": [
-   "allsports",
-   "stlrappers",
-   "nicknames",
-   "greek",
-   "ampersand",
-   "uaa",
-   "dining"
-  ],
-  "2027-01-12": [
-   "cse-profs",
-   "performing",
-   "stlmuseums",
-   "commencement",
-   "metrolink",
-   "buildings",
-   "cultural"
-  ],
-  "2027-01-13": [
-   "chem-profs",
-   "alumni",
-   "halls",
-   "communities",
-   "outdoor",
-   "olinmajors",
    "acappella"
   ],
-  "2027-01-14": [
-   "brands",
+  "2027-01-02": [
    "wild",
-   "sports",
-   "loop",
-   "neighborhoods",
-   "engmajors",
-   "forestpark"
-  ],
-  "2027-01-15": [
-   "majors",
    "stlfood",
-   "stlteams",
+   "forestpark",
    "cardinals",
-   "schools",
-   "acronymoffices",
-   "stlwalkoffame"
-  ],
-  "2027-01-16": [
    "traditions",
-   "allsports",
-   "nicknames",
-   "stlrappers",
-   "greek",
-   "uaa",
-   "ampersand"
+   "loop",
+   "stlteams"
   ],
-  "2027-01-17": [
+  "2027-01-03": [
    "dining",
-   "stlmuseums",
-   "cultural",
-   "buildings",
-   "commencement",
+   "allsports",
    "metrolink",
-   "cse-profs"
+   "stlwalkoffame",
+   "acronymoffices",
+   "stlmuseums",
+   "nicknames"
   ],
-  "2027-01-18": [
-   "performing",
-   "acappella",
-   "chem-profs",
+  "2027-01-04": [
+   "stlrappers",
+   "cse-profs",
+   "uaa",
+   "ampersand",
+   "cultural",
+   "greek",
+   "chem-profs"
+  ],
+  "2027-01-05": [
    "alumni",
-   "communities",
-   "halls",
+   "buildings",
+   "brands",
+   "performing",
+   "commencement",
+   "sports",
+   "north-side-housing"
+  ],
+  "2027-01-06": [
+   "psych-profs",
+   "hobby-clubs",
+   "languages",
+   "sza-sos-songs",
+   "mobot-gardens",
+   "mo-borders",
+   "office-characters"
+  ],
+  "2027-01-07": [
+   "stlhighschools",
+   "mckelvey-minors",
+   "campus-art",
+   "econ-profs",
+   "ted-drewes",
+   "student-media",
+   "six-flags-rides"
+  ],
+  "2027-01-08": [
+   "stlcolleges",
+   "fellowships",
+   "business-clubs",
+   "semester-abroad-countries",
+   "bio-profs",
+   "nelly-album-songs",
+   "basketball-opponents"
+  ],
+  "2027-01-09": [
+   "washu-debates",
+   "service-groups",
+   "imos-menu",
+   "sam-fox-programs",
+   "math-stats-profs",
+   "blues-2019",
+   "athletic-facilities"
+  ],
+  "2027-01-10": [
+   "stl-nonstops",
+   "physics-profs",
+   "moparks",
+   "as-minors",
+   "harold-ramis-movies",
+   "faith-groups",
+   "stem-clubs"
+  ],
+  "2027-01-11": [
+   "the-hill-spots",
+   "jon-hamm-roles",
+   "first-year-scholarships",
+   "inside-the-duc",
+   "olin-minors",
+   "polisci-profs",
+   "stl-highways"
+  ],
+  "2027-01-12": [
+   "health-groups",
+   "stl-city-parks",
+   "cse-courses-under-4000",
+   "administrators",
+   "english-profs",
+   "zoo-mammals",
    "outdoor"
   ],
-  "2027-01-19": [
-   "olinmajors",
-   "sports",
-   "neighborhoods",
-   "wild",
-   "forestpark",
-   "loop",
+  "2027-01-13": [
+   "halls",
+   "football-opponents",
+   "coaches",
+   "med-departments",
+   "tennessee-williams-plays",
+   "peter-sarsgaard-movies",
    "engmajors"
+  ],
+  "2027-01-14": [
+   "communities",
+   "neighborhoods",
+   "schools",
+   "acappella",
+   "olinmajors",
+   "majors",
+   "cardinals"
+  ],
+  "2027-01-15": [
+   "forestpark",
+   "stlfood",
+   "stlteams",
+   "loop",
+   "wild",
+   "traditions",
+   "metrolink"
+  ],
+  "2027-01-16": [
+   "allsports",
+   "stlwalkoffame",
+   "nicknames",
+   "stlmuseums",
+   "acronymoffices",
+   "dining",
+   "cse-profs"
+  ],
+  "2027-01-17": [
+   "cultural",
+   "greek",
+   "ampersand",
+   "stlrappers",
+   "uaa",
+   "chem-profs",
+   "brands"
+  ],
+  "2027-01-18": [
+   "north-side-housing",
+   "performing",
+   "commencement",
+   "alumni",
+   "buildings",
+   "sports",
+   "languages"
+  ],
+  "2027-01-19": [
+   "mo-borders",
+   "mobot-gardens",
+   "hobby-clubs",
+   "psych-profs",
+   "sza-sos-songs",
+   "office-characters",
+   "mckelvey-minors"
+  ],
+  "2027-01-20": [
+   "student-media",
+   "six-flags-rides",
+   "ted-drewes",
+   "econ-profs",
+   "campus-art",
+   "stlhighschools",
+   "semester-abroad-countries"
+  ],
+  "2027-01-21": [
+   "nelly-album-songs",
+   "fellowships",
+   "basketball-opponents",
+   "bio-profs",
+   "business-clubs",
+   "stlcolleges",
+   "math-stats-profs"
+  ],
+  "2027-01-22": [
+   "sam-fox-programs",
+   "athletic-facilities",
+   "blues-2019",
+   "imos-menu",
+   "washu-debates",
+   "service-groups",
+   "harold-ramis-movies"
   ]
  }
 }

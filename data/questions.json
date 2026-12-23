@@ -1093,6 +1093,467 @@
     "https://engineering.washu.edu/faculty/Aaron-Bobick.html",
     "https://engineering.washu.edu/faculty/Ian-Bogost.html"
    ]
+  },
+  {
+   "id": "as-minors",
+   "prompt": "Name a minor offered by WashU's College of Arts & Sciences.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/artsci/minors/"
+   ]
+  },
+  {
+   "id": "mckelvey-minors",
+   "prompt": "Name a minor offered by WashU's McKelvey School of Engineering.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/minors/"
+   ]
+  },
+  {
+   "id": "olin-minors",
+   "prompt": "Name a minor offered by WashU's Olin Business School.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/business/minors/"
+   ]
+  },
+  {
+   "id": "languages",
+   "prompt": "Name a language you can take a class in at WashU.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/course-search/"
+   ]
+  },
+  {
+   "id": "sam-fox-programs",
+   "prompt": "Name an undergraduate major, concentration or minor at WashU's Sam Fox School.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/majors/",
+    "https://bulletin.wustl.edu/undergrad/minors/"
+   ]
+  },
+  {
+   "id": "cse-courses-under-4000",
+   "prompt": "Name a 1000-, 2000- or 3000-level computer science (CSE) course at WashU.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/undergrad/engineering/computerscience/",
+    "https://bulletin.wustl.edu/prior/2024-25/undergrad/engineering/computerscience/"
+   ]
+  },
+  {
+   "id": "semester-abroad-countries",
+   "prompt": "Name a country or territory where WashU undergrads can study abroad for a semester.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://sa.washu.edu/_portal/program-search"
+   ]
+  },
+  {
+   "id": "med-departments",
+   "prompt": "Name an academic department at WashU's School of Medicine.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://bulletin.wustl.edu/medicine/departments/"
+   ]
+  },
+  {
+   "id": "fellowships",
+   "prompt": "Name a scholarship or fellowship listed by WashU's Fellowships Advising office.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://fellowshipsoffice.washu.edu/browse"
+   ]
+  },
+  {
+   "id": "first-year-scholarships",
+   "prompt": "Name a scholarship or scholars program WashU offers incoming first-years.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://admissions.washu.edu/cost-aid/scholarships/",
+    "https://admissions.washu.edu/cost-aid/scholarships/school-scholarships/",
+    "https://admissions.washu.edu/cost-aid/scholarships/signature-scholar-programs/"
+   ]
+  },
+  {
+   "id": "business-clubs",
+   "prompt": "Name a WashU business, finance or consulting club.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "stem-clubs",
+   "prompt": "Name a WashU engineering, computing or science student group.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "service-groups",
+   "prompt": "Name a WashU undergraduate volunteer or community service group.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "faith-groups",
+   "prompt": "Name a WashU religious or spiritual student group.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://orsel.washu.edu/affiliates/"
+   ]
+  },
+  {
+   "id": "student-media",
+   "prompt": "Name a WashU student publication, station or media group.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "hobby-clubs",
+   "prompt": "Name a WashU hobby, games or craft club that isn't a sport club.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations",
+    "https://sustainability.wustl.edu/student-organizations"
+   ]
+  },
+  {
+   "id": "health-groups",
+   "prompt": "Name a WashU undergraduate pre-health or health-focused student group.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://api.presence.io/wustl/v1/organizations"
+   ]
+  },
+  {
+   "id": "north-side-housing",
+   "prompt": "Name a WashU housing option that is not on the South 40.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://reslife.washu.edu/amenities-services/rates-plans-occupancy-calendar/room-rates/",
+    "https://reslife.washu.edu/living-at-washu/for-students/non-university-housing-options/"
+   ]
+  },
+  {
+   "id": "inside-the-duc",
+   "prompt": "Name a room, office or place to eat inside the DUC.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://eventmanagement.washu.edu/danforth-university-center/danforth-university-center-floorplan/",
+    "https://eventmanagement.washu.edu/explore-campus-spaces/",
+    "https://washudining.sodexomyway.com/en-us/locations"
+   ]
+  },
+  {
+   "id": "econ-profs",
+   "prompt": "Name a WashU economics professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://economics.washu.edu/people"
+   ]
+  },
+  {
+   "id": "psych-profs",
+   "prompt": "Name a WashU psychology professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://psych.washu.edu/people"
+   ]
+  },
+  {
+   "id": "bio-profs",
+   "prompt": "Name a WashU biology professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://biology.washu.edu/people"
+   ]
+  },
+  {
+   "id": "math-stats-profs",
+   "prompt": "Name a WashU math or statistics professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://math.washu.edu/people",
+    "https://sds.washu.edu/people"
+   ]
+  },
+  {
+   "id": "physics-profs",
+   "prompt": "Name a WashU physics professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://physics.washu.edu/people"
+   ]
+  },
+  {
+   "id": "polisci-profs",
+   "prompt": "Name a WashU political science professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://polisci.washu.edu/people"
+   ]
+  },
+  {
+   "id": "english-profs",
+   "prompt": "Name a WashU English professor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://english.washu.edu/people"
+   ]
+  },
+  {
+   "id": "administrators",
+   "prompt": "Name a senior WashU administrator, such as a school dean or vice chancellor.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://washu.edu/about-washu/university-leadership/university-council/",
+    "https://students.washu.edu/about/senior-leadership/"
+   ]
+  },
+  {
+   "id": "campus-art",
+   "prompt": "Name a statue, sculpture or public artwork on WashU's campus.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://storymaps.arcgis.com/stories/16f3c36e4ea947d1ac9d0aedbe6601fc",
+    "https://www.studlife.com/special-issues/freshman-press/2016/08/25/seeing-sculptures-an-introduction-to-campus-art",
+    "https://source.washu.edu/2019/09/check-out-10-must-see-east-end-highlights/"
+   ]
+  },
+  {
+   "id": "sza-sos-songs",
+   "prompt": "Name a song from SOS, the album by St. Louis-born SZA, or its deluxe edition, Lana.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/SOS_(SZA_album)",
+    "https://en.wikipedia.org/wiki/SOS_Deluxe:_Lana"
+   ]
+  },
+  {
+   "id": "nelly-album-songs",
+   "prompt": "Name a song from Nelly's album Country Grammar or Nellyville.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Country_Grammar",
+    "https://en.wikipedia.org/wiki/Nellyville"
+   ]
+  },
+  {
+   "id": "jon-hamm-roles",
+   "prompt": "Name a movie or TV show with Jon Hamm, who is from St. Louis.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Jon_Hamm_filmography"
+   ]
+  },
+  {
+   "id": "office-characters",
+   "prompt": "Name a character from The Office, which had three main cast members from St. Louis.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_The_Office_(American_TV_series)_characters"
+   ]
+  },
+  {
+   "id": "washu-debates",
+   "prompt": "Name a candidate or moderator from a presidential or vice-presidential debate held at WashU.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Washington_University_in_St._Louis",
+    "https://en.wikipedia.org/wiki/1992_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2000_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2004_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2008_United_States_presidential_debates",
+    "https://en.wikipedia.org/wiki/2016_United_States_presidential_debates"
+   ]
+  },
+  {
+   "id": "harold-ramis-movies",
+   "prompt": "Name a movie that WashU alum Harold Ramis wrote, directed, produced or acted in.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Harold_Ramis"
+   ]
+  },
+  {
+   "id": "peter-sarsgaard-movies",
+   "prompt": "Name a movie with Peter Sarsgaard, a WashU alum.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Peter_Sarsgaard"
+   ]
+  },
+  {
+   "id": "tennessee-williams-plays",
+   "prompt": "Name a play by Tennessee Williams, who attended WashU.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tennessee_Williams",
+    "https://en.wikipedia.org/wiki/List_of_one-act_plays_by_Tennessee_Williams"
+   ]
+  },
+  {
+   "id": "coaches",
+   "prompt": "Name a current WashU varsity or crew head coach.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://washubears.com/staff-directory"
+   ]
+  },
+  {
+   "id": "football-opponents",
+   "prompt": "Name a school WashU football played in the 2026 season.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://washubears.com/sports/football/schedule/2026"
+   ]
+  },
+  {
+   "id": "basketball-opponents",
+   "prompt": "Name a school on WashU's 2026-27 men's or women's basketball schedule.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://washubears.com/sports/mens-basketball/schedule/2026-27",
+    "https://washubears.com/sports/womens-basketball/schedule/2026-27"
+   ]
+  },
+  {
+   "id": "athletic-facilities",
+   "prompt": "Name a WashU athletics or recreation facility.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://washubears.com/sports/2022/8/11/facilities.aspx",
+    "https://washubears.com/sports/2022/6/6/facilities-athletic-complex.aspx"
+   ]
+  },
+  {
+   "id": "blues-2019",
+   "prompt": "Name a player on the St. Louis Blues' 2019 Stanley Cup team.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/2019_Stanley_Cup_Final"
+   ]
+  },
+  {
+   "id": "stlhighschools",
+   "prompt": "Name a high school in St. Louis City or St. Louis County.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_high_schools_in_Missouri"
+   ]
+  },
+  {
+   "id": "stlcolleges",
+   "prompt": "Name a Missouri college or university in the St. Louis area, open or closed since 2020.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/List_of_colleges_and_universities_in_Missouri"
+   ]
+  },
+  {
+   "id": "moparks",
+   "prompt": "Name a Missouri state park or state historic site.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
+   ]
+  },
+  {
+   "id": "six-flags-rides",
+   "prompt": "Name a ride at Six Flags St. Louis (now Mid America Adventure), past or present.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/",
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "id": "mobot-gardens",
+   "prompt": "Name a garden or building at the Missouri Botanical Garden.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories",
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens",
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "id": "stl-city-parks",
+   "prompt": "Name a park in the City of St. Louis.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm",
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
+   ]
+  },
+  {
+   "id": "stl-highways",
+   "prompt": "Name an interstate or numbered highway in the St. Louis area.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "id": "the-hill-spots",
+   "prompt": "Name a restaurant, bakery or shop on The Hill.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://www.hillstl.org/business-directory/",
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "id": "zoo-mammals",
+   "prompt": "Name a mammal at the Saint Louis Zoo.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://stlzoo.org/animals/mammals",
+    "https://files.stlzoo.org/production/documents/Maps/spring-summer2026.pdf"
+   ]
+  },
+  {
+   "id": "ted-drewes",
+   "prompt": "Name a flavor, topping or menu item at Ted Drewes.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "id": "stl-nonstops",
+   "prompt": "Name a city with nonstop flights from St. Louis Lambert airport.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "id": "mo-borders",
+   "prompt": "Name a state that borders Missouri.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "id": "imos-menu",
+   "prompt": "Name an Imo's Pizza topping or menu item.",
+   "checked": "2026-12-23",
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
   }
  ]
 }

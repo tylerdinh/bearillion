@@ -660,11 +660,18 @@
     "T-ravs",
     "T-rav",
     "toasted ravs",
-    "fried ravioli"
+    "fried ravioli",
+    "travs",
+    "ravioli",
+    "ravs"
    ],
    "questions": {
-    "stlfood": "freshman"
-   }
+    "stlfood": "freshman",
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
   },
   {
    "name": "Gooey butter cake",
@@ -674,14 +681,17 @@
     "gooey butter bar",
     "ooey gooey butter cake",
     "gooey butter cookies",
-    "gooey butter cookie"
+    "gooey butter cookie",
+    "butter cake"
    ],
    "questions": {
-    "stlfood": "freshman"
+    "stlfood": "freshman",
+    "imos-menu": "sophomore"
    },
    "sources": [
     "https://www.studlife.com/scene/2014/08/28/your-first-40-freak-outs-food-to-do-list",
-    "https://en.wikipedia.org/wiki/Gooey_butter_cake"
+    "https://en.wikipedia.org/wiki/Gooey_butter_cake",
+    "https://www.imospizza.com/menu/"
    ]
   },
   {
@@ -1286,10 +1296,16 @@
   },
   {
    "name": "Benton Park",
-   "aliases": [],
+   "aliases": [
+    "Benton"
+   ],
    "questions": {
-    "neighborhoods": "junior"
-   }
+    "neighborhoods": "junior",
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Shaw",
@@ -1340,10 +1356,16 @@
   },
   {
    "name": "Fox Park",
-   "aliases": [],
+   "aliases": [
+    "Fox"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "St. Louis Hills",
@@ -1455,10 +1477,16 @@
   },
   {
    "name": "Franz Park",
-   "aliases": [],
+   "aliases": [
+    "Franz"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Wydown Skinker",
@@ -1504,10 +1532,16 @@
   },
   {
    "name": "Lindenwood Park",
-   "aliases": [],
+   "aliases": [
+    "Lindenwood"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Marine Villa",
@@ -1525,10 +1559,16 @@
   },
   {
    "name": "Gravois Park",
-   "aliases": [],
+   "aliases": [
+    "Gravois"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Benton Park West",
@@ -1630,17 +1670,29 @@
   },
   {
    "name": "Hyde Park",
-   "aliases": [],
+   "aliases": [
+    "Hyde"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Fountain Park",
-   "aliases": [],
+   "aliases": [
+    "Fountain"
+   ],
    "questions": {
-    "neighborhoods": "supersenior"
-   }
+    "neighborhoods": "supersenior",
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
   },
   {
    "name": "Lewis Place",
@@ -4706,12 +4758,16 @@
   },
   {
    "name": "Tower Grove Park",
-   "aliases": [],
+   "aliases": [
+    "Tower Grove"
+   ],
    "questions": {
-    "stlspots": "sophomore"
+    "stlspots": "sophomore",
+    "stl-city-parks": "freshman"
    },
    "sources": [
-    "https://www.towergrovepark.org/"
+    "https://www.towergrovepark.org/",
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
    ]
   },
   {
@@ -4901,13 +4957,16 @@
   {
    "name": "Citygarden",
    "aliases": [
-    "City Garden"
+    "City Garden",
+    "Citygarden Sculpture Park"
    ],
    "questions": {
-    "stlspots": "senior"
+    "stlspots": "senior",
+    "stl-city-parks": "sophomore"
    },
    "sources": [
-    "https://citygardenstl.org/"
+    "https://citygardenstl.org/",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
    ]
   },
   {
@@ -5046,10 +5105,12 @@
     "Castlewood"
    ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "moparks": "freshman"
    },
    "sources": [
-    "https://mostateparks.com/park/castlewood-state-park"
+    "https://mostateparks.com/park/castlewood-state-park",
+    "https://mostateparks.com/basic-page/quick-list-parks-and-historic-sites"
    ]
   },
   {
@@ -5066,12 +5127,16 @@
   },
   {
    "name": "Kiener Plaza",
-   "aliases": [],
+   "aliases": [
+    "Kiener"
+   ],
    "questions": {
-    "stlspots": "supersenior"
+    "stlspots": "supersenior",
+    "stl-city-parks": "sophomore"
    },
    "sources": [
-    "https://www.nps.gov/jeff/index.htm"
+    "https://www.nps.gov/jeff/index.htm",
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
    ]
   },
   {
@@ -9210,6 +9275,8467 @@
    },
    "sources": [
     "https://en.wikipedia.org/wiki/List_of_museums_in_Missouri"
+   ]
+  },
+  {
+   "name": "Batman: The Ride",
+   "aliases": [
+    "Batman"
+   ],
+   "questions": {
+    "six-flags-rides": "freshman"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Mr. Freeze: Reverse Blast",
+   "aliases": [
+    "Mr. Freeze",
+    "Freeze",
+    "Mister Freeze"
+   ],
+   "questions": {
+    "six-flags-rides": "freshman"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "The Boss",
+   "aliases": [
+    "Boss"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Screamin' Eagle",
+   "aliases": [
+    "Screaming Eagle",
+    "Eagle"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "American Thunder",
+   "aliases": [
+    "Evel Knievel",
+    "Evil Knievel",
+    "Thunder"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Ninja",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Boomerang",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Pandemonium",
+   "aliases": [
+    "Tony Hawk's Big Spin",
+    "Tony Hawk",
+    "Big Spin"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "River King Mine Train",
+   "aliases": [
+    "Mine Train",
+    "River King",
+    "Runaway Mine Train",
+    "River King Run-Away Mine Train"
+   ],
+   "questions": {
+    "six-flags-rides": "bearillion"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "SkyScreamer",
+   "aliases": [
+    "Sky Screamer",
+    "Swings"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Log Flume",
+   "aliases": [
+    "Flume",
+    "Log Ride"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Thunder River",
+   "aliases": [
+    "River Rapids",
+    "Rapids"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "THE JOKER: Carnival of Chaos",
+   "aliases": [
+    "Joker",
+    "The Joker",
+    "Joker Carnival of Chaos",
+    "Carnival of Chaos"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "JUSTICE LEAGUE",
+   "aliases": [
+    "Justice League: Battle for Metropolis",
+    "Battle for Metropolis"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Colossus",
+   "aliases": [
+    "Ferris Wheel",
+    "Colossus Ferris Wheel"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Fireball",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Rookie Racer",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "SUPERGIRL Sky Flyer",
+   "aliases": [
+    "Supergirl",
+    "Sky Flyer"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "CATWOMAN Whip",
+   "aliases": [
+    "Catwoman",
+    "Catwoman's Whip"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "SHAZAM!",
+   "aliases": [
+    "Shazam",
+    "Scrambler"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "The Buccaneer",
+   "aliases": [
+    "Buccaneer",
+    "Joker Inc",
+    "Pirate Ship",
+    "Swinging Ship"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Grand Ole Carousel",
+   "aliases": [
+    "Carousel",
+    "Merry Go Round",
+    "Enchanted Carousel"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Spinsanity",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Tommy G. Robertson Railroad",
+   "aliases": [
+    "Railroad",
+    "Train",
+    "Steam Train"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Bugs Bunny Fort Fun",
+   "aliases": [
+    "Fort Fun",
+    "Bugs Bunny"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Bugs Bunny Ranger Pilots",
+   "aliases": [
+    "Ranger Pilots"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Daffy Duck Stars on Parade",
+   "aliases": [
+    "Daffy Duck",
+    "Stars on Parade"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Elmer Fudd Weather Balloons",
+   "aliases": [
+    "Elmer Fudd",
+    "Weather Balloons"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Foghorn Leghorn National Park Railway",
+   "aliases": [
+    "Foghorn Leghorn",
+    "Looney Tooter"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Marvin the Martian Camp Invasion",
+   "aliases": [
+    "Marvin the Martian",
+    "Camp Invasion"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Taz Twisters",
+   "aliases": [
+    "Taz",
+    "Tasmanian Devil",
+    "Teacups"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Tweety Twee House",
+   "aliases": [
+    "Tweety Tweet House",
+    "Tweety",
+    "Tweety Bird"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Yosemite Sam Tugboat Tailspin",
+   "aliases": [
+    "Yosemite Sam",
+    "Tugboat",
+    "Tugboat Tailspin"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Tornado",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Wahoo Racer",
+   "aliases": [
+    "Wahoo"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Typhoon Twister",
+   "aliases": [
+    "Typhoon"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Big Kahuna",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Hurricane Bay",
+   "aliases": [
+    "Wave Pool"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Gulley Washer Creek",
+   "aliases": [
+    "Gully Washer Creek",
+    "Lazy River"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Tube Slides",
+   "aliases": [
+    "Piranha",
+    "Stingray",
+    "Hammerhead",
+    "Man-O-War"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Adventure Cove",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://midamericaadventure.enchantedparks.com/rides-and-experiences/attractions/"
+   ]
+  },
+  {
+   "name": "Superman: Tower of Power",
+   "aliases": [
+    "Superman",
+    "Tower of Power",
+    "Drop Tower"
+   ],
+   "questions": {
+    "six-flags-rides": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Xcalibur",
+   "aliases": [
+    "Excalibur"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tidal Wave",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Scooby-Doo! Ghostblasters: The Mystery of the Scary Swamp",
+   "aliases": [
+    "Scooby Doo",
+    "Scooby Doo Ghostblasters",
+    "Ghostblasters",
+    "Scary Swamp"
+   ],
+   "questions": {
+    "six-flags-rides": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Highland Fling",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Dragon's Wing",
+   "aliases": [
+    "Skycoaster"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tsunami Soaker",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Moon Antique Cars",
+   "aliases": [
+    "Moon Cars",
+    "Antique Cars"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Speed O'Drome Go-Karts",
+   "aliases": [
+    "Go Karts",
+    "Speed O'Drome",
+    "Speedodrome"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Bonzai Pipeline",
+   "aliases": [
+    "Banzai Pipeline"
+   ],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Speed Slides",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Hook's Lagoon",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Turbo Bungy",
+   "aliases": [
+    "Bungee",
+    "Turbo Bungee"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Rush Street Flyer",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Powder Keg",
+   "aliases": [
+    "Hannibarrels"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Water Street Cab Company",
+   "aliases": [
+    "Bumper Cars",
+    "Dodge City"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Riverview Racer",
+   "aliases": [
+    "Aero Flyer"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Kiddie-Go-Round",
+   "aliases": [
+    "Last Roundup",
+    "Merry Melodies Go-Round"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Slingshot",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Daffy Duck Duccaneer",
+   "aliases": [
+    "Duccaneer"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Great Race Speedway",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Rockin' Roller",
+   "aliases": [
+    "Rock Candy Express",
+    "Acme Gravity Powered Roller Ride"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "4-D Theater",
+   "aliases": [
+    "Virtual Theater"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Marvin's Maze",
+   "aliases": [
+    "Crazy Maze"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Eagle's Bluff",
+   "aliases": [
+    "Rock Wall",
+    "Climbing Wall"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Cat Climb",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Bugs Bunny Burrow",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tweety's Flying Cages",
+   "aliases": [
+    "Flying Cages"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tom's Twister",
+   "aliases": [
+    "Rotor"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Castaway Kids Comic Book Adventure",
+   "aliases": [
+    "Castaway Kids",
+    "Castaway Kids Jungle Adventure"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Road Runner Rally",
+   "aliases": [
+    "Road Runner",
+    "Tasmanian Devil Taxi Company"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Porky Pig B-B-B Ball Park",
+   "aliases": [
+    "Porky Pig",
+    "Porky Pig Ball Park"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Speedy Gonzales Speedway",
+   "aliases": [
+    "Speedy Gonzales"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Foghorn Leghorn Funasium",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Mo-Mo The Monster",
+   "aliases": [
+    "Momo",
+    "Mo-Mo",
+    "The Monster"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Legends Of The Dark Castle",
+   "aliases": [
+    "Dark Castle"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Yosemite Sam Summit",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Elmer Fudd Constwuction Company",
+   "aliases": [
+    "Elmer Fudd Construction Company"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "The Condor",
+   "aliases": [
+    "Condor"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tunnel Del Tiempo",
+   "aliases": [
+    "Time Tunnel"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Jet Scream",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Ball Crawl",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Fort Funtier",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Happy Hotrods",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Rock 'N Reel",
+   "aliases": [
+    "Action Factory"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Haunted House",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Sky Chuter",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Tiltmore Hotel",
+   "aliases": [
+    "Angle Tangle",
+    "Funn Family Place"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Adventures on the Mississippi",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "The Sky-Way",
+   "aliases": [
+    "Skyway"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Super Sports Car Ride",
+   "aliases": [
+    "Sports Cars"
+   ],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Mule-Go-Round",
+   "aliases": [],
+   "questions": {
+    "six-flags-rides": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Six_Flags_St._Louis"
+   ]
+  },
+  {
+   "name": "Climatron",
+   "aliases": [
+    "The Dome",
+    "Geodesic Dome",
+    "Rainforest Dome",
+    "Greenhouse"
+   ],
+   "questions": {
+    "mobot-gardens": "freshman"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/conservatories"
+   ]
+  },
+  {
+   "name": "Linnean House",
+   "aliases": [
+    "Linnean",
+    "Linnaean House"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/conservatories"
+   ]
+  },
+  {
+   "name": "Shoenberg Arid House",
+   "aliases": [
+    "Arid House",
+    "Desert House",
+    "Cactus House",
+    "Shoenberg"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/conservatories"
+   ]
+  },
+  {
+   "name": "Japanese Garden",
+   "aliases": [
+    "Seiwa-en",
+    "Seiwaen",
+    "Japan Garden",
+    "Japanese"
+   ],
+   "questions": {
+    "mobot-gardens": "freshman"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/international-gardens"
+   ]
+  },
+  {
+   "name": "Chinese Garden",
+   "aliases": [
+    "Chinese",
+    "China Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "sophomore"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/international-gardens"
+   ]
+  },
+  {
+   "name": "English Woodland Garden",
+   "aliases": [
+    "English Garden",
+    "Woodland Garden",
+    "English Woodland"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/international-gardens"
+   ]
+  },
+  {
+   "name": "Ottoman Garden",
+   "aliases": [
+    "Ottoman",
+    "Turkish Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/international-gardens"
+   ]
+  },
+  {
+   "name": "Strassenfest German Garden",
+   "aliases": [
+    "German Garden",
+    "Strassenfest"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/international-gardens"
+   ]
+  },
+  {
+   "name": "Bavarian Garden",
+   "aliases": [
+    "Bavarian"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories"
+   ]
+  },
+  {
+   "name": "Doris I. Schnuck Children's Garden",
+   "aliases": [
+    "Children's Garden",
+    "Kids Garden",
+    "Schnuck Children's Garden",
+    "Schnucks Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "sophomore"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Gladney Rose Garden",
+   "aliases": [
+    "Rose Garden",
+    "Roses",
+    "Gladney"
+   ],
+   "questions": {
+    "mobot-gardens": "sophomore"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Lehmann Rose Garden",
+   "aliases": [
+    "Lehmann"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "George Washington Carver Garden",
+   "aliases": [
+    "Carver Garden",
+    "Carver",
+    "George Washington Carver"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Blanke Boxwood Garden",
+   "aliases": [
+    "Boxwood Garden",
+    "Boxwood"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Lopata Azalea/Rhododendron Garden",
+   "aliases": [
+    "Azalea Garden",
+    "Rhododendron Garden",
+    "Azaleas"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Samuels Bulb Garden",
+   "aliases": [
+    "Bulb Garden",
+    "Tulip Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Heckman Bulb Garden",
+   "aliases": [],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Goodman Iris Garden",
+   "aliases": [
+    "Iris Garden",
+    "Irises"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Jenkins Daylily Garden",
+   "aliases": [
+    "Daylily Garden",
+    "Lily Garden",
+    "Daylilies"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Shields Hosta Walk",
+   "aliases": [
+    "Hosta Garden",
+    "Hosta Walk",
+    "Hostas"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Milles Sculpture Garden",
+   "aliases": [
+    "Sculpture Garden",
+    "Reflecting Pools",
+    "Milles"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Zimmerman Sensory Garden",
+   "aliases": [
+    "Sensory Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Bakewell Court Garden",
+   "aliases": [
+    "Bakewell Court",
+    "Bakewell"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Cohen Court Garden",
+   "aliases": [
+    "Cohen Court"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Isabelle Baer Garden",
+   "aliases": [
+    "Baer Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Swift Family Garden",
+   "aliases": [
+    "Swift Garden",
+    "Swift Vista"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Dry Streambed Garden",
+   "aliases": [
+    "Dry Streambed",
+    "Dry Stream Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Heckman Rock Garden",
+   "aliases": [
+    "Rock Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Kassabaum Dwarf Conifer Garden",
+   "aliases": [
+    "Dwarf Conifer Garden",
+    "Conifer Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Holly Field",
+   "aliases": [
+    "Holly Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Knolls",
+   "aliases": [
+    "The Knolls"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Spink Pavilion",
+   "aliases": [
+    "Spink"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Shoenberg Temperate House",
+   "aliases": [
+    "Temperate House"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/formal-gardens"
+   ]
+  },
+  {
+   "name": "Tower Grove House",
+   "aliases": [
+    "Henry Shaw's House",
+    "Shaw House",
+    "Shaw's House"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Stephen and Peter Sachs Museum",
+   "aliases": [
+    "Sachs Museum",
+    "Museum",
+    "Sachs"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Kaeser Memorial Maze",
+   "aliases": [
+    "Maze",
+    "Hedge Maze",
+    "Kaeser Maze",
+    "Labyrinth"
+   ],
+   "questions": {
+    "mobot-gardens": "bearillion"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Kresko Family Victorian Garden",
+   "aliases": [
+    "Victorian Garden",
+    "Victorian District",
+    "Kresko Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "St. Louis Herb Society Herb Garden",
+   "aliases": [
+    "Herb Garden",
+    "Herbs"
+   ],
+   "questions": {
+    "mobot-gardens": "junior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Mausoleum",
+   "aliases": [
+    "Henry Shaw's Mausoleum",
+    "Shaw's Tomb",
+    "Mausoleum Garden",
+    "Henry Shaw's Grave"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Piper Observatory",
+   "aliases": [
+    "Observatory",
+    "Observation Tower"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Pincushion Garden",
+   "aliases": [
+    "Pincushion"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Henry Shaw's Townhouse",
+   "aliases": [
+    "Townhouse",
+    "Shaw's Townhouse"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Herring House",
+   "aliases": [
+    "Cleveland Avenue Gatehouse",
+    "Gatehouse"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Stumpery",
+   "aliases": [],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/victorian-district-sachs-museum-tower-grove-house/victorian-garden-attractions"
+   ]
+  },
+  {
+   "name": "Kemper Center for Home Gardening",
+   "aliases": [
+    "Kemper Center",
+    "Kemper",
+    "Home Gardening Center"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Maritz Apple Allée",
+   "aliases": [
+    "Apple Allee",
+    "Maritz Allee"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Cornelia Sunnen Backyard Garden",
+   "aliases": [
+    "Backyard Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Lang Family Bird Garden",
+   "aliases": [
+    "Bird Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Christopher Biraben Butterfly Meadow",
+   "aliases": [
+    "Butterfly Meadow",
+    "Butterfly Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Birch Mahaffey Carpenter Butterfly Pavilion",
+   "aliases": [
+    "Butterfly Pavilion"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Spoehrer Children's Garden",
+   "aliases": [
+    "Spoehrer"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "US Bank City Garden",
+   "aliases": [
+    "City Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Justin A. and Rose J. Naumann Experimental Garden",
+   "aliases": [
+    "Experimental Garden",
+    "Naumann Experimental Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Bank of America Family Vegetable Garden",
+   "aliases": [
+    "Vegetable Garden",
+    "Veggie Garden",
+    "Family Vegetable Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Enterprise Rent-A-Car Flower Border",
+   "aliases": [
+    "Flower Border",
+    "Flower Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Lois Whiteside Franklin Flower Trial Garden",
+   "aliases": [
+    "Flower Trial Garden",
+    "Trial Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "The Fragrance Garden",
+   "aliases": [
+    "Scent Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Marilyn and Sam Fox Fruit Garden",
+   "aliases": [
+    "Fruit Garden",
+    "Fox Fruit Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Joseph F. Ruwitch Garden for All",
+   "aliases": [
+    "Garden for All",
+    "Ruwitch Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Ameren UE Ground Cover Border",
+   "aliases": [
+    "Ground Cover Border",
+    "Ground Cover Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Member's Entry Court Garden",
+   "aliases": [
+    "Entry Court Garden",
+    "Entry Court"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Martha Love Symington Missouri Native Shade Garden",
+   "aliases": [
+    "Native Shade Garden",
+    "Missouri Native Shade Garden",
+    "Native Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Jordan Charitable Foundation Ornamental Shade Garden and Overlook",
+   "aliases": [
+    "Ornamental Shade Garden",
+    "Shade Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Lucy and Stanley Lopata Prairie Garden",
+   "aliases": [
+    "Prairie Garden",
+    "Prairie"
+   ],
+   "questions": {
+    "mobot-gardens": "senior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Suzanne Stagg Wright Rock Garden",
+   "aliases": [
+    "Wright Rock Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Jane and Whitney Harris Secret Garden",
+   "aliases": [
+    "Secret Garden",
+    "Harris Secret Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Coinco Summer Plant House",
+   "aliases": [
+    "Summer Plant House",
+    "Plant House"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Mildred Lane Kemper Terrace Garden",
+   "aliases": [
+    "Terrace Garden",
+    "Kemper Terrace Garden"
+   ],
+   "questions": {
+    "mobot-gardens": "supersenior"
+   },
+   "sources": [
+    "https://www.missouribotanicalgarden.org/gardens-gardening/our-garden/gardens-conservatories/demonstration-gardens"
+   ]
+  },
+  {
+   "name": "Aboussie Park",
+   "aliases": [
+    "Aboussie"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Alaska Park",
+   "aliases": [
+    "Alaska"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Aloe Plaza",
+   "aliases": [
+    "Aloe"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Aloe Plaza West",
+   "aliases": [],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Amberg Park",
+   "aliases": [
+    "Amberg"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Amherst Park",
+   "aliases": [
+    "Amherst"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Barrett Brothers Park",
+   "aliases": [
+    "Barrett Brothers"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Beckett Playground",
+   "aliases": [
+    "Beckett"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Bellerive Park",
+   "aliases": [
+    "Bellerive"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Berra Park",
+   "aliases": [
+    "Berra"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Buder Playground",
+   "aliases": [
+    "Buder"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Busche Park",
+   "aliases": [
+    "Busche"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Carnegie Park",
+   "aliases": [
+    "Carnegie"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Carondelet Lions Park",
+   "aliases": [
+    "Carondelet Lions"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Carondelet Park",
+   "aliases": [
+    "Carondelet"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Chambers Park",
+   "aliases": [
+    "Chambers"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Cherokee Park",
+   "aliases": [
+    "Cherokee"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Chouteau Park",
+   "aliases": [
+    "Chouteau"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Christy Park",
+   "aliases": [
+    "Christy"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Clifton Heights Park",
+   "aliases": [
+    "Clifton Park",
+    "Clifton Heights"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Columbus Square Park",
+   "aliases": [
+    "Columbus Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Compton Hill Reservoir Park",
+   "aliases": [
+    "Compton Hill",
+    "Compton Hill Park",
+    "Reservoir Park",
+    "Water Tower Park"
+   ],
+   "questions": {
+    "stl-city-parks": "bearillion"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "DeSoto Park",
+   "aliases": [
+    "DeSoto"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Dickman Park",
+   "aliases": [
+    "Dickman"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Eads Square Park",
+   "aliases": [
+    "Eads Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Eugene \"Tink\" Bradley Park",
+   "aliases": [
+    "Tink Bradley Park",
+    "Bradley Park",
+    "Tink Bradley",
+    "Eugene Bradley Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Fairground Park",
+   "aliases": [
+    "Fairground",
+    "Fairgrounds Park"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Fanetti Plaza",
+   "aliases": [
+    "Fanetti"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Father Filipiak Park",
+   "aliases": [
+    "Filipiak Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Forest Park",
+   "aliases": [],
+   "questions": {
+    "stl-city-parks": "freshman"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Fourteenth Street Mall",
+   "aliases": [],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Francis Park",
+   "aliases": [
+    "Francis"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Francis R Slay Park",
+   "aliases": [
+    "Slay Park",
+    "Francis Slay Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Frank Williamson Sr. Park (Parkland Park)",
+   "aliases": [
+    "Frank Williamson Park",
+    "Williamson Park",
+    "Parkland Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Fremont Park",
+   "aliases": [
+    "Fremont"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Gateway Mall Plaza",
+   "aliases": [
+    "Gateway Mall"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Greg Freeman Park",
+   "aliases": [
+    "Greg Freeman",
+    "Freeman Park"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Gregory J. Carter Park",
+   "aliases": [
+    "Gregory Carter Park",
+    "Carter Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Gwen Giles Park",
+   "aliases": [
+    "Gwen Giles",
+    "Giles Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Hamilton Heights Park",
+   "aliases": [
+    "Hamilton Heights"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Hickey Park",
+   "aliases": [
+    "Hickey"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Ivory Perry Park",
+   "aliases": [
+    "Ivory Perry",
+    "Perry Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Jackson Place Park",
+   "aliases": [
+    "Jackson Place"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Jet Banks Park",
+   "aliases": [
+    "Jet Banks",
+    "Banks Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Joe Leisure Park",
+   "aliases": [
+    "Joe Leisure"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Kaufmann Park",
+   "aliases": [
+    "Kaufmann"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Kingsbury Square Park",
+   "aliases": [
+    "Kingsbury Park",
+    "Kingsbury Square",
+    "Kingsbury"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Laclede Park",
+   "aliases": [
+    "Laclede"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Lafayette Park",
+   "aliases": [
+    "Lafayette",
+    "Lafayette Square Park"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Loretta Hall Park",
+   "aliases": [
+    "Loretta Hall"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Lucas Gardens Park",
+   "aliases": [
+    "Lucas Gardens",
+    "Lucas Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Lyon Park",
+   "aliases": [
+    "Lyon"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Marie Fowler Park",
+   "aliases": [
+    "Marie Fowler"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Marquette Park",
+   "aliases": [
+    "Marquette"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "McDonald Park",
+   "aliases": [
+    "McDonald"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Memorial Plaza",
+   "aliases": [
+    "Memorial"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Mestres Park",
+   "aliases": [
+    "Mestres"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Minnesota and Hill Park",
+   "aliases": [
+    "Minnesota and Hill"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Minnie Wood Memorial Square",
+   "aliases": [
+    "Minnie Wood Park",
+    "Minnie Wood"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Mount Pleasant Park",
+   "aliases": [
+    "Mount Pleasant"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Murphy Park",
+   "aliases": [
+    "Murphy"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Norman Seay Park",
+   "aliases": [
+    "Norman Seay"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "North Riverfront Park",
+   "aliases": [
+    "Riverfront Park",
+    "North Riverfront"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "O'Fallon Park",
+   "aliases": [
+    "O'Fallon"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Penrose Park",
+   "aliases": [
+    "Penrose"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Phillip Lucier Park",
+   "aliases": [
+    "Lucier Park",
+    "Lucier"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Poelker Park",
+   "aliases": [
+    "Poelker"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Pontiac Square Park",
+   "aliases": [
+    "Pontiac Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Ray Leisure Park",
+   "aliases": [
+    "Ray Leisure"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "River Des Peres Extension",
+   "aliases": [],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "River Des Peres Park",
+   "aliases": [
+    "River Des Peres"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Rumbold Park",
+   "aliases": [
+    "Rumbold"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Russell Park",
+   "aliases": [
+    "Russell"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Ruth Porter Mall",
+   "aliases": [
+    "Ruth Porter Park",
+    "Ruth Porter"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Samuel Kennedy Park",
+   "aliases": [
+    "Kennedy Park",
+    "Samuel Kennedy"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Serra Sculpture Park",
+   "aliases": [
+    "Serra",
+    "Richard Serra Park"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Sherman Park",
+   "aliases": [
+    "Sherman"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Sister Marie Charles Park",
+   "aliases": [
+    "Marie Charles Park",
+    "Sister Marie Charles"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Soulard Market Park",
+   "aliases": [
+    "Soulard Park",
+    "Soulard"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "St. Louis Place Park",
+   "aliases": [
+    "St. Louis Place"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "St. Louis Square Park",
+   "aliases": [
+    "St. Louis Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "St. Marcus Commemorative Park",
+   "aliases": [
+    "St. Marcus Park"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Strodtman Park",
+   "aliases": [
+    "Strodtman"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Sublette Park",
+   "aliases": [
+    "Sublette"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Tandy Park",
+   "aliases": [
+    "Tandy"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Taylor Park",
+   "aliases": [
+    "Taylor"
+   ],
+   "questions": {
+    "stl-city-parks": "senior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Terry Park",
+   "aliases": [
+    "Terry"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Tiffany Park",
+   "aliases": [
+    "Tiffany"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Tilles Park",
+   "aliases": [
+    "Tilles"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Turner Playground",
+   "aliases": [
+    "Turner"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Unity Park",
+   "aliases": [
+    "Unity"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Vivian Astra Park",
+   "aliases": [
+    "Vivian Astra"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "W. C. Handy Park",
+   "aliases": [
+    "Handy Park",
+    "WC Handy"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Walnut Park",
+   "aliases": [
+    "Walnut"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Washington Square Park",
+   "aliases": [
+    "Washington Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Willmore Park",
+   "aliases": [
+    "Willmore"
+   ],
+   "questions": {
+    "stl-city-parks": "junior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Windsor Park",
+   "aliases": [
+    "Windsor"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Yeatman Square Park",
+   "aliases": [
+    "Yeatman Square"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://www.stlouis-mo.gov/government/departments/parks/parks/browse-parks/index.cfm"
+   ]
+  },
+  {
+   "name": "Gateway Arch National Park",
+   "aliases": [
+    "Arch",
+    "Gateway Arch",
+    "Arch Grounds",
+    "Arch Park"
+   ],
+   "questions": {
+    "stl-city-parks": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Baer Plaza",
+   "aliases": [
+    "Baer"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Kiel Triangle Park",
+   "aliases": [
+    "Kiel Triangle"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Luther Ely Smith Park",
+   "aliases": [
+    "Luther Ely Smith Square",
+    "Luther Ely Smith"
+   ],
+   "questions": {
+    "stl-city-parks": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Parks_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 44",
+   "aliases": [
+    "I-44",
+    "Interstate Highway 44",
+    "44",
+    "Highway 44",
+    "Hwy 44",
+    "Route 44",
+    "Rt 44",
+    "Rte 44"
+   ],
+   "questions": {
+    "stl-highways": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 55",
+   "aliases": [
+    "I-55",
+    "Interstate Highway 55",
+    "55",
+    "Highway 55",
+    "Hwy 55",
+    "Route 55",
+    "Rt 55",
+    "Rte 55"
+   ],
+   "questions": {
+    "stl-highways": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 64",
+   "aliases": [
+    "I-64",
+    "Interstate Highway 64",
+    "64",
+    "Highway 64",
+    "Hwy 64",
+    "Route 64",
+    "Rt 64",
+    "Rte 64",
+    "64/40",
+    "40/64",
+    "Highway 64/40",
+    "I-64/US-40",
+    "I-64/40",
+    "Interstate 64/40",
+    "I-64/Highway 40"
+   ],
+   "questions": {
+    "stl-highways": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 70",
+   "aliases": [
+    "I-70",
+    "Interstate Highway 70",
+    "70",
+    "Highway 70",
+    "Hwy 70",
+    "Route 70",
+    "Rt 70",
+    "Rte 70"
+   ],
+   "questions": {
+    "stl-highways": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 170",
+   "aliases": [
+    "I-170",
+    "Interstate Highway 170",
+    "170",
+    "Highway 170",
+    "Hwy 170",
+    "Route 170",
+    "Rt 170",
+    "Rte 170",
+    "Inner Belt"
+   ],
+   "questions": {
+    "stl-highways": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 255",
+   "aliases": [
+    "I-255",
+    "Interstate Highway 255",
+    "255",
+    "Highway 255",
+    "Hwy 255",
+    "Route 255",
+    "Rt 255",
+    "Rte 255"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Interstate 270",
+   "aliases": [
+    "I-270",
+    "Interstate Highway 270",
+    "270",
+    "Highway 270",
+    "Hwy 270",
+    "Route 270",
+    "Rt 270",
+    "Rte 270"
+   ],
+   "questions": {
+    "stl-highways": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "U.S. Route 40",
+   "aliases": [
+    "US 40",
+    "US Highway 40",
+    "US Hwy 40",
+    "US Route 40",
+    "40",
+    "Highway 40",
+    "Hwy 40",
+    "Route 40",
+    "Rt 40",
+    "Rte 40"
+   ],
+   "questions": {
+    "stl-highways": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "U.S. Route 50",
+   "aliases": [
+    "US 50",
+    "US Highway 50",
+    "US Hwy 50",
+    "US Route 50",
+    "50",
+    "Highway 50",
+    "Hwy 50",
+    "Route 50",
+    "Rt 50",
+    "Rte 50"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "U.S. Route 61",
+   "aliases": [
+    "US 61",
+    "US Highway 61",
+    "US Hwy 61",
+    "US Route 61",
+    "61",
+    "Highway 61",
+    "Hwy 61",
+    "Route 61",
+    "Rt 61",
+    "Rte 61"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "U.S. Route 67",
+   "aliases": [
+    "US 67",
+    "US Highway 67",
+    "US Hwy 67",
+    "US Route 67",
+    "67",
+    "Highway 67",
+    "Hwy 67",
+    "Route 67",
+    "Rt 67",
+    "Rte 67",
+    "Lindbergh",
+    "Lindbergh Boulevard"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 8",
+   "aliases": [
+    "MO 8",
+    "Missouri 8",
+    "Missouri Highway 8",
+    "State Route 8",
+    "MO Route 8",
+    "8",
+    "Highway 8",
+    "Hwy 8",
+    "Route 8",
+    "Rt 8",
+    "Rte 8"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 19",
+   "aliases": [
+    "MO 19",
+    "Missouri 19",
+    "Missouri Highway 19",
+    "State Route 19",
+    "MO Route 19",
+    "19",
+    "Highway 19",
+    "Hwy 19",
+    "Route 19",
+    "Rt 19",
+    "Rte 19"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 21",
+   "aliases": [
+    "MO 21",
+    "Missouri 21",
+    "Missouri Highway 21",
+    "State Route 21",
+    "MO Route 21",
+    "21",
+    "Highway 21",
+    "Hwy 21",
+    "Route 21",
+    "Rt 21",
+    "Rte 21",
+    "Tesson Ferry",
+    "Tesson Ferry Road"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 30",
+   "aliases": [
+    "MO 30",
+    "Missouri 30",
+    "Missouri Highway 30",
+    "State Route 30",
+    "MO Route 30",
+    "30",
+    "Highway 30",
+    "Hwy 30",
+    "Route 30",
+    "Rt 30",
+    "Rte 30",
+    "Gravois",
+    "Gravois Road",
+    "Gravois Avenue"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 47",
+   "aliases": [
+    "MO 47",
+    "Missouri 47",
+    "Missouri Highway 47",
+    "State Route 47",
+    "MO Route 47",
+    "47",
+    "Highway 47",
+    "Hwy 47",
+    "Route 47",
+    "Rt 47",
+    "Rte 47"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 49",
+   "aliases": [
+    "MO 49",
+    "Missouri 49",
+    "Missouri Highway 49",
+    "State Route 49",
+    "MO Route 49",
+    "49",
+    "Highway 49",
+    "Hwy 49",
+    "Route 49",
+    "Rt 49",
+    "Rte 49"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 79",
+   "aliases": [
+    "MO 79",
+    "Missouri 79",
+    "Missouri Highway 79",
+    "State Route 79",
+    "MO Route 79",
+    "79",
+    "Highway 79",
+    "Hwy 79",
+    "Route 79",
+    "Rt 79",
+    "Rte 79"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 94",
+   "aliases": [
+    "MO 94",
+    "Missouri 94",
+    "Missouri Highway 94",
+    "State Route 94",
+    "MO Route 94",
+    "94",
+    "Highway 94",
+    "Hwy 94",
+    "Route 94",
+    "Rt 94",
+    "Rte 94"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 100",
+   "aliases": [
+    "MO 100",
+    "Missouri 100",
+    "Missouri Highway 100",
+    "State Route 100",
+    "MO Route 100",
+    "100",
+    "Highway 100",
+    "Hwy 100",
+    "Route 100",
+    "Rt 100",
+    "Rte 100",
+    "Manchester",
+    "Manchester Road"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 109",
+   "aliases": [
+    "MO 109",
+    "Missouri 109",
+    "Missouri Highway 109",
+    "State Route 109",
+    "MO Route 109",
+    "109",
+    "Highway 109",
+    "Hwy 109",
+    "Route 109",
+    "Rt 109",
+    "Rte 109"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 110",
+   "aliases": [
+    "MO 110",
+    "Missouri 110",
+    "Missouri Highway 110",
+    "State Route 110",
+    "MO Route 110",
+    "110",
+    "Highway 110",
+    "Hwy 110",
+    "Route 110",
+    "Rt 110",
+    "Rte 110"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 115",
+   "aliases": [
+    "MO 115",
+    "Missouri 115",
+    "Missouri Highway 115",
+    "State Route 115",
+    "MO Route 115",
+    "115",
+    "Highway 115",
+    "Hwy 115",
+    "Route 115",
+    "Rt 115",
+    "Rte 115",
+    "Natural Bridge",
+    "Natural Bridge Road"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 141",
+   "aliases": [
+    "MO 141",
+    "Missouri 141",
+    "Missouri Highway 141",
+    "State Route 141",
+    "MO Route 141",
+    "141",
+    "Highway 141",
+    "Hwy 141",
+    "Route 141",
+    "Rt 141",
+    "Rte 141",
+    "Woods Mill",
+    "Woods Mill Road"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 147",
+   "aliases": [
+    "MO 147",
+    "Missouri 147",
+    "Missouri Highway 147",
+    "State Route 147",
+    "MO Route 147",
+    "147",
+    "Highway 147",
+    "Hwy 147",
+    "Route 147",
+    "Rt 147",
+    "Rte 147"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 180",
+   "aliases": [
+    "MO 180",
+    "Missouri 180",
+    "Missouri Highway 180",
+    "State Route 180",
+    "MO Route 180",
+    "180",
+    "Highway 180",
+    "Hwy 180",
+    "Route 180",
+    "Rt 180",
+    "Rte 180",
+    "St. Charles Rock Road",
+    "Rock Road"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 185",
+   "aliases": [
+    "MO 185",
+    "Missouri 185",
+    "Missouri Highway 185",
+    "State Route 185",
+    "MO Route 185",
+    "185",
+    "Highway 185",
+    "Hwy 185",
+    "Route 185",
+    "Rt 185",
+    "Rte 185"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 231",
+   "aliases": [
+    "MO 231",
+    "Missouri 231",
+    "Missouri Highway 231",
+    "State Route 231",
+    "MO Route 231",
+    "231",
+    "Highway 231",
+    "Hwy 231",
+    "Route 231",
+    "Rt 231",
+    "Rte 231",
+    "Telegraph",
+    "Telegraph Road"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 340",
+   "aliases": [
+    "MO 340",
+    "Missouri 340",
+    "Missouri Highway 340",
+    "State Route 340",
+    "MO Route 340",
+    "340",
+    "Highway 340",
+    "Hwy 340",
+    "Route 340",
+    "Rt 340",
+    "Rte 340",
+    "Olive",
+    "Olive Boulevard",
+    "Clarkson Road"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 267",
+   "aliases": [
+    "MO 267",
+    "Missouri 267",
+    "Missouri Highway 267",
+    "State Route 267",
+    "MO Route 267",
+    "267",
+    "Highway 267",
+    "Hwy 267",
+    "Route 267",
+    "Rt 267",
+    "Rte 267",
+    "Lemay Ferry",
+    "Lemay Ferry Road"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 364",
+   "aliases": [
+    "MO 364",
+    "Missouri 364",
+    "Missouri Highway 364",
+    "State Route 364",
+    "MO Route 364",
+    "364",
+    "Highway 364",
+    "Hwy 364",
+    "Route 364",
+    "Rt 364",
+    "Rte 364",
+    "Page Extension",
+    "Page Freeway",
+    "Page Expressway"
+   ],
+   "questions": {
+    "stl-highways": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 366",
+   "aliases": [
+    "MO 366",
+    "Missouri 366",
+    "Missouri Highway 366",
+    "State Route 366",
+    "MO Route 366",
+    "366",
+    "Highway 366",
+    "Hwy 366",
+    "Route 366",
+    "Rt 366",
+    "Rte 366",
+    "Watson Road"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 367",
+   "aliases": [
+    "MO 367",
+    "Missouri 367",
+    "Missouri Highway 367",
+    "State Route 367",
+    "MO Route 367",
+    "367",
+    "Highway 367",
+    "Hwy 367",
+    "Route 367",
+    "Rt 367",
+    "Rte 367",
+    "Lewis and Clark Boulevard"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Missouri Route 370",
+   "aliases": [
+    "MO 370",
+    "Missouri 370",
+    "Missouri Highway 370",
+    "State Route 370",
+    "MO Route 370",
+    "370",
+    "Highway 370",
+    "Hwy 370",
+    "Route 370",
+    "Rt 370",
+    "Rte 370"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 3",
+   "aliases": [
+    "IL 3",
+    "Illinois 3",
+    "Illinois Highway 3",
+    "IL Route 3",
+    "3",
+    "Highway 3",
+    "Hwy 3",
+    "Route 3",
+    "Rt 3",
+    "Rte 3"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 4",
+   "aliases": [
+    "IL 4",
+    "Illinois 4",
+    "Illinois Highway 4",
+    "IL Route 4",
+    "4",
+    "Highway 4",
+    "Hwy 4",
+    "Route 4",
+    "Rt 4",
+    "Rte 4"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 13",
+   "aliases": [
+    "IL 13",
+    "Illinois 13",
+    "Illinois Highway 13",
+    "IL Route 13",
+    "13",
+    "Highway 13",
+    "Hwy 13",
+    "Route 13",
+    "Rt 13",
+    "Rte 13"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 15",
+   "aliases": [
+    "IL 15",
+    "Illinois 15",
+    "Illinois Highway 15",
+    "IL Route 15",
+    "15",
+    "Highway 15",
+    "Hwy 15",
+    "Route 15",
+    "Rt 15",
+    "Rte 15"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 16",
+   "aliases": [
+    "IL 16",
+    "Illinois 16",
+    "Illinois Highway 16",
+    "IL Route 16",
+    "16",
+    "Highway 16",
+    "Hwy 16",
+    "Route 16",
+    "Rt 16",
+    "Rte 16"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 96",
+   "aliases": [
+    "IL 96",
+    "Illinois 96",
+    "Illinois Highway 96",
+    "IL Route 96",
+    "96",
+    "Highway 96",
+    "Hwy 96",
+    "Route 96",
+    "Rt 96",
+    "Rte 96"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 100",
+   "aliases": [
+    "IL 100",
+    "Illinois 100",
+    "Illinois Highway 100",
+    "IL Route 100"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 108",
+   "aliases": [
+    "IL 108",
+    "Illinois 108",
+    "Illinois Highway 108",
+    "IL Route 108",
+    "108",
+    "Highway 108",
+    "Hwy 108",
+    "Route 108",
+    "Rt 108",
+    "Rte 108"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 109",
+   "aliases": [
+    "IL 109",
+    "Illinois 109",
+    "Illinois Highway 109",
+    "IL Route 109"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 111",
+   "aliases": [
+    "IL 111",
+    "Illinois 111",
+    "Illinois Highway 111",
+    "IL Route 111",
+    "111",
+    "Highway 111",
+    "Hwy 111",
+    "Route 111",
+    "Rt 111",
+    "Rte 111"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 127",
+   "aliases": [
+    "IL 127",
+    "Illinois 127",
+    "Illinois Highway 127",
+    "IL Route 127",
+    "127",
+    "Highway 127",
+    "Hwy 127",
+    "Route 127",
+    "Rt 127",
+    "Rte 127"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 138",
+   "aliases": [
+    "IL 138",
+    "Illinois 138",
+    "Illinois Highway 138",
+    "IL Route 138",
+    "138",
+    "Highway 138",
+    "Hwy 138",
+    "Route 138",
+    "Rt 138",
+    "Rte 138"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 140",
+   "aliases": [
+    "IL 140",
+    "Illinois 140",
+    "Illinois Highway 140",
+    "IL Route 140",
+    "140",
+    "Highway 140",
+    "Hwy 140",
+    "Route 140",
+    "Rt 140",
+    "Rte 140"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 143",
+   "aliases": [
+    "IL 143",
+    "Illinois 143",
+    "Illinois Highway 143",
+    "IL Route 143",
+    "143",
+    "Highway 143",
+    "Hwy 143",
+    "Route 143",
+    "Rt 143",
+    "Rte 143"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 156",
+   "aliases": [
+    "IL 156",
+    "Illinois 156",
+    "Illinois Highway 156",
+    "IL Route 156",
+    "156",
+    "Highway 156",
+    "Hwy 156",
+    "Route 156",
+    "Rt 156",
+    "Rte 156"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 157",
+   "aliases": [
+    "IL 157",
+    "Illinois 157",
+    "Illinois Highway 157",
+    "IL Route 157",
+    "157",
+    "Highway 157",
+    "Hwy 157",
+    "Route 157",
+    "Rt 157",
+    "Rte 157"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 158",
+   "aliases": [
+    "IL 158",
+    "Illinois 158",
+    "Illinois Highway 158",
+    "IL Route 158",
+    "158",
+    "Highway 158",
+    "Hwy 158",
+    "Route 158",
+    "Rt 158",
+    "Rte 158"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 159",
+   "aliases": [
+    "IL 159",
+    "Illinois 159",
+    "Illinois Highway 159",
+    "IL Route 159",
+    "159",
+    "Highway 159",
+    "Hwy 159",
+    "Route 159",
+    "Rt 159",
+    "Rte 159"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 160",
+   "aliases": [
+    "IL 160",
+    "Illinois 160",
+    "Illinois Highway 160",
+    "IL Route 160",
+    "160",
+    "Highway 160",
+    "Hwy 160",
+    "Route 160",
+    "Rt 160",
+    "Rte 160"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 161",
+   "aliases": [
+    "IL 161",
+    "Illinois 161",
+    "Illinois Highway 161",
+    "IL Route 161",
+    "161",
+    "Highway 161",
+    "Hwy 161",
+    "Route 161",
+    "Rt 161",
+    "Rte 161"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 162",
+   "aliases": [
+    "IL 162",
+    "Illinois 162",
+    "Illinois Highway 162",
+    "IL Route 162",
+    "162",
+    "Highway 162",
+    "Hwy 162",
+    "Route 162",
+    "Rt 162",
+    "Rte 162"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 163",
+   "aliases": [
+    "IL 163",
+    "Illinois 163",
+    "Illinois Highway 163",
+    "IL Route 163",
+    "163",
+    "Highway 163",
+    "Hwy 163",
+    "Route 163",
+    "Rt 163",
+    "Rte 163"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 177",
+   "aliases": [
+    "IL 177",
+    "Illinois 177",
+    "Illinois Highway 177",
+    "IL Route 177",
+    "177",
+    "Highway 177",
+    "Hwy 177",
+    "Route 177",
+    "Rt 177",
+    "Rte 177"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 203",
+   "aliases": [
+    "IL 203",
+    "Illinois 203",
+    "Illinois Highway 203",
+    "IL Route 203",
+    "203",
+    "Highway 203",
+    "Hwy 203",
+    "Route 203",
+    "Rt 203",
+    "Rte 203"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 255",
+   "aliases": [
+    "IL 255",
+    "Illinois 255",
+    "Illinois Highway 255",
+    "IL Route 255"
+   ],
+   "questions": {
+    "stl-highways": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "Illinois Route 267",
+   "aliases": [
+    "IL 267",
+    "Illinois 267",
+    "Illinois Highway 267",
+    "IL Route 267"
+   ],
+   "questions": {
+    "stl-highways": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Transportation_in_St._Louis"
+   ]
+  },
+  {
+   "name": "U.S. Route 66",
+   "aliases": [
+    "US 66",
+    "US Highway 66",
+    "US Hwy 66",
+    "US Route 66",
+    "66",
+    "Highway 66",
+    "Hwy 66",
+    "Route 66",
+    "Rt 66",
+    "Rte 66",
+    "Historic Route 66"
+   ],
+   "questions": {
+    "stl-highways": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/U.S._Route_66_in_Missouri"
+   ]
+  },
+  {
+   "name": "Charlie Gitto's",
+   "aliases": [
+    "Charlie Gitto's on the Hill",
+    "Gitto's",
+    "Charlie Gittos"
+   ],
+   "questions": {
+    "the-hill-spots": "freshman"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Mama's on the Hill",
+   "aliases": [
+    "Mama's",
+    "Mamas"
+   ],
+   "questions": {
+    "the-hill-spots": "freshman"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Rigazzi's Restaurant",
+   "aliases": [
+    "Rigazzi's",
+    "Rigazzis"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Favazza's Restaurant & Rose of The Hill Banquet Center",
+   "aliases": [
+    "Favazza's",
+    "Favazza's on the Hill",
+    "Favazza",
+    "Rose of the Hill"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Zia's on The Hill",
+   "aliases": [
+    "Zia's",
+    "Zias"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Cunetto House of Pasta",
+   "aliases": [
+    "Cunetto's",
+    "Cunetto",
+    "House of Pasta"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Pizzeria da Gloria",
+   "aliases": [
+    "Gloria",
+    "da Gloria",
+    "Pizza da Gloria"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Anthonino's Taverna",
+   "aliases": [
+    "Anthonino's",
+    "Anthoninos"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Adriana's",
+   "aliases": [
+    "Adriana's on the Hill",
+    "Adrianas"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Gian-Tony's Ristorante",
+   "aliases": [
+    "Gian-Tony's",
+    "Gian Tonys",
+    "Gian Tony"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Milo's Bocce Garden",
+   "aliases": [
+    "Milo's",
+    "Milo's Tavern"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Guido's Pizzeria & Tapas",
+   "aliases": [
+    "Guido's",
+    "Guidos Pizza",
+    "Guido's Pizzeria"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Lorenzo's Trattoria",
+   "aliases": [
+    "Lorenzo's",
+    "Lorenzos"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "DiGregorio's Italian Market",
+   "aliases": [
+    "DiGregorio's",
+    "DiGregorio's Market"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Gelato Di Riso",
+   "aliases": [
+    "Gelato",
+    "Di Riso"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Volpi Foods",
+   "aliases": [
+    "Volpi",
+    "Volpi's"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Vitale's Bakery",
+   "aliases": [
+    "Vitale's",
+    "Vitales"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Shaw's Coffee LTD",
+   "aliases": [
+    "Shaw's Coffee",
+    "Shaw Coffee",
+    "Shaw's"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Park Avenue Coffee Roasters",
+   "aliases": [
+    "Park Avenue Coffee",
+    "Park Ave Coffee",
+    "Park Avenue"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Carnivore",
+   "aliases": [
+    "Carnivore STL"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Chris' Pancake and Dining",
+   "aliases": [
+    "Chris' Pancakes",
+    "Chris Pancake House",
+    "Chris's",
+    "Chris"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Cafe Dolce",
+   "aliases": [
+    "Dolce"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Marconi Mercato",
+   "aliases": [
+    "Mercato"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Bartolino's Osteria",
+   "aliases": [
+    "Bartolino's",
+    "Bartolinos"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Joey B's on The Hill",
+   "aliases": [
+    "Joey B's",
+    "Joey Bs"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "2nd Shift Brewing",
+   "aliases": [
+    "Second Shift Brewing",
+    "2nd Shift",
+    "Second Shift"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Urzi's Italian Market",
+   "aliases": [
+    "Urzi's",
+    "Urzis Market"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "El Milagro Azteca",
+   "aliases": [
+    "Milagro Azteca",
+    "El Milagro"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Collina Eatery",
+   "aliases": [
+    "Collina"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Herbaria",
+   "aliases": [
+    "Herbaria Soap"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Charlie's Market & Deli",
+   "aliases": [
+    "Charlie's Market",
+    "Charlie's Deli"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Chocolate Chocolate Chocolate Company",
+   "aliases": [
+    "Chocolate Chocolate Chocolate",
+    "Chocolate Company"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "The Marketplace on the Hill",
+   "aliases": [
+    "Marketplace on the Hill",
+    "Marketplace"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Hill Cigar Co",
+   "aliases": [
+    "Hill Cigar Company",
+    "Cigar Shop"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Randall's Wines & Spirits",
+   "aliases": [
+    "Randall's",
+    "Randalls"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Rick's Ace Hardware",
+   "aliases": [
+    "Ace Hardware",
+    "Rick's Ace",
+    "Ace"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "GastroPit STL",
+   "aliases": [
+    "GastroPit",
+    "Gastro Pit"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Pete's Italian Baking Co.",
+   "aliases": [
+    "Pete's Italian Baking",
+    "Pete's"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Bertarelli Co.",
+   "aliases": [
+    "Bertarelli"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "City House Country Mouse",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Maven Apothecary",
+   "aliases": [
+    "Maven"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Mighty Kind",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "The Village Shop",
+   "aliases": [
+    "Village Shop"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "The Edit by MSquared",
+   "aliases": [
+    "The Edit"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Dose of Heaven",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Ciao Chow",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.hillstl.org/business-directory/"
+   ]
+  },
+  {
+   "name": "Missouri Baking Company",
+   "aliases": [
+    "Missouri Baking",
+    "Missouri Baking Co",
+    "Missouri Bakery"
+   ],
+   "questions": {
+    "the-hill-spots": "bearillion"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Gioia's Deli",
+   "aliases": [
+    "Gioia's",
+    "Gioias",
+    "Gioia"
+   ],
+   "questions": {
+    "the-hill-spots": "sophomore"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Amighetti's",
+   "aliases": [
+    "Amighetti's at the Top of the Hill",
+    "Amighettis",
+    "Amighetti"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Sado",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "John Viviano and Sons",
+   "aliases": [
+    "Viviano's",
+    "Vivianos",
+    "J. Viviano & Sons",
+    "Viviano & Sons"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Marconi Bakery",
+   "aliases": [],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Rock Star Tacos",
+   "aliases": [
+    "Rockstar Tacos"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Nicky Slices Pizza Club",
+   "aliases": [
+    "Nicky Slices"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Oliva on the Hill",
+   "aliases": [
+    "Oliva"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Jo Fassi Sausage and Sandwich Factory",
+   "aliases": [
+    "Joe Fassi",
+    "Fassi",
+    "Jo Fassi"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Southwest Market Cuisine",
+   "aliases": [
+    "Southwest Market"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Lou Boccardi's",
+   "aliases": [
+    "Lou Boccardi",
+    "Boccardi's"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "O'fashion Donuts",
+   "aliases": [
+    "Old Fashion Donuts"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Skif International",
+   "aliases": [
+    "Skif"
+   ],
+   "questions": {
+    "the-hill-spots": "supersenior"
+   },
+   "sources": [
+    "https://www.openstreetmap.org/#map=16/38.6160/-90.2730"
+   ]
+  },
+  {
+   "name": "Dominic's on the Hill",
+   "aliases": [
+    "Dominic's",
+    "Dominics"
+   ],
+   "questions": {
+    "the-hill-spots": "junior"
+   },
+   "sources": [
+    "https://sites.wustl.edu/diso2026-27/life-in-st-louis/food/"
+   ]
+  },
+  {
+   "name": "Big Club Bar",
+   "aliases": [
+    "Big Club"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.stlpr.org/economy-business/2026-10-01/st-louis-restaurants-opened-closed-september-2026"
+   ]
+  },
+  {
+   "name": "PiFi Pizza",
+   "aliases": [
+    "PiFi",
+    "Pi Fi"
+   ],
+   "questions": {
+    "the-hill-spots": "senior"
+   },
+   "sources": [
+    "https://www.stlpr.org/economy-business/2026-11-02/st-louis-restaurants-opened-closed-october-2026"
+   ]
+  },
+  {
+   "name": "Elephant",
+   "aliases": [
+    "Asian elephant"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Lion",
+   "aliases": [
+    "African lion"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Bear",
+   "aliases": [
+    "polar bear",
+    "grizzly bear",
+    "grizzly"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Giraffe",
+   "aliases": [
+    "reticulated giraffe"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Monkey",
+   "aliases": [
+    "spider monkey",
+    "Mexican spider monkey",
+    "black-handed spider monkey",
+    "colobus",
+    "colobus monkey",
+    "guereza colobus monkey",
+    "Allen's swamp monkey",
+    "swamp monkey"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Tiger",
+   "aliases": [
+    "Amur tiger",
+    "Siberian tiger"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Zebra",
+   "aliases": [
+    "Grevy's zebra"
+   ],
+   "questions": {
+    "zoo-mammals": "freshman"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Gorilla",
+   "aliases": [
+    "western lowland gorilla",
+    "lowland gorilla",
+    "ape",
+    "silverback"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Hippopotamus",
+   "aliases": [
+    "hippo"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Sea Lion",
+   "aliases": [
+    "California sea lion"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Chimpanzee",
+   "aliases": [
+    "chimp"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Cheetah",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Kangaroo",
+   "aliases": [
+    "red kangaroo",
+    "roo"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Rhinoceros",
+   "aliases": [
+    "rhino",
+    "black rhino",
+    "black rhinoceros"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Seal",
+   "aliases": [
+    "harbor seal"
+   ],
+   "questions": {
+    "zoo-mammals": "sophomore"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Red Panda",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Sloth",
+   "aliases": [
+    "two-toed sloth",
+    "Hoffmann's two-toed sloth"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Lemur",
+   "aliases": [
+    "ring-tailed lemur",
+    "ruffed lemur",
+    "black and white ruffed lemur",
+    "mongoose lemur"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Orangutan",
+   "aliases": [
+    "Sumatran orangutan",
+    "orang"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Camel",
+   "aliases": [
+    "Bactrian camel"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Leopard",
+   "aliases": [
+    "Amur leopard"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Hyena",
+   "aliases": [
+    "spotted hyena"
+   ],
+   "questions": {
+    "zoo-mammals": "junior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Capybara",
+   "aliases": [
+    "capy"
+   ],
+   "questions": {
+    "zoo-mammals": "bearillion"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Prairie Dog",
+   "aliases": [
+    "black-tailed prairie dog"
+   ],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Anteater",
+   "aliases": [
+    "giant anteater"
+   ],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Antelope",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/zones/red-rocks/antelope-habitats"
+   ]
+  },
+  {
+   "name": "Gazelle",
+   "aliases": [
+    "Addra gazelle",
+    "Speke's gazelle",
+    "Soemmerring's gazelle",
+    "dama gazelle"
+   ],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "African Painted Dog",
+   "aliases": [
+    "painted dog",
+    "wild dog",
+    "African wild dog",
+    "African dog"
+   ],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Jaguar",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://files.stlzoo.org/production/documents/Maps/spring-summer2026.pdf"
+   ]
+  },
+  {
+   "name": "Mongoose",
+   "aliases": [
+    "dwarf mongoose"
+   ],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Okapi",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "senior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Ocelot",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Kudu",
+   "aliases": [
+    "lesser kudu"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Gerenuk",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Takin",
+   "aliases": [
+    "Sichuan takin"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Peccary",
+   "aliases": [
+    "Chacoan peccary",
+    "javelina"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Red River Hog",
+   "aliases": [
+    "hog",
+    "wild hog"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/zones/rivers-edge/africa-savanna"
+   ]
+  },
+  {
+   "name": "Babirusa",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Banteng",
+   "aliases": [],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Goral",
+   "aliases": [
+    "Central Chinese goral",
+    "Chinese goral"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Urial",
+   "aliases": [
+    "Transcaspian urial",
+    "wild sheep",
+    "sheep"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Somali Wild Ass",
+   "aliases": [
+    "wild ass",
+    "donkey",
+    "wild donkey",
+    "African wild ass"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Langur",
+   "aliases": [
+    "Francois' langur",
+    "spectacled langur"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Sifaka",
+   "aliases": [
+    "Coquerel's sifaka"
+   ],
+   "questions": {
+    "zoo-mammals": "supersenior"
+   },
+   "sources": [
+    "https://stlzoo.org/animals/mammals"
+   ]
+  },
+  {
+   "name": "Vanilla",
+   "aliases": [
+    "vanilla custard",
+    "frozen custard",
+    "custard",
+    "vanilla frozen custard"
+   ],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Chocolate",
+   "aliases": [
+    "chocolate custard"
+   ],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Oreo",
+   "aliases": [
+    "cookies and cream",
+    "oreos"
+   ],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Strawberry",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Concrete",
+   "aliases": [
+    "concretes"
+   ],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cookie Dough",
+   "aliases": [
+    "chocolate chip cookie dough"
+   ],
+   "questions": {
+    "ted-drewes": "freshman"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Caramel",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Hot Fudge",
+   "aliases": [
+    "fudge"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Reese's",
+   "aliases": [
+    "Reese's cups",
+    "peanut butter cup",
+    "Reese's peanut butter cups"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "M&M",
+   "aliases": [
+    "M&M's",
+    "m and m",
+    "mms"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Sundae",
+   "aliases": [
+    "sundaes"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Milkshake",
+   "aliases": [
+    "shake",
+    "shakes"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Brownie",
+   "aliases": [
+    "brownies"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore",
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/",
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Banana",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Peanut Butter",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Whipped Cream",
+   "aliases": [
+    "whip cream"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Heath Bar",
+   "aliases": [
+    "heath",
+    "toffee"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cherry",
+   "aliases": [
+    "maraschino cherry"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Mint",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cone",
+   "aliases": [
+    "ice cream cone",
+    "chocolate dipped cone",
+    "dipped cone"
+   ],
+   "questions": {
+    "ted-drewes": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Chocolate Chip",
+   "aliases": [
+    "chip",
+    "chips"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Root Beer",
+   "aliases": [
+    "homemade root beer"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Root Beer Float",
+   "aliases": [
+    "float",
+    "floats",
+    "ice cream float"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Malt",
+   "aliases": [
+    "malts",
+    "malted"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Banana Split",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Pecans",
+   "aliases": [
+    "pecan"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Butterscotch",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Raspberry",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Blueberry",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Pretzel",
+   "aliases": [
+    "pretzels"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Marshmallow",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Pistachio",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Coconut",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Peach",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Pineapple",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior",
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/",
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Turtle",
+   "aliases": [
+    "turtle sundae",
+    "turtle concrete"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Almonds",
+   "aliases": [
+    "almond"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cinnamon",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Lemon",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Graham Cracker",
+   "aliases": [
+    "graham"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Coffee",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Hot Chocolate",
+   "aliases": [
+    "hot cocoa",
+    "cocoa"
+   ],
+   "questions": {
+    "ted-drewes": "junior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Terra Mizzou",
+   "aliases": [
+    "terramizzou",
+    "mizzou"
+   ],
+   "questions": {
+    "ted-drewes": "bearillion"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cardinal Sin",
+   "aliases": [
+    "cardinal"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "All Shook Up",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Dutchman Delight",
+   "aliases": [
+    "dutchman",
+    "the dutchman"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Hawaiian Delight",
+   "aliases": [
+    "hawaiian"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Crater Copernicus",
+   "aliases": [
+    "crater",
+    "copernicus"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Strawberry Shortcake",
+   "aliases": [
+    "shortcake"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Blue Note",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The Great Pumpkin",
+   "aliases": [
+    "pumpkin",
+    "pumpkin pie",
+    "pumpkin pie concrete"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Peppermint",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Hazelnuts",
+   "aliases": [
+    "hazelnut"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Macadamias",
+   "aliases": [
+    "macadamia",
+    "macadamia nuts",
+    "macadamia nut"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Praline",
+   "aliases": [
+    "pralines"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Tart Cherry",
+   "aliases": [
+    "tart cherries"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Lime",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Mocha",
+   "aliases": [
+    "Abaco mocha"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Orange Slushy",
+   "aliases": [
+    "slushy",
+    "orange slush",
+    "slushie",
+    "orange slushie"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Ice Cream Soda",
+   "aliases": [
+    "soda"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Coke",
+   "aliases": [
+    "coca-cola",
+    "diet coke"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Lemonade",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Iced Tea",
+   "aliases": [
+    "tea"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Sprite",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Coffee Float",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Carrot Cake Concrete",
+   "aliases": [
+    "carrot cake"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Caramel Apple",
+   "aliases": [
+    "apple pie"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Muddy Mississippi",
+   "aliases": [
+    "mississippi",
+    "mississippi mud"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The Route 66",
+   "aliases": [
+    "route 66"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Oatmeal Cookie (TeDad's)",
+   "aliases": [
+    "TeDad's",
+    "TeDads",
+    "oatmeal cookie",
+    "oatmeal",
+    "cookie",
+    "cookies",
+    "Dad's cookie",
+    "Dad's Scotch Oatmeal Cookies",
+    "cookie sandwich"
+   ],
+   "questions": {
+    "ted-drewes": "senior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Fox Treat",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The Christy",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The Mildred",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The Dottie",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Twisted Caramel",
+   "aliases": [
+    "twisted pretzel",
+    "salted caramel"
+   ],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Lemon Crumb",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "CITY Red",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Muny Mocha",
+   "aliases": [
+    "muny"
+   ],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Brennan Blend",
+   "aliases": [
+    "brennan"
+   ],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "The McGraw",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Fragile Forest",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Johnny Rabbitt",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Lewis & Clark Trail Mix",
+   "aliases": [
+    "lewis and clark",
+    "trail mix",
+    "granola"
+   ],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Valentine's Day",
+   "aliases": [
+    "valentine"
+   ],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Shamrock",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Uncle Sam",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Cindermint",
+   "aliases": [],
+   "questions": {
+    "ted-drewes": "supersenior"
+   },
+   "sources": [
+    "https://teddrewes.com/menu/"
+   ]
+  },
+  {
+   "name": "Chicago",
+   "aliases": [
+    "ORD",
+    "MDW",
+    "O'Hare",
+    "Midway",
+    "Chicago O'Hare",
+    "Chicago Midway"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "New York",
+   "aliases": [
+    "NYC",
+    "LGA",
+    "LaGuardia",
+    "new york city",
+    "new york laguardia"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Los Angeles",
+   "aliases": [
+    "LA",
+    "LAX"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Atlanta",
+   "aliases": [
+    "ATL"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Dallas",
+   "aliases": [
+    "DFW",
+    "Dallas Fort Worth",
+    "Love Field",
+    "Dallas Love Field",
+    "DAL",
+    "Fort Worth"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Denver",
+   "aliases": [
+    "DEN"
+   ],
+   "questions": {
+    "stl-nonstops": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Boston",
+   "aliases": [
+    "BOS",
+    "Logan"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Washington, D.C.",
+   "aliases": [
+    "DC",
+    "Washington",
+    "DCA",
+    "IAD",
+    "Dulles",
+    "Reagan",
+    "Reagan National",
+    "National",
+    "Washington Dulles",
+    "Washington National"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Miami",
+   "aliases": [
+    "MIA"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Orlando",
+   "aliases": [
+    "MCO"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Las Vegas",
+   "aliases": [
+    "vegas",
+    "LAS"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Houston",
+   "aliases": [
+    "IAH",
+    "HOU",
+    "Hobby",
+    "Bush Intercontinental",
+    "Houston Hobby",
+    "Houston Intercontinental"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "San Francisco",
+   "aliases": [
+    "SFO",
+    "SF",
+    "san fran"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Seattle",
+   "aliases": [
+    "SEA",
+    "SeaTac",
+    "Seattle Tacoma",
+    "Tacoma"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Minneapolis",
+   "aliases": [
+    "MSP",
+    "Minneapolis-St. Paul",
+    "Twin Cities",
+    "St. Paul"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Phoenix",
+   "aliases": [
+    "PHX",
+    "Sky Harbor"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Philadelphia",
+   "aliases": [
+    "PHL",
+    "philly"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Charlotte",
+   "aliases": [
+    "CLT"
+   ],
+   "questions": {
+    "stl-nonstops": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Nashville",
+   "aliases": [
+    "BNA"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Newark",
+   "aliases": [
+    "EWR",
+    "New Jersey"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Detroit",
+   "aliases": [
+    "DTW"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Tampa",
+   "aliases": [
+    "TPA"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "San Diego",
+   "aliases": [
+    "SAN"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Austin",
+   "aliases": [
+    "AUS"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "New Orleans",
+   "aliases": [
+    "MSY",
+    "NOLA"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Kansas City",
+   "aliases": [
+    "MCI",
+    "KC",
+    "KCI"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Salt Lake City",
+   "aliases": [
+    "SLC",
+    "salt lake"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Baltimore",
+   "aliases": [
+    "BWI"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Cancún",
+   "aliases": [
+    "CUN"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Fort Lauderdale",
+   "aliases": [
+    "FLL",
+    "Ft. Lauderdale"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "London",
+   "aliases": [
+    "LHR",
+    "Heathrow",
+    "London Heathrow"
+   ],
+   "questions": {
+    "stl-nonstops": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Frankfurt",
+   "aliases": [
+    "FRA",
+    "Frankfurt Germany"
+   ],
+   "questions": {
+    "stl-nonstops": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Toronto",
+   "aliases": [
+    "YYZ",
+    "Pearson",
+    "Toronto Pearson"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Portland",
+   "aliases": [
+    "PDX",
+    "Portland Oregon"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Cleveland",
+   "aliases": [
+    "CLE"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Pittsburgh",
+   "aliases": [
+    "PIT"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Milwaukee",
+   "aliases": [
+    "MKE"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Raleigh/Durham",
+   "aliases": [
+    "RDU",
+    "Raleigh",
+    "Durham",
+    "Raleigh Durham"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "San Antonio",
+   "aliases": [
+    "SAT"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Columbus",
+   "aliases": [
+    "CMH"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "San Juan",
+   "aliases": [
+    "SJU",
+    "Puerto Rico"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Punta Cana",
+   "aliases": [
+    "PUJ",
+    "Dominican Republic"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Fort Myers",
+   "aliases": [
+    "RSW",
+    "Ft. Myers"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "San José del Cabo",
+   "aliases": [
+    "Cabo",
+    "Los Cabos",
+    "Cabo San Lucas",
+    "SJD"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Montego Bay",
+   "aliases": [
+    "MBJ",
+    "Jamaica"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Montréal",
+   "aliases": [
+    "YUL",
+    "Montreal Trudeau"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Omaha",
+   "aliases": [
+    "OMA"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Charleston",
+   "aliases": [
+    "CHS",
+    "Charleston South Carolina"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Sacramento",
+   "aliases": [
+    "SMF"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Jacksonville",
+   "aliases": [
+    "JAX"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Savannah",
+   "aliases": [
+    "SAV"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Myrtle Beach",
+   "aliases": [
+    "MYR"
+   ],
+   "questions": {
+    "stl-nonstops": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "West Palm Beach",
+   "aliases": [
+    "PBI",
+    "Palm Beach"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Sarasota",
+   "aliases": [
+    "SRQ"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Destin",
+   "aliases": [
+    "VPS",
+    "Fort Walton Beach",
+    "Destin Fort Walton Beach"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Panama City",
+   "aliases": [
+    "ECP",
+    "Panama City Beach",
+    "PCB"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Pensacola",
+   "aliases": [
+    "PNS"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Burbank",
+   "aliases": [
+    "BUR"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Norfolk",
+   "aliases": [
+    "ORF"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Jonesboro",
+   "aliases": [
+    "JBR",
+    "Jonesboro Arkansas"
+   ],
+   "questions": {
+    "stl-nonstops": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Louis_Lambert_International_Airport"
+   ]
+  },
+  {
+   "name": "Illinois",
+   "aliases": [
+    "IL"
+   ],
+   "questions": {
+    "mo-borders": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Kansas",
+   "aliases": [
+    "KS"
+   ],
+   "questions": {
+    "mo-borders": "freshman"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Arkansas",
+   "aliases": [
+    "AR"
+   ],
+   "questions": {
+    "mo-borders": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Iowa",
+   "aliases": [
+    "IA"
+   ],
+   "questions": {
+    "mo-borders": "sophomore"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Oklahoma",
+   "aliases": [
+    "OK"
+   ],
+   "questions": {
+    "mo-borders": "junior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Nebraska",
+   "aliases": [
+    "NE"
+   ],
+   "questions": {
+    "mo-borders": "senior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Tennessee",
+   "aliases": [
+    "TN"
+   ],
+   "questions": {
+    "mo-borders": "supersenior"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Kentucky",
+   "aliases": [
+    "KY"
+   ],
+   "questions": {
+    "mo-borders": "bearillion"
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Missouri"
+   ]
+  },
+  {
+   "name": "Provel Cheese",
+   "aliases": [
+    "provel",
+    "cheese",
+    "extra cheese",
+    "cheese pizza",
+    "cheese only pizza"
+   ],
+   "questions": {
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Pepperoni",
+   "aliases": [
+    "pepperoni pizza"
+   ],
+   "questions": {
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Sausage",
+   "aliases": [
+    "italian sausage",
+    "sausage pizza"
+   ],
+   "questions": {
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Mushroom",
+   "aliases": [
+    "mushrooms"
+   ],
+   "questions": {
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Bacon",
+   "aliases": [],
+   "questions": {
+    "imos-menu": "freshman"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Onion",
+   "aliases": [
+    "onions",
+    "red onion"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Green Pepper",
+   "aliases": [
+    "bell pepper",
+    "pepper",
+    "peppers",
+    "green peppers"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Chicken Wings",
+   "aliases": [
+    "wings",
+    "bone-in wings",
+    "bbq wings",
+    "hot wings"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Black Olive",
+   "aliases": [
+    "olive",
+    "olives",
+    "black olives"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Mozzarella Sticks",
+   "aliases": [
+    "mozz sticks",
+    "mozzarella",
+    "cheese sticks"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Garlic Cheese Bread",
+   "aliases": [
+    "garlic bread",
+    "cheesy bread",
+    "cheese bread"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Fries",
+   "aliases": [
+    "french fries",
+    "Imo's fries",
+    "cheese fries"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Salad",
+   "aliases": [
+    "house salad",
+    "side salad",
+    "house"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Chicken",
+   "aliases": [
+    "grilled chicken"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Ham",
+   "aliases": [
+    "ham and cheese",
+    "ham sandwich",
+    "ham and cheese sandwich"
+   ],
+   "questions": {
+    "imos-menu": "sophomore"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Tomato",
+   "aliases": [
+    "tomatoes"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Jalapeño",
+   "aliases": [
+    "jalapenos"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Canadian Bacon",
+   "aliases": [],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Hamburger",
+   "aliases": [
+    "beef",
+    "ground beef"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Anchovy",
+   "aliases": [
+    "anchovies"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Banana Pepper",
+   "aliases": [
+    "banana peppers"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Deluxe Pizza",
+   "aliases": [
+    "deluxe",
+    "deluxe salad"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Veggie Pizza",
+   "aliases": [
+    "veggie",
+    "vegetable pizza",
+    "vegetarian pizza",
+    "Imo's veggie",
+    "veggie sandwich"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "All Meat Pizza",
+   "aliases": [
+    "all meat",
+    "meat lovers",
+    "meat pizza",
+    "meatlovers"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "BBQ Chicken Pizza",
+   "aliases": [
+    "bbq chicken",
+    "barbecue chicken pizza",
+    "barbecue chicken"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Boneless Wings",
+   "aliases": [],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Chicken Tenders",
+   "aliases": [
+    "tenders",
+    "chicken strips",
+    "chicken fingers"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Spaghetti",
+   "aliases": [
+    "spaghetti and meatballs",
+    "pasta"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Mostaccioli",
+   "aliases": [
+    "baked mostaccioli"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Lasagna",
+   "aliases": [
+    "baked lasagna"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Cheesecake",
+   "aliases": [
+    "new york style cheesecake",
+    "new york cheesecake"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Caesar Salad",
+   "aliases": [
+    "caesar"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Meatball Sandwich",
+   "aliases": [
+    "meatball",
+    "meatballs",
+    "meatball and cheese",
+    "meatball sub"
+   ],
+   "questions": {
+    "imos-menu": "junior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Provel Bites",
+   "aliases": [
+    "provel cheese bites",
+    "cheese bites",
+    "fried provel"
+   ],
+   "questions": {
+    "imos-menu": "bearillion"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Pepperoncini",
+   "aliases": [
+    "pepperoncinis"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Ranch",
+   "aliases": [
+    "ranch dressing"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Bread Bites",
+   "aliases": [
+    "garlic bread bites"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Cinnimos",
+   "aliases": [
+    "cinnamon bites",
+    "cinnamon bread bites"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Roast Beef Sandwich",
+   "aliases": [
+    "roast beef",
+    "roast beef and cheese"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Salami Sandwich",
+   "aliases": [
+    "salami",
+    "salami and cheese"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Turkey Club",
+   "aliases": [
+    "turkey",
+    "turkey sandwich",
+    "club sandwich"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "BLT",
+   "aliases": [
+    "BLT and cheese"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Chef Salad",
+   "aliases": [
+    "chef"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "CrunchImo",
+   "aliases": [
+    "crunchimos",
+    "crunch imo",
+    "calzone",
+    "cheese only crunchimo"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Sweet Heat Pizza",
+   "aliases": [
+    "sweet heat"
+   ],
+   "questions": {
+    "imos-menu": "senior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Crispy Chicken Club",
+   "aliases": [
+    "chicken club",
+    "chicken sandwich",
+    "crispy chicken sandwich"
+   ],
+   "questions": {
+    "imos-menu": "supersenior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Imo's Extra Special",
+   "aliases": [
+    "extra special",
+    "italian sandwich"
+   ],
+   "questions": {
+    "imos-menu": "supersenior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Chicken Bacon Ranch CrunchImo",
+   "aliases": [
+    "chicken bacon ranch"
+   ],
+   "questions": {
+    "imos-menu": "supersenior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Double Pepperoni CrunchImo",
+   "aliases": [
+    "double pepperoni"
+   ],
+   "questions": {
+    "imos-menu": "supersenior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
+   ]
+  },
+  {
+   "name": "Buffalo Chicken CrunchImo",
+   "aliases": [
+    "buffalo chicken"
+   ],
+   "questions": {
+    "imos-menu": "supersenior"
+   },
+   "sources": [
+    "https://www.imospizza.com/menu/"
    ]
   }
  ]
